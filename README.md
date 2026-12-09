@@ -37,11 +37,12 @@ Copy `.env.example` to `.env`, then set `OPENAI_API_KEY` **locally**. The key is
 
 ```powershell
 Copy-Item .env.example .env
-.venv\Scripts\python.exe -m pip install -e '.[alignment]'
+.venv\Scripts\python.exe -m pip install -r requirements-alignment.lock
 .venv\Scripts\python.exe -m firefly doctor --config config/all-bonuses.json
+.venv\Scripts\python.exe -m firefly doctor --config config/all-bonuses.json --prepare-alignment
 ```
 
-`doctor` makes no paid request. It checks credentials and local prerequisites; it cannot certify account/model access or speech quality. Faster-whisper downloads its configured alignment model on first use. The bundled `imageio-ffmpeg` wheel provides ffmpeg when it is absent from PATH.
+`doctor` makes no paid request. It checks credentials and local prerequisites; it cannot certify account/model access or speech quality. `--prepare-alignment` downloads/loads local Whisper weights into `outputs/.cache/whisper` before paid work; a missing API key is still reported separately. Otherwise the weights download on first use. The bundled `imageio-ffmpeg` wheel provides ffmpeg when it is absent from PATH.
 
 First run **one** photo to check species/color, character identity, every language and pronunciation before spending on a batch:
 

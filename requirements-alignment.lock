@@ -1,0 +1,18 @@
+# Optional CPU alignment dependencies verified on Python 3.12 / Windows x64.
+-r requirements.lock
+av==19.0.2
+ctranslate2==4.9.2
+faster-whisper==1.2.1
+flatbuffers==25.12.19
+fsspec==2026.9.0
+hf-xet==1.8.2
+httpcore2==2.18.1
+httpx2==2.18.1
+huggingface_hub==2.6.0
+numpy==2.5.5
+onnxruntime==1.32.0
+protobuf==7.37.0
+PyYAML==6.0.4
+tokenizers==0.23.3
+tqdm==4.70.1
+truststore==0.10.5

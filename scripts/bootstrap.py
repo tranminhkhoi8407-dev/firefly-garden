@@ -37,7 +37,7 @@ def main():
         run([python, "-m", "pip", "install", "-r", ROOT / "requirements.lock"])
         run([python, "-m", "pip", "install", "-e", ".", "--no-deps"])
         if args.live:
-            run([python, "-m", "pip", "install", "faster-whisper>=1.1,<2"])
+            run([python, "-m", "pip", "install", "-r", ROOT / "requirements-alignment.lock"])
         subprocess.run([npm, "ci", "--no-audit", "--no-fund"], cwd=ROOT / "frontend", check=True)
         subprocess.run([npm, "run", "build"], cwd=ROOT / "frontend", check=True)
     profile = "default" if args.live else "demo"

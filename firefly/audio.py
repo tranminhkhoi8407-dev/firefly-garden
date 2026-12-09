@@ -9,7 +9,7 @@ import wave
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from .config import key_for
+from .config import ROOT, key_for
 from .media import ffmpeg_executable
 from .models import AudioManifest, AudioPage, Story, WordTiming
 from .pronunciation import map_measured_words, prepare
@@ -220,17 +220,53 @@ class Aligner:
         self.config = config
         self.model = None
 
-    def measure(self, path: Path, language: str) -> list[dict]:
-        if self.config["provider"] != "whisper":
-            return []
+    def prepare(self):
+        os.environ.setdefault("HF_HOME", str(ROOT / "outputs/.cache/huggingface"))
         try:
             from faster_whisper import WhisperModel
         except ImportError:
             raise RuntimeError("Install alignment extra: pip install -e '.[alignment]'") from None
         if self.model is None:
-            self.model = WhisperModel(self.config["model"], device=self.config["device"], compute_type="int8")
+            self.model = WhisperModel(
+                self.config["model"],
+                device=self.config["device"],
+                compute_type="int8",
+                download_root=str((ROOT / self.config.get("cache_dir", "outputs/.cache/whisper")).resolve()),
+            )
+        return self.model
+
+    def measure(self, path: Path, language: str) -> list[dict]:
+        if self.config["provider"] != "whisper":
+            return []
+        self.prepare()
+        import numpy as np
+
+        # Whisper expects 16 kHz samples. Use our controlled ffmpeg decoder:
+        # newer PyAV releases can remove keyword arguments used by Whisper's
+        # internal decoder even when its dependency range still accepts them.
+        decoded = subprocess.run(
+            [
+                ffmpeg_executable(),
+                "-v",
+                "error",
+                "-i",
+                str(path),
+                "-f",
+                "f32le",
+                "-ac",
+                "1",
+                "-ar",
+                "16000",
+                "-",
+            ],
+            check=True,
+            capture_output=True,
+        )
+        samples = np.frombuffer(decoded.stdout, dtype="<f4")
+        if not samples.size:
+            raise ValueError("Alignment input decoded to empty audio")
         segments, _ = self.model.transcribe(
-            str(path), language=language.split("-")[0], word_timestamps=True, beam_size=5, vad_filter=False
+            samples, language=language.split("-")[0], word_timestamps=True, beam_size=5, vad_filter=False
         )
         return [
             {"word": word.word.strip(), "start": word.start, "end": word.end}

@@ -1,0 +1,29 @@
+{
+  "model": "faster-whisper base / CPU int8",
+  "input": "Recorded local eSpeak fixture, not paid live TTS",
+  "alignment_weights_ready": true,
+  "paid_api_calls": 0,
+  "rows": [
+    {
+      "language": "en",
+      "page": 1,
+      "asr_words": 19,
+      "mapped_display_words": 17,
+      "display_words": 19,
+      "coverage": 0.8947,
+      "meets_required_coverage": true
+    },
+    {
+      "language": "vi",
+      "page": 1,
+      "asr_words": 27,
+      "mapped_display_words": 9,
+      "display_words": 25,
+      "coverage": 0.36,
+      "meets_required_coverage": false
+    }
+  ],
+  "note": "The real ASR/mapping component executed. Vietnamese eSpeak fixture coverage is below the required 80% gate and would be rejected in the full live profile. Test commercial narration before claiming this bonus; retained speech cache allows alignment retries without paying for TTS again.",
+  "functional_check_passed": true,
+  "required_coverage_passed": false
+}

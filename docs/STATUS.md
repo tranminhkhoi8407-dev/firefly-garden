@@ -17,7 +17,7 @@ Updated 2026-12-09 (Asia/Bangkok). No OpenAI key was supplied during development
 | Back-translation differences | `BackTranslation` + per-target reports | Implemented; live evidence pending |
 | EN/VI and FR/ES speech | Realtime and Azure adapters; four-language manifest | PCM/event/error contract tested; fixture files decoded; live voice quality pending |
 | Supporting character voice | Speaker IDs, fixed alternate voice config | Fixture pitch differs; live distinct voice listening check pending |
-| Measured word timing | Whisper mapping + UI highlights | eSpeak events and real browser highlighting pass; Whisper live coverage pending |
+| Measured word timing | Whisper mapping + UI highlights | eSpeak events and browser highlighting pass; real Whisper fixture diagnostic EN 89.47%, VI 36% (below gate). Commercial voice alignment remains pending |
 | Resume | Dependency hashes + artifact checksums | Interrupted stage reuse and corruption recovery tests pass |
 | Tool/model swap | Responses-compatible, Azure and ComfyUI adapters | Genuine adapters exist; external provider/GPU services not exercised |
 | Story viewer | React + standalone result HTML | Desktop/mobile playback, switching, auto-turn and inspector pass |

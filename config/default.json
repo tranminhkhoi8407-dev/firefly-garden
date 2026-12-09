@@ -46,6 +46,7 @@
   "alignment": {
     "provider": "whisper",
     "model": "base",
+    "cache_dir": "outputs/.cache/whisper",
     "device": "cpu",
     "required": true
   },

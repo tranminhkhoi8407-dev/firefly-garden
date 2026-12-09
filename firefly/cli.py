@@ -18,6 +18,11 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     doctor = sub.add_parser("doctor", help="Check local prerequisites without any paid API request")
     doctor.add_argument("--config", type=Path, default=ROOT / "config/default.json")
+    doctor.add_argument(
+        "--prepare-alignment",
+        action="store_true",
+        help="Download/load local alignment weights before any paid run",
+    )
     run = sub.add_parser("run", help="Run/resume a batch without manual intermediate steps")
     run.add_argument("photos", nargs="+", type=Path)
     run.add_argument("--config", type=Path, default=ROOT / "config/default.json")
@@ -39,6 +44,17 @@ def main():
         from .preflight import preflight
 
         result = preflight(load_config(args.config))
+        if args.prepare_alignment:
+            from .audio import Aligner
+
+            alignment = load_config(args.config)["alignment"]
+            if alignment["provider"] == "whisper":
+                try:
+                    Aligner(alignment).prepare()
+                    result["alignment_weights_ready"] = True
+                except Exception as exc:
+                    result["ok"] = False
+                    result["errors"].append(f"Alignment preparation failed: {type(exc).__name__}")
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["ok"] else 1
     if args.command == "run":

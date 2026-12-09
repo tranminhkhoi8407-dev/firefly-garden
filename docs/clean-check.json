@@ -13,8 +13,8 @@
   "browser_checks": "passed in clean source checkout",
   "elapsed_seconds": 113.6,
   "source_sha256": {
-    "firefly/audio.py": "30508fcefe4ba79badaa3c0d754af36ae132053172884de1bdd95d639a42464c",
-    "firefly/cli.py": "73fefa5693d2b65ef24bb0b8601f36ddd57a113286b417fc511c42f5d7d1a70a",
+    "firefly/audio.py": "1ca9fece8c2d5c6636934b8c92b3d5acbd4ce71580639b433c28e9f0d2a316df",
+    "firefly/cli.py": "b9db6a520e223e062303ecd0bf58d1c5b39280654b3de28fe606bcd7b14dd618",
     "firefly/config.py": "ec989c7d4287c166c638dfe80401fdfe3b7b06622c40c5db814954ba97fb8e55",
     "firefly/content.py": "e693c75534947e5ad39b0a3ef03fa637beaf145697bdb714192c246bb0c82de2",
     "firefly/demo.py": "e522f706cec8448ee9bb4225ff7eaaa03925b4f3d27f95056e5a842c1038ddf6",
@@ -44,12 +44,13 @@
     "config/comfyui-workflow.json": "300f1758bb7404c62acf25dbb5b5d5b68517e4df92b8e606281fc9248759e579",
     "config/comfyui.json": "bdf1e0eb5c8c515b8f05e8424d77fba0ccd468f62bb35b53c0cf85ff7482278a",
     "config/compatible.json": "53a7befb1cd6e6d19808aec7511d64eab3964a7a6619701d68d3598d45271ed4",
-    "config/default.json": "7c3aff7ff1fca693a7a6acb4630063b456a2c1ce4fbc8bfd3f6633a9095caa8d",
+    "config/default.json": "c54f5c061fcfbda476f87c36be5b80b9736a20fc2a9787b1b4ae312504247164",
     "config/demo.json": "4d1aa900c61095c9860a4b87f0609614349a1415018f8ba9ddb7b33dc47b9a9d",
     "config/economy.json": "3a6b78feb41ca5895076a128222f929f4a66a9cf89c8840038dbf18256098ca7",
     "config/world.json": "c0b6d5d31879dd4cad87893f7397dfedb4d18c31df8f61e041315faac15e082e",
-    "scripts/bootstrap.py": "c0cd80f19adfa7640ddd044074ad064061c70133364171e55e703837e868d150",
-    "README.md": "d5114360e61aab4cb4a55c074302a64fabd5477a7f54e5a4f5e134509c0d62cc",
-    ".env.example": "989d5fd7dcd9f7225b393b0122fc7e3c53e4111e82c879ef7a71c05b301c47e5"
+    "scripts/bootstrap.py": "784944a1af0c52c3c7e5d2312b572286af2a0dfcacccadd585cc7b8961002109",
+    "README.md": "c62d8c30dffa3df71ecd189e3ab4a7337735ab5082b8d41a079ff936df6b63d8",
+    ".env.example": "989d5fd7dcd9f7225b393b0122fc7e3c53e4111e82c879ef7a71c05b301c47e5",
+    "requirements-alignment.lock": "7a81e3bb305eaee3340fdfc54f8a77ec5b704bec9d7e818a36c787625bbd510f"
   }
 }

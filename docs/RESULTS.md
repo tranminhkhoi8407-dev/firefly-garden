@@ -6,7 +6,7 @@ Verification date: **2026-12-09, Asia/Bangkok**. Environment: Windows x64, Pytho
 
 | Check | Observed result | Evidence |
 |---|---|---|
-| Python suite | **26 passed**; one upstream Starlette TestClient deprecation warning | `python -m pytest -q`; `tests/` |
+| Python suite | **26 passed**; the base-only clean environment emits an upstream TestClient deprecation warning | `python -m pytest -q`; `tests/` |
 | Python static checks | Passed | `python -m ruff check firefly tests scripts` |
 | TypeScript + production build | Passed | `npm run build` in `frontend/` |
 | Real browser flow | Passed at 1440px desktop and 390px mobile | [ui-check.json](ui-check.json), [screenshots](screenshots/) |
@@ -14,8 +14,10 @@ Verification date: **2026-12-09, Asia/Bangkok**. Environment: Windows x64, Pytho
 | Page word counts | **17-24 English words/page**, below the 40-word limit | `scripts/verify_samples.py` |
 | Audio length | **813.6 seconds** across four languages and three books | Recorded eSpeak fixtures; every MP3 decoded successfully |
 | Measured word coverage | Minimum **83.33%**, mean **96.54%** across fixture pages | Real eSpeak word events, mapped to original display words |
-| Free preflight | Demo ready; live correctly reports missing key/alignment extra | `python -m firefly doctor --config config/demo.json` |
+| Free preflight | Demo ready; live correctly reports the missing key; local alignment package and weights prepared | `python -m firefly doctor --config config/demo.json` |
 | Clean checkout setup | Passed from a fresh Git archive, new virtualenv and new frontend dependencies; zero key | [clean-check.json](clean-check.json); initial full setup/check took 113.6 s on this host |
+
+A real local Whisper diagnostic on one eSpeak page per locale produced **89.47% English** and **36% Vietnamese** mapped coverage. See [alignment-check.json](alignment-check.json). This tests the actual ASR/decoder/mapping component, not commercial narration quality. The Vietnamese fixture fails the live 80% acceptance gate; a live voice pilot is required. Audio cache permits changing the alignment model and resuming without another paid speech call. The decoder uses bundled ffmpeg to produce 16 kHz samples, avoiding the observed PyAV keyword incompatibility.
 
 The browser check performs the user actions: skip intro, choose a friend, wait for the automatic job, listen to a real audio file, observe highlighted words, seek near the end and verify automatic page-two playback, change language and verify pause, finish page eight, see a persisted flower, check mobile overflow and open the adult inspector. It asserts no browser runtime error. Screenshots were visually inspected.
 
