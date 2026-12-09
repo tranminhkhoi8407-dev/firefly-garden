@@ -1,0 +1,4 @@
+{
+  "extends": "default.json",
+  "image": {"provider": "comfyui", "model": "sdxl", "base_url": "http://127.0.0.1:8188", "workflow": "config/comfyui-workflow.json", "seed": 7241}
+}

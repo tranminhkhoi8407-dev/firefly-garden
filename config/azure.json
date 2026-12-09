@@ -1,0 +1,9 @@
+{
+  "extends": "default.json",
+  "voice": {
+    "provider": "azure",
+    "model": "azure-neural",
+    "voices": {"en":"en-US-JennyNeural","vi":"vi-VN-HoaiMyNeural","fr-FR":"fr-FR-DeniseNeural","es-ES":"es-ES-ElviraNeural"},
+    "supporting_voices": {"en":"en-US-GuyNeural","vi":"vi-VN-NamMinhNeural","fr-FR":"fr-FR-HenriNeural","es-ES":"es-ES-AlvaroNeural"}
+  }
+}
