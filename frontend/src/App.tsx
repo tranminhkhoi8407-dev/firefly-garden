@@ -113,15 +113,13 @@ export default function App() {
     setGuide(true);
     setTimeout(
       () =>
-        document
-          .getElementById("friends")
-          ?.scrollIntoView({
-            behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
-              .matches
-              ? "instant"
-              : "smooth",
-            block: "start",
-          }),
+        document.getElementById("friends")?.scrollIntoView({
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
+            .matches
+            ? "instant"
+            : "smooth",
+          block: "start",
+        }),
       50,
     );
     say("Chạm vào một người bạn nhé.");

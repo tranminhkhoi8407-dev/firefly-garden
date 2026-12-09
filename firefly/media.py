@@ -8,6 +8,7 @@ def ffmpeg_executable() -> str:
         return path
     try:
         import imageio_ffmpeg
+
         return imageio_ffmpeg.get_ffmpeg_exe()
     except (ImportError, RuntimeError):
         raise RuntimeError("Install ffmpeg on PATH or install imageio-ffmpeg") from None

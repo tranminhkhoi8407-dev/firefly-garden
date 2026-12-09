@@ -17,7 +17,11 @@ def now() -> str:
 
 
 def digest(value) -> str:
-    raw = value if isinstance(value, bytes) else json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    raw = (
+        value
+        if isinstance(value, bytes)
+        else json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    )
     return hashlib.sha256(raw).hexdigest()
 
 
@@ -46,7 +50,13 @@ class EventLog:
         try:
             yield
         except Exception as exc:
-            self.event(step, "error", duration_seconds=round(time.monotonic() - start, 3), error_type=type(exc).__name__, **details)
+            self.event(
+                step,
+                "error",
+                duration_seconds=round(time.monotonic() - start, 3),
+                error_type=type(exc).__name__,
+                **details,
+            )
             raise
         else:
             self.event(step, "end", duration_seconds=round(time.monotonic() - start, 3), **details)
@@ -69,7 +79,12 @@ class Checkpoints:
         return bool(record.get("artifacts"))
 
     def finish(self, step: str, key: str, files: list[Path]):
-        self.data[step] = {"key": key, "status": "complete", "at": now(), "artifacts": {str(f.relative_to(self.folder)): digest(f.read_bytes()) for f in files}}
+        self.data[step] = {
+            "key": key,
+            "status": "complete",
+            "at": now(),
+            "artifacts": {str(f.relative_to(self.folder)): digest(f.read_bytes()) for f in files},
+        }
         write_json(self.path, self.data)
 
 
@@ -83,6 +98,7 @@ class Budget:
     Use a process lock on the ledger; reserve before a request. Unknown outcomes
     remain charged at the reservation. Usage reconciliation only releases known excess.
     """
+
     def __init__(self, path: Path, limit: float):
         self.path, self.limit = path, limit
         self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -90,19 +106,34 @@ class Budget:
     @contextmanager
     def locked(self):
         from filelock import FileLock
+
         with _lock, FileLock(str(self.path.with_suffix(".lock"))):
-            data = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {"entries": []}
+            data = (
+                json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {"entries": []}
+            )
             yield data
             write_json(self.path, data)
 
     def reserve(self, amount: float, label: str) -> str:
         import uuid
+
         with self.locked() as data:
             used = sum(e["charged_usd"] for e in data["entries"])
             if used + amount > self.limit + 1e-9:
-                raise BudgetExceeded(f"Application budget would exceed ${self.limit:.2f}; estimated committed ${used:.4f}. Resume after reviewing budget-ledger.json.")
+                raise BudgetExceeded(
+                    f"Application budget would exceed ${self.limit:.2f}; estimated committed ${used:.4f}. Resume after reviewing budget-ledger.json."
+                )
             uid = uuid.uuid4().hex
-            data["entries"].append({"id": uid, "at": now(), "label": label, "reserved_usd": amount, "charged_usd": amount, "status": "reserved"})
+            data["entries"].append(
+                {
+                    "id": uid,
+                    "at": now(),
+                    "label": label,
+                    "reserved_usd": amount,
+                    "charged_usd": amount,
+                    "status": "reserved",
+                }
+            )
         return uid
 
     def settle(self, uid: str, actual: float | None, usage: dict | None = None):
@@ -114,4 +145,9 @@ class Budget:
 
     def summary(self):
         with self.locked() as data:
-            return {"limit_usd": self.limit, "estimated_committed_usd": sum(e["charged_usd"] for e in data["entries"]), "calls": len(data["entries"]), "billing_authority": "provider dashboard; this app cannot observe other applications"}
+            return {
+                "limit_usd": self.limit,
+                "estimated_committed_usd": sum(e["charged_usd"] for e in data["entries"]),
+                "calls": len(data["entries"]),
+                "billing_authority": "provider dashboard; this app cannot observe other applications",
+            }

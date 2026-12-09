@@ -1,0 +1,5 @@
+{
+  "mode": "demo",
+  "source": "Static product artwork, not API generation",
+  "color_warning": "Static illustration may differ from the input color. Live mode generates the scanned color."
+}

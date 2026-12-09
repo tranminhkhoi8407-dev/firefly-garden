@@ -1,0 +1,160 @@
+{
+  "title": "The Little Ribbon Adventure",
+  "language": "en",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Flower Meadow, Dog Bobo admired a bright ribbon. Dog Bobo was brown. Squirrel Pip brought a tiny bell."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 1, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        },
+        {
+          "id": "p2s2",
+          "speaker": "narrator",
+          "text": "Dog Bobo and Squirrel Pip wanted to hang the bell from the ribbon."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 2, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Follow the ribbon to retrieve it",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Whoosh! A breeze carried the ribbon toward Brook Bridge. The two friends followed it to bring their ribbon back."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 3, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking",
+      "expression": "surprised"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 4, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "looking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Dog Bobo listened carefully and followed the ribbon's soft rustle. Now the friends could bring their ribbon home."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 5, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        },
+        {
+          "id": "p6s2",
+          "speaker": "narrator",
+          "text": "Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 6, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "Return to hang the repaired bell",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "They returned to Flower Meadow to hang their little bell. Dog Bobo held the ribbon while Squirrel Pip fastened the loop."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 7, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking home",
+      "expression": "relieved"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Ting, ting! The little bell sang in the breeze. Dog Bobo and Squirrel Pip smiled. Their different talents had made one lovely thing together."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 8, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "celebrating",
+      "expression": "happy"
+    }
+  ]
+}

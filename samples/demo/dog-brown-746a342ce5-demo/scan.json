@@ -1,0 +1,8 @@
+{
+  "species": "dog",
+  "color": "brown",
+  "confidence": 1.0,
+  "reason": "AUTHORED FIXTURE LABEL — not a model prediction",
+  "ambiguous_color": false,
+  "bbox": []
+}

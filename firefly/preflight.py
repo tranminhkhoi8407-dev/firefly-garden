@@ -1,5 +1,6 @@
 import importlib.util
 import os
+
 from .media import ffmpeg_executable
 
 
@@ -11,7 +12,9 @@ def preflight(config: dict) -> dict:
             errors.append("Set OPENAI_API_KEY in .env")
         if "compatible" in providers and not os.getenv("COMPATIBLE_API_KEY"):
             errors.append("Set COMPATIBLE_API_KEY")
-        if "azure" in providers and not all(os.getenv(k) for k in ["AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION"]):
+        if "azure" in providers and not all(
+            os.getenv(k) for k in ["AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION"]
+        ):
             errors.append("Set AZURE_SPEECH_KEY and AZURE_SPEECH_REGION")
         if config["alignment"]["required"] and not importlib.util.find_spec("faster_whisper"):
             errors.append("Install alignment extra: pip install -e .[alignment]")

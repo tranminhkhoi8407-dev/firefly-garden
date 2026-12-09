@@ -1,0 +1,4570 @@
+{
+  "mode": "demo",
+  "provider": "espeak_fixture",
+  "pages": [
+    {
+      "page": 1,
+      "language": "en",
+      "text": "At Flower Meadow, Rabbit Mimi admired a bright ribbon. Rabbit Mimi was white. Squirrel Pip brought a tiny bell.",
+      "spoken_text": "At Flower Meadow, Rabbit Mee-mee admired a bright ribbon. Rabbit Mee-mee was white. Squirrel Pip brought a tiny bell.",
+      "file": "audio/en/page-01.mp3",
+      "duration": 8.56798185941043,
+      "voices": [
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.22,
+          "index": 0
+        },
+        {
+          "word": "Flower",
+          "start": 0.22,
+          "end": 0.679,
+          "index": 1
+        },
+        {
+          "word": "Meadow,",
+          "start": 0.679,
+          "end": 1.431,
+          "index": 2
+        },
+        {
+          "word": "Rabbit",
+          "start": 1.431,
+          "end": 1.926,
+          "index": 3
+        },
+        {
+          "word": "admired",
+          "start": 2.286,
+          "end": 2.857,
+          "index": 5
+        },
+        {
+          "word": "a",
+          "start": 2.857,
+          "end": 2.939,
+          "index": 6
+        },
+        {
+          "word": "bright",
+          "start": 2.939,
+          "end": 3.329,
+          "index": 7
+        },
+        {
+          "word": "ribbon.",
+          "start": 3.329,
+          "end": 4.262,
+          "index": 8
+        },
+        {
+          "word": "Rabbit",
+          "start": 4.262,
+          "end": 4.757,
+          "index": 9
+        },
+        {
+          "word": "was",
+          "start": 5.16,
+          "end": 5.407,
+          "index": 11
+        },
+        {
+          "word": "white.",
+          "start": 5.407,
+          "end": 6.339,
+          "index": 12
+        },
+        {
+          "word": "Squirrel",
+          "start": 6.339,
+          "end": 6.831,
+          "index": 13
+        },
+        {
+          "word": "Pip",
+          "start": 6.831,
+          "end": 7.214,
+          "index": 14
+        },
+        {
+          "word": "brought",
+          "start": 7.214,
+          "end": 7.565,
+          "index": 15
+        },
+        {
+          "word": "a",
+          "start": 7.565,
+          "end": 7.637,
+          "index": 16
+        },
+        {
+          "word": "tiny",
+          "start": 7.637,
+          "end": 8.047,
+          "index": 17
+        },
+        {
+          "word": "bell.",
+          "start": 8.047,
+          "end": 8.56798185941043,
+          "index": 18
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.8947368421052632,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "en",
+      "text": "Let’s give it a try! Rabbit Mimi and Squirrel Pip wanted to hang the bell from the ribbon.",
+      "spoken_text": "Let’s give it a try! Rabbit Mee-mee and Squirrel Pip wanted to hang the bell from the ribbon.",
+      "file": "audio/en/page-02.mp3",
+      "duration": 6.176009070294785,
+      "voices": [
+        "espeak-en-toy",
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "Let’s",
+          "start": 0.0,
+          "end": 0.424,
+          "index": 0
+        },
+        {
+          "word": "give",
+          "start": 0.424,
+          "end": 0.699,
+          "index": 1
+        },
+        {
+          "word": "it",
+          "start": 0.699,
+          "end": 0.824,
+          "index": 2
+        },
+        {
+          "word": "a",
+          "start": 0.824,
+          "end": 0.895,
+          "index": 3
+        },
+        {
+          "word": "try!",
+          "start": 0.895,
+          "end": 1.4590476190476191,
+          "index": 4
+        },
+        {
+          "word": "Rabbit",
+          "start": 1.4590476190476191,
+          "end": 1.9530476190476191,
+          "index": 5
+        },
+        {
+          "word": "and",
+          "start": 2.587047619047619,
+          "end": 2.837047619047619,
+          "index": 7
+        },
+        {
+          "word": "Squirrel",
+          "start": 2.837047619047619,
+          "end": 3.330047619047619,
+          "index": 8
+        },
+        {
+          "word": "Pip",
+          "start": 3.330047619047619,
+          "end": 3.716047619047619,
+          "index": 9
+        },
+        {
+          "word": "wanted",
+          "start": 3.716047619047619,
+          "end": 4.2440476190476195,
+          "index": 10
+        },
+        {
+          "word": "to",
+          "start": 4.2440476190476195,
+          "end": 4.399047619047619,
+          "index": 11
+        },
+        {
+          "word": "hang",
+          "start": 4.399047619047619,
+          "end": 4.80004761904762,
+          "index": 12
+        },
+        {
+          "word": "the",
+          "start": 4.80004761904762,
+          "end": 4.943047619047619,
+          "index": 13
+        },
+        {
+          "word": "bell",
+          "start": 4.943047619047619,
+          "end": 5.290047619047619,
+          "index": 14
+        },
+        {
+          "word": "from",
+          "start": 5.290047619047619,
+          "end": 5.68304761904762,
+          "index": 15
+        },
+        {
+          "word": "ribbon.",
+          "start": 5.68304761904762,
+          "end": 6.176009070294785,
+          "index": 17
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.8888888888888888,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "en",
+      "text": "Whoosh! A breeze carried the ribbon toward Brook Bridge. The two friends followed it to bring their ribbon back.",
+      "spoken_text": "Whoosh! A breeze carried the ribbon toward Brook Bridge. The two friends followed it to bring their ribbon back.",
+      "file": "audio/en/page-03.mp3",
+      "duration": 7.5167800453514735,
+      "voices": [
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "Whoosh!",
+          "start": 0.0,
+          "end": 0.984,
+          "index": 0
+        },
+        {
+          "word": "A",
+          "start": 0.984,
+          "end": 1.071,
+          "index": 1
+        },
+        {
+          "word": "breeze",
+          "start": 1.071,
+          "end": 1.434,
+          "index": 2
+        },
+        {
+          "word": "carried",
+          "start": 1.434,
+          "end": 1.925,
+          "index": 3
+        },
+        {
+          "word": "the",
+          "start": 1.925,
+          "end": 2.057,
+          "index": 4
+        },
+        {
+          "word": "ribbon",
+          "start": 2.057,
+          "end": 2.449,
+          "index": 5
+        },
+        {
+          "word": "toward",
+          "start": 2.449,
+          "end": 2.994,
+          "index": 6
+        },
+        {
+          "word": "Brook",
+          "start": 2.994,
+          "end": 3.313,
+          "index": 7
+        },
+        {
+          "word": "Bridge.",
+          "start": 3.313,
+          "end": 4.255,
+          "index": 8
+        },
+        {
+          "word": "The",
+          "start": 4.255,
+          "end": 4.39,
+          "index": 9
+        },
+        {
+          "word": "two",
+          "start": 4.39,
+          "end": 4.667,
+          "index": 10
+        },
+        {
+          "word": "friends",
+          "start": 4.667,
+          "end": 5.209,
+          "index": 11
+        },
+        {
+          "word": "followed",
+          "start": 5.209,
+          "end": 5.705,
+          "index": 12
+        },
+        {
+          "word": "it",
+          "start": 5.705,
+          "end": 5.881,
+          "index": 13
+        },
+        {
+          "word": "to",
+          "start": 5.881,
+          "end": 6.053,
+          "index": 14
+        },
+        {
+          "word": "bring",
+          "start": 6.053,
+          "end": 6.407,
+          "index": 15
+        },
+        {
+          "word": "their",
+          "start": 6.407,
+          "end": 6.628,
+          "index": 16
+        },
+        {
+          "word": "ribbon",
+          "start": 6.628,
+          "end": 7.042,
+          "index": 17
+        },
+        {
+          "word": "back.",
+          "start": 7.042,
+          "end": 7.5167800453514735,
+          "index": 18
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "en",
+      "text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan.",
+      "spoken_text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan.",
+      "file": "audio/en/page-04.mp3",
+      "duration": 9.33283446712018,
+      "voices": [
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.22,
+          "index": 0
+        },
+        {
+          "word": "Brook",
+          "start": 0.22,
+          "end": 0.535,
+          "index": 1
+        },
+        {
+          "word": "Bridge,",
+          "start": 0.535,
+          "end": 1.248,
+          "index": 2
+        },
+        {
+          "word": "the",
+          "start": 1.248,
+          "end": 1.394,
+          "index": 3
+        },
+        {
+          "word": "ribbon",
+          "start": 1.394,
+          "end": 1.78,
+          "index": 4
+        },
+        {
+          "word": "lay",
+          "start": 1.78,
+          "end": 2.027,
+          "index": 5
+        },
+        {
+          "word": "just",
+          "start": 2.027,
+          "end": 2.409,
+          "index": 6
+        },
+        {
+          "word": "out",
+          "start": 2.409,
+          "end": 2.743,
+          "index": 7
+        },
+        {
+          "word": "reach.",
+          "start": 2.743,
+          "end": 3.621,
+          "index": 9
+        },
+        {
+          "word": "Squirrel",
+          "start": 3.621,
+          "end": 4.113,
+          "index": 10
+        },
+        {
+          "word": "Pip",
+          "start": 4.113,
+          "end": 4.496,
+          "index": 11
+        },
+        {
+          "word": "found",
+          "start": 4.496,
+          "end": 4.953,
+          "index": 12
+        },
+        {
+          "word": "a",
+          "start": 4.953,
+          "end": 5.028,
+          "index": 13
+        },
+        {
+          "word": "fallen",
+          "start": 5.028,
+          "end": 5.503,
+          "index": 14
+        },
+        {
+          "word": "vine.",
+          "start": 5.503,
+          "end": 6.56,
+          "index": 15
+        },
+        {
+          "word": "Together,",
+          "start": 6.56,
+          "end": 7.493,
+          "index": 16
+        },
+        {
+          "word": "they",
+          "start": 7.493,
+          "end": 7.681,
+          "index": 17
+        },
+        {
+          "word": "thought",
+          "start": 7.681,
+          "end": 8.078,
+          "index": 18
+        },
+        {
+          "word": "of",
+          "start": 8.078,
+          "end": 8.269,
+          "index": 19
+        },
+        {
+          "word": "gentle",
+          "start": 8.269,
+          "end": 8.719,
+          "index": 21
+        },
+        {
+          "word": "plan.",
+          "start": 8.719,
+          "end": 9.33283446712018,
+          "index": 22
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9130434782608695,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "en",
+      "text": "Rabbit Mimi jumped onto a low stump and reached the ribbon. Now the friends could bring their ribbon home.",
+      "spoken_text": "Rabbit Mee-mee jumped onto a low stump and reached the ribbon. Now the friends could bring their ribbon home.",
+      "file": "audio/en/page-05.mp3",
+      "duration": 7.344399092970521,
+      "voices": [
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "Rabbit",
+          "start": 0.0,
+          "end": 0.494,
+          "index": 0
+        },
+        {
+          "word": "jumped",
+          "start": 0.898,
+          "end": 1.457,
+          "index": 2
+        },
+        {
+          "word": "onto",
+          "start": 1.457,
+          "end": 1.781,
+          "index": 3
+        },
+        {
+          "word": "a",
+          "start": 1.781,
+          "end": 1.858,
+          "index": 4
+        },
+        {
+          "word": "low",
+          "start": 1.858,
+          "end": 2.116,
+          "index": 5
+        },
+        {
+          "word": "stump",
+          "start": 2.116,
+          "end": 2.817,
+          "index": 6
+        },
+        {
+          "word": "and",
+          "start": 2.817,
+          "end": 3.062,
+          "index": 7
+        },
+        {
+          "word": "reached",
+          "start": 3.062,
+          "end": 3.503,
+          "index": 8
+        },
+        {
+          "word": "the",
+          "start": 3.503,
+          "end": 3.643,
+          "index": 9
+        },
+        {
+          "word": "ribbon.",
+          "start": 3.643,
+          "end": 4.578,
+          "index": 10
+        },
+        {
+          "word": "Now",
+          "start": 4.578,
+          "end": 4.871,
+          "index": 11
+        },
+        {
+          "word": "the",
+          "start": 4.871,
+          "end": 5.006,
+          "index": 12
+        },
+        {
+          "word": "friends",
+          "start": 5.006,
+          "end": 5.549,
+          "index": 13
+        },
+        {
+          "word": "could",
+          "start": 5.549,
+          "end": 5.81,
+          "index": 14
+        },
+        {
+          "word": "bring",
+          "start": 5.81,
+          "end": 6.171,
+          "index": 15
+        },
+        {
+          "word": "their",
+          "start": 6.171,
+          "end": 6.391,
+          "index": 16
+        },
+        {
+          "word": "ribbon",
+          "start": 6.391,
+          "end": 6.783,
+          "index": 17
+        },
+        {
+          "word": "home.",
+          "start": 6.783,
+          "end": 7.344399092970521,
+          "index": 18
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9473684210526315,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "en",
+      "text": "A little knot helps a lot! Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now.",
+      "spoken_text": "A little knot helps a lot! Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now.",
+      "file": "audio/en/page-06.mp3",
+      "duration": 8.902448979591837,
+      "voices": [
+        "espeak-en-support",
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.086,
+          "index": 0
+        },
+        {
+          "word": "little",
+          "start": 0.086,
+          "end": 0.433,
+          "index": 1
+        },
+        {
+          "word": "knot",
+          "start": 0.433,
+          "end": 0.804,
+          "index": 2
+        },
+        {
+          "word": "helps",
+          "start": 0.804,
+          "end": 1.366,
+          "index": 3
+        },
+        {
+          "word": "a",
+          "start": 1.366,
+          "end": 1.455,
+          "index": 4
+        },
+        {
+          "word": "lot!",
+          "start": 1.455,
+          "end": 1.9132426303854875,
+          "index": 5
+        },
+        {
+          "word": "Squirrel",
+          "start": 1.9132426303854875,
+          "end": 2.4042426303854874,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 2.4042426303854874,
+          "end": 2.7882426303854873,
+          "index": 7
+        },
+        {
+          "word": "tied",
+          "start": 2.7882426303854873,
+          "end": 3.1662426303854874,
+          "index": 8
+        },
+        {
+          "word": "a",
+          "start": 3.1662426303854874,
+          "end": 3.2432426303854873,
+          "index": 9
+        },
+        {
+          "word": "secure",
+          "start": 3.2432426303854873,
+          "end": 3.8502426303854875,
+          "index": 10
+        },
+        {
+          "word": "vine",
+          "start": 3.8502426303854875,
+          "end": 4.263242630385488,
+          "index": 11
+        },
+        {
+          "word": "loop",
+          "start": 4.263242630385488,
+          "end": 4.558242630385488,
+          "index": 12
+        },
+        {
+          "word": "around",
+          "start": 4.558242630385488,
+          "end": 5.047242630385488,
+          "index": 13
+        },
+        {
+          "word": "the",
+          "start": 5.047242630385488,
+          "end": 5.184242630385487,
+          "index": 14
+        },
+        {
+          "word": "ribbon",
+          "start": 5.184242630385487,
+          "end": 5.759242630385487,
+          "index": 15
+        },
+        {
+          "word": "and",
+          "start": 5.759242630385487,
+          "end": 5.9912426303854875,
+          "index": 16
+        },
+        {
+          "word": "bell.",
+          "start": 5.9912426303854875,
+          "end": 6.9192426303854875,
+          "index": 17
+        },
+        {
+          "word": "Nothing",
+          "start": 6.9192426303854875,
+          "end": 7.410242630385487,
+          "index": 18
+        },
+        {
+          "word": "could",
+          "start": 7.410242630385487,
+          "end": 7.674242630385487,
+          "index": 19
+        },
+        {
+          "word": "slip",
+          "start": 7.674242630385487,
+          "end": 8.043242630385487,
+          "index": 20
+        },
+        {
+          "word": "away",
+          "start": 8.043242630385487,
+          "end": 8.378242630385488,
+          "index": 21
+        },
+        {
+          "word": "now.",
+          "start": 8.378242630385488,
+          "end": 8.902448979591837,
+          "index": 22
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "en",
+      "text": "They returned to Flower Meadow to hang their little bell. Rabbit Mimi held the ribbon while Squirrel Pip fastened the loop.",
+      "spoken_text": "They returned to Flower Meadow to hang their little bell. Rabbit Mee-mee held the ribbon while Squirrel Pip fastened the loop.",
+      "file": "audio/en/page-07.mp3",
+      "duration": 8.152108843537414,
+      "voices": [
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "They",
+          "start": 0.0,
+          "end": 0.179,
+          "index": 0
+        },
+        {
+          "word": "returned",
+          "start": 0.179,
+          "end": 0.72,
+          "index": 1
+        },
+        {
+          "word": "to",
+          "start": 0.72,
+          "end": 0.892,
+          "index": 2
+        },
+        {
+          "word": "Flower",
+          "start": 0.892,
+          "end": 1.348,
+          "index": 3
+        },
+        {
+          "word": "Meadow",
+          "start": 1.348,
+          "end": 1.738,
+          "index": 4
+        },
+        {
+          "word": "to",
+          "start": 1.738,
+          "end": 1.896,
+          "index": 5
+        },
+        {
+          "word": "hang",
+          "start": 1.896,
+          "end": 2.304,
+          "index": 6
+        },
+        {
+          "word": "their",
+          "start": 2.304,
+          "end": 2.525,
+          "index": 7
+        },
+        {
+          "word": "little",
+          "start": 2.525,
+          "end": 2.865,
+          "index": 8
+        },
+        {
+          "word": "bell.",
+          "start": 2.865,
+          "end": 3.823,
+          "index": 9
+        },
+        {
+          "word": "Rabbit",
+          "start": 3.823,
+          "end": 4.318,
+          "index": 10
+        },
+        {
+          "word": "held",
+          "start": 4.706,
+          "end": 5.168,
+          "index": 12
+        },
+        {
+          "word": "the",
+          "start": 5.168,
+          "end": 5.312,
+          "index": 13
+        },
+        {
+          "word": "ribbon",
+          "start": 5.312,
+          "end": 5.753,
+          "index": 14
+        },
+        {
+          "word": "while",
+          "start": 5.753,
+          "end": 6.072,
+          "index": 15
+        },
+        {
+          "word": "Squirrel",
+          "start": 6.072,
+          "end": 6.564,
+          "index": 16
+        },
+        {
+          "word": "Pip",
+          "start": 6.564,
+          "end": 6.953,
+          "index": 17
+        },
+        {
+          "word": "fastened",
+          "start": 6.953,
+          "end": 7.544,
+          "index": 18
+        },
+        {
+          "word": "the",
+          "start": 7.544,
+          "end": 7.675,
+          "index": 19
+        },
+        {
+          "word": "loop.",
+          "start": 7.675,
+          "end": 8.152108843537414,
+          "index": 20
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9523809523809523,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "en",
+      "text": "Ting, ting! The little bell sang in the breeze. Rabbit Mimi and Squirrel Pip smiled. Their different talents had made one lovely thing together.",
+      "spoken_text": "Ting, ting! The little bell sang in the breeze. Rabbit Mee-mee and Squirrel Pip smiled. Their different talents had made one lovely thing together.",
+      "file": "audio/en/page-08.mp3",
+      "duration": 11.4259410430839,
+      "voices": [
+        "espeak-en-toy"
+      ],
+      "words": [
+        {
+          "word": "Ting,",
+          "start": 0.0,
+          "end": 0.762,
+          "index": 0
+        },
+        {
+          "word": "ting!",
+          "start": 0.762,
+          "end": 1.809,
+          "index": 1
+        },
+        {
+          "word": "The",
+          "start": 1.809,
+          "end": 1.955,
+          "index": 2
+        },
+        {
+          "word": "little",
+          "start": 1.955,
+          "end": 2.295,
+          "index": 3
+        },
+        {
+          "word": "bell",
+          "start": 2.295,
+          "end": 2.644,
+          "index": 4
+        },
+        {
+          "word": "sang",
+          "start": 2.644,
+          "end": 2.941,
+          "index": 5
+        },
+        {
+          "word": "in",
+          "start": 2.941,
+          "end": 3.246,
+          "index": 6
+        },
+        {
+          "word": "breeze.",
+          "start": 3.246,
+          "end": 4.232,
+          "index": 8
+        },
+        {
+          "word": "Rabbit",
+          "start": 4.232,
+          "end": 4.727,
+          "index": 9
+        },
+        {
+          "word": "and",
+          "start": 5.36,
+          "end": 5.611,
+          "index": 11
+        },
+        {
+          "word": "Squirrel",
+          "start": 5.611,
+          "end": 6.104,
+          "index": 12
+        },
+        {
+          "word": "Pip",
+          "start": 6.104,
+          "end": 6.49,
+          "index": 13
+        },
+        {
+          "word": "smiled.",
+          "start": 6.49,
+          "end": 7.657,
+          "index": 14
+        },
+        {
+          "word": "Their",
+          "start": 7.657,
+          "end": 7.884,
+          "index": 15
+        },
+        {
+          "word": "different",
+          "start": 7.884,
+          "end": 8.429,
+          "index": 16
+        },
+        {
+          "word": "talents",
+          "start": 8.429,
+          "end": 9.042,
+          "index": 17
+        },
+        {
+          "word": "had",
+          "start": 9.042,
+          "end": 9.31,
+          "index": 18
+        },
+        {
+          "word": "made",
+          "start": 9.31,
+          "end": 9.589,
+          "index": 19
+        },
+        {
+          "word": "one",
+          "start": 9.589,
+          "end": 9.905,
+          "index": 20
+        },
+        {
+          "word": "lovely",
+          "start": 9.905,
+          "end": 10.331,
+          "index": 21
+        },
+        {
+          "word": "thing",
+          "start": 10.331,
+          "end": 10.712,
+          "index": 22
+        },
+        {
+          "word": "together.",
+          "start": 10.712,
+          "end": 11.4259410430839,
+          "index": 23
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9166666666666666,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "vi",
+      "text": "Ở Bãi Hoa, Thỏ Mimi ngắm dải ruy băng xinh xắn. Thỏ Mimi có màu trắng. Sóc Pip mang đến một chiếc chuông bé xíu.",
+      "spoken_text": "Ở Bãi Hoa, Thỏ Mi Mi ngắm dải ruy băng xinh xắn. Thỏ Mi Mi có màu trắng. Sóc Píp mang đến một chiếc chuông bé xíu.",
+      "file": "audio/vi/page-01.mp3",
+      "duration": 9.223492063492063,
+      "voices": [
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Ở",
+          "start": 0.0,
+          "end": 0.241,
+          "index": 0
+        },
+        {
+          "word": "Bãi",
+          "start": 0.241,
+          "end": 0.529,
+          "index": 1
+        },
+        {
+          "word": "Hoa,",
+          "start": 0.529,
+          "end": 1.227,
+          "index": 2
+        },
+        {
+          "word": "Thỏ",
+          "start": 1.227,
+          "end": 1.546,
+          "index": 3
+        },
+        {
+          "word": "Mimi",
+          "start": 1.546,
+          "end": 2.142,
+          "index": 4
+        },
+        {
+          "word": "ngắm",
+          "start": 2.142,
+          "end": 2.311,
+          "index": 5
+        },
+        {
+          "word": "dải",
+          "start": 2.311,
+          "end": 2.613,
+          "index": 6
+        },
+        {
+          "word": "ruy",
+          "start": 2.613,
+          "end": 3.014,
+          "index": 7
+        },
+        {
+          "word": "băng",
+          "start": 3.014,
+          "end": 3.285,
+          "index": 8
+        },
+        {
+          "word": "xinh",
+          "start": 3.285,
+          "end": 3.542,
+          "index": 9
+        },
+        {
+          "word": "xắn.",
+          "start": 3.542,
+          "end": 4.286,
+          "index": 10
+        },
+        {
+          "word": "Thỏ",
+          "start": 4.286,
+          "end": 4.605,
+          "index": 11
+        },
+        {
+          "word": "Mimi",
+          "start": 4.605,
+          "end": 5.201,
+          "index": 12
+        },
+        {
+          "word": "có",
+          "start": 5.201,
+          "end": 5.518,
+          "index": 13
+        },
+        {
+          "word": "màu",
+          "start": 5.518,
+          "end": 5.726,
+          "index": 14
+        },
+        {
+          "word": "trắng.",
+          "start": 5.726,
+          "end": 6.546,
+          "index": 15
+        },
+        {
+          "word": "Sóc",
+          "start": 6.546,
+          "end": 6.877,
+          "index": 16
+        },
+        {
+          "word": "Pip",
+          "start": 6.877,
+          "end": 7.118,
+          "index": 17
+        },
+        {
+          "word": "mang",
+          "start": 7.118,
+          "end": 7.452,
+          "index": 18
+        },
+        {
+          "word": "đến",
+          "start": 7.452,
+          "end": 7.645,
+          "index": 19
+        },
+        {
+          "word": "một",
+          "start": 7.645,
+          "end": 7.875,
+          "index": 20
+        },
+        {
+          "word": "chiếc",
+          "start": 7.875,
+          "end": 8.198,
+          "index": 21
+        },
+        {
+          "word": "chuông",
+          "start": 8.198,
+          "end": 8.554,
+          "index": 22
+        },
+        {
+          "word": "bé",
+          "start": 8.554,
+          "end": 8.855,
+          "index": 23
+        },
+        {
+          "word": "xíu.",
+          "start": 8.855,
+          "end": 9.223492063492063,
+          "index": 24
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "vi",
+      "text": "Mình thử nhé! Thỏ Mimi và Sóc Pip muốn treo chuông lên dải ruy băng.",
+      "spoken_text": "Mình thử nhé! Thỏ Mi Mi và Sóc Píp muốn treo chuông lên dải ruy băng.",
+      "file": "audio/vi/page-02.mp3",
+      "duration": 5.0324263038548755,
+      "voices": [
+        "espeak-vi-toy",
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Mình",
+          "start": 0.0,
+          "end": 0.227,
+          "index": 0
+        },
+        {
+          "word": "thử",
+          "start": 0.227,
+          "end": 0.546,
+          "index": 1
+        },
+        {
+          "word": "nhé!",
+          "start": 0.546,
+          "end": 1.0505215419501133,
+          "index": 2
+        },
+        {
+          "word": "Thỏ",
+          "start": 1.0505215419501133,
+          "end": 1.3685215419501133,
+          "index": 3
+        },
+        {
+          "word": "Mimi",
+          "start": 1.3685215419501133,
+          "end": 1.9645215419501132,
+          "index": 4
+        },
+        {
+          "word": "và",
+          "start": 1.9645215419501132,
+          "end": 2.246521541950113,
+          "index": 5
+        },
+        {
+          "word": "Sóc",
+          "start": 2.246521541950113,
+          "end": 2.577521541950113,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 2.577521541950113,
+          "end": 2.8185215419501133,
+          "index": 7
+        },
+        {
+          "word": "muốn",
+          "start": 2.8185215419501133,
+          "end": 3.0655215419501136,
+          "index": 8
+        },
+        {
+          "word": "treo",
+          "start": 3.0655215419501136,
+          "end": 3.3755215419501132,
+          "index": 9
+        },
+        {
+          "word": "chuông",
+          "start": 3.3755215419501132,
+          "end": 3.739521541950113,
+          "index": 10
+        },
+        {
+          "word": "lên",
+          "start": 3.739521541950113,
+          "end": 3.9825215419501134,
+          "index": 11
+        },
+        {
+          "word": "dải",
+          "start": 3.9825215419501134,
+          "end": 4.284521541950113,
+          "index": 12
+        },
+        {
+          "word": "ruy",
+          "start": 4.284521541950113,
+          "end": 4.684521541950113,
+          "index": 13
+        },
+        {
+          "word": "băng.",
+          "start": 4.684521541950113,
+          "end": 5.0324263038548755,
+          "index": 14
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "vi",
+      "text": "Vù! Một cơn gió cuốn dải ruy băng về phía Cầu Suối. Hai bạn đi theo để mang dải ruy băng về.",
+      "spoken_text": "Vù! Một cơn gió cuốn dải ruy băng về phía Cầu Suối. Hai bạn đi theo để mang dải ruy băng về.",
+      "file": "audio/vi/page-03.mp3",
+      "duration": 8.01591836734694,
+      "voices": [
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Vù!",
+          "start": 0.0,
+          "end": 0.998,
+          "index": 0
+        },
+        {
+          "word": "Một",
+          "start": 0.998,
+          "end": 1.228,
+          "index": 1
+        },
+        {
+          "word": "cơn",
+          "start": 1.228,
+          "end": 1.505,
+          "index": 2
+        },
+        {
+          "word": "gió",
+          "start": 1.505,
+          "end": 1.822,
+          "index": 3
+        },
+        {
+          "word": "cuốn",
+          "start": 1.822,
+          "end": 2.098,
+          "index": 4
+        },
+        {
+          "word": "dải",
+          "start": 2.098,
+          "end": 2.401,
+          "index": 5
+        },
+        {
+          "word": "ruy",
+          "start": 2.401,
+          "end": 2.8,
+          "index": 6
+        },
+        {
+          "word": "băng",
+          "start": 2.8,
+          "end": 3.072,
+          "index": 7
+        },
+        {
+          "word": "về",
+          "start": 3.072,
+          "end": 3.395,
+          "index": 8
+        },
+        {
+          "word": "phía",
+          "start": 3.395,
+          "end": 3.688,
+          "index": 9
+        },
+        {
+          "word": "Cầu",
+          "start": 3.688,
+          "end": 3.966,
+          "index": 10
+        },
+        {
+          "word": "Suối.",
+          "start": 3.966,
+          "end": 4.879,
+          "index": 11
+        },
+        {
+          "word": "Hai",
+          "start": 4.879,
+          "end": 5.186,
+          "index": 12
+        },
+        {
+          "word": "bạn",
+          "start": 5.186,
+          "end": 5.462,
+          "index": 13
+        },
+        {
+          "word": "đi",
+          "start": 5.462,
+          "end": 5.71,
+          "index": 14
+        },
+        {
+          "word": "theo",
+          "start": 5.71,
+          "end": 5.998,
+          "index": 15
+        },
+        {
+          "word": "để",
+          "start": 5.998,
+          "end": 6.211,
+          "index": 16
+        },
+        {
+          "word": "mang",
+          "start": 6.211,
+          "end": 6.554,
+          "index": 17
+        },
+        {
+          "word": "dải",
+          "start": 6.554,
+          "end": 6.856,
+          "index": 18
+        },
+        {
+          "word": "ruy",
+          "start": 6.856,
+          "end": 7.257,
+          "index": 19
+        },
+        {
+          "word": "băng",
+          "start": 7.257,
+          "end": 7.528,
+          "index": 20
+        },
+        {
+          "word": "về.",
+          "start": 7.528,
+          "end": 8.01591836734694,
+          "index": 21
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "vi",
+      "text": "Ở Cầu Suối, dải ruy băng nằm ngoài tầm với. Sóc Pip tìm được một sợi dây leo đã rụng. Hai bạn cùng nghĩ cách lấy lại dải ruy băng.",
+      "spoken_text": "Ở Cầu Suối, dải ruy băng nằm ngoài tầm với. Sóc Píp tìm được một sợi dây leo đã rụng. Hai bạn cùng nghĩ cách lấy lại dải ruy băng.",
+      "file": "audio/vi/page-04.mp3",
+      "duration": 9.781224489795918,
+      "voices": [
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Ở",
+          "start": 0.0,
+          "end": 0.23,
+          "index": 0
+        },
+        {
+          "word": "Cầu",
+          "start": 0.23,
+          "end": 0.509,
+          "index": 1
+        },
+        {
+          "word": "Suối,",
+          "start": 0.509,
+          "end": 1.195,
+          "index": 2
+        },
+        {
+          "word": "dải",
+          "start": 1.195,
+          "end": 1.497,
+          "index": 3
+        },
+        {
+          "word": "ruy",
+          "start": 1.497,
+          "end": 1.897,
+          "index": 4
+        },
+        {
+          "word": "băng",
+          "start": 1.897,
+          "end": 2.169,
+          "index": 5
+        },
+        {
+          "word": "nằm",
+          "start": 2.169,
+          "end": 2.376,
+          "index": 6
+        },
+        {
+          "word": "ngoài",
+          "start": 2.376,
+          "end": 2.654,
+          "index": 7
+        },
+        {
+          "word": "tầm",
+          "start": 2.654,
+          "end": 2.935,
+          "index": 8
+        },
+        {
+          "word": "với.",
+          "start": 2.935,
+          "end": 3.689,
+          "index": 9
+        },
+        {
+          "word": "Sóc",
+          "start": 3.689,
+          "end": 4.021,
+          "index": 10
+        },
+        {
+          "word": "Pip",
+          "start": 4.021,
+          "end": 4.262,
+          "index": 11
+        },
+        {
+          "word": "tìm",
+          "start": 4.262,
+          "end": 4.493,
+          "index": 12
+        },
+        {
+          "word": "được",
+          "start": 4.493,
+          "end": 4.699,
+          "index": 13
+        },
+        {
+          "word": "một",
+          "start": 4.699,
+          "end": 4.929,
+          "index": 14
+        },
+        {
+          "word": "sợi",
+          "start": 4.929,
+          "end": 5.248,
+          "index": 15
+        },
+        {
+          "word": "dây",
+          "start": 5.248,
+          "end": 5.522,
+          "index": 16
+        },
+        {
+          "word": "leo",
+          "start": 5.522,
+          "end": 5.775,
+          "index": 17
+        },
+        {
+          "word": "đã",
+          "start": 5.775,
+          "end": 5.987,
+          "index": 18
+        },
+        {
+          "word": "rụng.",
+          "start": 5.987,
+          "end": 6.783,
+          "index": 19
+        },
+        {
+          "word": "Hai",
+          "start": 6.783,
+          "end": 7.09,
+          "index": 20
+        },
+        {
+          "word": "bạn",
+          "start": 7.09,
+          "end": 7.366,
+          "index": 21
+        },
+        {
+          "word": "cùng",
+          "start": 7.366,
+          "end": 7.645,
+          "index": 22
+        },
+        {
+          "word": "nghĩ",
+          "start": 7.645,
+          "end": 7.906,
+          "index": 23
+        },
+        {
+          "word": "cách",
+          "start": 7.906,
+          "end": 8.215,
+          "index": 24
+        },
+        {
+          "word": "lấy",
+          "start": 8.215,
+          "end": 8.454,
+          "index": 25
+        },
+        {
+          "word": "lại",
+          "start": 8.454,
+          "end": 8.731,
+          "index": 26
+        },
+        {
+          "word": "dải",
+          "start": 8.731,
+          "end": 9.033,
+          "index": 27
+        },
+        {
+          "word": "ruy",
+          "start": 9.033,
+          "end": 9.434,
+          "index": 28
+        },
+        {
+          "word": "băng.",
+          "start": 9.434,
+          "end": 9.781224489795918,
+          "index": 29
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "vi",
+      "text": "Thỏ Mimi nhảy lên gốc cây thấp và lấy được dải ruy băng. Giờ hai bạn đã có thể mang dải ruy băng về nhà.",
+      "spoken_text": "Thỏ Mi Mi nhảy lên gốc cây thấp và lấy được dải ruy băng. Giờ hai bạn đã có thể mang dải ruy băng về nhà.",
+      "file": "audio/vi/page-05.mp3",
+      "duration": 8.396734693877551,
+      "voices": [
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Thỏ",
+          "start": 0.0,
+          "end": 0.318,
+          "index": 0
+        },
+        {
+          "word": "Mimi",
+          "start": 0.318,
+          "end": 0.914,
+          "index": 1
+        },
+        {
+          "word": "nhảy",
+          "start": 0.914,
+          "end": 1.189,
+          "index": 2
+        },
+        {
+          "word": "lên",
+          "start": 1.189,
+          "end": 1.431,
+          "index": 3
+        },
+        {
+          "word": "gốc",
+          "start": 1.431,
+          "end": 1.72,
+          "index": 4
+        },
+        {
+          "word": "cây",
+          "start": 1.72,
+          "end": 1.989,
+          "index": 5
+        },
+        {
+          "word": "thấp",
+          "start": 1.989,
+          "end": 2.254,
+          "index": 6
+        },
+        {
+          "word": "và",
+          "start": 2.254,
+          "end": 2.536,
+          "index": 7
+        },
+        {
+          "word": "lấy",
+          "start": 2.536,
+          "end": 2.775,
+          "index": 8
+        },
+        {
+          "word": "được",
+          "start": 2.775,
+          "end": 2.981,
+          "index": 9
+        },
+        {
+          "word": "dải",
+          "start": 2.981,
+          "end": 3.284,
+          "index": 10
+        },
+        {
+          "word": "ruy",
+          "start": 3.284,
+          "end": 3.684,
+          "index": 11
+        },
+        {
+          "word": "băng.",
+          "start": 3.684,
+          "end": 4.474,
+          "index": 12
+        },
+        {
+          "word": "Giờ",
+          "start": 4.474,
+          "end": 4.797,
+          "index": 13
+        },
+        {
+          "word": "hai",
+          "start": 4.797,
+          "end": 5.104,
+          "index": 14
+        },
+        {
+          "word": "bạn",
+          "start": 5.104,
+          "end": 5.38,
+          "index": 15
+        },
+        {
+          "word": "đã",
+          "start": 5.38,
+          "end": 5.593,
+          "index": 16
+        },
+        {
+          "word": "có",
+          "start": 5.593,
+          "end": 5.911,
+          "index": 17
+        },
+        {
+          "word": "thể",
+          "start": 5.911,
+          "end": 6.229,
+          "index": 18
+        },
+        {
+          "word": "mang",
+          "start": 6.229,
+          "end": 6.572,
+          "index": 19
+        },
+        {
+          "word": "dải",
+          "start": 6.572,
+          "end": 6.875,
+          "index": 20
+        },
+        {
+          "word": "ruy",
+          "start": 6.875,
+          "end": 7.275,
+          "index": 21
+        },
+        {
+          "word": "băng",
+          "start": 7.275,
+          "end": 7.546,
+          "index": 22
+        },
+        {
+          "word": "về",
+          "start": 7.546,
+          "end": 7.869,
+          "index": 23
+        },
+        {
+          "word": "nhà.",
+          "start": 7.869,
+          "end": 8.396734693877551,
+          "index": 24
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "vi",
+      "text": "Thắt nút nhỏ, giúp việc to! Sóc Pip dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa.",
+      "spoken_text": "Thắt nút nhỏ, giúp việc to! Sóc Píp dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa.",
+      "file": "audio/vi/page-06.mp3",
+      "duration": 9.159727891156463,
+      "voices": [
+        "espeak-vi-support",
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Thắt",
+          "start": 0.0,
+          "end": 0.238,
+          "index": 0
+        },
+        {
+          "word": "nút",
+          "start": 0.238,
+          "end": 0.449,
+          "index": 1
+        },
+        {
+          "word": "nhỏ,",
+          "start": 0.449,
+          "end": 1.186,
+          "index": 2
+        },
+        {
+          "word": "giúp",
+          "start": 1.186,
+          "end": 1.424,
+          "index": 3
+        },
+        {
+          "word": "việc",
+          "start": 1.424,
+          "end": 1.723,
+          "index": 4
+        },
+        {
+          "word": "to!",
+          "start": 1.723,
+          "end": 2.143582766439909,
+          "index": 5
+        },
+        {
+          "word": "Sóc",
+          "start": 2.143582766439909,
+          "end": 2.474582766439909,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 2.474582766439909,
+          "end": 2.7155827664399093,
+          "index": 7
+        },
+        {
+          "word": "dùng",
+          "start": 2.7155827664399093,
+          "end": 2.987582766439909,
+          "index": 8
+        },
+        {
+          "word": "dây",
+          "start": 2.987582766439909,
+          "end": 3.262582766439909,
+          "index": 9
+        },
+        {
+          "word": "leo",
+          "start": 3.262582766439909,
+          "end": 3.514582766439909,
+          "index": 10
+        },
+        {
+          "word": "thắt",
+          "start": 3.514582766439909,
+          "end": 3.7535827664399095,
+          "index": 11
+        },
+        {
+          "word": "một",
+          "start": 3.7535827664399095,
+          "end": 3.9845827664399094,
+          "index": 12
+        },
+        {
+          "word": "vòng",
+          "start": 3.9845827664399094,
+          "end": 4.276582766439909,
+          "index": 13
+        },
+        {
+          "word": "chắc",
+          "start": 4.276582766439909,
+          "end": 4.557582766439909,
+          "index": 14
+        },
+        {
+          "word": "chắn",
+          "start": 4.557582766439909,
+          "end": 4.813582766439909,
+          "index": 15
+        },
+        {
+          "word": "quanh",
+          "start": 4.813582766439909,
+          "end": 5.159582766439909,
+          "index": 16
+        },
+        {
+          "word": "dải",
+          "start": 5.159582766439909,
+          "end": 5.462582766439909,
+          "index": 17
+        },
+        {
+          "word": "ruy",
+          "start": 5.462582766439909,
+          "end": 5.862582766439909,
+          "index": 18
+        },
+        {
+          "word": "băng",
+          "start": 5.862582766439909,
+          "end": 6.134582766439909,
+          "index": 19
+        },
+        {
+          "word": "và",
+          "start": 6.134582766439909,
+          "end": 6.416582766439909,
+          "index": 20
+        },
+        {
+          "word": "chiếc",
+          "start": 6.416582766439909,
+          "end": 6.74058276643991,
+          "index": 21
+        },
+        {
+          "word": "chuông.",
+          "start": 6.74058276643991,
+          "end": 7.63958276643991,
+          "index": 22
+        },
+        {
+          "word": "Chúng",
+          "start": 7.63958276643991,
+          "end": 7.937582766439909,
+          "index": 23
+        },
+        {
+          "word": "sẽ",
+          "start": 7.937582766439909,
+          "end": 8.23758276643991,
+          "index": 24
+        },
+        {
+          "word": "không",
+          "start": 8.23758276643991,
+          "end": 8.53758276643991,
+          "index": 25
+        },
+        {
+          "word": "tuột",
+          "start": 8.53758276643991,
+          "end": 8.77458276643991,
+          "index": 26
+        },
+        {
+          "word": "nữa.",
+          "start": 8.77458276643991,
+          "end": 9.159727891156463,
+          "index": 27
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "vi",
+      "text": "Hai bạn trở về Bãi Hoa để treo chiếc chuông nhỏ. Thỏ Mimi giữ dải ruy băng còn Sóc Pip buộc vòng dây.",
+      "spoken_text": "Hai bạn trở về Bãi Hoa để treo chiếc chuông nhỏ. Thỏ Mi Mi giữ dải ruy băng còn Sóc Píp buộc vòng dây.",
+      "file": "audio/vi/page-07.mp3",
+      "duration": 8.073877551020407,
+      "voices": [
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Hai",
+          "start": 0.0,
+          "end": 0.306,
+          "index": 0
+        },
+        {
+          "word": "bạn",
+          "start": 0.306,
+          "end": 0.583,
+          "index": 1
+        },
+        {
+          "word": "trở",
+          "start": 0.583,
+          "end": 0.924,
+          "index": 2
+        },
+        {
+          "word": "về",
+          "start": 0.924,
+          "end": 1.268,
+          "index": 3
+        },
+        {
+          "word": "Bãi",
+          "start": 1.268,
+          "end": 1.556,
+          "index": 4
+        },
+        {
+          "word": "Hoa",
+          "start": 1.556,
+          "end": 1.893,
+          "index": 5
+        },
+        {
+          "word": "để",
+          "start": 1.893,
+          "end": 2.106,
+          "index": 6
+        },
+        {
+          "word": "treo",
+          "start": 2.106,
+          "end": 2.416,
+          "index": 7
+        },
+        {
+          "word": "chiếc",
+          "start": 2.416,
+          "end": 2.74,
+          "index": 8
+        },
+        {
+          "word": "chuông",
+          "start": 2.74,
+          "end": 3.104,
+          "index": 9
+        },
+        {
+          "word": "nhỏ.",
+          "start": 3.104,
+          "end": 4.073,
+          "index": 10
+        },
+        {
+          "word": "Thỏ",
+          "start": 4.073,
+          "end": 4.391,
+          "index": 11
+        },
+        {
+          "word": "Mimi",
+          "start": 4.391,
+          "end": 4.988,
+          "index": 12
+        },
+        {
+          "word": "giữ",
+          "start": 4.988,
+          "end": 5.303,
+          "index": 13
+        },
+        {
+          "word": "dải",
+          "start": 5.303,
+          "end": 5.606,
+          "index": 14
+        },
+        {
+          "word": "ruy",
+          "start": 5.606,
+          "end": 6.006,
+          "index": 15
+        },
+        {
+          "word": "băng",
+          "start": 6.006,
+          "end": 6.278,
+          "index": 16
+        },
+        {
+          "word": "còn",
+          "start": 6.278,
+          "end": 6.536,
+          "index": 17
+        },
+        {
+          "word": "Sóc",
+          "start": 6.536,
+          "end": 6.867,
+          "index": 18
+        },
+        {
+          "word": "Pip",
+          "start": 6.867,
+          "end": 7.108,
+          "index": 19
+        },
+        {
+          "word": "buộc",
+          "start": 7.108,
+          "end": 7.397,
+          "index": 20
+        },
+        {
+          "word": "vòng",
+          "start": 7.397,
+          "end": 7.689,
+          "index": 21
+        },
+        {
+          "word": "dây.",
+          "start": 7.689,
+          "end": 8.073877551020407,
+          "index": 22
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "vi",
+      "text": "Leng keng! Chiếc chuông nhỏ ngân trong gió. Thỏ Mimi và Sóc Pip mỉm cười. Mỗi bạn góp một tài năng, cùng làm nên điều thật đẹp.",
+      "spoken_text": "Leng keng! Chiếc chuông nhỏ ngân trong gió. Thỏ Mi Mi và Sóc Píp mỉm cười. Mỗi bạn góp một tài năng, cùng làm nên điều thật đẹp.",
+      "file": "audio/vi/page-08.mp3",
+      "duration": 9.88875283446712,
+      "voices": [
+        "espeak-vi-toy"
+      ],
+      "words": [
+        {
+          "word": "Leng",
+          "start": 0.0,
+          "end": 0.323,
+          "index": 0
+        },
+        {
+          "word": "keng!",
+          "start": 0.323,
+          "end": 1.283,
+          "index": 1
+        },
+        {
+          "word": "Chiếc",
+          "start": 1.283,
+          "end": 1.607,
+          "index": 2
+        },
+        {
+          "word": "chuông",
+          "start": 1.607,
+          "end": 1.971,
+          "index": 3
+        },
+        {
+          "word": "nhỏ",
+          "start": 1.971,
+          "end": 2.315,
+          "index": 4
+        },
+        {
+          "word": "ngân",
+          "start": 2.315,
+          "end": 2.527,
+          "index": 5
+        },
+        {
+          "word": "trong",
+          "start": 2.527,
+          "end": 2.847,
+          "index": 6
+        },
+        {
+          "word": "gió.",
+          "start": 2.847,
+          "end": 3.766,
+          "index": 7
+        },
+        {
+          "word": "Thỏ",
+          "start": 3.766,
+          "end": 4.085,
+          "index": 8
+        },
+        {
+          "word": "Mimi",
+          "start": 4.085,
+          "end": 4.681,
+          "index": 9
+        },
+        {
+          "word": "và",
+          "start": 4.681,
+          "end": 4.963,
+          "index": 10
+        },
+        {
+          "word": "Sóc",
+          "start": 4.963,
+          "end": 5.294,
+          "index": 11
+        },
+        {
+          "word": "Pip",
+          "start": 5.294,
+          "end": 5.535,
+          "index": 12
+        },
+        {
+          "word": "mỉm",
+          "start": 5.535,
+          "end": 5.764,
+          "index": 13
+        },
+        {
+          "word": "cười.",
+          "start": 5.764,
+          "end": 6.62,
+          "index": 14
+        },
+        {
+          "word": "Mỗi",
+          "start": 6.62,
+          "end": 6.873,
+          "index": 15
+        },
+        {
+          "word": "bạn",
+          "start": 6.873,
+          "end": 7.15,
+          "index": 16
+        },
+        {
+          "word": "góp",
+          "start": 7.15,
+          "end": 7.409,
+          "index": 17
+        },
+        {
+          "word": "một",
+          "start": 7.409,
+          "end": 7.639,
+          "index": 18
+        },
+        {
+          "word": "tài",
+          "start": 7.639,
+          "end": 7.91,
+          "index": 19
+        },
+        {
+          "word": "năng,",
+          "start": 7.91,
+          "end": 8.471,
+          "index": 20
+        },
+        {
+          "word": "cùng",
+          "start": 8.471,
+          "end": 8.75,
+          "index": 21
+        },
+        {
+          "word": "làm",
+          "start": 8.75,
+          "end": 8.997,
+          "index": 22
+        },
+        {
+          "word": "nên",
+          "start": 8.997,
+          "end": 9.222,
+          "index": 23
+        },
+        {
+          "word": "điều",
+          "start": 9.222,
+          "end": 9.374,
+          "index": 24
+        },
+        {
+          "word": "thật",
+          "start": 9.374,
+          "end": 9.639,
+          "index": 25
+        },
+        {
+          "word": "đẹp.",
+          "start": 9.639,
+          "end": 9.88875283446712,
+          "index": 26
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "fr-FR",
+      "text": "À Prairie des Fleurs, Lapine Mimi admirait un joli ruban. Sa couleur était blanche. Écureuil Pip apportait une toute petite clochette.",
+      "spoken_text": "À Prairie des Fleurs, Lapine Mi-mi admirait un joli ruban. Sa couleur était blanche. Écureuil Pip apportait une toute petite clochette.",
+      "file": "audio/fr-FR/page-01.mp3",
+      "duration": 8.874421768707483,
+      "voices": [
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "À",
+          "start": 0.0,
+          "end": 0.118,
+          "index": 0
+        },
+        {
+          "word": "Prairie",
+          "start": 0.118,
+          "end": 0.528,
+          "index": 1
+        },
+        {
+          "word": "des",
+          "start": 0.528,
+          "end": 0.68,
+          "index": 2
+        },
+        {
+          "word": "Fleurs,",
+          "start": 0.68,
+          "end": 1.426,
+          "index": 3
+        },
+        {
+          "word": "Lapine",
+          "start": 1.426,
+          "end": 1.831,
+          "index": 4
+        },
+        {
+          "word": "admirait",
+          "start": 2.086,
+          "end": 2.663,
+          "index": 6
+        },
+        {
+          "word": "un",
+          "start": 2.663,
+          "end": 2.794,
+          "index": 7
+        },
+        {
+          "word": "joli",
+          "start": 2.794,
+          "end": 3.128,
+          "index": 8
+        },
+        {
+          "word": "ruban.",
+          "start": 3.128,
+          "end": 4.043,
+          "index": 9
+        },
+        {
+          "word": "Sa",
+          "start": 4.043,
+          "end": 4.243,
+          "index": 10
+        },
+        {
+          "word": "couleur",
+          "start": 4.243,
+          "end": 4.66,
+          "index": 11
+        },
+        {
+          "word": "était",
+          "start": 4.66,
+          "end": 4.976,
+          "index": 12
+        },
+        {
+          "word": "blanche.",
+          "start": 4.976,
+          "end": 5.861,
+          "index": 13
+        },
+        {
+          "word": "Écureuil",
+          "start": 5.861,
+          "end": 6.454,
+          "index": 14
+        },
+        {
+          "word": "Pip",
+          "start": 6.454,
+          "end": 6.696,
+          "index": 15
+        },
+        {
+          "word": "apportait",
+          "start": 6.696,
+          "end": 7.262,
+          "index": 16
+        },
+        {
+          "word": "une",
+          "start": 7.262,
+          "end": 7.468,
+          "index": 17
+        },
+        {
+          "word": "toute",
+          "start": 7.468,
+          "end": 7.748,
+          "index": 18
+        },
+        {
+          "word": "petite",
+          "start": 7.748,
+          "end": 8.21,
+          "index": 19
+        },
+        {
+          "word": "clochette.",
+          "start": 8.21,
+          "end": 8.874421768707483,
+          "index": 20
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9523809523809523,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "fr-FR",
+      "text": "On essaie ! Lapine Mimi et Écureuil Pip voulaient accrocher la clochette au ruban.",
+      "spoken_text": "On essaie ! Lapine Mi-mi et Écureuil Pip voulaient accrocher la clochette au ruban.",
+      "file": "audio/fr-FR/page-02.mp3",
+      "duration": 4.529750566893424,
+      "voices": [
+        "espeak-fr-FR-toy",
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "On",
+          "start": 0.0,
+          "end": 0.121,
+          "index": 0
+        },
+        {
+          "word": "essaie",
+          "start": 0.121,
+          "end": 0.5675736961451248,
+          "index": 1
+        },
+        {
+          "word": "Lapine",
+          "start": 0.5675736961451248,
+          "end": 0.9715736961451248,
+          "index": 3
+        },
+        {
+          "word": "et",
+          "start": 1.2275736961451247,
+          "end": 1.366573696145125,
+          "index": 5
+        },
+        {
+          "word": "Écureuil",
+          "start": 1.366573696145125,
+          "end": 1.9505736961451248,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 1.9505736961451248,
+          "end": 2.2755736961451247,
+          "index": 7
+        },
+        {
+          "word": "voulaient",
+          "start": 2.2755736961451247,
+          "end": 2.679573696145125,
+          "index": 8
+        },
+        {
+          "word": "accrocher",
+          "start": 2.679573696145125,
+          "end": 3.2575736961451245,
+          "index": 9
+        },
+        {
+          "word": "la",
+          "start": 3.2575736961451245,
+          "end": 3.4015736961451246,
+          "index": 10
+        },
+        {
+          "word": "clochette",
+          "start": 3.4015736961451246,
+          "end": 3.939573696145125,
+          "index": 11
+        },
+        {
+          "word": "au",
+          "start": 3.939573696145125,
+          "end": 4.064573696145125,
+          "index": 12
+        },
+        {
+          "word": "ruban.",
+          "start": 4.064573696145125,
+          "end": 4.529750566893424,
+          "index": 13
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.8571428571428571,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "fr-FR",
+      "text": "Hou ! Une brise emporta le ruban vers Pont du Ruisseau. Les deux amis le suivirent pour le rapporter.",
+      "spoken_text": "Hou ! Une brise emporta le ruban vers Pont du Ruisseau. Les deux amis le suivirent pour le rapporter.",
+      "file": "audio/fr-FR/page-03.mp3",
+      "duration": 6.237823129251701,
+      "voices": [
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "Hou",
+          "start": 0.0,
+          "end": 0.723,
+          "index": 0
+        },
+        {
+          "word": "Une",
+          "start": 0.723,
+          "end": 0.956,
+          "index": 2
+        },
+        {
+          "word": "brise",
+          "start": 0.956,
+          "end": 1.29,
+          "index": 3
+        },
+        {
+          "word": "emporta",
+          "start": 1.29,
+          "end": 1.796,
+          "index": 4
+        },
+        {
+          "word": "le",
+          "start": 1.796,
+          "end": 2.002,
+          "index": 5
+        },
+        {
+          "word": "ruban",
+          "start": 2.002,
+          "end": 2.341,
+          "index": 6
+        },
+        {
+          "word": "vers",
+          "start": 2.341,
+          "end": 2.613,
+          "index": 7
+        },
+        {
+          "word": "Pont",
+          "start": 2.613,
+          "end": 2.812,
+          "index": 8
+        },
+        {
+          "word": "du",
+          "start": 2.812,
+          "end": 2.986,
+          "index": 9
+        },
+        {
+          "word": "Ruisseau.",
+          "start": 2.986,
+          "end": 3.923,
+          "index": 10
+        },
+        {
+          "word": "Les",
+          "start": 3.923,
+          "end": 4.056,
+          "index": 11
+        },
+        {
+          "word": "deux",
+          "start": 4.056,
+          "end": 4.277,
+          "index": 12
+        },
+        {
+          "word": "amis",
+          "start": 4.277,
+          "end": 4.523,
+          "index": 13
+        },
+        {
+          "word": "le",
+          "start": 4.523,
+          "end": 4.684,
+          "index": 14
+        },
+        {
+          "word": "suivirent",
+          "start": 4.684,
+          "end": 5.171,
+          "index": 15
+        },
+        {
+          "word": "pour",
+          "start": 5.171,
+          "end": 5.42,
+          "index": 16
+        },
+        {
+          "word": "le",
+          "start": 5.42,
+          "end": 5.614,
+          "index": 17
+        },
+        {
+          "word": "rapporter.",
+          "start": 5.614,
+          "end": 6.237823129251701,
+          "index": 18
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9473684210526315,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "fr-FR",
+      "text": "À Pont du Ruisseau, le ruban était hors de portée. Écureuil Pip trouva une liane tombée. Ensemble, les deux amis cherchèrent une solution toute douce.",
+      "spoken_text": "À Pont du Ruisseau, le ruban était hors de portée. Écureuil Pip trouva une liane tombée. Ensemble, les deux amis cherchèrent une solution toute douce.",
+      "file": "audio/fr-FR/page-04.mp3",
+      "duration": 9.644761904761905,
+      "voices": [
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "À",
+          "start": 0.0,
+          "end": 0.115,
+          "index": 0
+        },
+        {
+          "word": "Pont",
+          "start": 0.115,
+          "end": 0.315,
+          "index": 1
+        },
+        {
+          "word": "du",
+          "start": 0.315,
+          "end": 0.489,
+          "index": 2
+        },
+        {
+          "word": "Ruisseau,",
+          "start": 0.489,
+          "end": 1.205,
+          "index": 3
+        },
+        {
+          "word": "le",
+          "start": 1.205,
+          "end": 1.399,
+          "index": 4
+        },
+        {
+          "word": "ruban",
+          "start": 1.399,
+          "end": 1.718,
+          "index": 5
+        },
+        {
+          "word": "était",
+          "start": 1.718,
+          "end": 2.008,
+          "index": 6
+        },
+        {
+          "word": "hors",
+          "start": 2.008,
+          "end": 2.192,
+          "index": 7
+        },
+        {
+          "word": "de",
+          "start": 2.192,
+          "end": 2.34,
+          "index": 8
+        },
+        {
+          "word": "portée.",
+          "start": 2.34,
+          "end": 3.272,
+          "index": 9
+        },
+        {
+          "word": "Écureuil",
+          "start": 3.272,
+          "end": 3.865,
+          "index": 10
+        },
+        {
+          "word": "Pip",
+          "start": 3.865,
+          "end": 4.189,
+          "index": 11
+        },
+        {
+          "word": "trouva",
+          "start": 4.189,
+          "end": 4.623,
+          "index": 12
+        },
+        {
+          "word": "une",
+          "start": 4.623,
+          "end": 4.826,
+          "index": 13
+        },
+        {
+          "word": "liane",
+          "start": 4.826,
+          "end": 5.146,
+          "index": 14
+        },
+        {
+          "word": "tombée.",
+          "start": 5.146,
+          "end": 6.085,
+          "index": 15
+        },
+        {
+          "word": "Ensemble,",
+          "start": 6.085,
+          "end": 6.861,
+          "index": 16
+        },
+        {
+          "word": "les",
+          "start": 6.861,
+          "end": 6.995,
+          "index": 17
+        },
+        {
+          "word": "deux",
+          "start": 6.995,
+          "end": 7.215,
+          "index": 18
+        },
+        {
+          "word": "amis",
+          "start": 7.215,
+          "end": 7.459,
+          "index": 19
+        },
+        {
+          "word": "cherchèrent",
+          "start": 7.459,
+          "end": 8.124,
+          "index": 20
+        },
+        {
+          "word": "une",
+          "start": 8.124,
+          "end": 8.33,
+          "index": 21
+        },
+        {
+          "word": "solution",
+          "start": 8.33,
+          "end": 8.93,
+          "index": 22
+        },
+        {
+          "word": "toute",
+          "start": 8.93,
+          "end": 9.239,
+          "index": 23
+        },
+        {
+          "word": "douce.",
+          "start": 9.239,
+          "end": 9.644761904761905,
+          "index": 24
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "fr-FR",
+      "text": "Lapine Mimi a sauté sur une souche basse pour atteindre le ruban. Les deux amis pouvaient maintenant rapporter leur ruban.",
+      "spoken_text": "Lapine Mi-mi a sauté sur une souche basse pour atteindre le ruban. Les deux amis pouvaient maintenant rapporter leur ruban.",
+      "file": "audio/fr-FR/page-05.mp3",
+      "duration": 6.7778684807256235,
+      "voices": [
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "Lapine",
+          "start": 0.0,
+          "end": 0.404,
+          "index": 0
+        },
+        {
+          "word": "a",
+          "start": 0.659,
+          "end": 0.794,
+          "index": 2
+        },
+        {
+          "word": "sauté",
+          "start": 0.794,
+          "end": 1.185,
+          "index": 3
+        },
+        {
+          "word": "sur",
+          "start": 1.185,
+          "end": 1.492,
+          "index": 4
+        },
+        {
+          "word": "une",
+          "start": 1.492,
+          "end": 1.709,
+          "index": 5
+        },
+        {
+          "word": "souche",
+          "start": 1.709,
+          "end": 2.047,
+          "index": 6
+        },
+        {
+          "word": "basse",
+          "start": 2.047,
+          "end": 2.319,
+          "index": 7
+        },
+        {
+          "word": "pour",
+          "start": 2.319,
+          "end": 2.518,
+          "index": 8
+        },
+        {
+          "word": "atteindre",
+          "start": 2.518,
+          "end": 2.981,
+          "index": 9
+        },
+        {
+          "word": "le",
+          "start": 2.981,
+          "end": 3.175,
+          "index": 10
+        },
+        {
+          "word": "ruban.",
+          "start": 3.175,
+          "end": 4.075,
+          "index": 11
+        },
+        {
+          "word": "Les",
+          "start": 4.075,
+          "end": 4.209,
+          "index": 12
+        },
+        {
+          "word": "deux",
+          "start": 4.209,
+          "end": 4.429,
+          "index": 13
+        },
+        {
+          "word": "amis",
+          "start": 4.429,
+          "end": 4.674,
+          "index": 14
+        },
+        {
+          "word": "pouvaient",
+          "start": 4.674,
+          "end": 5.035,
+          "index": 15
+        },
+        {
+          "word": "maintenant",
+          "start": 5.035,
+          "end": 5.501,
+          "index": 16
+        },
+        {
+          "word": "rapporter",
+          "start": 5.501,
+          "end": 6.033,
+          "index": 17
+        },
+        {
+          "word": "leur",
+          "start": 6.033,
+          "end": 6.294,
+          "index": 18
+        },
+        {
+          "word": "ruban.",
+          "start": 6.294,
+          "end": 6.7778684807256235,
+          "index": 19
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.95,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "fr-FR",
+      "text": "Un petit nœud nous aide ! Écureuil Pip fit une boucle solide avec la liane autour du ruban et de la clochette. Plus rien ne pouvait glisser.",
+      "spoken_text": "Un petit nœud nous aide ! Écureuil Pip fit une boucle solide avec la liane autour du ruban et de la clochette. Plus rien ne pouvait glisser.",
+      "file": "audio/fr-FR/page-06.mp3",
+      "duration": 8.107437641723356,
+      "voices": [
+        "espeak-fr-FR-support",
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "Un",
+          "start": 0.0,
+          "end": 0.13,
+          "index": 0
+        },
+        {
+          "word": "petit",
+          "start": 0.13,
+          "end": 0.466,
+          "index": 1
+        },
+        {
+          "word": "nœud",
+          "start": 0.466,
+          "end": 0.622,
+          "index": 2
+        },
+        {
+          "word": "nous",
+          "start": 0.622,
+          "end": 0.869,
+          "index": 3
+        },
+        {
+          "word": "aide",
+          "start": 0.869,
+          "end": 1.1815419501133786,
+          "index": 4
+        },
+        {
+          "word": "Écureuil",
+          "start": 1.1815419501133786,
+          "end": 1.7745419501133786,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 1.7745419501133786,
+          "end": 2.1095419501133787,
+          "index": 7
+        },
+        {
+          "word": "fit",
+          "start": 2.1095419501133787,
+          "end": 2.3035419501133787,
+          "index": 8
+        },
+        {
+          "word": "une",
+          "start": 2.3035419501133787,
+          "end": 2.5515419501133785,
+          "index": 9
+        },
+        {
+          "word": "boucle",
+          "start": 2.5515419501133785,
+          "end": 2.8775419501133785,
+          "index": 10
+        },
+        {
+          "word": "solide",
+          "start": 2.8775419501133785,
+          "end": 3.3625419501133784,
+          "index": 11
+        },
+        {
+          "word": "avec",
+          "start": 3.3625419501133784,
+          "end": 3.7545419501133788,
+          "index": 12
+        },
+        {
+          "word": "la",
+          "start": 3.7545419501133788,
+          "end": 3.8975419501133786,
+          "index": 13
+        },
+        {
+          "word": "liane",
+          "start": 3.8975419501133786,
+          "end": 4.109541950113378,
+          "index": 14
+        },
+        {
+          "word": "autour",
+          "start": 4.109541950113378,
+          "end": 4.522541950113379,
+          "index": 15
+        },
+        {
+          "word": "du",
+          "start": 4.522541950113379,
+          "end": 4.693541950113379,
+          "index": 16
+        },
+        {
+          "word": "ruban",
+          "start": 4.693541950113379,
+          "end": 5.012541950113379,
+          "index": 17
+        },
+        {
+          "word": "et",
+          "start": 5.012541950113379,
+          "end": 5.1315419501133785,
+          "index": 18
+        },
+        {
+          "word": "de",
+          "start": 5.1315419501133785,
+          "end": 5.2775419501133785,
+          "index": 19
+        },
+        {
+          "word": "la",
+          "start": 5.2775419501133785,
+          "end": 5.422541950113378,
+          "index": 20
+        },
+        {
+          "word": "clochette.",
+          "start": 5.422541950113378,
+          "end": 6.5065419501133785,
+          "index": 21
+        },
+        {
+          "word": "Plus",
+          "start": 6.5065419501133785,
+          "end": 6.812541950113379,
+          "index": 22
+        },
+        {
+          "word": "rien",
+          "start": 6.812541950113379,
+          "end": 7.0995419501133785,
+          "index": 23
+        },
+        {
+          "word": "ne",
+          "start": 7.0995419501133785,
+          "end": 7.227541950113379,
+          "index": 24
+        },
+        {
+          "word": "pouvait",
+          "start": 7.227541950113379,
+          "end": 7.589541950113379,
+          "index": 25
+        },
+        {
+          "word": "glisser.",
+          "start": 7.589541950113379,
+          "end": 8.107437641723356,
+          "index": 26
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9629629629629629,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "fr-FR",
+      "text": "Les deux amis revinrent à Prairie des Fleurs pour accrocher leur clochette. Lapine Mimi tenait le ruban pendant que Écureuil Pip attachait la boucle.",
+      "spoken_text": "Les deux amis revinrent à Prairie des Fleurs pour accrocher leur clochette. Lapine Mi-mi tenait le ruban pendant que Écureuil Pip attachait la boucle.",
+      "file": "audio/fr-FR/page-07.mp3",
+      "duration": 8.359455782312924,
+      "voices": [
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "Les",
+          "start": 0.0,
+          "end": 0.133,
+          "index": 0
+        },
+        {
+          "word": "deux",
+          "start": 0.133,
+          "end": 0.354,
+          "index": 1
+        },
+        {
+          "word": "amis",
+          "start": 0.354,
+          "end": 0.624,
+          "index": 2
+        },
+        {
+          "word": "revinrent",
+          "start": 0.624,
+          "end": 1.08,
+          "index": 3
+        },
+        {
+          "word": "à",
+          "start": 1.08,
+          "end": 1.193,
+          "index": 4
+        },
+        {
+          "word": "Prairie",
+          "start": 1.193,
+          "end": 1.604,
+          "index": 5
+        },
+        {
+          "word": "des",
+          "start": 1.604,
+          "end": 1.76,
+          "index": 6
+        },
+        {
+          "word": "Fleurs",
+          "start": 1.76,
+          "end": 2.124,
+          "index": 7
+        },
+        {
+          "word": "pour",
+          "start": 2.124,
+          "end": 2.346,
+          "index": 8
+        },
+        {
+          "word": "accrocher",
+          "start": 2.346,
+          "end": 2.942,
+          "index": 9
+        },
+        {
+          "word": "leur",
+          "start": 2.942,
+          "end": 3.219,
+          "index": 10
+        },
+        {
+          "word": "clochette.",
+          "start": 3.219,
+          "end": 4.309,
+          "index": 11
+        },
+        {
+          "word": "Lapine",
+          "start": 4.309,
+          "end": 4.714,
+          "index": 12
+        },
+        {
+          "word": "tenait",
+          "start": 4.99,
+          "end": 5.321,
+          "index": 14
+        },
+        {
+          "word": "le",
+          "start": 5.321,
+          "end": 5.527,
+          "index": 15
+        },
+        {
+          "word": "ruban",
+          "start": 5.527,
+          "end": 5.85,
+          "index": 16
+        },
+        {
+          "word": "pendant",
+          "start": 5.85,
+          "end": 6.216,
+          "index": 17
+        },
+        {
+          "word": "que",
+          "start": 6.216,
+          "end": 6.418,
+          "index": 18
+        },
+        {
+          "word": "Écureuil",
+          "start": 6.418,
+          "end": 7.009,
+          "index": 19
+        },
+        {
+          "word": "Pip",
+          "start": 7.009,
+          "end": 7.259,
+          "index": 20
+        },
+        {
+          "word": "attachait",
+          "start": 7.259,
+          "end": 7.769,
+          "index": 21
+        },
+        {
+          "word": "la",
+          "start": 7.769,
+          "end": 7.918,
+          "index": 22
+        },
+        {
+          "word": "boucle.",
+          "start": 7.918,
+          "end": 8.359455782312924,
+          "index": 23
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9583333333333334,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "fr-FR",
+      "text": "Ding, ding ! La clochette chantait dans la brise. Lapine Mimi et Écureuil Pip souriaient. Leurs talents différents avaient créé une jolie chose, ensemble.",
+      "spoken_text": "Ding, ding ! La clochette chantait dans la brise. Lapine Mi-mi et Écureuil Pip souriaient. Leurs talents différents avaient créé une jolie chose, ensemble.",
+      "file": "audio/fr-FR/page-08.mp3",
+      "duration": 10.417097505668934,
+      "voices": [
+        "espeak-fr-FR-toy"
+      ],
+      "words": [
+        {
+          "word": "Ding,",
+          "start": 0.0,
+          "end": 0.613,
+          "index": 0
+        },
+        {
+          "word": "ding",
+          "start": 0.613,
+          "end": 1.516,
+          "index": 1
+        },
+        {
+          "word": "La",
+          "start": 1.516,
+          "end": 1.65,
+          "index": 3
+        },
+        {
+          "word": "clochette",
+          "start": 1.65,
+          "end": 2.218,
+          "index": 4
+        },
+        {
+          "word": "chantait",
+          "start": 2.218,
+          "end": 2.654,
+          "index": 5
+        },
+        {
+          "word": "dans",
+          "start": 2.654,
+          "end": 2.847,
+          "index": 6
+        },
+        {
+          "word": "la",
+          "start": 2.847,
+          "end": 2.996,
+          "index": 7
+        },
+        {
+          "word": "brise.",
+          "start": 2.996,
+          "end": 3.994,
+          "index": 8
+        },
+        {
+          "word": "Lapine",
+          "start": 3.994,
+          "end": 4.398,
+          "index": 9
+        },
+        {
+          "word": "et",
+          "start": 4.654,
+          "end": 4.793,
+          "index": 11
+        },
+        {
+          "word": "Écureuil",
+          "start": 4.793,
+          "end": 5.378,
+          "index": 12
+        },
+        {
+          "word": "Pip",
+          "start": 5.378,
+          "end": 5.702,
+          "index": 13
+        },
+        {
+          "word": "souriaient.",
+          "start": 5.702,
+          "end": 6.772,
+          "index": 14
+        },
+        {
+          "word": "Leurs",
+          "start": 6.772,
+          "end": 7.045,
+          "index": 15
+        },
+        {
+          "word": "talents",
+          "start": 7.045,
+          "end": 7.366,
+          "index": 16
+        },
+        {
+          "word": "différents",
+          "start": 7.366,
+          "end": 7.946,
+          "index": 17
+        },
+        {
+          "word": "avaient",
+          "start": 7.946,
+          "end": 8.241,
+          "index": 18
+        },
+        {
+          "word": "créé",
+          "start": 8.241,
+          "end": 8.626,
+          "index": 19
+        },
+        {
+          "word": "une",
+          "start": 8.626,
+          "end": 8.838,
+          "index": 20
+        },
+        {
+          "word": "jolie",
+          "start": 8.838,
+          "end": 9.147,
+          "index": 21
+        },
+        {
+          "word": "chose,",
+          "start": 9.147,
+          "end": 9.847,
+          "index": 22
+        },
+        {
+          "word": "ensemble.",
+          "start": 9.847,
+          "end": 10.417097505668934,
+          "index": 23
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9166666666666666,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "es-ES",
+      "text": "En Prado de las Flores, Conejita Mimi miraba una bonita cinta. Su color era blanco. Ardilla Pip traía una campanita.",
+      "spoken_text": "En Prado de las Flores, Conejita Mi-mi miraba una bonita cinta. Su color era blanco. Ardilla Pip traía una campanita.",
+      "file": "audio/es-ES/page-01.mp3",
+      "duration": 9.062312925170067,
+      "voices": [
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "En",
+          "start": 0.0,
+          "end": 0.17,
+          "index": 0
+        },
+        {
+          "word": "Prado",
+          "start": 0.17,
+          "end": 0.588,
+          "index": 1
+        },
+        {
+          "word": "de",
+          "start": 0.588,
+          "end": 0.762,
+          "index": 2
+        },
+        {
+          "word": "las",
+          "start": 0.762,
+          "end": 0.991,
+          "index": 3
+        },
+        {
+          "word": "Flores,",
+          "start": 0.991,
+          "end": 1.801,
+          "index": 4
+        },
+        {
+          "word": "Conejita",
+          "start": 1.801,
+          "end": 2.485,
+          "index": 5
+        },
+        {
+          "word": "miraba",
+          "start": 2.777,
+          "end": 3.183,
+          "index": 7
+        },
+        {
+          "word": "una",
+          "start": 3.183,
+          "end": 3.444,
+          "index": 8
+        },
+        {
+          "word": "bonita",
+          "start": 3.444,
+          "end": 3.905,
+          "index": 9
+        },
+        {
+          "word": "cinta.",
+          "start": 3.905,
+          "end": 4.883,
+          "index": 10
+        },
+        {
+          "word": "Su",
+          "start": 4.883,
+          "end": 5.104,
+          "index": 11
+        },
+        {
+          "word": "color",
+          "start": 5.104,
+          "end": 5.512,
+          "index": 12
+        },
+        {
+          "word": "era",
+          "start": 5.512,
+          "end": 5.738,
+          "index": 13
+        },
+        {
+          "word": "blanco.",
+          "start": 5.738,
+          "end": 6.72,
+          "index": 14
+        },
+        {
+          "word": "Ardilla",
+          "start": 6.72,
+          "end": 7.308,
+          "index": 15
+        },
+        {
+          "word": "Pip",
+          "start": 7.308,
+          "end": 7.604,
+          "index": 16
+        },
+        {
+          "word": "traía",
+          "start": 7.604,
+          "end": 7.993,
+          "index": 17
+        },
+        {
+          "word": "una",
+          "start": 7.993,
+          "end": 8.242,
+          "index": 18
+        },
+        {
+          "word": "campanita.",
+          "start": 8.242,
+          "end": 9.062312925170067,
+          "index": 19
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.95,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "es-ES",
+      "text": "¡Vamos a intentarlo! Conejita Mimi y Ardilla Pip querían colgar la campanita de la cinta.",
+      "spoken_text": "¡Vamos a intentarlo! Conejita Mi-mi y Ardilla Pip querían colgar la campanita de la cinta.",
+      "file": "audio/es-ES/page-02.mp3",
+      "duration": 5.939092970521542,
+      "voices": [
+        "espeak-es-ES-toy",
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "¡Vamos",
+          "start": 0.0,
+          "end": 0.381,
+          "index": 0
+        },
+        {
+          "word": "a",
+          "start": 0.381,
+          "end": 0.468,
+          "index": 1
+        },
+        {
+          "word": "intentarlo!",
+          "start": 0.468,
+          "end": 1.2652154195011338,
+          "index": 2
+        },
+        {
+          "word": "Conejita",
+          "start": 1.2652154195011338,
+          "end": 1.949215419501134,
+          "index": 3
+        },
+        {
+          "word": "y",
+          "start": 2.2222154195011337,
+          "end": 2.3262154195011338,
+          "index": 5
+        },
+        {
+          "word": "Ardilla",
+          "start": 2.3262154195011338,
+          "end": 2.9312154195011337,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 2.9312154195011337,
+          "end": 3.220215419501134,
+          "index": 7
+        },
+        {
+          "word": "querían",
+          "start": 3.220215419501134,
+          "end": 3.691215419501134,
+          "index": 8
+        },
+        {
+          "word": "colgar",
+          "start": 3.691215419501134,
+          "end": 4.221215419501133,
+          "index": 9
+        },
+        {
+          "word": "la",
+          "start": 4.221215419501133,
+          "end": 4.353215419501134,
+          "index": 10
+        },
+        {
+          "word": "campanita",
+          "start": 4.353215419501134,
+          "end": 5.087215419501134,
+          "index": 11
+        },
+        {
+          "word": "de",
+          "start": 5.087215419501134,
+          "end": 5.264215419501134,
+          "index": 12
+        },
+        {
+          "word": "la",
+          "start": 5.264215419501134,
+          "end": 5.4052154195011335,
+          "index": 13
+        },
+        {
+          "word": "cinta.",
+          "start": 5.4052154195011335,
+          "end": 5.939092970521542,
+          "index": 14
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9333333333333333,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "es-ES",
+      "text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta.",
+      "spoken_text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta.",
+      "file": "audio/es-ES/page-03.mp3",
+      "duration": 8.012879818594104,
+      "voices": [
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "¡Fuuu!",
+          "start": 0.0,
+          "end": 1.034,
+          "index": 0
+        },
+        {
+          "word": "Una",
+          "start": 1.034,
+          "end": 1.297,
+          "index": 1
+        },
+        {
+          "word": "brisa",
+          "start": 1.297,
+          "end": 1.712,
+          "index": 2
+        },
+        {
+          "word": "llevó",
+          "start": 1.712,
+          "end": 2.079,
+          "index": 3
+        },
+        {
+          "word": "la",
+          "start": 2.079,
+          "end": 2.22,
+          "index": 4
+        },
+        {
+          "word": "cinta",
+          "start": 2.22,
+          "end": 2.656,
+          "index": 5
+        },
+        {
+          "word": "hacia",
+          "start": 2.656,
+          "end": 2.973,
+          "index": 6
+        },
+        {
+          "word": "Puente",
+          "start": 2.973,
+          "end": 3.447,
+          "index": 7
+        },
+        {
+          "word": "del",
+          "start": 3.447,
+          "end": 3.648,
+          "index": 8
+        },
+        {
+          "word": "Arroyo.",
+          "start": 3.648,
+          "end": 4.715,
+          "index": 9
+        },
+        {
+          "word": "Los",
+          "start": 4.715,
+          "end": 4.958,
+          "index": 10
+        },
+        {
+          "word": "dos",
+          "start": 4.958,
+          "end": 5.266,
+          "index": 11
+        },
+        {
+          "word": "amigos",
+          "start": 5.266,
+          "end": 5.752,
+          "index": 12
+        },
+        {
+          "word": "la",
+          "start": 5.752,
+          "end": 5.879,
+          "index": 13
+        },
+        {
+          "word": "siguieron",
+          "start": 5.879,
+          "end": 6.517,
+          "index": 14
+        },
+        {
+          "word": "para",
+          "start": 6.517,
+          "end": 6.781,
+          "index": 15
+        },
+        {
+          "word": "traerla",
+          "start": 6.781,
+          "end": 7.264,
+          "index": 16
+        },
+        {
+          "word": "de",
+          "start": 7.264,
+          "end": 7.439,
+          "index": 17
+        },
+        {
+          "word": "vuelta.",
+          "start": 7.439,
+          "end": 8.012879818594104,
+          "index": 18
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "es-ES",
+      "text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila.",
+      "spoken_text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila.",
+      "file": "audio/es-ES/page-04.mp3",
+      "duration": 10.760907029478458,
+      "voices": [
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "En",
+          "start": 0.0,
+          "end": 0.17,
+          "index": 0
+        },
+        {
+          "word": "Puente",
+          "start": 0.17,
+          "end": 0.639,
+          "index": 1
+        },
+        {
+          "word": "del",
+          "start": 0.639,
+          "end": 0.84,
+          "index": 2
+        },
+        {
+          "word": "Arroyo,",
+          "start": 0.84,
+          "end": 1.675,
+          "index": 3
+        },
+        {
+          "word": "la",
+          "start": 1.675,
+          "end": 1.818,
+          "index": 4
+        },
+        {
+          "word": "cinta",
+          "start": 1.818,
+          "end": 2.246,
+          "index": 5
+        },
+        {
+          "word": "estaba",
+          "start": 2.246,
+          "end": 2.71,
+          "index": 6
+        },
+        {
+          "word": "fuera",
+          "start": 2.71,
+          "end": 3.107,
+          "index": 7
+        },
+        {
+          "word": "de",
+          "start": 3.107,
+          "end": 3.273,
+          "index": 8
+        },
+        {
+          "word": "su",
+          "start": 3.273,
+          "end": 3.486,
+          "index": 9
+        },
+        {
+          "word": "alcance.",
+          "start": 3.486,
+          "end": 4.633,
+          "index": 10
+        },
+        {
+          "word": "Ardilla",
+          "start": 4.633,
+          "end": 5.221,
+          "index": 11
+        },
+        {
+          "word": "Pip",
+          "start": 5.221,
+          "end": 5.532,
+          "index": 12
+        },
+        {
+          "word": "encontró",
+          "start": 5.532,
+          "end": 6.099,
+          "index": 13
+        },
+        {
+          "word": "una",
+          "start": 6.099,
+          "end": 6.346,
+          "index": 14
+        },
+        {
+          "word": "enredadera",
+          "start": 6.346,
+          "end": 7.07,
+          "index": 15
+        },
+        {
+          "word": "caída.",
+          "start": 7.07,
+          "end": 8.079,
+          "index": 16
+        },
+        {
+          "word": "Juntos",
+          "start": 8.079,
+          "end": 8.627,
+          "index": 17
+        },
+        {
+          "word": "pensaron",
+          "start": 8.627,
+          "end": 9.133,
+          "index": 18
+        },
+        {
+          "word": "una",
+          "start": 9.133,
+          "end": 9.423,
+          "index": 19
+        },
+        {
+          "word": "solución",
+          "start": 9.423,
+          "end": 10.103,
+          "index": 20
+        },
+        {
+          "word": "tranquila.",
+          "start": 10.103,
+          "end": 10.760907029478458,
+          "index": 21
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "es-ES",
+      "text": "Conejita Mimi saltó a un tocón bajito y alcanzó la cinta. Ahora los amigos podían llevar su cinta a casa.",
+      "spoken_text": "Conejita Mi-mi saltó a un tocón bajito y alcanzó la cinta. Ahora los amigos podían llevar su cinta a casa.",
+      "file": "audio/es-ES/page-05.mp3",
+      "duration": 7.836009070294785,
+      "voices": [
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "Conejita",
+          "start": 0.0,
+          "end": 0.683,
+          "index": 0
+        },
+        {
+          "word": "saltó",
+          "start": 0.974,
+          "end": 1.422,
+          "index": 2
+        },
+        {
+          "word": "a",
+          "start": 1.422,
+          "end": 1.509,
+          "index": 3
+        },
+        {
+          "word": "un",
+          "start": 1.509,
+          "end": 1.727,
+          "index": 4
+        },
+        {
+          "word": "tocón",
+          "start": 1.727,
+          "end": 2.233,
+          "index": 5
+        },
+        {
+          "word": "bajito",
+          "start": 2.233,
+          "end": 2.768,
+          "index": 6
+        },
+        {
+          "word": "y",
+          "start": 2.768,
+          "end": 2.864,
+          "index": 7
+        },
+        {
+          "word": "alcanzó",
+          "start": 2.864,
+          "end": 3.502,
+          "index": 8
+        },
+        {
+          "word": "la",
+          "start": 3.502,
+          "end": 3.643,
+          "index": 9
+        },
+        {
+          "word": "cinta.",
+          "start": 3.643,
+          "end": 4.62,
+          "index": 10
+        },
+        {
+          "word": "Ahora",
+          "start": 4.62,
+          "end": 4.941,
+          "index": 11
+        },
+        {
+          "word": "los",
+          "start": 4.941,
+          "end": 5.181,
+          "index": 12
+        },
+        {
+          "word": "amigos",
+          "start": 5.181,
+          "end": 5.676,
+          "index": 13
+        },
+        {
+          "word": "podían",
+          "start": 5.676,
+          "end": 6.158,
+          "index": 14
+        },
+        {
+          "word": "llevar",
+          "start": 6.158,
+          "end": 6.584,
+          "index": 15
+        },
+        {
+          "word": "su",
+          "start": 6.584,
+          "end": 6.817,
+          "index": 16
+        },
+        {
+          "word": "cinta",
+          "start": 6.817,
+          "end": 7.248,
+          "index": 17
+        },
+        {
+          "word": "a",
+          "start": 7.248,
+          "end": 7.342,
+          "index": 18
+        },
+        {
+          "word": "casa.",
+          "start": 7.342,
+          "end": 7.836009070294785,
+          "index": 19
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.95,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "es-ES",
+      "text": "¡Un nudito nos ayuda! Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse.",
+      "spoken_text": "¡Un nudito nos ayuda! Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse.",
+      "file": "audio/es-ES/page-06.mp3",
+      "duration": 9.574965986394558,
+      "voices": [
+        "espeak-es-ES-support",
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "¡Un",
+          "start": 0.0,
+          "end": 0.208,
+          "index": 0
+        },
+        {
+          "word": "nudito",
+          "start": 0.208,
+          "end": 0.712,
+          "index": 1
+        },
+        {
+          "word": "nos",
+          "start": 0.712,
+          "end": 0.942,
+          "index": 2
+        },
+        {
+          "word": "ayuda!",
+          "start": 0.942,
+          "end": 1.5379591836734694,
+          "index": 3
+        },
+        {
+          "word": "Ardilla",
+          "start": 1.5379591836734694,
+          "end": 2.1259591836734693,
+          "index": 4
+        },
+        {
+          "word": "Pip",
+          "start": 2.1259591836734693,
+          "end": 2.4479591836734693,
+          "index": 5
+        },
+        {
+          "word": "hizo",
+          "start": 2.4479591836734693,
+          "end": 2.7539591836734694,
+          "index": 6
+        },
+        {
+          "word": "un",
+          "start": 2.7539591836734694,
+          "end": 2.9619591836734696,
+          "index": 7
+        },
+        {
+          "word": "lazo",
+          "start": 2.9619591836734696,
+          "end": 3.3079591836734696,
+          "index": 8
+        },
+        {
+          "word": "firme",
+          "start": 3.3079591836734696,
+          "end": 3.7169591836734694,
+          "index": 9
+        },
+        {
+          "word": "con",
+          "start": 3.7169591836734694,
+          "end": 3.9749591836734695,
+          "index": 10
+        },
+        {
+          "word": "la",
+          "start": 3.9749591836734695,
+          "end": 4.093959183673469,
+          "index": 11
+        },
+        {
+          "word": "enredadera",
+          "start": 4.093959183673469,
+          "end": 4.816959183673469,
+          "index": 12
+        },
+        {
+          "word": "alrededor",
+          "start": 4.816959183673469,
+          "end": 5.563959183673469,
+          "index": 13
+        },
+        {
+          "word": "de",
+          "start": 5.563959183673469,
+          "end": 5.746959183673469,
+          "index": 14
+        },
+        {
+          "word": "la",
+          "start": 5.746959183673469,
+          "end": 5.891959183673469,
+          "index": 15
+        },
+        {
+          "word": "cinta",
+          "start": 5.891959183673469,
+          "end": 6.319959183673469,
+          "index": 16
+        },
+        {
+          "word": "y",
+          "start": 6.319959183673469,
+          "end": 6.442959183673469,
+          "index": 17
+        },
+        {
+          "word": "la",
+          "start": 6.442959183673469,
+          "end": 6.582959183673469,
+          "index": 18
+        },
+        {
+          "word": "campanita.",
+          "start": 6.582959183673469,
+          "end": 7.8419591836734694,
+          "index": 19
+        },
+        {
+          "word": "Ya",
+          "start": 7.8419591836734694,
+          "end": 8.071959183673469,
+          "index": 20
+        },
+        {
+          "word": "no",
+          "start": 8.071959183673469,
+          "end": 8.25295918367347,
+          "index": 21
+        },
+        {
+          "word": "podían",
+          "start": 8.25295918367347,
+          "end": 8.76295918367347,
+          "index": 22
+        },
+        {
+          "word": "soltarse.",
+          "start": 8.76295918367347,
+          "end": 9.574965986394558,
+          "index": 23
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1.0,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "es-ES",
+      "text": "Volvieron a Prado de las Flores para colgar la campanita. Conejita Mimi sujetó la cinta mientras Ardilla Pip ataba el lazo.",
+      "spoken_text": "Volvieron a Prado de las Flores para colgar la campanita. Conejita Mi-mi sujetó la cinta mientras Ardilla Pip ataba el lazo.",
+      "file": "audio/es-ES/page-07.mp3",
+      "duration": 8.788662131519274,
+      "voices": [
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "Volvieron",
+          "start": 0.0,
+          "end": 0.532,
+          "index": 0
+        },
+        {
+          "word": "a",
+          "start": 0.532,
+          "end": 0.664,
+          "index": 1
+        },
+        {
+          "word": "Prado",
+          "start": 0.664,
+          "end": 1.079,
+          "index": 2
+        },
+        {
+          "word": "de",
+          "start": 1.079,
+          "end": 1.25,
+          "index": 3
+        },
+        {
+          "word": "las",
+          "start": 1.25,
+          "end": 1.477,
+          "index": 4
+        },
+        {
+          "word": "Flores",
+          "start": 1.477,
+          "end": 1.953,
+          "index": 5
+        },
+        {
+          "word": "para",
+          "start": 1.953,
+          "end": 2.195,
+          "index": 6
+        },
+        {
+          "word": "colgar",
+          "start": 2.195,
+          "end": 2.725,
+          "index": 7
+        },
+        {
+          "word": "la",
+          "start": 2.725,
+          "end": 2.855,
+          "index": 8
+        },
+        {
+          "word": "campanita.",
+          "start": 2.855,
+          "end": 4.118,
+          "index": 9
+        },
+        {
+          "word": "Conejita",
+          "start": 4.118,
+          "end": 4.802,
+          "index": 10
+        },
+        {
+          "word": "sujetó",
+          "start": 5.093,
+          "end": 5.697,
+          "index": 12
+        },
+        {
+          "word": "la",
+          "start": 5.697,
+          "end": 5.834,
+          "index": 13
+        },
+        {
+          "word": "cinta",
+          "start": 5.834,
+          "end": 6.266,
+          "index": 14
+        },
+        {
+          "word": "mientras",
+          "start": 6.266,
+          "end": 6.806,
+          "index": 15
+        },
+        {
+          "word": "Ardilla",
+          "start": 6.806,
+          "end": 7.399,
+          "index": 16
+        },
+        {
+          "word": "Pip",
+          "start": 7.399,
+          "end": 7.703,
+          "index": 17
+        },
+        {
+          "word": "ataba",
+          "start": 7.703,
+          "end": 8.114,
+          "index": 18
+        },
+        {
+          "word": "el",
+          "start": 8.114,
+          "end": 8.297,
+          "index": 19
+        },
+        {
+          "word": "lazo.",
+          "start": 8.297,
+          "end": 8.788662131519274,
+          "index": 20
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9523809523809523,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "es-ES",
+      "text": "¡Tilín, tilín! La campanita sonó con la brisa. Conejita Mimi y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos.",
+      "spoken_text": "¡Tilín, tilín! La campanita sonó con la brisa. Conejita Mi-mi y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos.",
+      "file": "audio/es-ES/page-08.mp3",
+      "duration": 11.646122448979591,
+      "voices": [
+        "espeak-es-ES-toy"
+      ],
+      "words": [
+        {
+          "word": "¡Tilín,",
+          "start": 0.0,
+          "end": 0.81,
+          "index": 0
+        },
+        {
+          "word": "tilín!",
+          "start": 0.81,
+          "end": 1.908,
+          "index": 1
+        },
+        {
+          "word": "La",
+          "start": 1.908,
+          "end": 2.053,
+          "index": 2
+        },
+        {
+          "word": "campanita",
+          "start": 2.053,
+          "end": 2.772,
+          "index": 3
+        },
+        {
+          "word": "sonó",
+          "start": 2.772,
+          "end": 3.138,
+          "index": 4
+        },
+        {
+          "word": "con",
+          "start": 3.138,
+          "end": 3.396,
+          "index": 5
+        },
+        {
+          "word": "la",
+          "start": 3.396,
+          "end": 3.532,
+          "index": 6
+        },
+        {
+          "word": "brisa.",
+          "start": 3.532,
+          "end": 4.435,
+          "index": 7
+        },
+        {
+          "word": "Conejita",
+          "start": 4.435,
+          "end": 5.119,
+          "index": 8
+        },
+        {
+          "word": "y",
+          "start": 5.392,
+          "end": 5.496,
+          "index": 10
+        },
+        {
+          "word": "Ardilla",
+          "start": 5.496,
+          "end": 6.094,
+          "index": 11
+        },
+        {
+          "word": "Pip",
+          "start": 6.094,
+          "end": 6.382,
+          "index": 12
+        },
+        {
+          "word": "sonrieron.",
+          "start": 6.382,
+          "end": 7.619,
+          "index": 13
+        },
+        {
+          "word": "Sus",
+          "start": 7.619,
+          "end": 7.94,
+          "index": 14
+        },
+        {
+          "word": "talentos",
+          "start": 7.94,
+          "end": 8.511,
+          "index": 15
+        },
+        {
+          "word": "diferentes",
+          "start": 8.511,
+          "end": 9.271,
+          "index": 16
+        },
+        {
+          "word": "habían",
+          "start": 9.271,
+          "end": 9.679,
+          "index": 17
+        },
+        {
+          "word": "creado",
+          "start": 9.679,
+          "end": 10.168,
+          "index": 18
+        },
+        {
+          "word": "algo",
+          "start": 10.168,
+          "end": 10.538,
+          "index": 19
+        },
+        {
+          "word": "bonito",
+          "start": 10.538,
+          "end": 10.996,
+          "index": 20
+        },
+        {
+          "word": "juntos.",
+          "start": 10.996,
+          "end": 11.646122448979591,
+          "index": 21
+        }
+      ],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 0.9545454545454546,
+      "valid": true
+    }
+  ]
+}

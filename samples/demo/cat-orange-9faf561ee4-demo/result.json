@@ -1,0 +1,38 @@
+{
+  "id": "cat-orange-9faf561ee4-demo",
+  "mode": "demo",
+  "input_name": "cat-orange.jpg",
+  "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
+  "status": "complete",
+  "step": "audio",
+  "started_at": "2026-12-09T16:27:12.171141+00:00",
+  "finished_at": "2026-12-09T16:27:12.517022+00:00",
+  "main_id": "nori",
+  "supporting_id": "pip",
+  "scan": {
+    "species": "cat",
+    "color": "orange",
+    "confidence": 1.0,
+    "reason": "AUTHORED FIXTURE LABEL — not a model prediction",
+    "ambiguous_color": false,
+    "bbox": []
+  },
+  "character_file": "character.png",
+  "animation_file": null,
+  "illustrations": {},
+  "story_files": {
+    "en": "stories/en.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json",
+    "vi": "stories/vi.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 0,
+    "calls": 0,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "provenance": "AUTHORED DEMO — not a scored AI run"
+}

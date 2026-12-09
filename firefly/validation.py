@@ -1,9 +1,7 @@
 from __future__ import annotations
 
 import re
-from collections import Counter
 
-from .config import character
 from .models import Issue, Story
 
 
@@ -42,9 +40,18 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
         if not any(s.speaker == cid and slogan in s.text for p in story.pages for s in p.segments):
             issues.append(issue("slogan", 0, f"{cid} must say exact canonical slogan in its own dialogue"))
         if not any(cid in p.skill_used_by for p in story.pages):
-            issues.append(issue("skill", 0, f"{cid} has no marked skill use; semantic review must check prose"))
+            issues.append(
+                issue("skill", 0, f"{cid} has no marked skill use; semantic review must check prose")
+            )
         if chars[cid]["locales"][language]["name"] not in all_text:
-            issues.append(issue("canonical_name", 0, f"Missing canonical species-before-name for {cid}", "accurate_consistent"))
+            issues.append(
+                issue(
+                    "canonical_name",
+                    0,
+                    f"Missing canonical species-before-name for {cid}",
+                    "accurate_consistent",
+                )
+            )
     for c in world["characters"]:
         if c["id"] not in allowed_ids:
             if re.search(r"(?<!\w)" + re.escape(c["given_name"]) + r"(?!\w)", all_text, re.I):
@@ -59,7 +66,16 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
             issues.append(issue("speaker", n, "An unconfigured speaker appears"))
         if not set(page.skill_used_by) <= allowed_ids:
             issues.append(issue("skill_owner", n, "Unexpected skill owner"))
-        expected = ["beginning", "beginning", "problem", "problem", "solution", "solution", "happy_ending", "happy_ending"]
+        expected = [
+            "beginning",
+            "beginning",
+            "problem",
+            "problem",
+            "solution",
+            "solution",
+            "happy_ending",
+            "happy_ending",
+        ]
         if idx < 8 and page.part != expected[idx]:
             issues.append(issue("part", n, f"Expected {expected[idx]}"))
         if page.area_id not in areas:
@@ -74,24 +90,63 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
                 issues.append(issue("banned_word", n, f"Banned phrase: {banned}", "safety"))
         if language == "es-ES":
             if page.text.count("!") != page.text.count("¡") or page.text.count("?") != page.text.count("¿"):
-                issues.append(issue("punctuation", n, "Spanish opening/closing punctuation mismatch", "accurate_consistent"))
+                issues.append(
+                    issue(
+                        "punctuation",
+                        n,
+                        "Spanish opening/closing punctuation mismatch",
+                        "accurate_consistent",
+                    )
+                )
         if language == "fr-FR" and re.search(r"\S[!?;:]", page.text):
-            issues.append(issue("punctuation", n, "French punctuation needs a preceding space", "accurate_consistent"))
+            issues.append(
+                issue("punctuation", n, "French punctuation needs a preceding space", "accurate_consistent")
+            )
         for cid in allowed_ids:
             loc = chars[cid]["locales"][language]
             # An isolated given name must have its species noun directly before it.
             for match in re.finditer(r"(?<!\w)" + re.escape(chars[cid]["given_name"]) + r"(?!\w)", page.text):
-                prefix = page.text[:match.start()].rstrip()
+                prefix = page.text[: match.start()].rstrip()
                 if not prefix.endswith(loc["species_noun"]):
-                    issues.append(issue("species_before_name", n, f"Use {loc['name']} rather than a bare given name", "accurate_consistent"))
+                    issues.append(
+                        issue(
+                            "species_before_name",
+                            n,
+                            f"Use {loc['name']} rather than a bare given name",
+                            "accurate_consistent",
+                        )
+                    )
     if source:
-        if story.main_id != source.main_id or story.supporting_id != source.supporting_id or story.species != source.species or story.color != source.color:
+        if (
+            story.main_id != source.main_id
+            or story.supporting_id != source.supporting_id
+            or story.species != source.species
+            or story.color != source.color
+        ):
             issues.append(issue("source_identity", 0, "Translation changed source identity", "faithful"))
         if len(story.pages) != len(source.pages):
             issues.append(issue("translation_pages", 0, "Page count differs from source", "faithful"))
         for original, translated in zip(source.pages, story.pages):
-            if (original.number, original.area_id, original.part, original.skill_used_by) != (translated.number, translated.area_id, translated.part, translated.skill_used_by):
-                issues.append(issue("page_alignment", translated.number, "Page structure differs from source", "faithful"))
-            if [(s.id, s.speaker) for s in original.segments] != [(s.id, s.speaker) for s in translated.segments]:
-                issues.append(issue("segment_alignment", translated.number, "Narration/dialogue IDs or speakers changed", "faithful"))
+            if (original.number, original.area_id, original.part, original.skill_used_by) != (
+                translated.number,
+                translated.area_id,
+                translated.part,
+                translated.skill_used_by,
+            ):
+                issues.append(
+                    issue(
+                        "page_alignment", translated.number, "Page structure differs from source", "faithful"
+                    )
+                )
+            if [(s.id, s.speaker) for s in original.segments] != [
+                (s.id, s.speaker) for s in translated.segments
+            ]:
+                issues.append(
+                    issue(
+                        "segment_alignment",
+                        translated.number,
+                        "Narration/dialogue IDs or speakers changed",
+                        "faithful",
+                    )
+                )
     return issues

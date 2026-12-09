@@ -1,8 +1,7 @@
-import json
-from pathlib import Path
 import pytest
+
 from firefly.config import ROOT, load_config, world
-from firefly.storage import Budget, BudgetExceeded, Checkpoints, digest
+from firefly.storage import Budget, BudgetExceeded, Checkpoints
 
 
 def test_world_contract():

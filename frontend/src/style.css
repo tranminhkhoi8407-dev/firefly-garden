@@ -2765,6 +2765,26 @@ input[type="password"] {
     white-space: nowrap;
   }
 }
+@media (min-width: 801px) {
+  .hero-art:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      #faf5e9ed 0%,
+      #faf5e9de 27%,
+      #faf5e97a 43%,
+      transparent 62%
+    );
+  }
+  .hero-content > p:not(.eyebrow) {
+    color: #667359;
+  }
+  .hero-note {
+    color: #6f7e61;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *:before,

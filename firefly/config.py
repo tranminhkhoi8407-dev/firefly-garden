@@ -11,12 +11,17 @@ ROOT = Path(__file__).resolve().parent.parent
 def merge(base: dict, update: dict) -> dict:
     result = copy.deepcopy(base)
     for key, value in update.items():
-        result[key] = merge(result[key], value) if isinstance(value, dict) and isinstance(result.get(key), dict) else copy.deepcopy(value)
+        result[key] = (
+            merge(result[key], value)
+            if isinstance(value, dict) and isinstance(result.get(key), dict)
+            else copy.deepcopy(value)
+        )
     return result
 
 
 def load_config(path: str | Path | None = None, _seen: set[Path] | None = None) -> dict:
     from dotenv import load_dotenv
+
     load_dotenv(ROOT / ".env", override=False)
     target = Path(path or ROOT / "config/default.json").resolve()
     seen = set() if _seen is None else _seen
@@ -46,8 +51,16 @@ def character(cid: str, data: dict | None = None) -> dict:
 
 
 def key_for(provider: str) -> str:
-    name = "COMPATIBLE_API_KEY" if provider == "compatible" else "AZURE_SPEECH_KEY" if provider == "azure" else "OPENAI_API_KEY"
+    name = (
+        "COMPATIBLE_API_KEY"
+        if provider == "compatible"
+        else "AZURE_SPEECH_KEY"
+        if provider == "azure"
+        else "OPENAI_API_KEY"
+    )
     key = os.getenv(name, "")
     if not key:
-        raise RuntimeError(f"{name} is not configured. Copy .env.example to .env and set it locally, or use --config config/demo.json for an explicitly labeled fixture run.")
+        raise RuntimeError(
+            f"{name} is not configured. Copy .env.example to .env and set it locally, or use --config config/demo.json for an explicitly labeled fixture run."
+        )
     return key

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "mode": "authored demo; zero paid API calls",
+  "checks": [
+    "intro skip and contextual guide",
+    "friend -> automatic pipeline -> reader",
+    "recorded audio playback",
+    "measured word highlight",
+    "automatic page turn continuing playback",
+    "language switch pauses previous audio",
+    "completion flower persisted",
+    "desktop 1440 and mobile 390 no horizontal overflow",
+    "adult inspector accessible on mobile",
+    "no browser runtime errors"
+  ],
+  "screenshots": [
+    "home-desktop.png",
+    "home-mobile.png",
+    "reader-desktop.png",
+    "reader-mobile.png"
+  ]
+}

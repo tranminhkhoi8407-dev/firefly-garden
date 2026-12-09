@@ -1,0 +1,160 @@
+{
+  "title": "The Little Ribbon Adventure",
+  "language": "en",
+  "main_id": "nori",
+  "supporting_id": "pip",
+  "species": "cat",
+  "color": "orange",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Flower Meadow, Cat Nori admired a bright ribbon. Cat Nori was orange. Squirrel Pip brought a tiny bell."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 1, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "nori",
+          "text": "Look closely, find wonders!"
+        },
+        {
+          "id": "p2s2",
+          "speaker": "narrator",
+          "text": "Cat Nori and Squirrel Pip wanted to hang the bell from the ribbon."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 2, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Follow the ribbon to retrieve it",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Whoosh! A breeze carried the ribbon toward Brook Bridge. The two friends followed it to bring their ribbon back."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 3, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking",
+      "expression": "surprised"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 4, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "looking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Cat Nori looked closely and spotted the ribbon beneath a leaf. Now the friends could bring their ribbon home."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 5, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        },
+        {
+          "id": "p6s2",
+          "speaker": "narrator",
+          "text": "Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 6, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "Return to hang the repaired bell",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "They returned to Flower Meadow to hang their little bell. Cat Nori held the ribbon while Squirrel Pip fastened the loop."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 7, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking home",
+      "expression": "relieved"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Ting, ting! The little bell sang in the breeze. Cat Nori and Squirrel Pip smiled. Their different talents had made one lovely thing together."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 8, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "celebrating",
+      "expression": "happy"
+    }
+  ]
+}

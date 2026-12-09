@@ -1,0 +1,10 @@
+{
+  "id": "rabbit-white-7183966ba3-demo",
+  "mode": "demo",
+  "input_name": "rabbit-white.jpg",
+  "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+  "status": "complete",
+  "step": "complete",
+  "started_at": "2026-12-09T16:27:11.490222+00:00",
+  "finished_at": "2026-12-09T16:27:12.168142+00:00"
+}

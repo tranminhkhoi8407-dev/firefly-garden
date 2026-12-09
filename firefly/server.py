@@ -57,7 +57,10 @@ def create_app(config: dict, output: Path) -> FastAPI:
     def authorize(request: Request):
         origin = request.headers.get("origin")
         if origin:
-            local = urlparse(origin).hostname in {"localhost", "127.0.0.1"} and request.url.hostname in {"localhost", "127.0.0.1"}
+            local = urlparse(origin).hostname in {"localhost", "127.0.0.1"} and request.url.hostname in {
+                "localhost",
+                "127.0.0.1",
+            }
             if urlparse(origin).netloc != request.headers.get("host", "") and not local:
                 raise HTTPException(403, "Cross-origin mutations are not allowed")
         token = os.getenv("FIREFLY_ADMIN_TOKEN", "")
@@ -67,10 +70,15 @@ def create_app(config: dict, output: Path) -> FastAPI:
     def photos():
         manifest = ROOT / "data/photos/manifest.json"
         rows = read_json(manifest)["images"] if manifest.exists() else []
-        result = [{**r, "path": ROOT / "data/photos" / r["file"], "url": f"/api/photos/{r['id']}/image"} for r in rows]
+        result = [
+            {**r, "path": ROOT / "data/photos" / r["file"], "url": f"/api/photos/{r['id']}/image"}
+            for r in rows
+        ]
         for file in uploads.glob("*.json"):
             row = read_json(file)
-            result.append({**row, "path": uploads / (row["id"] + ".jpg"), "url": f"/api/photos/{row['id']}/image"})
+            result.append(
+                {**row, "path": uploads / (row["id"] + ".jpg"), "url": f"/api/photos/{row['id']}/image"}
+            )
         return result
 
     def books():
@@ -92,7 +100,12 @@ def create_app(config: dict, output: Path) -> FastAPI:
 
     @app.get("/api/health")
     def health():
-        return {"ok": True, "mode": config["mode"], "openai_configured": bool(os.getenv("OPENAI_API_KEY")), "admin_token_required": bool(os.getenv("FIREFLY_ADMIN_TOKEN"))}
+        return {
+            "ok": True,
+            "mode": config["mode"],
+            "openai_configured": bool(os.getenv("OPENAI_API_KEY")),
+            "admin_token_required": bool(os.getenv("FIREFLY_ADMIN_TOKEN")),
+        }
 
     @app.get("/api/world")
     def get_world():
@@ -112,25 +125,51 @@ def create_app(config: dict, output: Path) -> FastAPI:
     @app.get("/api/library")
     def library():
         result, seen = [], set()
-        for ident, (folder, book) in sorted(books().items(), key=lambda x: x[1][1]["finished_at"], reverse=True):
+        for ident, (folder, book) in sorted(
+            books().items(), key=lambda x: x[1][1]["finished_at"], reverse=True
+        ):
             signature = (book["input_sha256"], book["mode"])
             if signature in seen:
                 continue
             seen.add(signature)
-            result.append({"id": ident, "main_id": book["main_id"], "mode": book["mode"], "title": read_json(folder / "stories/vi.json")["title"], "created_at": book["finished_at"], "image": f"/api/books/{ident}/files/character.png", "species": book["scan"]["species"], "color": book["scan"]["color"]})
+            result.append(
+                {
+                    "id": ident,
+                    "main_id": book["main_id"],
+                    "mode": book["mode"],
+                    "title": read_json(folder / "stories/vi.json")["title"],
+                    "created_at": book["finished_at"],
+                    "image": f"/api/books/{ident}/files/character.png",
+                    "species": book["scan"]["species"],
+                    "color": book["scan"]["color"],
+                }
+            )
         return result
 
     @app.get("/api/books/{ident}")
     def get_book(ident: str):
         folder, result = book_path(ident)
-        return {"id": ident, "result": result, "stories": {k: read_json(folder / v) for k, v in result["story_files"].items()}, "audio": read_json(folder / "audio-manifest.json"), "quality": {p.parent.name: read_json(p) for p in (folder / "quality").glob("*/result.json")}, "back_translations": {p.stem: read_json(p) for p in (folder / "back-translation").glob("*.json")}, "files_url": f"/api/books/{ident}/files/"}
+        return {
+            "id": ident,
+            "result": result,
+            "stories": {k: read_json(folder / v) for k, v in result["story_files"].items()},
+            "audio": read_json(folder / "audio-manifest.json"),
+            "quality": {p.parent.name: read_json(p) for p in (folder / "quality").glob("*/result.json")},
+            "back_translations": {p.stem: read_json(p) for p in (folder / "back-translation").glob("*.json")},
+            "files_url": f"/api/books/{ident}/files/",
+        }
 
     @app.get("/api/books/{ident}/files/{name:path}")
     def artifact(ident: str, name: str):
         folder, _ = book_path(ident)
         file = (folder / name).resolve()
         allowed = {".png", ".jpg", ".webp", ".gif", ".wav", ".mp3", ".json", ".jsonl", ".txt", ".html"}
-        if not file.is_relative_to(folder.resolve()) or not file.is_file() or any(p.startswith(".") for p in Path(name).parts) or file.suffix not in allowed:
+        if (
+            not file.is_relative_to(folder.resolve())
+            or not file.is_file()
+            or any(p.startswith(".") for p in Path(name).parts)
+            or file.suffix not in allowed
+        ):
             raise HTTPException(404, "Unknown artifact")
         return FileResponse(file)
 
@@ -143,7 +182,11 @@ def create_app(config: dict, output: Path) -> FastAPI:
                 if file.is_file() and not any(p.startswith(".") for p in file.relative_to(folder).parts):
                     archive.write(file, str(file.relative_to(folder)))
         buffer.seek(0)
-        return StreamingResponse(buffer, media_type="application/zip", headers={"Content-Disposition": f'attachment; filename="{ident}.zip"'})
+        return StreamingResponse(
+            buffer,
+            media_type="application/zip",
+            headers={"Content-Disposition": f'attachment; filename="{ident}.zip"'},
+        )
 
     @app.post("/api/uploads")
     async def upload(request: Request, file: UploadFile = File(...)):
@@ -161,7 +204,14 @@ def create_app(config: dict, output: Path) -> FastAPI:
                 image.save(uploads / (ident + ".jpg"), "JPEG", quality=92)
         except (UnidentifiedImageError, OSError, Image.DecompressionBombError):
             raise HTTPException(400, "Upload a readable JPEG, PNG or WebP image") from None
-        row = {"id": ident, "file": ident + ".jpg", "source": "User upload", "species": None, "color": None, "created_at": now()}
+        row = {
+            "id": ident,
+            "file": ident + ".jpg",
+            "source": "User upload",
+            "species": None,
+            "color": None,
+            "created_at": now(),
+        }
         write_json(uploads / (ident + ".json"), row)
         return {**row, "url": f"/api/photos/{ident}/image"}
 
@@ -170,6 +220,7 @@ def create_app(config: dict, output: Path) -> FastAPI:
         authorize(request)
         if config["mode"] == "live":
             from .preflight import preflight
+
             errors = preflight(config)["errors"]
             if errors:
                 raise HTTPException(503, "; ".join(errors))
@@ -183,7 +234,14 @@ def create_app(config: dict, output: Path) -> FastAPI:
                 if existing["status"] in {"queued", "running"} and existing["photo_ids"] == ids:
                     return existing
             ident = uuid.uuid4().hex[:16]
-            job = {"id": ident, "status": "queued", "mode": config["mode"], "photo_ids": ids, "photos": [], "created_at": now()}
+            job = {
+                "id": ident,
+                "status": "queued",
+                "mode": config["mode"],
+                "photo_ids": ids,
+                "photos": [],
+                "created_at": now(),
+            }
             write_json(jobs / (ident + ".json"), job)
 
         def execute():
@@ -193,9 +251,14 @@ def create_app(config: dict, output: Path) -> FastAPI:
             def notify(state):
                 job["photos"] = [r for r in job["photos"] if r.get("id") != state["id"]] + [state]
                 write_json(jobs / (ident + ".json"), job)
+
             try:
                 summary = run_batch([by_id[i]["path"] for i in ids], output, config, notify=notify)
-                job.update(status="complete" if summary["completed"] else "failed", summary=summary, finished_at=now())
+                job.update(
+                    status="complete" if summary["completed"] else "failed",
+                    summary=summary,
+                    finished_at=now(),
+                )
             except Exception as exc:
                 job.update(status="failed", error=type(exc).__name__, finished_at=now())
             write_json(jobs / (ident + ".json"), job)
@@ -211,13 +274,25 @@ def create_app(config: dict, output: Path) -> FastAPI:
 
     @app.get("/api/settings")
     def settings():
-        return {"mode": config["mode"], "text_model": config["text"]["model"], "image_model": config["image"]["model"], "voice_model": config["voice"]["model"], "budget_limit_usd": config["max_cost_usd"], "audio_languages": config["audio_languages"], "bonuses": config["bonuses"], "alignment": config["alignment"], "note": "Configuration is not evidence of a successful live run."}
+        return {
+            "mode": config["mode"],
+            "text_model": config["text"]["model"],
+            "image_model": config["image"]["model"],
+            "voice_model": config["voice"]["model"],
+            "budget_limit_usd": config["max_cost_usd"],
+            "audio_languages": config["audio_languages"],
+            "bonuses": config["bonuses"],
+            "alignment": config["alignment"],
+            "note": "Configuration is not evidence of a successful live run.",
+        }
 
     dist = ROOT / "frontend/dist"
     if dist.exists():
         app.mount("/", StaticFiles(directory=dist, html=True), name="frontend")
     else:
+
         @app.get("/")
         def root():
             return {"message": "Build frontend with npm ci and npm run build in frontend/."}
+
     return app

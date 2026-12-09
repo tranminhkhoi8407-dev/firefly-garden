@@ -1,0 +1,160 @@
+{
+  "title": "L’aventure du petit ruban",
+  "language": "fr-FR",
+  "main_id": "mimi",
+  "supporting_id": "pip",
+  "species": "rabbit",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "À Prairie des Fleurs, Lapine Mimi admirait un joli ruban. Sa couleur était blanche. Écureuil Pip apportait une toute petite clochette."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 1, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "mimi",
+          "text": "On essaie !"
+        },
+        {
+          "id": "p2s2",
+          "speaker": "narrator",
+          "text": "Lapine Mimi et Écureuil Pip voulaient accrocher la clochette au ruban."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 2, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Follow the ribbon to retrieve it",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Hou ! Une brise emporta le ruban vers Pont du Ruisseau. Les deux amis le suivirent pour le rapporter."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 3, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking",
+      "expression": "surprised"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "À Pont du Ruisseau, le ruban était hors de portée. Écureuil Pip trouva une liane tombée. Ensemble, les deux amis cherchèrent une solution toute douce."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 4, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "looking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Lapine Mimi a sauté sur une souche basse pour atteindre le ruban. Les deux amis pouvaient maintenant rapporter leur ruban."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 5, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "pip",
+          "text": "Un petit nœud nous aide !"
+        },
+        {
+          "id": "p6s2",
+          "speaker": "narrator",
+          "text": "Écureuil Pip fit une boucle solide avec la liane autour du ruban et de la clochette. Plus rien ne pouvait glisser."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 6, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "Return to hang the repaired bell",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Les deux amis revinrent à Prairie des Fleurs pour accrocher leur clochette. Lapine Mimi tenait le ruban pendant que Écureuil Pip attachait la boucle."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 7, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking home",
+      "expression": "relieved"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Ding, ding ! La clochette chantait dans la brise. Lapine Mimi et Écureuil Pip souriaient. Leurs talents différents avaient créé une jolie chose, ensemble."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 8, white rabbit Mimi (one folded ear, tiny leaf-star badge) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "celebrating",
+      "expression": "happy"
+    }
+  ]
+}

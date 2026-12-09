@@ -24,7 +24,13 @@ def prepare(text: str, language: str, world: dict) -> Spoken:
         loc = area["locales"][language]
         if loc["name"] != loc["respelling"]:
             aliases[loc["name"]] = loc["respelling"]
-    pattern = re.compile(r"(?<!\w)(" + "|".join(re.escape(k) for k in sorted(aliases, key=len, reverse=True)) + r")(?!\w)") if aliases else None
+    pattern = (
+        re.compile(
+            r"(?<!\w)(" + "|".join(re.escape(k) for k in sorted(aliases, key=len, reverse=True)) + r")(?!\w)"
+        )
+        if aliases
+        else None
+    )
     matches = list(pattern.finditer(text)) if pattern else []
     chunks, tokens, mapping = [], [], []
 
@@ -38,7 +44,7 @@ def prepare(text: str, language: str, world: dict) -> Spoken:
 
     pos = 0
     for match in matches:
-        add(text[pos:match.start()], pos, match.start(), False)
+        add(text[pos : match.start()], pos, match.start(), False)
         add(aliases[match.group()], match.start(), match.end(), True)
         pos = match.end()
     add(text[pos:], pos, len(text), False)
@@ -49,23 +55,31 @@ def prepare(text: str, language: str, world: dict) -> Spoken:
     pos = 0
     for match in matches:
         for char_i in range(pos, match.start()):
-            char_map.append([i for i,s in enumerate(spans) if s.start() <= char_i < s.end()])
-        ids = [i for i,s in enumerate(spans) if s.start() < match.end() and s.end() > match.start()]
+            char_map.append([i for i, s in enumerate(spans) if s.start() <= char_i < s.end()])
+        ids = [i for i, s in enumerate(spans) if s.start() < match.end() and s.end() > match.start()]
         char_map.extend([ids] * len(aliases[match.group()]))
         pos = match.end()
     for char_i in range(pos, len(text)):
-        char_map.append([i for i,s in enumerate(spans) if s.start() <= char_i < s.end()])
+        char_map.append([i for i, s in enumerate(spans) if s.start() <= char_i < s.end()])
     spoken_spans = list(re.finditer(r"\S+", spoken_text))
-    return Spoken(text=spoken_text, tokens=[s.group() for s in spoken_spans], display_map=[sorted({i for ids in char_map[s.start():s.end()] for i in ids}) for s in spoken_spans], display_words=[s.group() for s in spans])
+    return Spoken(
+        text=spoken_text,
+        tokens=[s.group() for s in spoken_spans],
+        display_map=[sorted({i for ids in char_map[s.start() : s.end()] for i in ids}) for s in spoken_spans],
+        display_words=[s.group() for s in spans],
+    )
 
 
 def normalize(text: str) -> str:
     return "".join(c for c in text.casefold() if c.isalnum())
 
 
-def map_measured_words(spoken: Spoken, measured: list[dict], offset: float = 0, index_offset: int = 0) -> tuple[list[dict], float]:
+def map_measured_words(
+    spoken: Spoken, measured: list[dict], offset: float = 0, index_offset: int = 0
+) -> tuple[list[dict], float]:
     """Map only matching recognized speech, never fabricate uniform timestamps."""
     from difflib import SequenceMatcher
+
     expected = [normalize(t) for t in spoken.tokens]
     actual = [normalize(w["word"]) for w in measured]
     intervals: dict[int, list[tuple[float, float]]] = {}
@@ -74,13 +88,21 @@ def map_measured_words(spoken: Spoken, measured: list[dict], offset: float = 0, 
     for tag, a0, a1, b0, b1 in matcher.get_opcodes():
         if tag == "equal":
             pairs.extend(zip(range(a0, a1), range(b0, b1)))
-        elif tag == "replace" and a1-a0 == b1-b0:
-            for a,b in zip(range(a0,a1),range(b0,b1)):
-                if SequenceMatcher(None,expected[a],actual[b]).ratio() >= 0.72:
-                    pairs.append((a,b))
+        elif tag == "replace" and a1 - a0 == b1 - b0:
+            for a, b in zip(range(a0, a1), range(b0, b1)):
+                if SequenceMatcher(None, expected[a], actual[b]).ratio() >= 0.72:
+                    pairs.append((a, b))
     for expected_i, actual_i in pairs:
         value = measured[actual_i]
         for index in spoken.display_map[expected_i]:
-            intervals.setdefault(index, []).append((float(value["start"]),float(value["end"])))
-    output = [{"word": spoken.display_words[i], "start": max(0,min(t[0] for t in ranges)+offset), "end": max(t[1] for t in ranges)+offset, "index": i+index_offset} for i,ranges in sorted(intervals.items())]
-    return output, len(intervals)/max(1,len(spoken.display_words))
+            intervals.setdefault(index, []).append((float(value["start"]), float(value["end"])))
+    output = [
+        {
+            "word": spoken.display_words[i],
+            "start": max(0, min(t[0] for t in ranges) + offset),
+            "end": max(t[1] for t in ranges) + offset,
+            "index": i + index_offset,
+        }
+        for i, ranges in sorted(intervals.items())
+    ]
+    return output, len(intervals) / max(1, len(spoken.display_words))
