@@ -87,3 +87,33 @@ def test_evaluation_cannot_score_demo(tmp_path):
 
     with pytest.raises(ValueError, match="requires live"):
         evaluate(tmp_path / "missing.json", tmp_path / "out", load_config(ROOT / "config/demo.json"))
+
+
+def test_character_rejects_contradictory_pass_flag(tmp_path):
+    from firefly.models import IdentityCheck, Scan
+    from firefly.pipeline import create_character
+
+    class Images:
+        def generate(self, instruction, destination):
+            Image.new("RGB", (16, 16), "white").save(destination)
+            return {"provider": "unit-test"}
+
+    class Critic:
+        def generate(self, *args):
+            return IdentityCheck(
+                passed=True,
+                species_matches=True,
+                color_matches=True,
+                frame_count=4,
+                consistent_features=True,
+                poses_match_context=True,
+                notes="Four characters despite a contradictory passed flag",
+            )
+
+    scan = Scan(
+        species="rabbit", color="white", confidence=0.9, reason="test", ambiguous_color=False, bbox=[]
+    )
+    main = {"given_name": "Mimi", "visual": "folded ear"}
+    with pytest.raises(ValueError, match="identity check"):
+        create_character(scan, main, Images(), Critic(), tmp_path, {})
+    assert (tmp_path / "character-check.json").exists()

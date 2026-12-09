@@ -50,7 +50,10 @@ def checked_story(
     source: Story | None = None,
 ) -> Story:
     folder.mkdir(parents=True, exist_ok=True)
-    identity = (story.language, story.main_id, story.supporting_id, story.species, story.color)
+    # A translation may initially contain a wrong identity. Its repair target is
+    # the English source, not the erroneous first translation.
+    expected = source or story
+    identity = (story.language, expected.main_id, expected.supporting_id, expected.species, expected.color)
     for round_no in range(max_repairs + 1):
         write_json(folder / f"version-{round_no}.json", story.model_dump())
         deterministic = validate_story(story, world, source)

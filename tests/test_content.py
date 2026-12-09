@@ -76,3 +76,23 @@ def test_unmatched_speech_never_gets_fake_timestamps():
     measured = [{"word": "unrelated", "start": 0.2, "end": 0.8}]
     mapped, coverage = map_measured_words(spoken, measured)
     assert not mapped and coverage == 0
+
+
+def test_translation_repair_restores_source_identity(tmp_path):
+    w = world()
+    source = fixture_story("mimi", "white", "en", w)
+    correct = fixture_story("mimi", "white", "vi", w)
+    wrong = correct.model_copy(deep=True)
+    wrong.color = "brown"
+
+    class Stub:
+        def generate(self, instruction, kind, step):
+            if kind is Review:
+                return Review(
+                    passed=True, issues=[], notes="The deterministic source gate must still reject."
+                )
+            return correct.model_copy(deep=True)
+
+    result = checked_story(wrong, w, Stub(), tmp_path, 1, source)
+    assert result.color == source.color
+    assert (tmp_path / "version-1.json").exists()

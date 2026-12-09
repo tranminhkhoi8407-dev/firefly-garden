@@ -58,7 +58,16 @@ def create_character(scan, main, images, text, folder, config):
     check = text.generate(instruction, IdentityCheck, "character_identity", [folder / "character.png"])
     write_json(folder / "character-check.json", check.model_dump())
     write_json(folder / "character-meta.json", metadata)
-    if not check.passed or not check.species_matches or not check.color_matches:
+    if not all(
+        [
+            check.passed,
+            check.frame_count == 1,
+            check.species_matches,
+            check.color_matches,
+            check.consistent_features,
+            check.poses_match_context,
+        ]
+    ):
         raise ValueError("Generated character failed identity check; see character-check.json")
 
 
