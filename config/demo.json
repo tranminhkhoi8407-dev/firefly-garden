@@ -1,0 +1,6 @@
+{
+  "extends": "default.json",
+  "mode": "demo",
+  "alignment": {"provider": "none", "required": false},
+  "bonuses": {"all_language_audio": false, "word_timing": false}
+}

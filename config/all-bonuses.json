@@ -1,0 +1,6 @@
+{
+  "extends": "default.json",
+  "audio_languages": ["en", "vi", "fr-FR", "es-ES"],
+  "alignment": {"required": true},
+  "bonuses": {"all_language_audio": true}
+}
