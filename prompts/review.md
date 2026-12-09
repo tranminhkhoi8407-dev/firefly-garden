@@ -1,0 +1,3 @@
+Audit this English story against EVERY supplied requirement and the canonical world. Do not trust skill_used_by, move_reason or other metadata as evidence: read the actual prose. Require exactly two characters, 8 pages <=40 words each, two or more areas with prose explaining moves, BOTH exact slogans spoken by their own character, BOTH skills concretely and causally solving the problem, correct main species and color, four parts, natural short child-friendly prose, safe content. Check that nothing in images/prompts adds extra characters or changes identity. List actionable issues with page numbers and concrete evidence. Be critical, not agreeable. No issues means passed true; otherwise passed false.
+World: {world}
+Story: {story}

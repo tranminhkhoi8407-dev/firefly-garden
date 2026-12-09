@@ -1,0 +1,195 @@
+from __future__ import annotations
+
+import base64
+import io
+import json
+import os
+import shutil
+import subprocess
+import time
+import wave
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+from .config import key_for
+from .models import AudioManifest, AudioPage, Story, WordTiming
+from .pronunciation import prepare, map_measured_words
+from .providers import HTTPProvider, ProviderError, prompt
+from .storage import digest, write_json
+
+
+def wav_duration(path: Path) -> float:
+    with wave.open(str(path), "rb") as f:
+        if f.getnframes() == 0 or f.getsampwidth() != 2 or f.getnchannels() != 1:
+            raise ValueError("Audio must be nonempty mono PCM16 WAV")
+        return f.getnframes() / f.getframerate()
+
+
+def write_wav(path: Path, raw: bytes, sample_rate: int = 24000):
+    if len(raw) < 2 or len(raw) % 2:
+        raise ValueError("Empty or invalid PCM audio")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(path), "wb") as f:
+        f.setnchannels(1)
+        f.setsampwidth(2)
+        f.setframerate(sample_rate)
+        f.writeframes(raw)
+
+
+class VoiceProvider(HTTPProvider):
+    def synthesize(self, text: str, language: str, voice: str, destination: Path) -> dict:
+        cfg = self.config["voice"]
+        if cfg["provider"] == "azure":
+            metadata = self._azure(text, language, voice, destination)
+        elif cfg["provider"] == "openai_realtime":
+            metadata = self._realtime(text, language, voice, destination)
+        else:
+            raise ProviderError(f"Unknown voice provider {cfg['provider']}")
+        if cfg["speed"] != 1:
+            if not shutil.which("ffmpeg"):
+                raise RuntimeError("ffmpeg required for controlled reading speed")
+            temp = destination.with_name(destination.stem + "-speed.wav")
+            subprocess.run(["ffmpeg","-v","error","-y","-i",str(destination),"-filter:a",f"atempo={cfg['speed']}","-ac","1","-ar","24000",str(temp)],check=True,capture_output=True)
+            temp.replace(destination)
+        metadata["duration"] = wav_duration(destination)
+        return metadata
+
+    def _realtime(self, text: str, language: str, voice: str, destination: Path) -> dict:
+        from websockets.sync.client import connect
+        from websockets.exceptions import ConnectionClosed, InvalidStatus
+        key = key_for("openai")
+        cfg = self.config["voice"]
+        instruction = prompt("voice", language=language)
+        for attempt in range(self.config["max_retries"]):
+            receipt = self.budget.reserve(cfg["reserve_per_call_usd"], f"tts_{language}")
+            try:
+                with self.log.span("tts_api", language=language, voice=voice, attempt=attempt+1):
+                    with connect("wss://api.openai.com/v1/realtime?model=" + cfg["model"], additional_headers={"Authorization":f"Bearer {key}"}, open_timeout=30, max_size=8*1024*1024) as ws:
+                        ws.send(json.dumps({"type":"session.update","session":{"type":"realtime","model":cfg["model"],"instructions":instruction,"output_modalities":["audio"],"audio":{"input":{"turn_detection":None},"output":{"voice":voice,"format":{"type":"audio/pcm","rate":24000}}}}}))
+                        deadline = time.monotonic()+self.config["timeout_seconds"]
+                        while True:
+                            event = json.loads(ws.recv(timeout=max(0.1,deadline-time.monotonic())))
+                            if event["type"] == "error":
+                                raise ProviderError("Realtime session rejected configuration; check current model/voice access")
+                            if event["type"] == "session.updated":
+                                break
+                        ws.send(json.dumps({"type":"conversation.item.create","item":{"type":"message","role":"user","content":[{"type":"input_text","text":text}]}}))
+                        ws.send(json.dumps({"type":"response.create","response":{"output_modalities":["audio"],"max_output_tokens":cfg["max_output_tokens"]}}))
+                        raw, transcript, usage = bytearray(), "", {}
+                        while time.monotonic() < deadline:
+                            event = json.loads(ws.recv(timeout=max(0.1,deadline-time.monotonic())))
+                            if event["type"] == "response.output_audio.delta":
+                                raw.extend(base64.b64decode(event["delta"]))
+                                if len(raw)>24000*2*120:
+                                    raise ProviderError("TTS exceeded 120-second segment limit")
+                            elif event["type"] == "response.output_audio_transcript.done":
+                                transcript = event.get("transcript", "")
+                            elif event["type"] == "error":
+                                raise ProviderError("Realtime speech request failed; inspect provider dashboard")
+                            elif event["type"] == "response.done":
+                                response = event.get("response",{})
+                                usage = response.get("usage",{})
+                                if response.get("status") != "completed":
+                                    raise ProviderError("TTS response incomplete; output is not accepted")
+                                break
+                        else:
+                            raise TimeoutError("TTS deadline")
+                    details = usage.get("output_token_details",{})
+                    cost = (usage.get("input_tokens",0)*cfg["text_input_per_million"]+details.get("audio_tokens",0)*cfg["audio_output_per_million"]+details.get("text_tokens",0)*cfg["text_output_per_million"])/1e6 if usage else None
+                    self.budget.settle(receipt,cost,usage)
+                    write_wav(destination,bytes(raw))
+                    return {"provider":"openai_realtime","model":cfg["model"],"voice":voice,"transcript":transcript,"usage":usage}
+            except (TimeoutError,OSError,ConnectionClosed,InvalidStatus):
+                self.log.event("tts_api","retry",attempt=attempt+1,language=language)
+                if attempt+1 == self.config["max_retries"]:
+                    raise ProviderError("TTS transport retries exhausted") from None
+                time.sleep(min(8,2**attempt))
+        raise AssertionError("unreachable")
+
+    def _azure(self, text: str, language: str, voice: str, destination: Path) -> dict:
+        region = os.getenv("AZURE_SPEECH_REGION", "")
+        if not region or not all(c.isalnum() or c == '-' for c in region):
+            raise ProviderError("Set AZURE_SPEECH_REGION for Azure adapter")
+        locale = {"en":"en-US","vi":"vi-VN"}.get(language,language)
+        ssml = f'<speak version="1.0" xml:lang="{locale}"><voice name="{escape(voice)}">{escape(text)}</voice></speak>'
+        response,_ = self.request("POST",f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1",step="tts_api",reserve=0,headers={"Ocp-Apim-Subscription-Key":key_for("azure"),"Content-Type":"application/ssml+xml","X-Microsoft-OutputFormat":"riff-24khz-16bit-mono-pcm"},content=ssml.encode())
+        destination.parent.mkdir(parents=True,exist_ok=True)
+        destination.write_bytes(response.content)
+        return {"provider":"azure","voice":voice,"cost_note":"Azure charges are external to OpenAI ledger"}
+
+
+class Aligner:
+    def __init__(self, config: dict):
+        self.config = config
+        self.model = None
+
+    def measure(self, path: Path, language: str) -> list[dict]:
+        if self.config["provider"] != "whisper":
+            return []
+        try:
+            from faster_whisper import WhisperModel
+        except ImportError:
+            raise RuntimeError("Install alignment extra: pip install -e '.[alignment]'") from None
+        if self.model is None:
+            self.model = WhisperModel(self.config["model"],device=self.config["device"],compute_type="int8")
+        segments,_ = self.model.transcribe(str(path),language=language.split('-')[0],word_timestamps=True,beam_size=5,vad_filter=False)
+        return [{"word":word.word.strip(),"start":word.start,"end":word.end} for s in segments for word in (s.words or [])]
+
+
+def build_audio(stories: dict[str,Story], world: dict, config: dict, voice_provider: VoiceProvider, folder: Path, cache: Path, aligner: Aligner) -> AudioManifest:
+    cache.mkdir(parents=True,exist_ok=True)
+    out = AudioManifest(mode="live",provider=config["voice"]["provider"],pages=[])
+    voice_cfg=config["voice"]
+    for language in config["audio_languages"]:
+        story=stories[language]
+        for page in story.pages:
+            chunks, timings, spoken_parts, voices = [], [], [], []
+            offset,index_offset=0.0,0
+            coverage_parts=[]
+            for segment in page.segments:
+                spoken=prepare(segment.text,language,world)
+                voice=voice_cfg["supporting_voices"][language] if config["bonuses"]["character_voices"] and segment.speaker==story.supporting_id else voice_cfg["voices"][language]
+                voices.append(voice)
+                cache_key=digest({"spoken":spoken.text,"language":language,"voice":voice,"config":voice_cfg,"prompt":prompt("voice",language=language),"pronunciation_version":world["version"]})
+                cached=cache/(cache_key+".wav")
+                metadata_file=cache/(cache_key+".json")
+                if not cached.exists() or not metadata_file.exists() or digest(cached.read_bytes()) != json.loads(metadata_file.read_text()).get("sha256"):
+                    metadata=voice_provider.synthesize(spoken.text,language,voice,cached)
+                    write_json(metadata_file,{**metadata,"sha256":digest(cached.read_bytes())})
+                else:
+                    voice_provider.log.event("tts_cache","hit",language=language,page=page.number,segment=segment.id)
+                duration=wav_duration(cached)
+                count=len(spoken.tokens)
+                if not max(0.25,count*0.12) <= duration <= max(12,count*3.5+5):
+                    raise ValueError(f"Implausible speech duration: {language}, page {page.number}, segment {segment.id}")
+                with wave.open(str(cached),'rb') as f:
+                    if f.getframerate()!=24000:
+                        raise ValueError("Expected 24kHz audio")
+                    chunks.append(f.readframes(f.getnframes()))
+                if config["bonuses"]["word_timing"]:
+                    alignment_file=cache/(cache_key+"-"+digest(config["alignment"])[:12]+"-alignment.json")
+                    try:
+                        if alignment_file.exists():
+                            measured=json.loads(alignment_file.read_text())
+                        else:
+                            measured=aligner.measure(cached,language)
+                            write_json(alignment_file,measured)
+                        mapped,coverage=map_measured_words(spoken,measured,offset,index_offset)
+                        timings.extend(mapped)
+                    except Exception:
+                        if config["alignment"]["required"]:
+                            raise
+                        coverage=0.0
+                        voice_provider.log.event("alignment","unavailable",language=language,page=page.number)
+                    if config["alignment"]["required"] and coverage<0.8:
+                        raise ValueError(f"Measured word alignment coverage {coverage:.0%} below 80% on {language} page {page.number}")
+                    coverage_parts.append((coverage,len(spoken.display_words)))
+                offset+=duration
+                index_offset+=len(spoken.display_words)
+                spoken_parts.append(spoken.text)
+            destination=folder/f"audio/{language}/page-{page.number:02}.wav"
+            write_wav(destination,b''.join(chunks))
+            duration=wav_duration(destination)
+            coverage=sum(c*n for c,n in coverage_parts)/max(1,sum(n for _,n in coverage_parts))
+            out.pages.append(AudioPage(page=page.number,language=language,text=page.text,spoken_text=" ".join(spoken_parts),file=str(destination.relative_to(folder)),duration=duration,voices=voices,words=[WordTiming(**w) for w in timings],timing_source="whisper_measured" if timings else "unavailable",alignment_coverage=coverage,valid=True))
+    return out

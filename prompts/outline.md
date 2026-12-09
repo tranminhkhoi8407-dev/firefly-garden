@@ -1,0 +1,3 @@
+Plan an ORIGINAL English story for ages 5–7 in {location}. Use ONLY these two characters: {characters}. Main species/color: {species}/{color}.
+World areas: {areas}.
+Make exactly eight pages. Pages 1–2 beginning, 3–4 problem, 5–6 solution, 7–8 happy_ending. Visit at least two areas. Each move needs an explicit understandable reason and a safe route. Each character must use the exact configured skill in a concrete action that causally helps solve the problem. Each character says their own exact English slogan in dialogue. No extra characters, speaking objects, groups or named animals. Small, gentle stakes, cooperation, concrete playful language; no danger, violence, bullying, frightening scenes or moral lectures. All eight pages together must make one coherent adventure.
