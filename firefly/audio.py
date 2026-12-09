@@ -12,6 +12,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from .config import key_for
+from .media import ffmpeg_executable
 from .models import AudioManifest, AudioPage, Story, WordTiming
 from .pronunciation import prepare, map_measured_words
 from .providers import HTTPProvider, ProviderError, prompt
@@ -46,10 +47,10 @@ class VoiceProvider(HTTPProvider):
         else:
             raise ProviderError(f"Unknown voice provider {cfg['provider']}")
         if cfg["speed"] != 1:
-            if not shutil.which("ffmpeg"):
+            if not ffmpeg_executable():
                 raise RuntimeError("ffmpeg required for controlled reading speed")
             temp = destination.with_name(destination.stem + "-speed.wav")
-            subprocess.run(["ffmpeg","-v","error","-y","-i",str(destination),"-filter:a",f"atempo={cfg['speed']}","-ac","1","-ar","24000",str(temp)],check=True,capture_output=True)
+            subprocess.run([ffmpeg_executable(),"-v","error","-y","-i",str(destination),"-filter:a",f"atempo={cfg['speed']}","-ac","1","-ar","24000",str(temp)],check=True,capture_output=True)
             temp.replace(destination)
         metadata["duration"] = wav_duration(destination)
         return metadata
@@ -153,7 +154,7 @@ def build_audio(stories: dict[str,Story], world: dict, config: dict, voice_provi
                 cache_key=digest({"spoken":spoken.text,"language":language,"voice":voice,"config":voice_cfg,"prompt":prompt("voice",language=language),"pronunciation_version":world["version"]})
                 cached=cache/(cache_key+".wav")
                 metadata_file=cache/(cache_key+".json")
-                if not cached.exists() or not metadata_file.exists() or digest(cached.read_bytes()) != json.loads(metadata_file.read_text()).get("sha256"):
+                if not cached.exists() or not metadata_file.exists() or digest(cached.read_bytes()) != json.loads(metadata_file.read_text(encoding="utf-8")).get("sha256"):
                     metadata=voice_provider.synthesize(spoken.text,language,voice,cached)
                     write_json(metadata_file,{**metadata,"sha256":digest(cached.read_bytes())})
                 else:
@@ -170,7 +171,7 @@ def build_audio(stories: dict[str,Story], world: dict, config: dict, voice_provi
                     alignment_file=cache/(cache_key+"-"+digest(config["alignment"])[:12]+"-alignment.json")
                     try:
                         if alignment_file.exists():
-                            measured=json.loads(alignment_file.read_text())
+                            measured=json.loads(alignment_file.read_text(encoding="utf-8"))
                         else:
                             measured=aligner.measure(cached,language)
                             write_json(alignment_file,measured)

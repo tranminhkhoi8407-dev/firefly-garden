@@ -16,3 +16,5 @@ budget-ledger.json
 *.log
 .DS_Store
 artifacts/local-*
+
+*.tsbuildinfo

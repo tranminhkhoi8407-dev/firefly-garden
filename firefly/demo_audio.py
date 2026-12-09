@@ -45,7 +45,7 @@ def synthesize(text: str,language: str,supporting: bool):
                     i+=1
             return 0
         _lib.espeak_SetSynthCallback(capture)
-        locale={'en':'en-us','vi':'vi','fr-FR':'fr-fr','es-ES':'es'}.get(language,language)
+        locale={'en':'en-us','vi':'vi','fr-FR':'fr','es-ES':'es'}.get(language,language)
         _lib.espeak_SetVoiceByName.argtypes=[C.c_char_p]
         if _lib.espeak_SetVoiceByName(locale.encode())!=0:
             raise RuntimeError('eSpeak voice unavailable: '+locale)

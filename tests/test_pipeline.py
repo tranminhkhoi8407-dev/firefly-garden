@@ -31,7 +31,7 @@ def test_batch_isolates_bad_photo_and_unknown(tmp_path,fixture_inputs):
     assert summary['completed']==3 and summary['failed']==1 and summary['unknown']==1
     assert len(list((tmp_path/'outputs').glob('*/viewer.html')))==3
     for path in (tmp_path/'outputs').glob('*/result.json'):
-        assert json.loads(path.read_text())['mode']=='demo'
+        assert json.loads(path.read_text(encoding="utf-8"))['mode']=='demo'
 
 
 def test_resume_reuses_completed_steps_and_detects_corruption(tmp_path,fixture_inputs):
@@ -43,12 +43,12 @@ def test_resume_reuses_completed_steps_and_detects_corruption(tmp_path,fixture_i
     second=run_batch(fixture_inputs[:1],out,config)
     assert second['completed']==1
     assert (folder/'character.png').stat().st_mtime_ns==before
-    assert 'resume_hit' in (folder/'events.jsonl').read_text()
+    assert 'resume_hit' in (folder/'events.jsonl').read_text(encoding="utf-8")
     # Altering a generated artifact invalidates its checkpoint.
     (folder/'stories/en.json').write_text('{}')
     third=run_batch(fixture_inputs[:1],out,config)
     assert third['completed']==1
-    assert len(json.loads((folder/'stories/en.json').read_text())['pages'])==8
+    assert len(json.loads((folder/'stories/en.json').read_text(encoding="utf-8"))['pages'])==8
 
 
 def test_evaluation_cannot_score_demo(tmp_path):

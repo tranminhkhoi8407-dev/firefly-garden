@@ -23,7 +23,7 @@ def load_config(path: str | Path | None = None, _seen: set[Path] | None = None) 
     if target in seen:
         raise ValueError("Configuration extends cycle")
     seen.add(target)
-    data = json.loads(target.read_text())
+    data = json.loads(target.read_text(encoding="utf-8"))
     parent = data.pop("extends", None)
     config = merge(load_config(target.parent / parent, seen), data) if parent else data
     if config["mode"] not in {"live", "demo"}:
@@ -38,7 +38,7 @@ def load_config(path: str | Path | None = None, _seen: set[Path] | None = None) 
 
 
 def world() -> dict:
-    return json.loads((ROOT / "config/world.json").read_text())
+    return json.loads((ROOT / "config/world.json").read_text(encoding="utf-8"))
 
 
 def character(cid: str, data: dict | None = None) -> dict:

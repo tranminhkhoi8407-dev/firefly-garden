@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from .config import character
-from .models import BackTranslation, Outline, Review, Scan, Story
+from .models import BackTranslation, Issue, Outline, Review, Scan, Story
 from .providers import TextProvider, prompt
 from .storage import write_json
 from .validation import validate_story
@@ -30,9 +30,12 @@ def story_characters(scan: Scan, world: dict, input_hash: str) -> tuple[dict, di
 
 def checked_story(story: Story, world: dict, provider: TextProvider, folder: Path, max_repairs: int, source: Story | None = None) -> Story:
     folder.mkdir(parents=True, exist_ok=True)
+    identity = (story.language, story.main_id, story.supporting_id, story.species, story.color)
     for round_no in range(max_repairs + 1):
         write_json(folder / f"version-{round_no}.json", story.model_dump())
         deterministic = validate_story(story, world, source)
+        if (story.language, story.main_id, story.supporting_id, story.species, story.color) != identity:
+            deterministic.append(Issue(code="immutable_identity", page=0, detail=f"Restore locale/main/support/species/color: {identity}", group="accurate_consistent"))
         instruction = prompt("translation_review", world=world, source=source.model_dump(), story=story.model_dump()) if source else prompt("review", world=world, story=story.model_dump())
         review = provider.generate(instruction, Review, f"review_{story.language}_{round_no}")
         issues = deterministic + review.issues
@@ -77,7 +80,7 @@ def translate_story(source: Story, lang: str, world: dict, provider: TextProvide
             raise ValueError(f"Translation structural checks failed: {lang}")
     if config["bonuses"]["back_translation"]:
         back = provider.generate(prompt("back_translate", source=source.model_dump(), story=story.model_dump()), BackTranslation, f"back_translate_{lang}")
-        if len(back.pages) != len(source.pages):
+        if len(back.pages) != len(source.pages) or back.language != lang:
             raise ValueError("Back-translation page count mismatch")
         write_json(folder / f"back-translation/{lang}.json", back.model_dump())
     return story

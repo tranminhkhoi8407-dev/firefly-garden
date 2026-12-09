@@ -13,7 +13,7 @@ from .storage import Budget,EventLog,write_json
 def evaluate(manifest: Path,output: Path,config: dict) -> dict:
     if config['mode']!='live':
         raise ValueError('Demo fixtures are not model predictions. Recognition evaluation requires live mode.')
-    data=json.loads(manifest.read_text())
+    data=json.loads(manifest.read_text(encoding="utf-8"))
     images=[r for r in data['images'] if r.get('split')=='test']
     if not images: raise ValueError('No held-out test images')
     output.mkdir(parents=True,exist_ok=True)

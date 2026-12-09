@@ -23,13 +23,13 @@ class Stopped(RuntimeError):
 
 
 def prompt_hash(*names: str) -> str:
-    return digest({name:(ROOT/'prompts'/f'{name}.md').read_text() for name in names})
+    return digest({name:(ROOT/'prompts'/f'{name}.md').read_text(encoding="utf-8") for name in names})
 
 
 def fixture_scan(path: Path, data: dict) -> Scan:
     """Exact SHA lookup of authored labels; cannot be used to measure recognition."""
     manifest_path=ROOT/'data/photos/manifest.json'
-    records=json.loads(manifest_path.read_text())['images'] if manifest_path.exists() else []
+    records=json.loads(manifest_path.read_text(encoding="utf-8"))['images'] if manifest_path.exists() else []
     sha=digest(path.read_bytes())
     record=next((r for r in records if r['sha256']==sha),None)
     if not record:
@@ -39,7 +39,7 @@ def fixture_scan(path: Path, data: dict) -> Scan:
 
 def create_character(scan,main,images,text,folder,config):
     instruction=prompt('character',species=scan.species,color=scan.color,name=main['given_name'],visual=main['visual'])
-    (folder/'character.prompt.txt').write_text(instruction)
+    (folder/'character.prompt.txt').write_text(instruction, encoding="utf-8")
     metadata=images.generate(instruction,folder/'character.png')
     instruction=(f"Inspect this single generated picture-book animal. Expected species={scan.species}, dominant color={scan.color}, details={main['visual']}. Require one character and frame_count=1. Check anatomy, body color and child-friendly appearance. Set consistent_features and poses_match_context true only if expected details and friendly greeting match. Return honest checks.")
     check=text.generate(instruction,IdentityCheck,'character_identity',[folder/'character.png'])
@@ -52,13 +52,13 @@ def create_character(scan,main,images,text,folder,config):
 def create_animation(scan,main,story,images,text,folder):
     contexts=[{'page':p.number,'pose':p.pose,'expression':p.expression} for p in [story.pages[0],story.pages[2],story.pages[4],story.pages[7]]]
     instruction=prompt('sprite',species=scan.species,color=scan.color,visual=main['visual'],contexts=contexts)
-    (folder/'sprites.prompt.txt').write_text(instruction)
+    (folder/'sprites.prompt.txt').write_text(instruction, encoding="utf-8")
     sprite=folder/'sprites.png'
     metadata=images.generate(instruction,sprite,folder/'character.png')
     check=text.generate(prompt('identity',species=scan.species,color=scan.color,visual=main['visual'],contexts=contexts),IdentityCheck,'sprite_identity',[folder/'character.png',sprite])
     write_json(folder/'sprites-check.json',check.model_dump())
     write_json(folder/'sprites-meta.json',{**metadata,'contexts':contexts,'method':'Reference image editing plus visual review; frames are not claimed identical merely because a seed is fixed.'})
-    if not check.passed or check.frame_count!=4 or not check.consistent_features or not check.poses_match_context:
+    if not all([check.passed,check.frame_count==4,check.species_matches,check.color_matches,check.consistent_features,check.poses_match_context]):
         raise ValueError('Sprite failed measured identity/context review; see sprites-check.json')
     with Image.open(sprite) as src:
         width=src.width//4
@@ -110,7 +110,7 @@ def run_photo(path: Path,output: Path,config: dict,stop_after: str|None=None,not
             value=fixture_scan(path,data) if config['mode']=='demo' else scan_photo(path,text,data,config['unknown_threshold'])
             write_json(folder/'scan.json',value.model_dump())
         stage('scan',scan_key,scan_action,[folder/'scan.json'])
-        scan=Scan.model_validate_json((folder/'scan.json').read_text())
+        scan=Scan.model_validate_json((folder/'scan.json').read_text(encoding="utf-8"))
         if scan.species=='unknown':
             state.update(status='skipped_unknown',step='scan',finished_at=now(),reason=scan.reason)
             write_json(folder/'status.json',state)
@@ -123,21 +123,21 @@ def run_photo(path: Path,output: Path,config: dict,stop_after: str|None=None,not
             else:
                 create_character(scan,main,images,text,folder,config)
         char_key=digest({'scan':scan.model_dump(),'image':config['image'],'identity_model':config['text'],'visual':main['visual'],'mode':config['mode'],'prompts':prompt_hash('character')})
-        stage('character',char_key,character_action,lambda:list(folder.glob('character*')))
-        story_key=digest({'character':digest((folder/'character.png').read_bytes()),'scan':scan.model_dump(),'main':main,'support':support,'world':data,'text':config['text'],'repairs':config['max_repairs'],'mode':config['mode'],'prompts':prompt_hash('outline','story','review','repair')})
+        stage('character',char_key,character_action,lambda:[folder/'character.png',folder/'character-meta.json']+([folder/'character-check.json'] if config['mode']=='live' else []))
+        story_key=digest({'character':digest((folder/'character.png').read_bytes()),'scan':scan.model_dump(),'main':main,'support':support,'world':data,'text':config['text'],'repairs':config['max_repairs'],'mode':config['mode'],'fixture_version':digest((ROOT/'firefly/demo.py').read_bytes()) if config['mode']=='demo' else None,'prompts':prompt_hash('outline','story','review','repair')})
         def story_action():
             story=fixture_story(main['id'],scan.color,'en',data) if config['mode']=='demo' else make_story(scan,main,support,data,text,folder,config)
             write_json(folder/'stories/en.json',story.model_dump())
         stage('story',story_key,story_action,lambda:[folder/'stories/en.json']+list((folder/'quality/en').rglob('*.json'))+list(folder.glob('outline.json')))
-        stories={'en':Story.model_validate_json((folder/'stories/en.json').read_text())}
+        stories={'en':Story.model_validate_json((folder/'stories/en.json').read_text(encoding="utf-8"))}
         for lang in config['languages']:
             if lang=='en': continue
-            tr_key=digest({'source':stories['en'].model_dump(),'world':data,'config':config['text'],'mode':config['mode'],'repairs':config['max_repairs'],'review':config['bonuses']['translation_review'],'back':config['bonuses']['back_translation'],'prompts':prompt_hash('translate','translation_review','repair','back_translate')})
+            tr_key=digest({'source':stories['en'].model_dump(),'world':data,'config':config['text'],'mode':config['mode'],'repairs':config['max_repairs'],'review':config['bonuses']['translation_review'],'back':config['bonuses']['back_translation'],'fixture_version':digest((ROOT/'firefly/demo.py').read_bytes()) if config['mode']=='demo' else None,'prompts':prompt_hash('translate','translation_review','repair','back_translate')})
             def tr_action(language=lang):
                 translated=fixture_story(main['id'],scan.color,language,data) if config['mode']=='demo' else translate_story(stories['en'],language,data,text,folder,config)
                 write_json(folder/f'stories/{language}.json',translated.model_dump())
             stage(f'translate_{lang}',tr_key,tr_action,lambda language=lang:[folder/f'stories/{language}.json']+list((folder/f'quality/{language}').rglob('*.json'))+list((folder/'back-translation').glob(f'{language}.json')))
-            stories[lang]=Story.model_validate_json((folder/f'stories/{lang}.json').read_text())
+            stories[lang]=Story.model_validate_json((folder/f'stories/{lang}.json').read_text(encoding="utf-8"))
         if config['bonuses']['animation'] and config['mode']=='live':
             sprite_key=digest({'character':digest((folder/'character.png').read_bytes()),'pages':stories['en'].model_dump(),'config':config['image'],'text':config['text'],'prompts':prompt_hash('sprite','identity')})
             stage('animation',sprite_key,lambda:create_animation(scan,main,stories['en'],images,text,folder),lambda:[folder/'sprites.png',folder/'character.gif',folder/'sprites-check.json',folder/'sprites-meta.json',folder/'sprites.prompt.txt'])
@@ -159,7 +159,7 @@ def run_photo(path: Path,output: Path,config: dict,stop_after: str|None=None,not
                 manifest=build_audio(stories,data,config,VoiceProvider(config,log,budget),folder,output/'.cache/audio',Aligner(config['alignment']))
             write_json(folder/'audio-manifest.json',manifest.model_dump())
         stage('audio',audio_key,audio_action,lambda:[folder/'audio-manifest.json']+list((folder/'audio').rglob('*.wav')))
-        manifest=json.loads((folder/'audio-manifest.json').read_text())
+        manifest=json.loads((folder/'audio-manifest.json').read_text(encoding="utf-8"))
         result={**state,'status':'complete','finished_at':now(),'main_id':main['id'],'supporting_id':stories['en'].supporting_id,'scan':scan.model_dump(),'character_file':'character.png','animation_file':'character.gif' if (folder/'character.gif').exists() else None,'illustrations':illustrations,'story_files':{k:f'stories/{k}.json' for k in stories},'audio_file':'audio-manifest.json','viewer_file':'viewer.html','budget':budget.summary(),'provenance':'live API outputs' if config['mode']=='live' else 'AUTHORED DEMO — not a scored AI run'}
         write_json(folder/'result.json',result)
         write_json(folder/'config.used.json',config)

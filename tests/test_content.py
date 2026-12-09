@@ -38,7 +38,7 @@ def test_repair_keeps_before_after_and_rechecks(tmp_path):
     checked_story(s,w,provider,tmp_path,2)
     assert provider.calls==3
     assert (tmp_path/'version-0.json').exists() and (tmp_path/'version-1.json').exists()
-    assert 'true' in (tmp_path/'result.json').read_text()
+    assert 'true' in (tmp_path/'result.json').read_text(encoding="utf-8")
 
 
 def test_pronunciation_boundaries_and_measured_mapping():

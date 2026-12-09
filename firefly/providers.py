@@ -25,7 +25,7 @@ class ProviderError(RuntimeError):
 
 
 def prompt(name: str, **variables) -> str:
-    text = (ROOT / "prompts" / f"{name}.md").read_text()
+    text = (ROOT / "prompts" / f"{name}.md").read_text(encoding="utf-8")
     for key, value in variables.items():
         encoded = value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
         text = text.replace("{" + key + "}", encoded)
@@ -143,7 +143,7 @@ class ImageProvider(HTTPProvider):
         cfg = self.config["image"]
         base = cfg.get("base_url", "http://127.0.0.1:8188").rstrip("/")
         workflow_path = (ROOT / cfg["workflow"]).resolve()
-        workflow = json.loads(workflow_path.read_text())
+        workflow = json.loads(workflow_path.read_text(encoding="utf-8"))
 
         def substitute(value):
             if isinstance(value, str):

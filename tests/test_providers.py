@@ -55,5 +55,5 @@ def test_retries_are_bounded_and_redacted(tmp_path,monkeypatch):
     with pytest.raises(ProviderError):
         p.request('POST','https://example.com',step='test',reserve=.01)
     assert len(calls)==cfg['max_retries']
-    assert 'never log me' not in (tmp_path/'log.jsonl').read_text()
+    assert 'never log me' not in (tmp_path/'log.jsonl').read_text(encoding="utf-8")
     assert p.budget.summary()['calls']==3

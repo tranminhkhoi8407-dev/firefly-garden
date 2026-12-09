@@ -24,7 +24,7 @@ def digest(value) -> str:
 def write_json(path: Path, value) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_name(path.name + f".{os.getpid()}.{threading.get_ident()}.tmp")
-    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(path)
 
 
@@ -36,7 +36,7 @@ class EventLog:
         # Never log request headers or raw exceptions that might embed a credential.
         row = {"at": now(), "photo": self.photo, "step": step, "event": event, **details}
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        with _lock, self.path.open("a") as f:
+        with _lock, self.path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
     @contextmanager
@@ -56,7 +56,7 @@ class Checkpoints:
     def __init__(self, folder: Path, config: dict):
         self.folder = folder
         self.path = folder / "checkpoints.json"
-        self.data = json.loads(self.path.read_text()) if self.path.exists() else {}
+        self.data = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {}
 
     def valid(self, step: str, key: str) -> bool:
         record = self.data.get(step, {})
@@ -91,7 +91,7 @@ class Budget:
     def locked(self):
         from filelock import FileLock
         with _lock, FileLock(str(self.path.with_suffix(".lock"))):
-            data = json.loads(self.path.read_text()) if self.path.exists() else {"entries": []}
+            data = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {"entries": []}
             yield data
             write_json(self.path, data)
 
