@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "evidence": "Authored fixture verification; not model accuracy or live TTS quality",
+  "books": 3,
+  "story_json_files": 12,
+  "audio_files_decoded": 96,
+  "audio_seconds": 813.6,
+  "english_words_per_page": {
+    "min": 17,
+    "max": 24
+  },
+  "measured_word_coverage": {
+    "min": 0.8333,
+    "mean": 0.9654
+  },
+  "paid_api_calls": 0
+}

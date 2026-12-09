@@ -9,11 +9,15 @@ from .config import ROOT, load_config
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(
         prog="firefly",
         description="Firefly Garden: photo → character → 8-page story → four languages → page audio",
     )
     sub = parser.add_subparsers(dest="command", required=True)
+    doctor = sub.add_parser("doctor", help="Check local prerequisites without any paid API request")
+    doctor.add_argument("--config", type=Path, default=ROOT / "config/default.json")
     run = sub.add_parser("run", help="Run/resume a batch without manual intermediate steps")
     run.add_argument("photos", nargs="+", type=Path)
     run.add_argument("--config", type=Path, default=ROOT / "config/default.json")
@@ -31,6 +35,12 @@ def main():
     evaluate.add_argument("--manifest", type=Path, default=ROOT / "data/photos/manifest.json")
     evaluate.add_argument("--output", type=Path, default=ROOT / "outputs/evaluation")
     args = parser.parse_args()
+    if args.command == "doctor":
+        from .preflight import preflight
+
+        result = preflight(load_config(args.config))
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0 if result["ok"] else 1
     if args.command == "run":
         from .pipeline import run_batch
 
