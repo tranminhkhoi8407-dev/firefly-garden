@@ -65,6 +65,7 @@
   "max_retries": 3,
   "timeout_seconds": 180,
   "max_cost_usd": 4.0,
+  "budget_ledger": "outputs/budget-ledger.json",
   "unknown_threshold": 0.75,
   "bonuses": {
     "animation": true,

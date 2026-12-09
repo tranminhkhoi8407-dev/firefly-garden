@@ -130,7 +130,7 @@ def build_demo_audio(stories, world, config, folder: Path) -> AudioManifest:
                     language=language,
                     text=page.text,
                     spoken_text=" ".join(spoken_parts),
-                    file=str(dest.relative_to(folder)) if available else "",
+                    file=dest.relative_to(folder).as_posix() if available else "",
                     duration=wav_duration(dest) if available else 0,
                     voices=voices,
                     words=[WordTiming(**w) for w in timings],

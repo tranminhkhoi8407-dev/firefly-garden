@@ -336,7 +336,7 @@ def build_audio(
                     language=language,
                     text=page.text,
                     spoken_text=" ".join(spoken_parts),
-                    file=str(destination.relative_to(folder)),
+                    file=destination.relative_to(folder).as_posix(),
                     duration=duration,
                     voices=voices,
                     words=[WordTiming(**w) for w in timings],

@@ -83,7 +83,7 @@ class Checkpoints:
             "key": key,
             "status": "complete",
             "at": now(),
-            "artifacts": {str(f.relative_to(self.folder)): digest(f.read_bytes()) for f in files},
+            "artifacts": {f.relative_to(self.folder).as_posix(): digest(f.read_bytes()) for f in files},
         }
         write_json(self.path, self.data)
 

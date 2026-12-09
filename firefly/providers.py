@@ -24,8 +24,8 @@ class ProviderError(RuntimeError):
     pass
 
 
-def prompt(name: str, **variables) -> str:
-    text = (ROOT / "prompts" / f"{name}.md").read_text(encoding="utf-8")
+def prompt(template_name: str, **variables) -> str:
+    text = (ROOT / "prompts" / f"{template_name}.md").read_text(encoding="utf-8")
     for key, value in variables.items():
         encoded = value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
         text = text.replace("{" + key + "}", encoded)

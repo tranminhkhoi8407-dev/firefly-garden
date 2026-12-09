@@ -4,7 +4,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from .config import world
+from .config import budget_path, world
 from .content import scan_photo
 from .providers import TextProvider
 from .storage import Budget, EventLog, write_json
@@ -20,7 +20,7 @@ def evaluate(manifest: Path, output: Path, config: dict) -> dict:
     if not images:
         raise ValueError("No held-out test images")
     output.mkdir(parents=True, exist_ok=True)
-    budget = Budget(output / "budget-ledger.json", config["max_cost_usd"])
+    budget = Budget(budget_path(config, output), config["max_cost_usd"])
     rows = []
     for row in images:
         path = manifest.parent / row["file"]

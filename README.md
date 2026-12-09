@@ -21,6 +21,7 @@ Manual setup, Windows PowerShell:
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.lock
+.venv\Scripts\python.exe -m pip install -e . --no-deps
 Set-Location frontend
 npm ci
 npm run build
@@ -90,7 +91,7 @@ Detailed [rubric map](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md
 | `compatible.json` | Alternate Responses-compatible endpoint and model from configuration |
 | `comfyui.json` | Real ComfyUI workflow adapter; local SDXL checkpoint required. Its supplied basic workflow does not use reference-image editing; do not claim the same identity guarantee as the default adapter. |
 
-The app reserves estimated cost before a request and reconciles available usage. Uncertain requests retain their reservation. Its default **$4 estimated ceiling** leaves roughly $1 of the user's $5 for reserve. It cannot observe other applications, enforce an account-wide cap or guarantee a fixed final price. The provider dashboard is authoritative; inspect `outputs/live/budget-ledger.json`. Quality checks and translations finish before paid audio; cache and resume prevent unnecessary calls. Do not delete the ledger/cache to work around a budget stop.
+The app reserves estimated cost before a request and reconciles available usage. Uncertain requests retain their reservation. Its default **$4 estimated ceiling** leaves roughly $1 of the user's $5 for reserve. Live CLI batches, web jobs and recognition evaluation share `outputs/budget-ledger.json`, even when their output folders differ. Demo ledgers stay separate. It cannot observe other applications, enforce an account-wide cap or guarantee a fixed final price. The provider dashboard is authoritative; inspect `outputs/budget-ledger.json`. Quality checks and translations finish before paid audio; cache and resume prevent unnecessary calls. Do not delete the ledger/cache to work around a budget stop.
 
 ## Outputs and recovery
 

@@ -9,7 +9,7 @@ from filelock import FileLock
 from PIL import Image
 
 from .audio import Aligner, VoiceProvider, build_audio
-from .config import ROOT, world
+from .config import ROOT, budget_path, world
 from .content import make_story, scan_photo, story_characters, translate_story
 from .demo import fixture_story
 from .models import IdentityCheck, Scan, Story
@@ -128,7 +128,7 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
     folder = output / ident
     folder.mkdir(parents=True, exist_ok=True)
     log = EventLog(folder / "events.jsonl", path.name)
-    budget = Budget(output / "budget-ledger.json", config["max_cost_usd"])
+    budget = Budget(budget_path(config, output), config["max_cost_usd"])
     text = TextProvider(config, log, budget)
     images = ImageProvider(config, log, budget)
     checkpoints = Checkpoints(folder, config)
@@ -349,7 +349,7 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
                     ),
                     [dest],
                 )
-                illustrations[str(page.number)] = str(dest.relative_to(folder))
+                illustrations[str(page.number)] = dest.relative_to(folder).as_posix()
         audio_key = digest(
             {
                 "stories": {k: v.model_dump() for k, v in stories.items()},

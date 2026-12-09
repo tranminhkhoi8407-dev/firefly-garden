@@ -6,7 +6,7 @@ Verification date: **2026-12-09, Asia/Bangkok**. Environment: Windows x64, Pytho
 
 | Check | Observed result | Evidence |
 |---|---|---|
-| Python suite | **22 passed**; one upstream Starlette TestClient deprecation warning | `python -m pytest -q`; `tests/` |
+| Python suite | **26 passed**; one upstream Starlette TestClient deprecation warning | `python -m pytest -q`; `tests/` |
 | Python static checks | Passed | `python -m ruff check firefly tests scripts` |
 | TypeScript + production build | Passed | `npm run build` in `frontend/` |
 | Real browser flow | Passed at 1440px desktop and 390px mobile | [ui-check.json](ui-check.json), [screenshots](screenshots/) |
@@ -15,11 +15,11 @@ Verification date: **2026-12-09, Asia/Bangkok**. Environment: Windows x64, Pytho
 | Audio length | **813.6 seconds** across four languages and three books | Recorded eSpeak fixtures; every MP3 decoded successfully |
 | Measured word coverage | Minimum **83.33%**, mean **96.54%** across fixture pages | Real eSpeak word events, mapped to original display words |
 | Free preflight | Demo ready; live correctly reports missing key/alignment extra | `python -m firefly doctor --config config/demo.json` |
-| Clean checkout setup | Verification in progress; do not treat current environment as a clean-machine proof | Updated after the independent checkout check |
+| Clean checkout setup | Passed from a fresh Git archive, new virtualenv and new frontend dependencies; zero key | [clean-check.json](clean-check.json); initial full setup/check took 113.6 s on this host |
 
 The browser check performs the user actions: skip intro, choose a friend, wait for the automatic job, listen to a real audio file, observe highlighted words, seek near the end and verify automatic page-two playback, change language and verify pause, finish page eight, see a persisted flower, check mobile overflow and open the adult inspector. It asserts no browser runtime error. Screenshots were visually inspected.
 
-Python tests cover schema requests, usage reconciliation, unknown handling, bounded/redacted retries, story structure, injected review/repair, pronunciation boundaries and measured token mapping, budget reservation, corrupted checkpoint recovery, mixed-input isolation, Realtime PCM/event handling, empty audio rejection, four eSpeak locales, validated uploads and API access/origin controls. Provider tests use explicit mocks; they do not prove account access or model quality.
+Python tests cover schema requests, usage reconciliation, unknown handling, bounded/redacted retries, story structure, injected review/repair, pronunciation boundaries and measured token mapping, budget reservation, corrupted checkpoint recovery, mixed-input isolation, Realtime PCM/event handling, empty audio rejection, four eSpeak locales, validated uploads and API access/origin controls. The additional live-orchestration contract test traverses scan, character, story, all translation reviews, back-translation, reference sprites, four-language audio and resume with explicit fake providers. It caught a prompt-variable naming collision before any paid run. Shared-ledger checks prevent a separate output folder from resetting the live spending estimate. Provider tests do not prove account access or model quality.
 
 ## Evidence that is still missing
 

@@ -21,6 +21,6 @@ Updated 2026-12-09 (Asia/Bangkok). No OpenAI key was supplied during development
 | Resume | Dependency hashes + artifact checksums | Interrupted stage reuse and corruption recovery tests pass |
 | Tool/model swap | Responses-compatible, Azure and ComfyUI adapters | Genuine adapters exist; external provider/GPU services not exercised |
 | Story viewer | React + standalone result HTML | Desktop/mobile playback, switching, auto-turn and inspector pass |
-| Clean setup and evidence | Lockfile, setup command, architecture/results/demo docs | Current Windows environment verified; final clean clone check recorded in results when completed |
+| Clean setup and evidence | Lockfile, setup command, architecture/results/demo docs | Fresh-source setup and browser checks passed; latest Python suite has 26 passing tests |
 
 Before final submission: run real scan evaluation, one-photo quality/pronunciation pilot, then the three-photo full live batch; inspect sprite consistency and all four languages, listen to names and the two voices, export real artifacts/logs and update the results. Do not substitute fixture outputs for these missing live deliverables. No score or hidden-test accuracy is promised.

@@ -46,6 +46,12 @@ def world() -> dict:
     return json.loads((ROOT / "config/world.json").read_text(encoding="utf-8"))
 
 
+def budget_path(config: dict, output: Path) -> Path:
+    """Share the live ceiling across CLI batches, web jobs and evaluation."""
+    value = os.getenv("FIREFLY_BUDGET_LEDGER", "").strip() or config.get("budget_ledger")
+    return (ROOT / value).resolve() if value else output / "budget-ledger.json"
+
+
 def character(cid: str, data: dict | None = None) -> dict:
     return next(c for c in (data or world())["characters"] if c["id"] == cid)
 

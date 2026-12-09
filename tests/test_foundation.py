@@ -43,3 +43,15 @@ def test_budget_reserves_uncertain_calls(tmp_path):
     budget.settle(first, 0.01, {"input_tokens": 100})
     budget.reserve(0.06, "two")
     assert budget.summary()["calls"] == 2
+
+
+def test_live_ceiling_is_shared_across_output_directories(tmp_path, monkeypatch):
+    from firefly.config import budget_path
+
+    monkeypatch.delenv("FIREFLY_BUDGET_LEDGER", raising=False)
+    config = {"budget_ledger": str(tmp_path / "shared.json")}
+    first = Budget(budget_path(config, tmp_path / "batch"), 0.1)
+    evaluation = Budget(budget_path(config, tmp_path / "evaluation"), 0.1)
+    first.reserve(0.06, "batch-request")
+    with pytest.raises(BudgetExceeded):
+        evaluation.reserve(0.06, "evaluation-request")

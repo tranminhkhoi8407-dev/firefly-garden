@@ -35,8 +35,8 @@ def main():
         raise SystemExit("Install Node.js 22.12+ (or 24 LTS), including npm, then rerun this command.")
     if not args.no_install:
         run([python, "-m", "pip", "install", "-r", ROOT / "requirements.lock"])
+        run([python, "-m", "pip", "install", "-e", ".", "--no-deps"])
         if args.live:
-            run([python, "-m", "pip", "install", "-e", ".[alignment]", "--no-deps"])
             run([python, "-m", "pip", "install", "faster-whisper>=1.1,<2"])
         subprocess.run([npm, "ci", "--no-audit", "--no-fund"], cwd=ROOT / "frontend", check=True)
         subprocess.run([npm, "run", "build"], cwd=ROOT / "frontend", check=True)

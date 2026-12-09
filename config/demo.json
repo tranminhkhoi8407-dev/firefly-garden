@@ -1,6 +1,7 @@
 {
   "extends": "default.json",
   "mode": "demo",
+  "budget_ledger": null,
   "alignment": {"provider": "none", "required": false},
   "bonuses": {"all_language_audio": false, "word_timing": false}
 }
