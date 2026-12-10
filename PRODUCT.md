@@ -128,6 +128,16 @@ Current working-tree narration work also includes native character auditions and
 
 ## Open Decisions and Current Scope
 
-- The implementation method for the future 2.5D presentation remains undecided: the brief specifies the appearance and experience, not a real-time 3D engine, model format or replacement frontend framework.
-- A future design task must establish the asset migration and rendering approach while preserving canonical species, scanned colors, identities and existing output contracts. No new visual system, palette, typography, component design or surface strategy is selected here.
-- This init creates only this product record. Existing design documentation, artwork, application source, pipeline behavior, configuration, prompts, generated outputs and tests remain outside the change.
+- On 2026-12-10 the user accepted the critique's R0–R5 roadmap. Implement R0 reliability and R1 usability/accessibility first; stop before the visual redesign. No paid assets/API calls or commits/pushes are authorized by this implementation task.
+- After R0/R1, establish the art bible and two benchmark story pages before building the full redesigned journey. Children will enter the magical garden immediately; parents and technical reviewers will have a separate entry point. These are approved future decisions, not claims that the redesigned entry has shipped.
+- Offline friend selection opens a matching, pre-generated authored demo when all required story/audio files are ready. It does not represent a new generation or relax the live pipeline's checks. Missing demo content must offer an honest alternative; arbitrary photos still require live mode.
+
+- R2 established the lightweight implementation: existing React, DOM image layers, CSS and sprite frames. On 2026-12-11 the user approved the R2 artwork and visual direction as the application foundation and authorized the integrated R3 journey. No real-time 3D engine or frontend replacement is required.
+- R3 adopts the approved clay material, warm light, paper/leaf palette and Nunito/Lora system while preserving canonical species, scanned colors, identities and output contracts. Presentation assets remain separate from runtime generated characters and stories.
+- The original init created only this product record. The subsequent R0/R1 task authorizes targeted reliability and accessibility fixes while preserving architecture, pipeline contracts, existing outputs, caching, provenance and budget guards.
+
+## R3 implementation — 11 December 2026
+
+The primary entrance is now the garden with all five choices. The Bobo prepared-book journey integrates R2 page-4/page-6 scenes in the real reader, preserves source prose/audio/timing/languages and playback recovery, and leads to the existing flower memory/shelf/reopen flow. Family and technical tasks use named tabs; artifacts and configuration remain available. Pages without approved complete scenes use honest contextual portraits or the book's own runtime illustration/character file. The optional presentation registry and shelf covers guard provenance, species/color and identity instead of forcing a static Bobo onto live uploads.
+
+See [docs/r3/REPORT.md](docs/r3/REPORT.md) for the actual test results, optimization measurements, provenance, remaining limits and R4 recommendations. Root DESIGN.md records the adopted visual system; the earlier docs/r2/DESIGN.md remains the historical isolated benchmark. R4, a complete production asset set, paid provider calls and dependency additions remain outside scope. After accepting the completed R3 handoff, the user explicitly authorized committing and pushing the completed work under their verified Git identity.

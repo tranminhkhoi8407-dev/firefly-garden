@@ -1,0 +1,1327 @@
+:root {
+  --paper: #faf8f2;
+  --leaf: #315746;
+  --ink: #263f32;
+  --soft: #526451;
+  --line: #d3dacd;
+  --clay: #98613d;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+[hidden] {
+  display: none !important;
+}
+.firefly-shell button,
+.firefly-shell select,
+.firefly-shell input {
+  font-family: Nunito, sans-serif;
+}
+.firefly-shell button {
+  font-size: 16px;
+  min-height: 48px;
+}
+.firefly-shell .button.primary,
+.firefly-shell .button.secondary,
+.firefly-shell .button.light {
+  box-shadow: 0 4px 12px #263f3220;
+}
+.firefly-shell .button.primary:hover,
+.firefly-shell .button.secondary:hover,
+.firefly-shell .button.light:hover {
+  box-shadow: 0 5px 16px #263f322b;
+}
+.firefly-shell :focus-visible {
+  outline: 3px solid #9d513f;
+  outline-offset: 4px;
+}
+.firefly-shell ::selection {
+  background: #d9b99a;
+  color: #263f32;
+}
+.firefly-shell a {
+  text-underline-offset: 4px;
+}
+.firefly-shell h1,
+.firefly-shell h2,
+.firefly-shell h3 {
+  text-wrap: balance;
+}
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -120px;
+  z-index: 100;
+  background: var(--paper);
+  padding: 14px;
+}
+.skip-link:focus {
+  top: 8px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.firefly-shell .site-header {
+  height: 80px;
+  background: var(--paper);
+  border-color: var(--line);
+}
+.firefly-shell .nav-inner {
+  max-width: 1800px;
+  padding: 0 4vw;
+  gap: 20px;
+}
+.firefly-shell .nav-inner nav {
+  gap: 25px;
+}
+.firefly-shell .nav-inner nav button {
+  font-size: 16px;
+  color: var(--soft);
+}
+.firefly-shell .nav-inner nav button.active {
+  color: var(--leaf);
+}
+.firefly-shell .language-button {
+  font-size: 16px;
+  min-height: 48px;
+}
+.adult-entry {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  color: var(--leaf);
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.adult-entry:hover {
+  background: #e9ecdf;
+}
+.firefly-shell .site-footer {
+  margin: 0;
+  max-width: none;
+  padding: 20px 4vw;
+  min-height: 74px;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--soft);
+}
+.firefly-shell .site-footer button {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--leaf);
+}
+.firefly-shell .site-footer > span {
+  font-size: 14px;
+}
+.firefly-shell .text-button {
+  font-size: 16px;
+}
+.view-reader .site-footer {
+  display: none;
+}
+.garden-home {
+  width: 100%;
+  max-width: 1800px;
+  margin: auto;
+}
+.garden-world {
+  position: relative;
+  isolation: isolate;
+  min-height: 640px;
+  height: calc(100svh - 80px);
+  max-height: 1100px;
+  overflow: hidden;
+  background: #d9e2c6;
+}
+.scene-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+.scene-forest {
+  z-index: 0;
+}
+.scene-terrain {
+  z-index: 1;
+}
+.scene-foreground {
+  z-index: 5;
+}
+.garden-world .scene-foreground {
+  z-index: 5;
+}
+.garden-invitation-copy {
+  position: absolute;
+  z-index: 8;
+  left: 4vw;
+  top: 24px;
+  background: #faf8f2ee;
+  padding: 18px 24px;
+  border-radius: 12px;
+  max-width: 650px;
+}
+.garden-invitation-copy h1 {
+  font-family: Lora, serif;
+  font-size: clamp(27px, 3vw, 40px);
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  margin: 0 0 10px;
+}
+.garden-invitation-copy p {
+  margin: 0;
+  color: var(--soft);
+  font-size: 18px;
+}
+.garden-actors {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+}
+.garden-friend {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  width: 16%;
+  color: var(--ink);
+  isolation: isolate;
+  transform: none;
+  transition: none;
+}
+.garden-friend img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  z-index: 1;
+}
+.garden-friend .garden-name {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 14px;
+  background: #faf8f2f2;
+  border-radius: 12px;
+  min-width: 106px;
+  max-width: 100%;
+  line-height: 1.35;
+  box-shadow: 0 4px 12px #4e42291a;
+}
+.garden-name strong {
+  font-family: Lora, serif;
+  font-size: 24px;
+  font-weight: 500;
+}
+.garden-name small {
+  font-size: 14px;
+  color: var(--soft);
+  margin-top: 3px;
+  white-space: normal;
+}
+.garden-friend.attending .garden-name,
+.garden-friend:focus-visible .garden-name {
+  background: var(--leaf);
+  color: var(--paper);
+}
+.garden-friend.attending small,
+.garden-friend:focus-visible small {
+  color: var(--paper);
+}
+.friend-ground-shadow {
+  position: absolute;
+  bottom: 72px;
+  width: 57%;
+  height: 12px;
+  border-radius: 50%;
+  filter: blur(7px);
+  background: #60472f55;
+  z-index: 0;
+}
+.friend-mimi {
+  left: 8%;
+  bottom: 15%;
+}
+.friend-nori {
+  left: 25%;
+  bottom: 23%;
+}
+.friend-bobo {
+  left: 42%;
+  bottom: 8%;
+  width: 19%;
+}
+.friend-lulu {
+  left: 62%;
+  bottom: 22%;
+}
+.friend-tilo {
+  left: 79%;
+  bottom: 13%;
+}
+.garden-books {
+  position: absolute;
+  z-index: 8;
+  right: 4vw;
+  top: 28px;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--paper);
+  color: var(--leaf);
+  border-radius: 10px;
+  box-shadow: 0 4px 18px #4a44262b;
+}
+.garden-books:hover {
+  background: #e9ecdf;
+}
+.garden-demo-note {
+  margin: 0;
+  padding: 13px 4vw;
+  font-size: 14px;
+  color: var(--soft);
+}
+.garden-home .guide-hint {
+  margin: 10px 4vw;
+}
+.book-opening {
+  position: fixed;
+  z-index: 50;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(520px, calc(100% - 32px));
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 14px 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px #263f3240;
+}
+.book-opening img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
+.book-opening strong {
+  font-size: 18px;
+}
+.book-opening p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 6px 0 0;
+  color: var(--soft);
+}
+.firefly-shell .reader-page {
+  max-width: 1600px;
+  padding: 22px 3vw 30px;
+}
+.firefly-shell .reader-topline {
+  margin-bottom: 18px;
+}
+.firefly-shell .reader-topline > span {
+  font-size: 14px;
+  color: var(--soft);
+}
+.firefly-shell .book-layout {
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 30px;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+  align-items: center;
+}
+.firefly-shell .picture-page {
+  background: none;
+  padding: 0;
+  min-width: 0;
+  display: block;
+  height: auto;
+}
+.story-artwork {
+  min-width: 0;
+}
+.story-stage {
+  width: 100%;
+  aspect-ratio: 3/2;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e4e7d5;
+}
+.scene-bobo,
+.scene-pip,
+.scene-ribbon,
+.scene-bell {
+  position: absolute;
+  z-index: 3;
+  object-fit: contain;
+  height: auto;
+}
+.scene-bobo {
+  width: 34%;
+  left: 14%;
+  bottom: 11%;
+}
+.scene-pip {
+  width: 22.1%;
+  left: 46%;
+  bottom: 11.8%;
+}
+.scene-ribbon {
+  width: 13%;
+  left: 79%;
+  top: 49.5%;
+  height: 7%;
+}
+.scene-bell {
+  width: 3%;
+  left: 67%;
+  bottom: 14%;
+}
+.scene-shadow {
+  position: absolute;
+  z-index: 2;
+  height: 1.6%;
+  background: #62472d66;
+  border-radius: 50%;
+  filter: blur(4px);
+}
+.bobo-shadow {
+  width: 20%;
+  left: 20%;
+  bottom: 14%;
+}
+.pip-shadow {
+  width: 13%;
+  left: 50%;
+  bottom: 14%;
+}
+.bell-shadow {
+  width: 3.4%;
+  height: 0.7%;
+  left: 66.8%;
+  bottom: 13.6%;
+  filter: blur(2px);
+}
+.page-6 .scene-bobo {
+  width: 39%;
+  left: 11%;
+  bottom: 8%;
+}
+.page-6 .scene-pip {
+  width: 25.35%;
+  left: 48%;
+  bottom: 9%;
+}
+.page-6 .bobo-shadow {
+  width: 23%;
+  left: 18%;
+  bottom: 11.5%;
+}
+.page-6 .pip-shadow {
+  width: 18%;
+  left: 52%;
+  bottom: 12%;
+}
+.art-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  gap: 10px;
+  color: var(--soft);
+  font-size: 14px;
+}
+.scene-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px !important;
+  color: var(--leaf);
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.scene-action:hover {
+  background: #e9ecdf;
+}
+.scene-action:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+.portrait-stage {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2%;
+  padding: 7% 4% 4%;
+  aspect-ratio: 3/2;
+  background: #eee9de;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.portrait-stage img {
+  height: auto;
+  object-fit: contain;
+  animation: none;
+  transform: none;
+}
+.portrait-bobo {
+  width: 57%;
+}
+.portrait-pip {
+  width: 37.05%;
+  margin-bottom: 1.25%;
+}
+.runtime-stage {
+  aspect-ratio: 3/2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #eee9de;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.runtime-stage img {
+  max-width: 100%;
+  height: 85%;
+  object-fit: contain;
+}
+.runtime-stage span {
+  font-size: 16px;
+  color: var(--soft);
+}
+.firefly-shell .location-label {
+  position: static;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 0;
+  font-size: 14px;
+  color: var(--soft);
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.firefly-shell .text-page {
+  background: none;
+  padding: 15px 0;
+  box-shadow: none;
+  min-width: 0;
+  min-height: 0;
+}
+.firefly-shell .text-page h1 {
+  font-family: Lora, serif;
+  font-size: clamp(27px, 2.2vw, 36px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+.firefly-shell .chapter-label {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--soft);
+}
+.firefly-shell .page-counter {
+  font-size: 24px;
+  color: var(--leaf);
+}
+.firefly-shell .story-prose {
+  font-size: 22px;
+  line-height: 1.75;
+  color: var(--ink);
+}
+.firefly-shell .story-prose p {
+  line-height: 1.75;
+}
+.firefly-shell .story-prose .dialogue {
+  color: var(--leaf);
+}
+.firefly-shell .reader-controls {
+  margin-top: 20px;
+  gap: 30px;
+}
+.firefly-shell .reader-options {
+  margin-top: 18px;
+}
+.firefly-shell .journey {
+  margin-top: 22px;
+  font-size: 14px;
+}
+.firefly-shell .reader-disclosure {
+  font-size: 14px;
+  color: var(--soft);
+}
+.firefly-shell .audio-recovery {
+  margin-top: 20px;
+}
+.firefly-shell .page-dots button {
+  font-size: 16px;
+  min-height: 44px;
+}
+.firefly-shell .listen-hint {
+  font-size: 14px;
+}
+.firefly-shell .guided {
+  animation: none;
+}
+.firefly-shell .listen-button {
+  animation: none;
+}
+.firefly-shell .shelf-page {
+  max-width: 1300px;
+  padding: 30px 4vw 50px;
+}
+.firefly-shell .shelf-heading h1 {
+  font-family: Lora, serif;
+  font-size: 36px;
+  margin-top: 20px;
+}
+.firefly-shell .shelf-heading p {
+  font-size: 18px;
+  color: var(--soft);
+}
+.firefly-shell .memory-garden {
+  border: 0;
+  background: #e9ecdf;
+  border-radius: 12px;
+  padding: 22px 26px;
+}
+.firefly-shell .memory-garden > span {
+  font-size: 18px;
+}
+.firefly-shell .memory-garden p,
+.firefly-shell .memory-flower small {
+  font-size: 14px;
+  color: var(--soft);
+}
+.firefly-shell .memory-flower {
+  width: 170px;
+  gap: 10px;
+  color: #886442;
+}
+.firefly-shell .memory-flower > svg:nth-child(2) {
+  display: none;
+}
+.firefly-shell .story-grid {
+  gap: 28px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.firefly-shell .story-card {
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+  background: #e9ecdf;
+  transform: none;
+  text-align: left;
+}
+.firefly-shell .story-card:hover {
+  box-shadow: none;
+  transform: none;
+  background: #dee6d6;
+}
+.firefly-shell .story-cover {
+  height: 250px;
+  background: #eee9de;
+}
+.firefly-shell .story-cover > img {
+  position: static;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: normal;
+  transform: none;
+}
+.firefly-shell .cover-listen {
+  background: var(--paper);
+  color: var(--leaf);
+}
+.firefly-shell .story-details {
+  padding: 20px;
+  display: block;
+}
+.firefly-shell .story-details strong {
+  font-family: Lora, serif;
+  font-weight: 500;
+  font-size: 23px;
+  line-height: 1.4;
+}
+.firefly-shell .story-meta {
+  font-size: 14px;
+  color: var(--soft);
+  gap: 8px;
+  margin-top: 14px;
+}
+.firefly-shell .story-meta > svg:last-child {
+  margin-left: auto;
+}
+.firefly-shell .modal-backdrop {
+  backdrop-filter: none;
+}
+.firefly-shell .modal {
+  background: var(--paper);
+  border: 0;
+  border-radius: 16px;
+}
+.firefly-shell .modal.wide {
+  max-width: 980px;
+}
+.adult-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0 28px;
+}
+.adult-tabs button {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 18px;
+  color: var(--leaf);
+}
+.adult-tabs button[aria-pressed="true"] {
+  background: var(--leaf);
+  border-color: var(--leaf);
+  color: var(--paper);
+}
+.firefly-shell .adult-header {
+  text-align: left;
+  padding-right: 32px;
+}
+.firefly-shell .adult-header > svg {
+  display: none;
+}
+.firefly-shell .adult-header h2 {
+  font-family: Lora, serif;
+  font-size: 28px;
+  margin: 8px 0 14px;
+}
+.firefly-shell .adult-header p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--soft);
+}
+.firefly-shell .field-label,
+.firefly-shell .toggle,
+.firefly-shell .technical-details summary {
+  font-size: 16px;
+}
+.firefly-shell .small-note,
+.firefly-shell .fixture-notice {
+  font-size: 14px;
+  color: var(--soft);
+  line-height: 1.6;
+}
+.firefly-shell .technical-details {
+  font-size: 14px;
+  color: var(--soft);
+}
+.firefly-shell .completion-art {
+  background: none;
+}
+.firefly-shell .completion-art > svg {
+  transform: none;
+  animation: none;
+}
+.firefly-shell .completion-art > svg:last-child {
+  display: none;
+}
+.firefly-shell .completion-art img {
+  mix-blend-mode: normal;
+}
+.firefly-shell .completion-copy p {
+  font-size: 16px;
+}
+.firefly-shell .job-picture img {
+  animation: none;
+}
+.firefly-shell .job-picture > svg {
+  display: none;
+}
+.firefly-shell .job-copy p {
+  font-size: 16px;
+}
+.firefly-shell .quality-grid {
+  gap: 12px;
+}
+.firefly-shell .quality-grid small,
+.firefly-shell .quality-grid span {
+  font-size: 14px;
+}
+.firefly-shell .quality-grid strong {
+  font-size: 19px;
+}
+.firefly-shell .artifact-links a {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+}
+.firefly-shell .demo-options {
+  gap: 10px;
+}
+.firefly-shell .demo-options button {
+  font-size: 16px;
+}
+.firefly-shell .toast {
+  font-size: 16px;
+}
+@media (max-width: 1050px) {
+  .firefly-shell .nav-inner {
+    padding: 0 24px;
+    gap: 12px;
+  }
+  .firefly-shell .nav-inner nav {
+    gap: 16px;
+  }
+  .brand small {
+    display: none;
+  }
+  .garden-invitation-copy {
+    max-width: 480px;
+  }
+  .garden-books {
+    top: 150px;
+  }
+  .firefly-shell .book-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .firefly-shell .reader-page {
+    max-width: 1000px;
+  }
+  .firefly-shell .text-page {
+    padding: 10px 12px;
+    max-width: 75ch;
+    margin: auto;
+    width: 100%;
+  }
+  .firefly-shell .story-prose {
+    font-size: 23px;
+  }
+  .firefly-shell .reader-topline > span {
+    max-width: 50%;
+    text-align: center;
+  }
+  .garden-friend {
+    width: 18%;
+  }
+  .friend-mimi {
+    left: 3%;
+    bottom: 16%;
+  }
+  .friend-nori {
+    left: 22%;
+    bottom: 29%;
+  }
+  .friend-bobo {
+    left: 39%;
+    bottom: 8%;
+    width: 22%;
+  }
+  .friend-lulu {
+    left: 61%;
+    bottom: 27%;
+  }
+  .friend-tilo {
+    left: 79%;
+    bottom: 15%;
+  }
+  .garden-name strong {
+    font-size: 23px;
+  }
+  .garden-friend .garden-name {
+    padding: 7px 9px;
+    min-width: 98px;
+  }
+  .firefly-shell .story-grid {
+    gap: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .firefly-shell .site-header {
+    height: auto;
+  }
+  .firefly-shell .nav-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 8px;
+    padding: 8px 14px 0;
+    min-height: 112px;
+  }
+  .firefly-shell .brand-mark,
+  .firefly-shell .brand small {
+    display: none;
+  }
+  .firefly-shell .brand strong {
+    font-size: 27px;
+  }
+  .firefly-shell .nav-inner nav {
+    grid-row: 2;
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    min-height: 48px;
+  }
+  .firefly-shell .nav-inner nav button {
+    font-size: 15px;
+    min-height: 48px;
+  }
+  .firefly-shell .nav-tools {
+    gap: 4px;
+  }
+  .firefly-shell .language-button {
+    width: 44px;
+    padding: 8px;
+    justify-content: center;
+  }
+  .firefly-shell .language-button > span,
+  .firefly-shell .language-button > svg:last-child,
+  .firefly-shell .nav-divider {
+    display: none;
+  }
+  .firefly-shell .guidance-sound {
+    width: 44px;
+    min-width: 44px;
+  }
+  .adult-entry {
+    font-size: 14px !important;
+    padding: 8px;
+    gap: 5px;
+  }
+  .adult-entry svg {
+    width: 16px;
+  }
+  .firefly-shell .site-footer {
+    padding: 16px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .firefly-shell .site-footer > span {
+    font-size: 14px;
+  }
+  .garden-world {
+    min-height: 580px;
+    height: calc(100svh - 112px);
+    max-height: 900px;
+  }
+  .garden-invitation-copy {
+    left: 16px;
+    top: 14px;
+    right: 16px;
+    max-width: none;
+    padding: 14px 16px;
+  }
+  .garden-invitation-copy h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+  }
+  .garden-invitation-copy p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .garden-books {
+    top: 145px;
+    right: 16px;
+    font-size: 14px !important;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .garden-books svg {
+    width: 18px;
+  }
+  .garden-friend {
+    width: 30%;
+  }
+  .friend-mimi {
+    left: 5%;
+    bottom: 32%;
+  }
+  .friend-nori {
+    left: 64%;
+    bottom: 32%;
+  }
+  .friend-bobo {
+    left: 34%;
+    bottom: 7%;
+    width: 32%;
+  }
+  .friend-lulu {
+    left: 2%;
+    bottom: 4%;
+    width: 29%;
+  }
+  .friend-tilo {
+    left: 69%;
+    bottom: 4%;
+    width: 29%;
+  }
+  .garden-name strong {
+    font-size: 21px;
+  }
+  .garden-friend .garden-name {
+    min-width: 0;
+    width: 100%;
+    padding: 7px 4px;
+    border-radius: 9px;
+  }
+  .garden-name small {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+  .friend-ground-shadow {
+    bottom: 76px;
+    height: 8px;
+    filter: blur(4px);
+  }
+  .garden-world .scene-foreground {
+    z-index: 5;
+  }
+  .garden-demo-note {
+    padding: 12px 18px;
+  }
+  .firefly-shell .reader-page {
+    padding: 14px 16px 130px;
+  }
+  .firefly-shell .reader-topline {
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .firefly-shell .reader-topline .text-button {
+    font-size: 14px;
+    min-height: 48px;
+  }
+  .firefly-shell .reader-topline > span {
+    display: none;
+  }
+  .firefly-shell .reader-topline .desktop-only {
+    display: inline;
+    font-size: 14px;
+  }
+  .firefly-shell .book-layout {
+    display: block;
+  }
+  .story-stage {
+    aspect-ratio: 4/5;
+    border-radius: 10px;
+  }
+  .scene-bobo {
+    width: 46%;
+    left: 3%;
+    bottom: 13%;
+  }
+  .scene-pip {
+    width: 30%;
+    left: 46%;
+    bottom: 14%;
+  }
+  .scene-ribbon {
+    left: 77%;
+    top: 45.5%;
+    width: 18%;
+    height: 7%;
+  }
+  .scene-bell {
+    left: 77%;
+    bottom: 15.5%;
+    width: 4.3%;
+  }
+  .bobo-shadow {
+    left: 13%;
+    bottom: 15%;
+    width: 29%;
+  }
+  .pip-shadow {
+    left: 53%;
+    bottom: 16%;
+    width: 23%;
+  }
+  .bell-shadow {
+    left: 76.7%;
+    bottom: 15.1%;
+    width: 5%;
+  }
+  .page-6 .scene-bobo {
+    width: 48%;
+    left: 3%;
+    bottom: 10%;
+  }
+  .page-6 .scene-pip {
+    width: 31.2%;
+    left: 47%;
+    bottom: 11%;
+  }
+  .page-6 .bobo-shadow {
+    left: 13%;
+    bottom: 12.5%;
+    width: 29%;
+  }
+  .page-6 .pip-shadow {
+    left: 50%;
+    bottom: 13%;
+    width: 23%;
+  }
+  .portrait-stage,
+  .runtime-stage {
+    aspect-ratio: 1/1;
+  }
+  .portrait-stage {
+    padding: 10px 0;
+  }
+  .portrait-bobo {
+    width: 59%;
+  }
+  .portrait-pip {
+    width: 38.35%;
+    margin-bottom: 1.3%;
+  }
+  .firefly-shell .location-label {
+    margin-bottom: 12px;
+  }
+  .firefly-shell .text-page {
+    padding: 12px 2px;
+  }
+  .firefly-shell .text-page h1 {
+    font-size: 27px;
+    margin: 18px 0;
+  }
+  .firefly-shell .story-prose {
+    font-size: 22px;
+    line-height: 1.75;
+  }
+  .firefly-shell .reader-controls {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 30;
+    margin: 0;
+    background: var(--paper);
+    padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    gap: 12px;
+    justify-content: space-between;
+  }
+  .firefly-shell .listen-controls {
+    gap: 8px;
+  }
+  .firefly-shell .listen-button {
+    font-size: 16px;
+    padding: 12px 14px;
+    min-height: 48px;
+  }
+  .firefly-shell .page-arrow {
+    min-width: 48px;
+    min-height: 48px;
+  }
+  .firefly-shell .replay-button {
+    min-width: 48px;
+    min-height: 48px;
+  }
+  .firefly-shell .listen-hint {
+    font-size: 14px;
+    max-width: 230px;
+    white-space: normal;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .firefly-shell .reader-options {
+    padding: 0;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .firefly-shell .page-dots {
+    display: grid;
+    grid-template-columns: repeat(4, 44px);
+    gap: 7px;
+  }
+  .firefly-shell .page-dots button {
+    width: 44px;
+    height: 44px;
+  }
+  .firefly-shell .journey {
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+  .firefly-shell .reader-disclosure {
+    padding: 0;
+    font-size: 14px;
+  }
+  .firefly-shell .shelf-page {
+    padding: 22px 18px 40px;
+  }
+  .firefly-shell .shelf-heading h1 {
+    font-size: 30px;
+  }
+  .firefly-shell .story-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .firefly-shell .story-cover {
+    height: 240px;
+  }
+  .firefly-shell .memory-garden {
+    padding: 20px 16px;
+  }
+  .firefly-shell .memory-garden > div {
+    gap: 20px;
+  }
+  .firefly-shell .modal {
+    padding: 24px 20px;
+    border-radius: 14px;
+    max-height: 90svh;
+  }
+  .firefly-shell .modal-backdrop {
+    padding: 14px;
+  }
+  .firefly-shell .adult-header {
+    padding-right: 40px;
+  }
+  .firefly-shell .adult-header h2 {
+    font-size: 27px;
+  }
+  .firefly-shell .adult-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .firefly-shell .adult-tabs button {
+    font-size: 15px;
+    padding: 8px 12px;
+  }
+  .firefly-shell .quality-grid {
+    grid-template-columns: 1fr;
+  }
+  .book-opening {
+    bottom: 20px;
+    padding: 12px 16px;
+  }
+  .book-opening img {
+    width: 60px;
+    height: 60px;
+  }
+}
+@media (max-width: 360px) {
+  .firefly-shell .nav-inner {
+    padding-inline: 10px;
+    column-gap: 4px;
+  }
+  .firefly-shell .brand strong {
+    font-size: 25px;
+  }
+  .firefly-shell .guidance-sound {
+    width: 40px;
+    min-width: 40px;
+  }
+  .adult-entry {
+    padding: 6px;
+  }
+  .garden-invitation-copy {
+    left: 12px;
+    right: 12px;
+    padding: 12px;
+  }
+  .garden-invitation-copy h1 {
+    font-size: 25px;
+  }
+  .garden-books {
+    top: 156px;
+    right: 12px;
+  }
+  .garden-name strong {
+    font-size: 19px;
+  }
+  .garden-name small {
+    font-size: 14px;
+  }
+  .firefly-shell .reader-controls {
+    gap: 5px;
+    padding-inline: 8px;
+  }
+  .firefly-shell .listen-controls {
+    gap: 4px;
+  }
+  .firefly-shell .listen-button {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .firefly-shell .listen-button svg {
+    width: 18px;
+  }
+  .firefly-shell .reader-page {
+    padding-inline: 12px;
+  }
+  .firefly-shell .art-caption {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .story-artwork {
+    animation: scene-arrival 220ms ease-out;
+  }
+  .completion-art > svg:first-child {
+    animation: flower-arrival 650ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+  }
+}
+@keyframes scene-arrival {
+  from {
+    opacity: 0.75;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes flower-arrival {
+  from {
+    clip-path: inset(100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .firefly-shell *,
+  .firefly-shell *::before,
+  .firefly-shell *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

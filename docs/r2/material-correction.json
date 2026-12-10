@@ -1,0 +1,56 @@
+[
+  {
+    "id": "reference-clay",
+    "prompt": "Use case: style-transfer. EDIT TARGET: supplied original Bobo/Pip reference sheet. Preserve EVERY identity detail, species, body color, facial identity, proportions, eye shape, pose, facing direction, accessory design, same 4-column 2-row layout, clear transparent background.\nChange ONLY SURFACE MATERIAL: remove the furry/felt/plush texture completely. Re-render as beautifully hand-sculpted MATTE CLAY animated characters. Solid smooth clay skin surfaces with a tiny fine clay grain, broad soft sculpted volumes. Fur represented by a FEW large intentional engraved tufts or solid sculpted locks, NOT hairy fibers, fuzz, lint, felt, plush, fur strands or flocking. Dog ears and cheeks are smoothly sculpted brown clay. Pip tail is a large sculpted chestnut curl with several softly grooved clay locks, no fibers. Matte broad warm upper-left light, soft shadows, no plastic gloss.\nBobo remains brown dog long floppy chestnut ears, cream muzzle/chest, dark brown expressive eyes, BLUE woven triangle scarf with centered cream HEART; scarf retains fabric weave to contrast with smooth clay body.\nPip remains chestnut SQUIRREL creamy muzzle/belly, rounded triangular small ears, expressive eyes, huge curved tail, natural flax woven belt. Pip row remains same raw sheet scale as supplied; actual staging scale will be65%.\nOnly these8 reference views, no text or labels, no opaque floor, no new details, NO extra characters, no dramatic lighting. Production-quality original clay adventure characters. Existing sheet is identity/layout reference, its furry surface is precisely the feature to replace. Make smooth sculpted matte clay unambiguous.",
+    "raw": "raw/reference-clay.png",
+    "references": [
+      "raw/reference.png"
+    ],
+    "transparent_background": true,
+    "status": "selected for delivery; original variants retained as generation evidence"
+  },
+  {
+    "id": "bobo-poses-clay",
+    "prompt": "Use case: style-transfer. Image1 is EDIT TARGET, an existing pose/performance sheet. Image2 is BINDING MATERIAL AND IDENTITY reference, smooth matte-clay Bobo/Pip. Re-render Image1 with Image2's unmistakable smooth sculpted matte-clay bodies. Preserve exact original composition, frame/cell count and layout, each character's pose, expression, gaze, ground anchor, proportions, accessories, props and contacts. Change only furry/plush/felt body surfaces into smooth hand-sculpted MATTE CLAY. Broad softly sculpted volumes with a tiny clay grain, few engraved tufts/solid locks. NO hair, fuzz, felt, fibers, plush texture, realistic fur strands or flocking. Bobo's long floppy chestnut dog ears smooth brown clay; Pip's fluffy tail becomes large sculpted chestnut curl with softly grooved solid clay locks. Their cloth accessories remain woven: Bobo BLUE triangular scarf with centered cream HEART; Pip natural flax belt. Same expressive dark eyes, cream muzzle/chest, brown/chestnut coat, same upper-left warm afternoon light. Truly transparent background preserved. No text, labels, opaque floor, new props or added characters. Don't alter the performance or shapes; material correction only. Keep all silhouettes wholly within cells, same scale, generous padding. Target: Bobo eight contextual poses,4columns2rows. Pip appears only in reference, not output. Eight states and expressions remain exact.",
+    "raw": "raw/bobo-poses-clay.png",
+    "references": [
+      "raw/bobo-poses.png",
+      "raw/reference-clay.png"
+    ],
+    "transparent_background": true,
+    "status": "selected for delivery; original variants retained as generation evidence"
+  },
+  {
+    "id": "pip-poses-clay",
+    "prompt": "Use case: style-transfer. Image1 is EDIT TARGET, an existing pose/performance sheet. Image2 is BINDING MATERIAL AND IDENTITY reference, smooth matte-clay Bobo/Pip. Re-render Image1 with Image2's unmistakable smooth sculpted matte-clay bodies. Preserve exact original composition, frame/cell count and layout, each character's pose, expression, gaze, ground anchor, proportions, accessories, props and contacts. Change only furry/plush/felt body surfaces into smooth hand-sculpted MATTE CLAY. Broad softly sculpted volumes with a tiny clay grain, few engraved tufts/solid locks. NO hair, fuzz, felt, fibers, plush texture, realistic fur strands or flocking. Bobo's long floppy chestnut dog ears smooth brown clay; Pip's fluffy tail becomes large sculpted chestnut curl with softly grooved solid clay locks. Their cloth accessories remain woven: Bobo BLUE triangular scarf with centered cream HEART; Pip natural flax belt. Same expressive dark eyes, cream muzzle/chest, brown/chestnut coat, same upper-left warm afternoon light. Truly transparent background preserved. No text, labels, opaque floor, new props or added characters. Don't alter the performance or shapes; material correction only. Keep all silhouettes wholly within cells, same scale, generous padding. Target: Pip eight contextual poses,4columns2rows. Bobo appears only in reference, not output. Fallen vine stays in thinking cell, loop/ribbon/bell remain in action cell. No skill transfer.",
+    "raw": "raw/pip-poses-clay.png",
+    "references": [
+      "raw/pip-poses.png",
+      "raw/reference-clay.png"
+    ],
+    "transparent_background": true,
+    "status": "selected for delivery; original variants retained as generation evidence"
+  },
+  {
+    "id": "pip-action-clay",
+    "prompt": "Use case: style-transfer. Image1 is EDIT TARGET, an existing pose/performance sheet. Image2 is BINDING MATERIAL AND IDENTITY reference, smooth matte-clay Bobo/Pip. Re-render Image1 with Image2's unmistakable smooth sculpted matte-clay bodies. Preserve exact original composition, frame/cell count and layout, each character's pose, expression, gaze, ground anchor, proportions, accessories, props and contacts. Change only furry/plush/felt body surfaces into smooth hand-sculpted MATTE CLAY. Broad softly sculpted volumes with a tiny clay grain, few engraved tufts/solid locks. NO hair, fuzz, felt, fibers, plush texture, realistic fur strands or flocking. Bobo's long floppy chestnut dog ears smooth brown clay; Pip's fluffy tail becomes large sculpted chestnut curl with softly grooved solid clay locks. Their cloth accessories remain woven: Bobo BLUE triangular scarf with centered cream HEART; Pip natural flax belt. Same expressive dark eyes, cream muzzle/chest, brown/chestnut coat, same upper-left warm afternoon light. Truly transparent background preserved. No text, labels, opaque floor, new props or added characters. Don't alter the performance or shapes; material correction only. Keep all silhouettes wholly within cells, same scale, generous padding. Target: exactly FOUR continuous Pip action frames in one horizontal strip: gather ends, draw snug, test, release. Same paw positions and readable vine loop, coral ribbon and bell contact, same ground anchor and small expression changes. Preserve four sequential drawings, do not collapse to identical frames.",
+    "raw": "raw/pip-action-clay.png",
+    "references": [
+      "raw/pip-action.png",
+      "raw/reference-clay.png"
+    ],
+    "transparent_background": true,
+    "status": "selected for delivery; original variants retained as generation evidence"
+  },
+  {
+    "id": "bobo-support-clay",
+    "prompt": "Use case: style-transfer. Image1 is EDIT TARGET, an existing pose/performance sheet. Image2 is BINDING MATERIAL AND IDENTITY reference, smooth matte-clay Bobo/Pip. Re-render Image1 with Image2's unmistakable smooth sculpted matte-clay bodies. Preserve exact original composition, frame/cell count and layout, each character's pose, expression, gaze, ground anchor, proportions, accessories, props and contacts. Change only furry/plush/felt body surfaces into smooth hand-sculpted MATTE CLAY. Broad softly sculpted volumes with a tiny clay grain, few engraved tufts/solid locks. NO hair, fuzz, felt, fibers, plush texture, realistic fur strands or flocking. Bobo's long floppy chestnut dog ears smooth brown clay; Pip's fluffy tail becomes large sculpted chestnut curl with softly grooved solid clay locks. Their cloth accessories remain woven: Bobo BLUE triangular scarf with centered cream HEART; Pip natural flax belt. Same expressive dark eyes, cream muzzle/chest, brown/chestnut coat, same upper-left warm afternoon light. Truly transparent background preserved. No text, labels, opaque floor, new props or added characters. Don't alter the performance or shapes; material correction only. Keep all silhouettes wholly within cells, same scale, generous padding. Target: one Bobo supporting fullbody cutout, downward gaze to lower-right and supportive smile. No Pip in output, no props. Keep all paws grounded.",
+    "raw": "raw/bobo-support-clay.png",
+    "references": [
+      "raw/bobo-support.png",
+      "raw/reference-clay.png"
+    ],
+    "transparent_background": true,
+    "status": "selected for delivery; original variants retained as generation evidence"
+  }
+]

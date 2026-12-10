@@ -1,0 +1,4 @@
+{
+  "extends": "demo.json",
+  "demo_narration": {"allow_network": true}
+}

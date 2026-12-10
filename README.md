@@ -31,6 +31,8 @@ Set-Location ..
 
 On macOS/Linux, use `.venv/bin/python` instead of `.venv\Scripts\python.exe`. The source checkout is the supported installation layout because prompts, configuration and artwork live alongside the package. `pip install -e '.[dev,demo,browser]'` is an alternative for development.
 
+Offline character selection opens a matching **prepared, authored demo book**, not a new AI generation. Readiness is checked through `/api/demo/readiness` against the input hash, four eight-page stories, and the required nonempty audio files (including recorded provenance checksums when present). The packaged set currently has Mimi, Nori and Bobo; Lulu/Tilo offer those ready alternatives. Missing or incomplete assets are not advertised as ready. Arbitrary photo generation remains a separate live-mode pipeline. Existing pipeline/CLI endpoints and narration signature guards are retained.
+
 ## Run the real AI pipeline
 
 Copy `.env.example` to `.env`, then set `OPENAI_API_KEY` **locally**. The key is read only by Python; never paste it into the browser, source code or a commit. Optional Azure and compatible-endpoint variables are documented in the example.
@@ -85,7 +87,7 @@ Detailed [rubric map](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md
 
 | Config | Purpose |
 |---|---|
-| `demo.json` | Authored fixtures + original static art + local eSpeak recordings; no paid API |
+| `demo.json` | Offline playback of prepared authored fixtures; packaged eSpeak recordings or prepared narration with its own provenance; no paid requests |
 | `default.json`, `all-bonuses.json` | Live, four audio locales, reference sprites, reviews/back-translation, required measured alignment |
 | `economy.json` | EN/VI audio, optional alignment; explicitly gives up some speech bonuses |
 | `azure.json` | Alternate real Azure Speech adapter; Azure billing is separate |
@@ -145,3 +147,16 @@ docs/          Architecture, results, rubric, credits and demo instructions
 ```
 
 Development uses meaningful feature commits under the candidate's identity, with AI assistance disclosed in [AI_TOOLS.md](AI_TOOLS.md). The recruiter's initial commit is preserved.
+
+## Integrated R3 storybook
+
+The main screen now opens directly into the garden. Choose Bobo to check and open the prepared ribbon adventure, listen in four languages, visit the approved page-4/page-6 scenes, plant the completion flower and reopen the same book from the shelf. Other pages use contextual portraits where a complete scene has not been prepared. Family settings and technical evidence have separate tabs under the clearly labeled adult entry.
+
+For a local prepared demo on the review port after building the frontend:
+
+```powershell
+.venv\Scripts\python.exe -m firefly serve --port 8140 --config config/demo-espeak.json --output outputs/r3-preview
+.venv\Scripts\python.exe scripts/check_ui.py --url http://127.0.0.1:8140
+```
+
+This configuration plays authored, recorded eSpeak fixtures without a paid generation request. R3 does not replace live pipeline outputs with branding assets. [R3 verification, measurements, provenance and remaining scope](docs/r3/REPORT.md) distinguish the integrated presentation from automated AI evidence. The R3 task intentionally leaves changes uncommitted and stops before R4.

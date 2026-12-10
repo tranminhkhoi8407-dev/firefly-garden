@@ -1,0 +1,4 @@
+{
+  "extends": "demo.json",
+  "demo_narration": {"provider": "espeak", "allow_network": false}
+}

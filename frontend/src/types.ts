@@ -22,12 +22,25 @@ export type Health = {
   openai_configured: boolean;
   admin_token_required: boolean;
 };
+export type DemoReadiness = {
+  mode: "demo" | "live";
+  source: "prepared_authored_demo";
+  photos: {
+    photo_id: string;
+    main_id?: string;
+    status: "ready" | "unavailable";
+    book_id: string | null;
+    reason: string | null;
+  }[];
+};
 export type LibraryBook = {
   id: string;
   main_id: string;
   title: string;
   mode: string;
   image: string;
+  species?: string;
+  color?: string;
 };
 export type Page = {
   number: number;
@@ -69,6 +82,7 @@ export type Book = {
   };
   stories: Record<string, Story>;
   audio: { provider: string; pages: Clip[] };
+  character_audio?: { provider: string; pages: Clip[] } | null;
   quality: Record<string, { passed: boolean; repairs: number; review: string }>;
   back_translations: Record<string, { differences: unknown[] }>;
 };

@@ -1,0 +1,480 @@
+{
+  "bobo-ref": {
+    "frames": [
+      {
+        "file": "bobo-ref-1.png",
+        "alpha_box": [
+          85,
+          40,
+          427,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "bobo-ref-2.png",
+        "alpha_box": [
+          89,
+          41,
+          423,
+          480
+        ],
+        "height": 439
+      },
+      {
+        "file": "bobo-ref-3.png",
+        "alpha_box": [
+          67,
+          44,
+          444,
+          480
+        ],
+        "height": 436
+      },
+      {
+        "file": "bobo-ref-4.png",
+        "alpha_box": [
+          98,
+          44,
+          413,
+          480
+        ],
+        "height": 436
+      }
+    ],
+    "raw_height_range": [
+      436,
+      440
+    ],
+    "shared_scale": 1.0
+  },
+  "pip-ref": {
+    "frames": [
+      {
+        "file": "pip-ref-1.png",
+        "alpha_box": [
+          113,
+          40,
+          399,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "pip-ref-2.png",
+        "alpha_box": [
+          83,
+          41,
+          428,
+          480
+        ],
+        "height": 439
+      },
+      {
+        "file": "pip-ref-3.png",
+        "alpha_box": [
+          60,
+          41,
+          451,
+          480
+        ],
+        "height": 439
+      },
+      {
+        "file": "pip-ref-4.png",
+        "alpha_box": [
+          76,
+          42,
+          436,
+          480
+        ],
+        "height": 438
+      }
+    ],
+    "raw_height_range": [
+      406,
+      408
+    ],
+    "shared_scale": 1.0784313725490196
+  },
+  "bobo": {
+    "frames": [
+      {
+        "file": "bobo-1.png",
+        "alpha_box": [
+          88,
+          40,
+          424,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "bobo-2.png",
+        "alpha_box": [
+          81,
+          40,
+          431,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "bobo-3.png",
+        "alpha_box": [
+          67,
+          56,
+          444,
+          480
+        ],
+        "height": 424
+      },
+      {
+        "file": "bobo-4.png",
+        "alpha_box": [
+          87,
+          41,
+          425,
+          480
+        ],
+        "height": 439
+      },
+      {
+        "file": "bobo-5.png",
+        "alpha_box": [
+          87,
+          51,
+          425,
+          480
+        ],
+        "height": 429
+      },
+      {
+        "file": "bobo-6.png",
+        "alpha_box": [
+          83,
+          48,
+          429,
+          480
+        ],
+        "height": 432
+      },
+      {
+        "file": "bobo-7.png",
+        "alpha_box": [
+          85,
+          48,
+          427,
+          480
+        ],
+        "height": 432
+      },
+      {
+        "file": "bobo-8.png",
+        "alpha_box": [
+          85,
+          48,
+          426,
+          480
+        ],
+        "height": 432
+      }
+    ],
+    "raw_height_range": [
+      414,
+      430
+    ],
+    "shared_scale": 1.0232558139534884
+  },
+  "pip": {
+    "frames": [
+      {
+        "file": "pip-1.png",
+        "alpha_box": [
+          78,
+          40,
+          433,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "pip-2.png",
+        "alpha_box": [
+          66,
+          41,
+          446,
+          480
+        ],
+        "height": 439
+      },
+      {
+        "file": "pip-3.png",
+        "alpha_box": [
+          71,
+          54,
+          441,
+          480
+        ],
+        "height": 426
+      },
+      {
+        "file": "pip-4.png",
+        "alpha_box": [
+          77,
+          40,
+          435,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "pip-5.png",
+        "alpha_box": [
+          41,
+          54,
+          471,
+          480
+        ],
+        "height": 426
+      },
+      {
+        "file": "pip-6.png",
+        "alpha_box": [
+          76,
+          43,
+          436,
+          480
+        ],
+        "height": 437
+      },
+      {
+        "file": "pip-7.png",
+        "alpha_box": [
+          52,
+          76,
+          460,
+          480
+        ],
+        "height": 404
+      },
+      {
+        "file": "pip-8.png",
+        "alpha_box": [
+          78,
+          43,
+          434,
+          480
+        ],
+        "height": 437
+      }
+    ],
+    "raw_height_range": [
+      393,
+      428
+    ],
+    "shared_scale": 1.02803738317757
+  },
+  "pip-action": {
+    "frames": [
+      {
+        "file": "pip-action-1.png",
+        "alpha_box": [
+          40,
+          41,
+          471,
+          480
+        ],
+        "height": 439
+      },
+      {
+        "file": "pip-action-2.png",
+        "alpha_box": [
+          40,
+          40,
+          471,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "pip-action-3.png",
+        "alpha_box": [
+          40,
+          40,
+          472,
+          480
+        ],
+        "height": 440
+      },
+      {
+        "file": "pip-action-4.png",
+        "alpha_box": [
+          40,
+          40,
+          472,
+          480
+        ],
+        "height": 440
+      }
+    ],
+    "raw_height_range": [
+      517,
+      518
+    ],
+    "shared_scale": 0.8494208494208494
+  },
+  "bobo-support": {
+    "frames": [
+      {
+        "file": "bobo-support-1.png",
+        "alpha_box": [
+          90,
+          40,
+          422,
+          480
+        ],
+        "height": 440
+      }
+    ],
+    "raw_height_range": [
+      1129,
+      1129
+    ],
+    "shared_scale": 0.38972542072630645
+  },
+  "neutral_crown_height_ratio_approx": 0.65,
+  "raw": {
+    "bobo-poses-clay.png": {
+      "sha256": "e149dcaab9e25b64fc39cf1b7f31d30b89461db4a52ce41ee47ae97a31edf66e",
+      "size": [
+        1774,
+        887
+      ],
+      "bytes": 1615492
+    },
+    "bobo-poses.png": {
+      "sha256": "6a8b8652d5bf635a2ba92787d8c61ae299791cbe7d5e99757b5e4f9af0f3fba0",
+      "size": [
+        1774,
+        887
+      ],
+      "bytes": 1866429
+    },
+    "bobo-support-clay.png": {
+      "sha256": "2611e5f3d4c47e2e75b09b944cdefd4d2d25fb189640ced751ca32ef5472d817",
+      "size": [
+        1312,
+        1199
+      ],
+      "bytes": 1194442
+    },
+    "bobo-support.png": {
+      "sha256": "6225b49d58d228d860e766f6baf63ecf439d4ed61b877978bcd26b56e91f3d14",
+      "size": [
+        1312,
+        1199
+      ],
+      "bytes": 1493141
+    },
+    "environment-master.png": {
+      "sha256": "eb4bd260d36e5d40d2ec77c6ba50a1af47fdc98f7e55b575a850612ce8d7eec3",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2586803
+    },
+    "foreground.png": {
+      "sha256": "1138c4096510c130c7f957b28eabc4d658eb171fea3affedc39fcd8423a8d149",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 967975
+    },
+    "forest.png": {
+      "sha256": "edd57a395c2808636e88e666951d6e03ff136b226e94bb366f666851d3efb418",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 1994155
+    },
+    "pip-action-clay.png": {
+      "sha256": "738272d4edea0199dbb8d7b44b475116de7f298369d01424eab531069f014649",
+      "size": [
+        2172,
+        724
+      ],
+      "bytes": 1473934
+    },
+    "pip-action.png": {
+      "sha256": "b0166fb3a5f62dd2c4179f71fd8abfae48bfee53960f979456b53babace6870a",
+      "size": [
+        2172,
+        724
+      ],
+      "bytes": 1717324
+    },
+    "pip-poses-clay.png": {
+      "sha256": "e5164dc732e2d80002c0f42a0927b324d29c7d40126e13a214961e3c0236e055",
+      "size": [
+        1774,
+        887
+      ],
+      "bytes": 1835641
+    },
+    "pip-poses.png": {
+      "sha256": "59c40966d630d5561fb89133906cafd09100144519d8d98f2b4d73b11a5ca6b2",
+      "size": [
+        1774,
+        887
+      ],
+      "bytes": 2120843
+    },
+    "props.png": {
+      "sha256": "888309ca24ab3e8b3aa27b4ae8f3e619d07c4d0afd7e651b43891eda4d1f3c7c",
+      "size": [
+        1774,
+        887
+      ],
+      "bytes": 498309
+    },
+    "reference-clay.png": {
+      "sha256": "de697159173ebf699df287bbec1e88214ab0bfc67463ee23566df0a3de022b88",
+      "size": [
+        1774,
+        887
+      ],
+      "bytes": 1658949
+    },
+    "reference.png": {
+      "sha256": "fe5fe07d9cf53d5bb3fe8be61736e36a1600b3a823cee4afb85ab83a25f12f54",
+      "size": [
+        1774,
+        887
+      ],
+      "bytes": 1721952
+    },
+    "terrain-portrait.png": {
+      "sha256": "63ecde580e68698913efad6c7b1021192a6be472f8445a9b662151e414d2b995",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2828877
+    },
+    "terrain.png": {
+      "sha256": "f727b7393fd2c1ec5a6d06b4862f8f9b428a18b36ad4bc5e50d37e86820f5c91",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2709724
+    }
+  },
+  "bytes_total_delivery": 25187206,
+  "desktop_p4_visual_bytes": 6107917,
+  "desktop_p6_visual_bytes": 5714968
+}

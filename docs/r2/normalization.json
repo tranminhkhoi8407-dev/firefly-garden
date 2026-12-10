@@ -1,0 +1,468 @@
+{
+  "bobo-ref": {
+    "source": "reference-clay.png",
+    "raw_boxes": [
+      [
+        48,
+        0,
+        390,
+        440
+      ],
+      [
+        44,
+        0,
+        378,
+        439
+      ],
+      [
+        26,
+        4,
+        403,
+        440
+      ],
+      [
+        80,
+        4,
+        395,
+        440
+      ]
+    ],
+    "shared_scale": 1.0,
+    "anchor": [
+      256,
+      480
+    ],
+    "frame_size": [
+      512,
+      512
+    ],
+    "raw_height_range": [
+      436,
+      440
+    ],
+    "per_frame_rescaling": false
+  },
+  "pip-ref": {
+    "source": "reference-clay.png",
+    "raw_boxes": [
+      [
+        62,
+        32,
+        327,
+        440
+      ],
+      [
+        41,
+        33,
+        361,
+        440
+      ],
+      [
+        20,
+        32,
+        383,
+        439
+      ],
+      [
+        40,
+        32,
+        374,
+        438
+      ]
+    ],
+    "shared_scale": 1.0784313725490196,
+    "anchor": [
+      256,
+      480
+    ],
+    "frame_size": [
+      512,
+      512
+    ],
+    "raw_height_range": [
+      406,
+      408
+    ],
+    "per_frame_rescaling": false
+  },
+  "bobo": {
+    "source": "bobo-poses-clay.png",
+    "raw_boxes": [
+      [
+        57,
+        6,
+        385,
+        436
+      ],
+      [
+        55,
+        6,
+        397,
+        436
+      ],
+      [
+        39,
+        21,
+        407,
+        435
+      ],
+      [
+        61,
+        7,
+        391,
+        436
+      ],
+      [
+        58,
+        15,
+        388,
+        434
+      ],
+      [
+        56,
+        12,
+        394,
+        434
+      ],
+      [
+        59,
+        11,
+        393,
+        433
+      ],
+      [
+        62,
+        12,
+        395,
+        434
+      ]
+    ],
+    "shared_scale": 1.0232558139534884,
+    "anchor": [
+      256,
+      480
+    ],
+    "frame_size": [
+      512,
+      512
+    ],
+    "raw_height_range": [
+      414,
+      430
+    ],
+    "per_frame_rescaling": false
+  },
+  "pip": {
+    "source": "pip-poses-clay.png",
+    "raw_boxes": [
+      [
+        29,
+        8,
+        374,
+        436
+      ],
+      [
+        29,
+        9,
+        399,
+        436
+      ],
+      [
+        31,
+        20,
+        391,
+        434
+      ],
+      [
+        28,
+        8,
+        376,
+        436
+      ],
+      [
+        26,
+        16,
+        444,
+        430
+      ],
+      [
+        29,
+        9,
+        379,
+        434
+      ],
+      [
+        28,
+        38,
+        425,
+        431
+      ],
+      [
+        29,
+        9,
+        375,
+        434
+      ]
+    ],
+    "shared_scale": 1.02803738317757,
+    "anchor": [
+      256,
+      480
+    ],
+    "frame_size": [
+      512,
+      512
+    ],
+    "raw_height_range": [
+      393,
+      428
+    ],
+    "per_frame_rescaling": false
+  },
+  "pip-action": {
+    "source": "pip-action-clay.png",
+    "raw_boxes": [
+      [
+        15,
+        92,
+        522,
+        609
+      ],
+      [
+        16,
+        92,
+        523,
+        610
+      ],
+      [
+        15,
+        92,
+        523,
+        610
+      ],
+      [
+        16,
+        92,
+        524,
+        610
+      ]
+    ],
+    "shared_scale": 0.8494208494208494,
+    "anchor": [
+      256,
+      480
+    ],
+    "frame_size": [
+      512,
+      512
+    ],
+    "raw_height_range": [
+      517,
+      518
+    ],
+    "per_frame_rescaling": false
+  },
+  "bobo-support": {
+    "source": "bobo-support-clay.png",
+    "raw_boxes": [
+      [
+        202,
+        15,
+        1055,
+        1144
+      ]
+    ],
+    "shared_scale": 0.38972542072630645,
+    "anchor": [
+      256,
+      480
+    ],
+    "frame_size": [
+      512,
+      512
+    ],
+    "raw_height_range": [
+      1129,
+      1129
+    ],
+    "per_frame_rescaling": false
+  },
+  "files": {
+    "bell.png": {
+      "sha256": "3547c5100b81c24ebd5b9e13f09a8bc4bdc5a08afea6bf249696f3c16abfc963",
+      "bytes": 166533
+    },
+    "bobo-1.png": {
+      "sha256": "095943bc1842c81da0eeb1a0a1d804ee8e112598d6283a3cb940c84e033ef371",
+      "bytes": 196649
+    },
+    "bobo-2.png": {
+      "sha256": "fc1436c210d2095649513c08843ad49aa0153781e0ff9e0fbe09b62b36c88fc7",
+      "bytes": 200663
+    },
+    "bobo-3.png": {
+      "sha256": "b14102cd94560e44328967e49c4625b7ba46144651bed76386e6d73d08aec8c5",
+      "bytes": 204744
+    },
+    "bobo-4.png": {
+      "sha256": "0be140bf34f70902ce31185022a1933b844978aed9290298d4ffae3eda919544",
+      "bytes": 196115
+    },
+    "bobo-5.png": {
+      "sha256": "1814e32e553674b295a7e4043a556d9f8ec99f7eac0dace8a417854ade0c20c7",
+      "bytes": 187798
+    },
+    "bobo-6.png": {
+      "sha256": "9bbd607ef64c7ed791fd4a69b703389ec41a563855ca2d893534db56fdac0082",
+      "bytes": 194425
+    },
+    "bobo-7.png": {
+      "sha256": "1b79d0283b61461c20727261e937bd5901bf92dd3bbe4d281799cf2e1c2f45ae",
+      "bytes": 195532
+    },
+    "bobo-8.png": {
+      "sha256": "78767aa83ed2180fcd1ecac36fabb86ab7391b0448cc653c727e42832c9381e7",
+      "bytes": 196091
+    },
+    "bobo-pose-sheet.png": {
+      "sha256": "9a168ad8ef3168ab6f44361365bb57225802267cc0902b17a6640d77f380518b",
+      "bytes": 1481033
+    },
+    "bobo-ref-1.png": {
+      "sha256": "6ff594cdcb6c51ac969cc455e1e8c9f5b106c6970f85d4bd504df8737c646637",
+      "bytes": 199954
+    },
+    "bobo-ref-2.png": {
+      "sha256": "1533802bf56b27f997fcec280d9f711b2191f51a3e9bf3c5cc00afde3a92025c",
+      "bytes": 206883
+    },
+    "bobo-ref-3.png": {
+      "sha256": "93cd8f5e53ed4fc2a79fc524ac5eafc1269451b26e7e982eb175d9378d66be8d",
+      "bytes": 187708
+    },
+    "bobo-ref-4.png": {
+      "sha256": "9b84b38bb7d00be9a3c37170ac69c8066f618d7c24fbab9b1f2579faa86c53b7",
+      "bytes": 183907
+    },
+    "bobo-ref-strip.png": {
+      "sha256": "c18bb05b9d188b9765d351018342ae6446aa653a5c38dfc776cb198a4c80ab14",
+      "bytes": 777465
+    },
+    "bobo-strip.png": {
+      "sha256": "9d930d0d3b3cb6bd2115e350b3eb68c71d3a22e17008b2f6b0ea193b82a8e38d",
+      "bytes": 1564055
+    },
+    "bobo-support-1.png": {
+      "sha256": "7ae27aafb5a1300e25991cf8a374038e7349bc882363f8d3a04e3500553f7572",
+      "bytes": 188288
+    },
+    "bobo-support-strip.png": {
+      "sha256": "b95b4adb69829fa1d429b776f2d7e40f20e3cd5273e154194ad6872e788884b0",
+      "bytes": 188253
+    },
+    "foreground.png": {
+      "sha256": "4a917b207d3ecd99698525603e5cbf7d4e21b08c39d9e3b32b7086057c28e4cf",
+      "bytes": 844771
+    },
+    "forest.png": {
+      "sha256": "bc19dac06c7a05dc17a8d47db8c9d3077e0e4ea6c62cc37609a87b26a3fa6409",
+      "bytes": 1787875
+    },
+    "pip-1.png": {
+      "sha256": "f5d53373f1caf9ac6a0e2bef35ff03fc19c08b5d8667df46478daca2a64f1ff5",
+      "bytes": 215164
+    },
+    "pip-2.png": {
+      "sha256": "428b685713f7d9623bc12a93aa31d0dedd9905438dd1f319a2ba2b757d5f7182",
+      "bytes": 217945
+    },
+    "pip-3.png": {
+      "sha256": "4b92e0036a9571aefc03096bb1a36816e191379ceabed672d49386d35e84f1f3",
+      "bytes": 214274
+    },
+    "pip-4.png": {
+      "sha256": "ad683ad6d8eda0fa2080d98988e915aed68c7992457f0b3358fbb6f2204e7e76",
+      "bytes": 213688
+    },
+    "pip-5.png": {
+      "sha256": "8b56e7529199e8a4a2ce6a1d4d4e51583ed63036dae6d148a5a6758923a46d0f",
+      "bytes": 233413
+    },
+    "pip-6.png": {
+      "sha256": "a73bff63dd4f3f9b68cb44b077376df752779dddd9e2a4d1bd14b34c48d311d5",
+      "bytes": 211885
+    },
+    "pip-7.png": {
+      "sha256": "74ad6b88f10f890a23cd2fd1efbdbd34e517a9dd2e4e59a629d5601b6e1e3911",
+      "bytes": 224871
+    },
+    "pip-8.png": {
+      "sha256": "33858ab8e31dd12d48457461a54c31eba0cc28297494833e8397931439f87675",
+      "bytes": 209036
+    },
+    "pip-action-1.png": {
+      "sha256": "1f2f6346dff4790d1ff8e5a094a0e3d1648ad0a007526a342db5efdd5de58bad",
+      "bytes": 254129
+    },
+    "pip-action-2.png": {
+      "sha256": "1129d320808a8d1de0bf9afc0891717a121461976cbf41020b2f148eafe58e76",
+      "bytes": 256016
+    },
+    "pip-action-3.png": {
+      "sha256": "77540ecb48dd25e81acf91fa5a5cf99f0c01e0a8627b942421aa2c703eb26bc5",
+      "bytes": 258949
+    },
+    "pip-action-4.png": {
+      "sha256": "c0919e03301362a4b67df635c790693d311a07b4da4894d62531526975088433",
+      "bytes": 252676
+    },
+    "pip-action-strip.png": {
+      "sha256": "d1c6bb54a5788c978293fdf13232b76a543e4c84ce26eac174f60fcafae6321f",
+      "bytes": 1016467
+    },
+    "pip-pose-sheet.png": {
+      "sha256": "04cd110737b775d54a2c8f9aa87169bcdb44dc564c229f4f00534698e6dafb70",
+      "bytes": 1658763
+    },
+    "pip-ref-1.png": {
+      "sha256": "ccdb50c6d0735fd56e7c43c19d55e4c6d8850dfc95c61c47a206c668332015cd",
+      "bytes": 187226
+    },
+    "pip-ref-2.png": {
+      "sha256": "13f32ad529875024e69b0ae57d02f881feba3cee368e5b1e2f401c08ebc6410e",
+      "bytes": 208660
+    },
+    "pip-ref-3.png": {
+      "sha256": "303e0c9d5937f18361445d1f882ba0cc6e37e7c164a060617269d33be9739182",
+      "bytes": 210154
+    },
+    "pip-ref-4.png": {
+      "sha256": "c3505376faf8fae2069f3de89c4942269455b8b88485bb2041c2aca91d069da8",
+      "bytes": 202087
+    },
+    "pip-ref-strip.png": {
+      "sha256": "d5966a5ca34eefbb248a3f6d85fbe8f20b9c4f01c57acf56a391ad314ce1ea55",
+      "bytes": 806538
+    },
+    "pip-strip.png": {
+      "sha256": "b0d1e01c68aea2fb485568abc23abd3640a6d5cf0acfff351c74cda7201439e9",
+      "bytes": 1741788
+    },
+    "reference-sheet.png": {
+      "sha256": "3641c422265c63f348a4cef44075777687ce0ca1f66f9ca6a707b9c165cd190b",
+      "bytes": 1507969
+    },
+    "ribbon.png": {
+      "sha256": "ed34690667abe7be0aa144f2681357c6723824ee36b49928fbad5b3d63c4d669",
+      "bytes": 246169
+    },
+    "terrain-portrait.png": {
+      "sha256": "2eca711b89ef6cc1366ea7d6ce3432fb43b27b2f5fafe70e28f99f32e6a34ccf",
+      "bytes": 2649239
+    },
+    "terrain.png": {
+      "sha256": "9123e90b57d0a72525e6f7d07fad41f30fbf556de1f10033785e359fbefac123",
+      "bytes": 2641358
+    }
+  }
+}

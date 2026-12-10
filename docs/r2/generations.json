@@ -1,0 +1,73 @@
+[
+  {
+    "id": "bobo-poses",
+    "prompt": "Use case: stylized-concept. Input image is the identity reference sheet. Create one transparent 4-column TWO-row sprite pose sheet (8 equal cells) of ONLY Bobo, the brown floppy-eared DOG in the top row of the reference. Same full-body identity, blue woven triangle scarf with centered cream heart, cream muzzle/chest, chestnut hanging ears, short legs, curved small tail, large paws, matte clay sculpted fur, same soft upper-left afternoon light. No Pip or other animal. No opaque floor, no labels, no scenery. Each Bobo is the same scale, all soles aligned to each row baseline, ample padding each cell. Three-quarter facing RIGHT throughout, except modest head direction changes for acting.\nRead row-major:\n1 neutral relaxed closed mouth;\n2 friendly greeting one paw lifted slightly, gentle welcoming smile;\n3 a short grounded walking step following a coral ribbon offscreen, alert;\n4 curious surprise, brows raised, mouth small O, NOT frightened;\n5 thinking: gaze downward right, slight brow pinch, one paw tucked, closed mouth;\n6 focused LISTENING to a quiet rustle: head tilted toward right and ear subtly lifted, paws on ground, no prop;\n7 attentively watching Pip work offscreen right, patient soft face, no knot action (Bobo's skill is listening);\n8 gentle happy satisfaction, closed-mouth warm smile, relaxed eyes, no confetti.\nPurpose is contextual POSE changes, not a walk cycle. Preserve species, brown color, face, ears, accessory dimensions, anatomy. Strong restrained facial acting. No arbitrary stretching/scaling/rotation, no human fingers, no extra props, no copy of copyrighted characters.",
+    "raw": "raw/bobo-poses.png",
+    "reference": [
+      "raw/reference.png"
+    ],
+    "transparent_background": true
+  },
+  {
+    "id": "pip-poses",
+    "prompt": "Use case: stylized-concept. Identity reference image: ONLY the squirrel Pip in lower row. Make a premium transparent 4-column TWO-row pose sheet, eight equal cells of Pip ONLY, at consistent full-body scale and bottom foot anchor. Same chestnut squirrel face, cream muzzle and belly, tiny rounded triangular ears, huge lush sculpted fluffy curled tail behind his LEFT screen side with visible gap, woven flax belt with centered tie, short muzzle, expressive dark brown eyes, small upper-left catchlights. Same matte clay 3D-looking finish, tiny shaped tufts, upper-left warm afternoon light. No other animal, no text or labels or opaque background, no scenery. Every full tail fits its cell. Three-quarter facing RIGHT.\nEight states in row-major order:\n1 neutral idle, relaxed paws;\n2 friendly greeting, one small paw raised;\n3 grounded small walking step following the ribbon, attentive eyes;\n4 curious surprise, raised brows, small O mouth, no fear;\n5 thoughtful looking down right, one paw indicates a long fallen olive-green vine coiled on ground in this cell;\n6 listening attentively to Bobo offscreen right, paws relaxed, no action stealing;\n7 focused skill: crouched slightly, TWO paws securing a simple green vine LOOP visibly around BOTH a small coral fabric ribbon AND a tiny brass bell at foot height, clearly readable contact, no floating props;\n8 gentle happiness, small satisfied smile, hands relaxed.\nPreserve exactly same species, color, anatomy, face, material, accessories, tail orientation and lighting across all cells. No human fingers, new clothes, tools, extra limbs, squirrel turned fox/rabbit, background. This is a contextual pose collection, not continuous animation.",
+    "raw": "raw/pip-poses.png",
+    "reference": [
+      "raw/reference.png"
+    ],
+    "transparent_background": true
+  },
+  {
+    "id": "environment-master",
+    "prompt": "Use case: illustration-story. Asset: polished original 2.5D layered storybook environment master for Firefly Garden, Brook Bridge / Stream Bridge, age 5–7. Landscape 3:2 composition, no characters, no text or UI.\nA low gently arched wooden footbridge crosses a clear SHALLOW sparkling brook in the middle distance, bridge enters from left middle and goes toward right rear, simple warm wood low rail. Safe broad sandy ochre bank occupies the LOWER HALF, empty performance stage in lower LEFT and CENTER. Near bridge support on right with a small mossy stone ledge beside it across a clearly visible narrow shallow water gap from near bank. The coral ribbon will later sit on this ledge; don't paint ribbon, bell or vine now. Eye-level three-quarter view slightly elevated, camera NOT isometric. Broad calm clearing on near bank, low smooth stream stones on right, a little grass, far bank vegetation. Distant pale sage forest and soft sky separated by airy haze, middle-ground sculpted leaves and shrubs, light softens away from stage. Near corners delicately framed with a FEW large leaves, ferns, tiny flowers, never blocking the center action. Quiet appealing dimensional garden scenery with beautifully shaped organic foliage and matte clay forms; sophisticated depth, pleasing hand-shaped organic surfaces, not crude geometry, not glossy plastic, not photographic or flat watercolor.\nWarm broad afternoon light from UPPER LEFT, shadows fall down right, restrained blue-green reflected light from water, cream sky, sage/forest greens, warm ochre bank, muted brook turquoise. Character stage brighter and less detailed than border plants; background supports story. No animals, faces, lantern characters, dangerous currents, waterfalls, cliff, magic effects, confetti, lettering, watermark, copyrighted artwork. Important empty stage: bottom 20–55% across x=15–70% must remain usable sand for Bobo left and Pip center, river gap and ledge to right x=75–85%.",
+    "raw": "raw/environment-master.png",
+    "reference": [],
+    "transparent_background": false
+  },
+  {
+    "id": "terrain",
+    "prompt": "Use case: background-extraction. EDIT TARGET: supplied Stream Bridge environment. Extract its near/middle environment as a genuinely transparent PNG of SAME FULL 1536x1024 canvas, do not crop or change composition, perspective, palette or upper-left light.\nKeep the bridge, ALL shallow stream and water, sandy near bank, far bank shrubs and mid-ground vegetation, the left tree trunk and overhanging branch, right stone ledge, edge rocks and foreground plants EXACTLY in position. Remove ONLY distant forest canopy/tree trunks and sky behind the bridge and shrubs: make those distant areas transparent so a separate distant forest plate can show through. Preserve soft organic edges around foliage/bridge gaps, no rectangular cut lines. No characters, no text, no new objects. This is one scenery layer for 2.5D, not a new scene.",
+    "raw": "raw/terrain.png",
+    "reference": [
+      "raw/environment-master.png"
+    ],
+    "transparent_background": true
+  },
+  {
+    "id": "forest",
+    "prompt": "Use case: illustration-story. Supporting style reference: supplied Brook Bridge image. Create ONLY its distant landscape backing plate, same landscape 3:2 composition 1536x1024. Pale soft sage forest, distant tree trunks and canopy layered in warm atmospheric haze beneath a pale cream blue sky and few soft clouds. An open lighter clearing near center. Warm upper-left afternoon light, same restrained dimensional storybook style and palette. Fill lower half with distant softer green vegetation because terrain will cover this. Do NOT include any bridge, sand bank, stream, large foreground tree, rocks, flowers near camera, props, characters, text or watermark. This is far scenery, low-contrast and quiet to sit behind the supplied bridge layer. No invented story detail. Opaque full canvas.",
+    "raw": "raw/forest.png",
+    "reference": [
+      "raw/environment-master.png"
+    ],
+    "transparent_background": false
+  },
+  {
+    "id": "foreground",
+    "prompt": "Use case: background-extraction. Edit target supplied original Stream Bridge environment. Isolate ONLY the very near framing plants and small flowers in the LOWER LEFT and LOWER RIGHT corners. Same FULL 1536x1024 canvas coordinates and proportions; genuinely transparent elsewhere. Preserve original warm afternoon light and original rounded dimensional leaf shapes, ferns, tiny cream and pink flowers, corner stones. The bottom 25% corners only, transparent large center and all upper image. Remove sand, water, bridge, trees, distant landscape. No new plants in center, no text, characters or props. This foreground sprite will overlay the same scene without covering faces or paws. Do not crop canvas.",
+    "raw": "raw/foreground.png",
+    "reference": [
+      "raw/environment-master.png"
+    ],
+    "transparent_background": true
+  },
+  {
+    "id": "props",
+    "prompt": "Use case: stylized-concept. Asset: two original story props on genuinely transparent background, NO floor, no labels. TWO cells side by side, landscape 2:1 sheet. LEFT cell: a small bright muted CORAL fabric ribbon, long soft strip bent in a gentle folded curve, clearly a ribbon not a bow, lying flat with lifted fabric ends; short fringeless clean edges, matte woven material. RIGHT cell: one tiny warm BRASS jingle bell with a top eye loop and single keyhole slot, sitting upright in three-quarter view. Props are separate and NOT tied together, no vine. Same sophisticated matte clay 3D-looking storybook material, upper-left warm afternoon light, soft neutral fill, no shine/glow, no extra objects, scenery, text, watermark. Each object centered in cell with generous transparent padding. Camera slightly above ground, suitable for the bank in supplied Stream Bridge style reference.",
+    "raw": "raw/props.png",
+    "reference": [
+      "raw/environment-master.png"
+    ],
+    "transparent_background": true
+  },
+  {
+    "id": "pip-action",
+    "prompt": "Use case: identity-preserve. Edit target Image 1: the approved development seed of Pip crouching over a vine loop, coral ribbon and brass bell. Image 2: original neutral identity sheet supporting reference.\nCreate ONE horizontal strip of EXACTLY FOUR equal 512x512 cells on a genuine transparent 2048x512 canvas. This is one short continuous character performance, NOT different story poses.\nSame chestnut squirrel Pip, same cream muzzle/belly, woven flax belt front tie, short muzzle/rounded triangular ears, expressive eyes, sculpted fluffy curled tail behind LEFT screen side. Exactly same three-quarter facing right, crouching posture, camera and upper-left warm light as seed. Same crown size and foot contact y=480 in each cell, same tail/ear/body scale; full silhouette and all props inside every cell, generous padding.\nThe continuous action: Pip completes and tests the existing secure vine loop around BOTH the coral ribbon AND the tiny brass bell.\nFrame 1 both paws close to the loop, grasping two vine ends, focused eyes down.\nFrame 2 paws move apart a small believable distance, drawing the ends snug; visible green loop remains threaded through bell eye and around folded coral ribbon.\nFrame 3 paws tug a little farther, loop tightens; Pip's brows show concentration, feet/body/tail stay stable.\nFrame 4 release one paw gently while other tests the secured loop; small pleased CLOSED-mouth smile, finished loop still around BOTH ribbon and bell. Props stay on ground immediately in front of Pip, no ringing/swinging/celebration yet.\nNo additional animals, scenery, text, labels, ground plane or watermark. No human fingers. No continuous bobbing, scaling, rotating, jumping, floating, missing bell, changing bell design or magically completed object. The four cells must show meaningful SMALL PAW/LOOP and EXPRESSION movement while identity and ground anchors stay fixed. Preserve reference's matte material, color and accessory construction. Do not substitute four identical pictures.",
+    "raw": "raw/pip-action.png",
+    "reference": [
+      "frontend/public/art/r2/pip-7.png",
+      "raw/reference.png"
+    ],
+    "transparent_background": true
+  }
+]

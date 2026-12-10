@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "tool": "built-in image_gen",
+  "usage": "development-time garden selection artwork, not runtime image generation evidence",
+  "prompt": "docs/r3/cast-prompt.txt",
+  "reference": "docs/r2/raw/reference-clay.png",
+  "raw": "docs/r3/raw/garden-friends.png",
+  "raw_sha256": "eb0e23e8d779f3a0a75017d0fecd63efe7795630e1acca793bfa0eb9f3cd8a27",
+  "raw_size": [
+    1774,
+    887
+  ],
+  "transparent_background": true,
+  "model": "not exposed",
+  "seed": "not exposed",
+  "quality_control": "not exposed",
+  "normalization": "scripts/prepare_r3_assets.py; shared scale per identity across neutral/greeting; bottom center256,480",
+  "alt_text": {
+    "mimi": "Thỏ Mimi trắng, một tai gập, áo choàng nhỏ có huy hiệu leaf-star",
+    "nori": "Mèo Nori cam, đuôi cong, túi khám phá bằng vải",
+    "lulu": "Vịt Lulu vàng, mỏ tròn, túi lá nhỏ",
+    "tilo": "Rùa Tilo nâu, mai xoắn tròn và cổ lá"
+  },
+  "delivery_origin_metadata": "70 adjacent .webp.json sidecars written by Impeccable format fallback; source/generation prompt references retained; scan70rasters0missing"
+}

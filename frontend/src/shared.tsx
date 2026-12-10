@@ -79,16 +79,41 @@ export function save(key: string, value: unknown) {
   }
 }
 export async function api<T>(url: string, init?: RequestInit): Promise<T> {
-  const response = await fetch(url, init);
+  let response: Response;
+  try {
+    response = await fetch(url, init);
+  } catch (error) {
+    if ((error as Error).name === "AbortError") throw error;
+    throw new Error(
+      "Chưa kết nối được với khu vườn. Kiểm tra ứng dụng đang chạy rồi thử lại nhé.",
+    );
+  }
   if (!response.ok) {
-    let message = "Kết nối chưa sẵn sàng.";
+    let detail = "";
     try {
       const data = await response.json();
-      if (typeof data.detail === "string") message = data.detail;
+      if (typeof data.detail === "string") detail = data.detail;
     } catch {
       /* no response body */
     }
-    throw new Error(message);
+    const messages: Record<number, string> = {
+      401: "Cần mã truy cập người lớn. Nhập mã trong mục Dành cho người lớn rồi thử lại.",
+      403: "Yêu cầu chưa được cho phép. Hãy mở ứng dụng từ địa chỉ cục bộ và thử lại.",
+      404: "Nội dung này không còn sẵn. Tải lại tủ sách để chọn một cuốn khác nhé.",
+      413: detail.includes("megapixels")
+        ? "Ảnh quá lớn. Chọn ảnh không quá 24 megapixel nhé."
+        : "Ảnh quá lớn. Chọn ảnh không quá 10 MB nhé.",
+      429: "Khu vườn đang có nhiều yêu cầu. Đợi một chút rồi thử lại nhé.",
+      503: "Chức năng tạo truyện chưa sẵn sàng. Người lớn có thể kiểm tra cấu hình hoặc mở một sách mẫu.",
+    };
+    throw new Error(
+      detail.includes("readable JPEG")
+        ? "Chưa đọc được ảnh này. Hãy chọn một ảnh JPEG, PNG hoặc WebP hợp lệ."
+        : detail.includes("Unknown photo")
+          ? "Ảnh này chưa có sẵn. Tải lại danh sách rồi chọn ảnh khác nhé."
+          : messages[response.status] ||
+            "Chưa hoàn tất yêu cầu. Dữ liệu đã lưu vẫn được giữ; hãy thử lại nhé.",
+    );
   }
   return response.json() as Promise<T>;
 }
@@ -119,26 +144,48 @@ export function Modal({
   wide?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
+  const close = useRef(onClose);
+  close.current = onClose;
   useEffect(() => {
     const previous = document.activeElement as HTMLElement;
-    ref.current?.querySelector<HTMLElement>("button,input,select")?.focus();
+    const controls = () =>
+      Array.from(
+        ref.current?.querySelectorAll<HTMLElement>(
+          "button,input,select,textarea,a[href],summary,[tabindex]",
+        ) || [],
+      ).filter(
+        (el) =>
+          !el.matches(':disabled,[tabindex="-1"]') &&
+          el.getClientRects().length > 0 &&
+          getComputedStyle(el).visibility !== "hidden",
+      );
+    (controls()[0] || ref.current)?.focus();
     const overflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const handle = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onClose();
+      const dialogs = document.querySelectorAll('[role="dialog"]');
+      if (dialogs[dialogs.length - 1] !== ref.current) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        close.current();
+      }
       if (event.key === "Tab") {
-        const controls = Array.from(
-          ref.current?.querySelectorAll<HTMLElement>(
-            'button:not(:disabled),input,select,a[href],[tabindex="0"]',
-          ) || [],
-        );
-        if (!controls.length) return;
-        const first = controls[0],
-          last = controls[controls.length - 1];
+        const items = controls();
+        if (!items.length) {
+          event.preventDefault();
+          ref.current?.focus();
+          return;
+        }
+        const first = items[0],
+          last = items[items.length - 1];
         if (event.shiftKey && document.activeElement === first) {
           event.preventDefault();
           last.focus();
-        } else if (!event.shiftKey && document.activeElement === last) {
+        } else if (
+          !event.shiftKey &&
+          (document.activeElement === last ||
+            !ref.current?.contains(document.activeElement))
+        ) {
           event.preventDefault();
           first.focus();
         }
@@ -148,7 +195,7 @@ export function Modal({
     return () => {
       document.body.style.overflow = overflow;
       document.removeEventListener("keydown", handle);
-      previous?.focus();
+      if (previous?.isConnected) previous.focus();
     };
   }, []);
   return (
@@ -164,6 +211,7 @@ export function Modal({
         role="dialog"
         aria-modal="true"
         aria-label={title}
+        tabIndex={-1}
       >
         <button
           className="icon-button modal-close"

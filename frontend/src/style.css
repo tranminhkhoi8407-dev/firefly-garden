@@ -6,7 +6,7 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   --green: #315746;
-  --muted: #788279;
+  --muted: #56644f;
   --cream: #faf8f2;
   --line: #e8e7dc;
   --serif: "Lora", Georgia, serif;
@@ -55,7 +55,7 @@ button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid #dca667;
+  outline: 3px solid #315746;
   outline-offset: 4px;
 }
 h1,
@@ -1222,7 +1222,7 @@ button:active:not(:disabled) {
   transform: translateX(12px);
 }
 .toggle input:focus-visible + .toggle-track {
-  outline: 3px solid #dca667;
+  outline: 3px solid #315746;
   outline-offset: 3px;
 }
 .journey {
@@ -2054,7 +2054,7 @@ input[type="password"] {
     font-size: 8px;
   }
   .page-heading .chapter-label {
-    font-size: 8px;
+    font-size: 14px;
   }
   .reader-controls {
     gap: 30px;
@@ -2792,5 +2792,232 @@ input[type="password"] {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* R0/R1: retain the storybook art; make controls and recovery dependable. */
+summary:focus-visible {
+  outline: 3px solid #315746;
+  outline-offset: 4px;
+}
+.upload-box:focus-within,
+.photo-picker label:focus-within {
+  outline: 3px solid #315746;
+  outline-offset: 3px;
+}
+.icon-button,
+.modal-close,
+.page-arrow,
+.replay-button {
+  min-width: 48px;
+  min-height: 48px;
+}
+.text-button,
+.language-options button,
+.toggle,
+.technical-details summary {
+  min-height: 44px;
+}
+.guidance-sound {
+  display: inline-flex;
+}
+.chapter-label,
+.page-counter small,
+.page-bottom,
+.toggle,
+.journey,
+.journey > span:first-child,
+.reader-disclosure,
+.small-note,
+.adult-header > p:last-child,
+.field-label small,
+.upload-box span,
+.friend-info small {
+  color: #56644f;
+  font-size: 14px;
+}
+.chapter-label {
+  letter-spacing: 0.7px;
+}
+.reader-disclosure {
+  max-width: 60ch;
+  margin-inline: auto;
+}
+.page-dots {
+  gap: 4px;
+}
+.page-dots > button {
+  width: 44px;
+  height: 44px;
+  font-size: 14px;
+  border-radius: 50%;
+  color: #315746;
+  border: 1px solid #c3cdb8;
+}
+.page-dots > button:after {
+  display: none;
+}
+.page-dots > button.current {
+  background: #315746;
+  color: #fffdf7;
+  font-weight: 800;
+}
+.listen-hint {
+  font-size: 14px;
+  white-space: normal;
+  width: max-content;
+  max-width: 280px;
+}
+.demo-availability {
+  display: block;
+  margin-top: 8px;
+  font-weight: 800;
+}
+.demo-options {
+  display: grid;
+  gap: 12px;
+  margin-top: 22px;
+}
+.job-copy:has(.demo-options) {
+  padding-top: 32px;
+}
+.audio-recovery {
+  max-width: 720px;
+  margin: 20px auto 0;
+  padding: 16px;
+  background: #fff7e8;
+  color: #4f5e43;
+  border: 1px solid #c7bc9e;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.audio-recovery .button {
+  margin-top: 10px;
+}
+.job-return {
+  position: fixed;
+  bottom: 18px;
+  left: 18px;
+  z-index: 40;
+  max-width: calc(100vw - 36px);
+}
+.toast {
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.toast > span {
+  min-width: 150px;
+}
+.job-copy p,
+.technical-details p,
+.technical-details pre {
+  overflow-wrap: anywhere;
+}
+.job-copy > p:not(.eyebrow) {
+  color: #56644f;
+  font-size: 16px;
+}
+.toggle-track {
+  pointer-events: none;
+}
+.technical-details pre {
+  white-space: pre-wrap;
+}
+
+@media (max-width: 900px) {
+  .reader-page {
+    padding-bottom: calc(150px + env(safe-area-inset-bottom, 0px));
+  }
+  .reader-controls {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 45;
+    background: #faf8f2;
+    border-top: 1px solid #c3cdb8;
+    padding: 12px 12px calc(12px + env(safe-area-inset-bottom, 0px));
+    margin: 0;
+    gap: 8px;
+    justify-content: center;
+  }
+  .reader-controls .page-arrow,
+  .reader-controls .replay-button {
+    width: 48px;
+    height: 48px;
+  }
+  .reader-controls .listen-controls {
+    gap: 8px;
+  }
+  .reader-controls .listen-button {
+    min-width: 0;
+    min-height: 48px;
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+  .listen-hint {
+    font-size: 14px;
+  }
+  .reader-options {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .audio-recovery {
+    position: fixed;
+    bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+    left: 12px;
+    right: 12px;
+    z-index: 46;
+    max-width: none;
+    max-height: 40dvh;
+    overflow-y: auto;
+  }
+  .reader-page:has(.audio-recovery) {
+    padding-bottom: 290px;
+  }
+  .nav-tools {
+    gap: 3px;
+  }
+  .nav-divider {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .reader-options {
+    flex-direction: column;
+  }
+  .page-dots {
+    display: grid;
+    grid-template-columns: repeat(4, 44px);
+    gap: 6px;
+  }
+  .nav-inner {
+    padding-inline: 12px;
+  }
+  .language-button {
+    padding-inline: 4px;
+  }
+  .reader-topline .text-button {
+    font-size: 14px;
+  }
+  .reader-topline {
+    flex-wrap: wrap;
+  }
+  .reader-topline > span {
+    order: 3;
+    width: 100%;
+  }
+  .reader-disclosure {
+    font-size: 14px;
+    max-width: 100%;
+  }
+}
+@media (max-width: 380px) {
+  .language-button > span {
+    display: none;
+  }
+  .reader-controls .listen-button {
+    padding-inline: 9px;
+    gap: 5px;
   }
 }

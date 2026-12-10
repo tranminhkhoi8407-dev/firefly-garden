@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T15:24:09.161Z",
+  "title": "Design System: Firefly Garden — R2 art benchmark",
+  "extensions": {
+    "colorMeta": {
+      "leaf": {
+        "role": "primary",
+        "displayName": "Deep Leaf",
+        "tonalRamp": [
+          "oklch(15.00% 0.05243 163.82)",
+          "oklch(26.43% 0.05243 163.82)",
+          "oklch(37.86% 0.05243 163.82)",
+          "oklch(49.29% 0.05243 163.82)",
+          "oklch(60.71% 0.05243 163.82)",
+          "oklch(72.14% 0.05243 163.82)",
+          "oklch(83.57% 0.05243 163.82)",
+          "oklch(95.00% 0.05243 163.82)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "tonalRamp": [
+          "oklch(15.00% 0.00821 91.48)",
+          "oklch(26.43% 0.00821 91.48)",
+          "oklch(37.86% 0.00821 91.48)",
+          "oklch(49.29% 0.00821 91.48)",
+          "oklch(60.71% 0.00821 91.48)",
+          "oklch(72.14% 0.00821 91.48)",
+          "oklch(83.57% 0.00821 91.48)",
+          "oklch(95.00% 0.00821 91.48)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Forest Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.03870 160.76)",
+          "oklch(26.43% 0.03870 160.76)",
+          "oklch(37.86% 0.03870 160.76)",
+          "oklch(49.29% 0.03870 160.76)",
+          "oklch(60.71% 0.03870 160.76)",
+          "oklch(72.14% 0.03870 160.76)",
+          "oklch(83.57% 0.03870 160.76)",
+          "oklch(95.00% 0.03870 160.76)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Woodland Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.03712 143.60)",
+          "oklch(26.43% 0.03712 143.60)",
+          "oklch(37.86% 0.03712 143.60)",
+          "oklch(49.29% 0.03712 143.60)",
+          "oklch(60.71% 0.03712 143.60)",
+          "oklch(72.14% 0.03712 143.60)",
+          "oklch(83.57% 0.03712 143.60)",
+          "oklch(95.00% 0.03712 143.60)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Soft Leaf Line",
+        "tonalRamp": [
+          "oklch(15.00% 0.01911 130.20)",
+          "oklch(26.43% 0.01911 130.20)",
+          "oklch(37.86% 0.01911 130.20)",
+          "oklch(49.29% 0.01911 130.20)",
+          "oklch(60.71% 0.01911 130.20)",
+          "oklch(72.14% 0.01911 130.20)",
+          "oklch(83.57% 0.01911 130.20)",
+          "oklch(95.00% 0.01911 130.20)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Pale Leaf Wash",
+        "tonalRamp": [
+          "oklch(15.00% 0.01756 117.30)",
+          "oklch(26.43% 0.01756 117.30)",
+          "oklch(37.86% 0.01756 117.30)",
+          "oklch(49.29% 0.01756 117.30)",
+          "oklch(60.71% 0.01756 117.30)",
+          "oklch(72.14% 0.01756 117.30)",
+          "oklch(83.57% 0.01756 117.30)",
+          "oklch(95.00% 0.01756 117.30)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Clay Focus",
+        "tonalRamp": [
+          "oklch(15.00% 0.10542 34.43)",
+          "oklch(26.43% 0.10542 34.43)",
+          "oklch(37.86% 0.10542 34.43)",
+          "oklch(49.29% 0.10542 34.43)",
+          "oklch(60.71% 0.10542 34.43)",
+          "oklch(72.14% 0.10542 34.43)",
+          "oklch(83.57% 0.10542 34.43)",
+          "oklch(95.00% 0.10542 34.43)"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Warm Sheet",
+        "tonalRamp": [
+          "oklch(15.00% 0.01564 86.43)",
+          "oklch(26.43% 0.01564 86.43)",
+          "oklch(37.86% 0.01564 86.43)",
+          "oklch(49.29% 0.01564 86.43)",
+          "oklch(60.71% 0.01564 86.43)",
+          "oklch(72.14% 0.01564 86.43)",
+          "oklch(83.57% 0.01564 86.43)",
+          "oklch(95.00% 0.01564 86.43)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Storybook introduction",
+        "purpose": "R2 introductory h1."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Lora h2; local story/mobile sizes are documented in DESIGN.md."
+      },
+      "title": {
+        "displayName": "Character and frame title",
+        "purpose": "Lora h3."
+      },
+      "body": {
+        "displayName": "Reading and review prose",
+        "purpose": "Nunito paragraphs with a 70ch default measure."
+      },
+      "story": {
+        "displayName": "Source narration",
+        "purpose": "Benchmark source-page prose; Pip dialogue switches to Lora."
+      },
+      "control": {
+        "displayName": "Inspection action",
+        "purpose": "Button labels; compact controls reduce locally."
+      },
+      "note": {
+        "displayName": "Provenance note",
+        "purpose": "Development and motion guidance."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "performance-frame",
+        "value": "400ms",
+        "purpose": "Observed timer interval between four authored drawings; one 1.2-second pass, then held pose. Not a global CSS duration token."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none !important; transition: none !important; scroll-behavior: auto !important",
+        "purpose": "System or explicit calm preference holds final still; manual stepping stays available."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1600px"
+      },
+      {
+        "name": "stack",
+        "value": "1000px"
+      },
+      {
+        "name": "portrait",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Neutral inspection button",
+      "kind": "button",
+      "refersTo": "button-neutral",
+      "description": "Quiet explicit action, including manual playback and replay; minimum height 48px.",
+      "html": "<button class=\"ds-button\">Replay</button>",
+      "css": ".ds-button{font:700 16px Nunito,sans-serif;cursor:pointer;color:var(--r2-leaf,#315746);min-height:48px;padding:10px 17px;border:1px solid var(--r2-line,#d3dacd);background:transparent;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:8px}.ds-button:hover{background:var(--r2-wash,#e9ecdf)}.ds-button[aria-pressed=true]{background:var(--r2-leaf,#315746);color:var(--r2-paper,#faf8f2);border-color:var(--r2-leaf,#315746)}.ds-button:disabled{opacity:.5;cursor:default}.ds-button:focus-visible{outline:3px solid var(--r2-focus,#9d513f);outline-offset:4px;}"
+    },
+    {
+      "name": "Selected inspection button",
+      "kind": "button",
+      "refersTo": "button-selected",
+      "description": "Pressed-state action with a solid leaf fill; selection remains explicit through aria-pressed.",
+      "html": "<button class=\"ds-button\" aria-pressed=\"true\">Page 4 · A gentle plan</button>",
+      "css": ".ds-button{font:700 16px Nunito,sans-serif;cursor:pointer;color:var(--r2-leaf,#315746);min-height:48px;padding:10px 17px;border:1px solid var(--r2-line,#d3dacd);background:transparent;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:8px}.ds-button:hover{background:var(--r2-wash,#e9ecdf)}.ds-button[aria-pressed=true]{background:var(--r2-leaf,#315746);color:var(--r2-paper,#faf8f2);border-color:var(--r2-leaf,#315746)}.ds-button:disabled{opacity:.5;cursor:default}.ds-button:focus-visible{outline:3px solid var(--r2-focus,#9d513f);outline-offset:4px;}"
+    },
+    {
+      "name": "Benchmark navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Wrapping semantic button row; no card or tab-runtime dependency.",
+      "html": "<nav class=\"ds-navigation\" aria-label=\"Benchmark views\"><button class=\"ds-button\" aria-pressed=\"true\">Story scenes</button><button class=\"ds-button\" aria-pressed=\"false\">Character references</button><button class=\"ds-button\" aria-pressed=\"false\">Environment</button></nav>",
+      "css": ".ds-button{font:700 16px Nunito,sans-serif;cursor:pointer;color:var(--r2-leaf,#315746);min-height:48px;padding:10px 17px;border:1px solid var(--r2-line,#d3dacd);background:transparent;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:8px}.ds-button:hover{background:var(--r2-wash,#e9ecdf)}.ds-button[aria-pressed=true]{background:var(--r2-leaf,#315746);color:var(--r2-paper,#faf8f2);border-color:var(--r2-leaf,#315746)}.ds-button:disabled{opacity:.5;cursor:default}.ds-button:focus-visible{outline:3px solid var(--r2-focus,#9d513f);outline-offset:4px;}.ds-navigation{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--r2-line,#d3dacd);padding-bottom:17px;margin-bottom:22px}.ds-navigation .ds-button{border:0;border-radius:7px;padding-inline:18px}@media(max-width:600px){.ds-navigation{gap:4px;margin-bottom:16px}.ds-navigation .ds-button{font-size:14px;padding:8px 11px}}"
+    },
+    {
+      "name": "Story language select",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "Actual native select, not a text-input pattern. Retains a visible label and minimum control height.",
+      "html": "<label class=\"ds-locale\">Story language<select class=\"ds-select\"><option>English</option><option>Tiếng Việt</option><option>Français</option><option>Español</option></select></label>",
+      "css": ".ds-locale{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;min-height:48px;font:15px Nunito,sans-serif;color:var(--r2-ink,#263f32);cursor:pointer}.ds-select{font:16px Nunito,sans-serif;min-height:48px;background:var(--r2-paper,#faf8f2);color:var(--r2-leaf,#315746);border:1px solid var(--r2-line,#d3dacd);border-radius:6px;padding:6px 12px}.ds-select:hover{background:var(--r2-paper,#faf8f2)}.ds-select:focus-visible{outline:3px solid var(--r2-focus,#9d513f);outline-offset:4px;}"
+    },
+    {
+      "name": "Labeled native checkbox",
+      "kind": "input",
+      "refersTo": "checkbox",
+      "description": "Layer, portrait and calm-motion inspection controls use a 20px native checkbox inside a minimum 48px label.",
+      "html": "<label class=\"ds-checkbox-label\"><input class=\"ds-checkbox\" type=\"checkbox\" checked>Portrait staging on wide screens</label>",
+      "css": ".ds-checkbox-label{display:flex;align-items:center;gap:9px;min-height:48px;font:15px Nunito,sans-serif;color:var(--r2-ink,#263f32);cursor:pointer}.ds-checkbox{accent-color:var(--r2-leaf,#315746);width:20px;height:20px;flex-shrink:0}.ds-checkbox-label:hover{cursor:pointer}.ds-checkbox:focus-visible{outline:3px solid var(--r2-focus,#9d513f);outline-offset:4px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A small living story stage",
+    "overview": "This is a scan-mode record of the isolated R2 art benchmark, awaiting the user's asset approval. It applies only to `frontend/r2.html`, `frontend/src/R2Benchmark.tsx`, `frontend/src/r2.css` and the corrected artwork in `frontend/public/art/r2/`. It does not adopt a new global app system or migrate the child journey. [PRODUCT.md](../../PRODUCT.md) supplies durable product constraints; [direction.md](direction.md) records the approved direction and this surface's brief.\n\nOriginal matte-clay, 3D-looking characters inhabit layered 2D scenery. Bobo is a brown dog with floppy ears and a blue scarf bearing a cream heart; Pip is a chestnut squirrel with a sculpted curled tail and woven flax belt. Their neutral crown-height relationship is approximately 65%, not a requirement that every crouched action have the same apparent height. Warm upper-left light, a wooden bridge, shallow stream and coral ribbon make the approved world recognizable.\n\nThe preview gives the artwork room and keeps adult inspection controls quiet. It uses existing Nunito and Lora rather than establishing a replacement typography system. The approved direction supplies the descriptive language here; no new concept roll or exact UI composition is claimed. The finish review cleared presentation for user art approval only, not production release or approval of the assets.",
+    "keyCharacteristics": [
+      "Matte-clay character volumes and tactile identifying accessories.",
+      "Paper and leaf controls surrounding the artwork.",
+      "Readable source prose beside or below a layered story stage.",
+      "Deliberate, manually controlled performance with a calm still alternative.",
+      "Explicit prototype provenance and separate adult review scope."
+    ],
+    "rules": [
+      {
+        "name": "The Heading-First Rule",
+        "body": "In this preview, source-page metadata follows the h2. There is no eyebrow or kicker above the story heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Grounded-Action Rule",
+        "body": "Keep the characters and props on the same believable bank with shared light; do not add decorative UI elevation to imitate the illustration's depth.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** treat this document as an R2-only record awaiting user asset approval.",
+      "**Do** preserve Bobo's blue heart scarf, Pip's woven belt, corrected matte-clay forms and shared upper-left light.",
+      "**Do** keep source-page metadata below the h2 and preserve the source story's page-4/page-6 distinction.",
+      "**Do** retain minimum 48px control heights, visible focus, manual frames and the reduced-motion still.",
+      "**Do** use dedicated portrait terrain and local actor placement to keep the narrative action visible.",
+      "**Do** retain authored-demo and development-benchmark disclosures."
+    ],
+    "donts": [
+      "**Don't** treat this prototype as a full-app redesign, global design adoption or user approval of the assets.",
+      "**Don't** invent cards, text fields or extra UI accents absent from the preview.",
+      "**Don't** promote scene coordinates, bell placement or this page's composition into global application rules.",
+      "**Don't** use continuous decorative motion beside the reading text.",
+      "**Don't** claim the prepared artwork or animation proves live AI accuracy, automated runtime generation or physically simulated knot construction."
+    ]
+  }
+}

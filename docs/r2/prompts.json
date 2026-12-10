@@ -1,0 +1,17 @@
+{
+  "tool": "built-in image_gen",
+  "parameters": {
+    "transparent_background": true,
+    "model": "not exposed",
+    "seed": "not exposed",
+    "size": "not configurable via tool"
+  },
+  "generations": [
+    {
+      "id": "reference",
+      "prompt": "Use case: stylized-concept. Asset type: original character reference sheet, development-time benchmark for Firefly Garden, a gentle storybook for ages 5–7.\nCreate a premium, beautifully art-directed matte-clay 3D-looking render of TWO ORIGINAL animal characters, full bodies, all on a genuinely TRANSPARENT background. A clean two-row, four-column model sheet, NO text, NO lines or labels. Row 1 Bobo in neutral front, neutral three-quarter facing right, right profile, rear three-quarter. Row 2 Pip in neutral front, neutral three-quarter facing right, right profile, rear three-quarter. Precisely aligned feet within each row, ample margin, consistent scale in every view. Pip's crown height is 65% of Bobo's crown height; his fluffy tail may extend above crown. Every cell has the same size.\nBobo: brown floppy-eared young dog with rounded muzzle, cream muzzle and small cream chest, deep chestnut long hanging ears, gentle dark brown expressive eyes with small upper-left catchlights, sculpted brow ridges, rounded broad paws, little curved tail, short soft limbs. Approximately 2.5 head units standing, appealing original silhouette, not a toy sphere stack. Wears a muted BLUE woven triangular scarf with one small cream HEART appliqué centered on its front. No other clothing. Same scarf construction across views.\nPip: smaller chestnut squirrel, creamy muzzle and belly, small rounded triangular squirrel ears, short rounded muzzle (not fox), expressive dark brown eyes, a lush sculpted curled fluffy tail with a clear gap from torso, tiny woven natural flax belt at waist, small tie at front. Approximately 2.4 head units excluding tail. Nimble and thoughtful, Bobo patient and kind. Animal paws, no human fingers.\nWarm afternoon broad soft light from UPPER LEFT; restrained cool fill, rich dimensional forms, tiny sculpted tufts, soft matte clay microtexture, rough woven accessories, no shiny plastic or realistic hair. Neutral closed-mouth attentive expressions, recognizable facial identity. No scenery, props, watermark, shadows on an opaque floor, extra animals, copyrighted characters. Sophisticated animated adventure character quality.",
+      "reference": "none",
+      "raw": "raw/reference.png"
+    }
+  ]
+}

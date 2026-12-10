@@ -81,12 +81,9 @@ def main():
             page = context.new_page()
             page.on("pageerror", lambda error: failures.append(str(error)))
             page.goto(url)
-            expect(page.locator("h1")).to_contain_text("Mỗi bạn nhỏ")
-            page.get_by_role("button", name="Cùng mở trang sách").click()
-            expect(page.get_by_role("dialog", name="Chào mừng đến khu vườn")).to_be_visible()
-            page.get_by_role("button", name="Bỏ qua", exact=True).click()
-            expect(page.locator(".guide-hint")).to_be_visible()
-            page.locator(".friend-card").first.click()
+            expect(page.locator("h1")).to_contain_text("Hôm nay, mình đi cùng ai?")
+            assert page.locator(".garden-friend").count() == 5
+            page.get_by_role("button", name="Chọn Thỏ Mimi", exact=True).click()
             expect(page.locator(".reader-page")).to_be_visible(timeout=90000)
             page.get_by_role("button", name="Nghe kể chuyện", exact=True).click()
             page.wait_for_function("document.querySelector('audio').currentTime > .2")
@@ -121,21 +118,40 @@ def main():
             page.set_viewport_size({"width": 390, "height": 844})
             page.screenshot(path=str(target / "home-mobile.png"), full_page=True)
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
-            page.locator(".friend-card").nth(2).click()
+            page.get_by_role("button", name="Chọn Chó Bobo", exact=True).click()
             expect(page.locator(".reader-page")).to_be_visible(timeout=90000)
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
             page.screenshot(path=str(target / "reader-mobile.png"), full_page=True)
+            page.get_by_role("button", name="Trang 4", exact=True).click()
+            expect(page.locator(".story-stage.page-4")).to_be_visible()
+            expect(page.locator(".scene-ribbon")).to_be_visible()
+            page.screenshot(path=str(target / "r3-problem-mobile.png"), full_page=True)
+            page.get_by_role("button", name="Trang 6", exact=True).click()
+            expect(page.locator(".story-stage.page-6")).to_be_visible()
+            action = page.get_by_role("button", name="Xem lại động tác của Pip", exact=True)
+            expect(action).to_be_disabled()
+            page.emulate_media(reduced_motion="no-preference")
+            action.click()
+            page.wait_for_function("document.querySelector('.scene-pip').src.endsWith('pip-action-2.webp')")
+            page.get_by_role("button", name="Tạm dừng hoạt cảnh", exact=True).click()
+            frame = page.locator(".scene-pip").get_attribute("src")
+            page.wait_for_timeout(500)
+            assert page.locator(".scene-pip").get_attribute("src") == frame
+            page.emulate_media(reduced_motion="reduce")
+            expect(action).to_be_disabled()
+            assert page.locator(".scene-pip").get_attribute("src").endswith("pip-action-4.webp")
+            page.screenshot(path=str(target / "r3-solution-mobile.png"), full_page=True)
             page.get_by_role("button", name="Xem cuốn sách", exact=True).click()
             expect(page.get_by_role("dialog", name="Thông tin cuốn sách")).to_be_visible()
-            expect(page.locator(".fixture-notice")).to_contain_text("soạn sẵn")
+            expect(page.locator(".fixture-notice").first).to_contain_text("soạn sẵn")
             assert not failures, failures
             browser.close()
         report = {
             "passed": True,
             "mode": "authored demo; zero paid API calls",
             "checks": [
-                "intro skip and contextual guide",
-                "friend -> automatic pipeline -> reader",
+                "immediate garden and all five accessible friends",
+                "friend -> prepared-book readiness -> reader, no new AI generation",
                 "recorded audio playback",
                 "measured word highlight",
                 "automatic page turn continuing playback",
@@ -143,9 +159,18 @@ def main():
                 "completion flower persisted",
                 "desktop 1440 and mobile 390 no horizontal overflow",
                 "adult inspector accessible on mobile",
+                "approved p4/p6 scenes integrated in actual reader",
+                "four-frame performance pause and live reduced-motion static fallback",
                 "no browser runtime errors",
             ],
-            "screenshots": ["home-desktop.png", "home-mobile.png", "reader-desktop.png", "reader-mobile.png"],
+            "screenshots": [
+                "home-desktop.png",
+                "home-mobile.png",
+                "reader-desktop.png",
+                "reader-mobile.png",
+                "r3-problem-mobile.png",
+                "r3-solution-mobile.png",
+            ],
         }
         (target / "report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
         print(json.dumps(report, ensure_ascii=True, indent=2))

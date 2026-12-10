@@ -1,0 +1,508 @@
+{
+  "usage": "authored presentation assets, not runtime AI outputs",
+  "tool": "Pillow WebP encoding; no generative API",
+  "quality": 92,
+  "alpha_quality": 100,
+  "originals_preserved": true,
+  "assets": {
+    "bobo-1.webp": {
+      "source": "frontend/public/art/r2/bobo-1.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 38704,
+      "sha256": "f4c3e628de2350362803b4633288e8c2ad117b5187f9e64752398829e03d8888"
+    },
+    "bobo-1-320.webp": {
+      "source": "frontend/public/art/r2/bobo-1.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 20802,
+      "sha256": "72272e1a538c01ef07a703fbfb8fefbe5db7d89b2d802c6d2e5fbb69a7c775dc"
+    },
+    "bobo-2.webp": {
+      "source": "frontend/public/art/r2/bobo-2.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 41446,
+      "sha256": "5fe4bf8047d6f0050afd95909954734144190a8a89cf3eabda66cc913b9d9a4b"
+    },
+    "bobo-2-320.webp": {
+      "source": "frontend/public/art/r2/bobo-2.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 21864,
+      "sha256": "a09d566f31eae22a555953c4802b4b1e77cacc528dc59af88effac5a49d44618"
+    },
+    "bobo-3.webp": {
+      "source": "frontend/public/art/r2/bobo-3.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 45772,
+      "sha256": "4d9fbb534f10381b7dc4fa3bc3eeafceb3664b3bf986f3d4db2211bf6832bed1"
+    },
+    "bobo-3-320.webp": {
+      "source": "frontend/public/art/r2/bobo-3.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 24610,
+      "sha256": "52b21841fd501e97563a7823e112569772b0831cb1bd51fbaf619beef510f4c7"
+    },
+    "bobo-4.webp": {
+      "source": "frontend/public/art/r2/bobo-4.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 39262,
+      "sha256": "d709809981026774a9a0ff933cffdb3f9eece94614c2a5767c9aac5fc048621b"
+    },
+    "bobo-4-320.webp": {
+      "source": "frontend/public/art/r2/bobo-4.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 21240,
+      "sha256": "867c62878c8c895a45474fa2eca6c30738baa0f9feb1b8860f1bed683a39e72c"
+    },
+    "bobo-5.webp": {
+      "source": "frontend/public/art/r2/bobo-5.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 40160,
+      "sha256": "07d9901045e659bac8d21a470ce6815d9b153bc0fe825989fc9a50416fd240b1"
+    },
+    "bobo-5-320.webp": {
+      "source": "frontend/public/art/r2/bobo-5.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 21410,
+      "sha256": "5a2fda0e472aac12ba9f8c9c80917ba71698032fdd34e44588c7658180e49341"
+    },
+    "bobo-6.webp": {
+      "source": "frontend/public/art/r2/bobo-6.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 43304,
+      "sha256": "611e567a1bb31c8e5afb236baf08f7670af0e3ee47695e49787d6e0c2a0bbbbf"
+    },
+    "bobo-6-320.webp": {
+      "source": "frontend/public/art/r2/bobo-6.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 22992,
+      "sha256": "9d899427077177e58510d597ca7c7c27c706b0ff4d93c2100318bb02fe8f4186"
+    },
+    "bobo-7.webp": {
+      "source": "frontend/public/art/r2/bobo-7.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 41506,
+      "sha256": "f95ee7310fe398eb3eb3a0360439ba707112be5996f4231a165bafe7d33972f8"
+    },
+    "bobo-7-320.webp": {
+      "source": "frontend/public/art/r2/bobo-7.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 22468,
+      "sha256": "478c153716112586859cc41d1e244c257277429940296a8ba94345383bf8abb1"
+    },
+    "bobo-8.webp": {
+      "source": "frontend/public/art/r2/bobo-8.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 41826,
+      "sha256": "f90e243853fce51ae3f4eaf13b2332a78545cba4ec66ccab86254fd5cbaa978d"
+    },
+    "bobo-8-320.webp": {
+      "source": "frontend/public/art/r2/bobo-8.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 22338,
+      "sha256": "12a7239dd5505f6be7f2db8767a6c8b4adff7d365a11a4136960123a81a765f0"
+    },
+    "pip-1.webp": {
+      "source": "frontend/public/art/r2/pip-1.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 48378,
+      "sha256": "f321310518e90a252b9845780818129d8a7367ce2f192de619f523e748f1a4a4"
+    },
+    "pip-1-320.webp": {
+      "source": "frontend/public/art/r2/pip-1.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 24958,
+      "sha256": "1a9cc8be84f42a601e1f07eccafc3c7073b981bafe56aa491f67d9ce8ecaa313"
+    },
+    "pip-2.webp": {
+      "source": "frontend/public/art/r2/pip-2.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 53312,
+      "sha256": "ddf178b25b68a8518789bdfdadb3a0a8dcba1914470bc778ed4d7bbe25ee2dc6"
+    },
+    "pip-2-320.webp": {
+      "source": "frontend/public/art/r2/pip-2.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 26994,
+      "sha256": "b4c040bfa4c2664d7256c048ba63b19ba847c776d99d49c1a036c4bf4d6cec2d"
+    },
+    "pip-3.webp": {
+      "source": "frontend/public/art/r2/pip-3.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 50884,
+      "sha256": "d275f3507e8eeaf893306f732562b263e8b00acebbf7dbb73eec414fb426e71c"
+    },
+    "pip-3-320.webp": {
+      "source": "frontend/public/art/r2/pip-3.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 25790,
+      "sha256": "2bf6ccbe9e9b6c9baabc9bc753373312d2ec3d2ea098afee6e68f2c42ce5a137"
+    },
+    "pip-4.webp": {
+      "source": "frontend/public/art/r2/pip-4.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 50192,
+      "sha256": "05a69b41563cd7773be754f2467e6bbc4b92154d8f4dc2b6e86e464c4042e700"
+    },
+    "pip-4-320.webp": {
+      "source": "frontend/public/art/r2/pip-4.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 25304,
+      "sha256": "0cbe15db46e097a83e986e08078df12d1cf7e8e3e98c7d4a6cbf906a56fab8e6"
+    },
+    "pip-5.webp": {
+      "source": "frontend/public/art/r2/pip-5.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 68494,
+      "sha256": "23f4ac3121051baac4981668fc622913bd09ead7cc8bf4959eef1058d905d394"
+    },
+    "pip-5-320.webp": {
+      "source": "frontend/public/art/r2/pip-5.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 34054,
+      "sha256": "15a7ed74d8598d141b7b33fdbe4b63b9ef7677a9238abb34b2dcd111e4eb3293"
+    },
+    "pip-6.webp": {
+      "source": "frontend/public/art/r2/pip-6.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 48042,
+      "sha256": "923722cb2e0981235aaae8ff38fac00f54ac1236f832665662ecb9d0f61edc12"
+    },
+    "pip-6-320.webp": {
+      "source": "frontend/public/art/r2/pip-6.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 25134,
+      "sha256": "dda93b06fd4aace8fe119a02b68658640af06f31b097fe7753bcfe5b16a763d9"
+    },
+    "pip-7.webp": {
+      "source": "frontend/public/art/r2/pip-7.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 56638,
+      "sha256": "c81ec826a1421f52015a890d0e00a255ddfe26ad0d7d8f5ebbac9295f984d356"
+    },
+    "pip-7-320.webp": {
+      "source": "frontend/public/art/r2/pip-7.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 28520,
+      "sha256": "761a9986d33bf5dd6752a766295f07a6c3ff0fbeb9f2d6066a6d22ecabc5d70c"
+    },
+    "pip-8.webp": {
+      "source": "frontend/public/art/r2/pip-8.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 45868,
+      "sha256": "dd1a357b090da770d72b31bdae1392cf91705e22aa0384da6e459091e92fce8a"
+    },
+    "pip-8-320.webp": {
+      "source": "frontend/public/art/r2/pip-8.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 23732,
+      "sha256": "3a91afe236155a09454f79579705a45a13d2691f06eefa6a16b68fd344c90165"
+    },
+    "pip-action-1.webp": {
+      "source": "frontend/public/art/r2/pip-action-1.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 49624,
+      "sha256": "c3f17428ad08d0e979e6ccbe8f350b5e01e5d820fd73dee85bf4412934adbc52"
+    },
+    "pip-action-1-320.webp": {
+      "source": "frontend/public/art/r2/pip-action-1.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 25442,
+      "sha256": "096bd3e22a14c5e68ab3fdc224dc1068d65a4f964c2cb6402a448be9c95b97a0"
+    },
+    "pip-action-2.webp": {
+      "source": "frontend/public/art/r2/pip-action-2.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 50516,
+      "sha256": "e44e34367e094903cece07e5f604ebbea9fb8e0ac2954d2e216abd6de1567e7e"
+    },
+    "pip-action-2-320.webp": {
+      "source": "frontend/public/art/r2/pip-action-2.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 26272,
+      "sha256": "5b1f1bada31671d39018f71d1989fe2165a208f604bf8fae651514f22f083ce4"
+    },
+    "pip-action-3.webp": {
+      "source": "frontend/public/art/r2/pip-action-3.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 50834,
+      "sha256": "0b8d07dbea08afec3629c0cf1301cf543ea3da948cfc04b5625c63153ba2eed5"
+    },
+    "pip-action-3-320.webp": {
+      "source": "frontend/public/art/r2/pip-action-3.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 26218,
+      "sha256": "c174192246ad7ae8869d5b711ef43f3d8a1accb37eda2930f54b59619d8d2e5b"
+    },
+    "pip-action-4.webp": {
+      "source": "frontend/public/art/r2/pip-action-4.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 48986,
+      "sha256": "9d2556ac7ce23e83706ba1c11df79d4cd0a4f87b8a0a1a381e16df8dd45c25f8"
+    },
+    "pip-action-4-320.webp": {
+      "source": "frontend/public/art/r2/pip-action-4.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 25046,
+      "sha256": "1872f1203a92ad80a562565b1d72058b1808e9474f1f6e7b20266cdee1d1e986"
+    },
+    "bobo-support-1.webp": {
+      "source": "frontend/public/art/r2/bobo-support-1.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 33624,
+      "sha256": "549d2169c9fd95000cca02f0feafd2c072f6e12621fb534ca23039b94eaa429b"
+    },
+    "bobo-support-1-320.webp": {
+      "source": "frontend/public/art/r2/bobo-support-1.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 19288,
+      "sha256": "cd69f6df054ca6ac1f157331630dde575aaf99b369cbccc131758a942277ce07"
+    },
+    "ribbon.webp": {
+      "source": "frontend/public/art/r2/ribbon.png",
+      "width": 512,
+      "height": 145,
+      "bytes": 27706,
+      "sha256": "527805300ae027f9759ca671c6e59145c1cdeb6381e47300fd06ab109ec2645a"
+    },
+    "ribbon-320.webp": {
+      "source": "frontend/public/art/r2/ribbon.png",
+      "width": 320,
+      "height": 91,
+      "bytes": 13112,
+      "sha256": "b01a86a529581e393ba5ac2bb3acfb02d914d26ea8949a78a054ac1e46b71152"
+    },
+    "bell.webp": {
+      "source": "frontend/public/art/r2/bell.png",
+      "width": 311,
+      "height": 378,
+      "bytes": 41348,
+      "sha256": "8d6b2d6d27fe3105368c084fcd25c49815f12dcf673670c78b141ae05f9644a9"
+    },
+    "bell-320.webp": {
+      "source": "frontend/public/art/r2/bell.png",
+      "width": 311,
+      "height": 378,
+      "bytes": 41348,
+      "sha256": "8d6b2d6d27fe3105368c084fcd25c49815f12dcf673670c78b141ae05f9644a9"
+    },
+    "forest-768.webp": {
+      "source": "frontend/public/art/r2/forest.png",
+      "width": 768,
+      "height": 512,
+      "bytes": 61086,
+      "sha256": "dfdfcf8588edd626cfd0090e67349b5ab2551b4671f0fa9f88199d288aa4df24"
+    },
+    "forest-1280.webp": {
+      "source": "frontend/public/art/r2/forest.png",
+      "width": 1280,
+      "height": 853,
+      "bytes": 128810,
+      "sha256": "a1f448e00e5fc45a5202fc2ecab4c61a6393bf875751f2add643b68e5cfbd3d5"
+    },
+    "terrain-768.webp": {
+      "source": "frontend/public/art/r2/terrain.png",
+      "width": 768,
+      "height": 512,
+      "bytes": 156520,
+      "sha256": "2aa4d9720c6f1cc896a60d00ed795d020de0c28e8de04cdee88f6448f6da7601"
+    },
+    "terrain-1280.webp": {
+      "source": "frontend/public/art/r2/terrain.png",
+      "width": 1280,
+      "height": 853,
+      "bytes": 364448,
+      "sha256": "de4e10ba1dd535fd5a46e9e0b2f7a31193aa233c1aa54bd2dfb6760957844316"
+    },
+    "foreground-768.webp": {
+      "source": "frontend/public/art/r2/foreground.png",
+      "width": 768,
+      "height": 512,
+      "bytes": 35784,
+      "sha256": "3daf4497cd9423a39774d28a816b63c2b9a4fabe866dc3107f0d6afeb1b938e1"
+    },
+    "foreground-1280.webp": {
+      "source": "frontend/public/art/r2/foreground.png",
+      "width": 1280,
+      "height": 853,
+      "bytes": 82042,
+      "sha256": "de0a0f9bf01b72e3aabf8c6e98f8ee3a78d1559f107a148a86324c3bd79de822"
+    },
+    "terrain-portrait-480.webp": {
+      "source": "frontend/public/art/r2/terrain-portrait.png",
+      "width": 480,
+      "height": 600,
+      "bytes": 118122,
+      "sha256": "0c0f3c0358dc4757199974217a05a40eade1972f539c16ba3615239e5ae230a3"
+    },
+    "terrain-portrait-768.webp": {
+      "source": "frontend/public/art/r2/terrain-portrait.png",
+      "width": 768,
+      "height": 960,
+      "bytes": 294432,
+      "sha256": "f8da7ae3e1c12507a6404b15125341a30c56aac30d5446325501701a665f3b0a"
+    },
+    "mimi-1-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col1 row1; shared scale1.0208816705336428; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 20722,
+      "sha256": "0c290da5c6b93b988f4384b8e8666d6940c832d6f83d117310bda83f6d7b7b5d"
+    },
+    "mimi-1.webp": {
+      "source": "docs/r3/raw/garden-friends.png col1 row1; shared scale1.0208816705336428; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 40354,
+      "sha256": "a7ddca3370842aeb6c8678cddeb10051c7371efb3ab6e470b0e606268f0b068e"
+    },
+    "mimi-2-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col1 row2; shared scale1.0208816705336428; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 25092,
+      "sha256": "c6b2be001cbdb4266ed4f0af3203b5013189e28d49632d146050f96e3b1ab516"
+    },
+    "mimi-2.webp": {
+      "source": "docs/r3/raw/garden-friends.png col1 row2; shared scale1.0208816705336428; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 47792,
+      "sha256": "78716ef0438181566b7f2a3b0f32de5bd911bab7c0bb29fb5ebc738c3e84c328"
+    },
+    "nori-1-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col2 row1; shared scale1.0501193317422435; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 25392,
+      "sha256": "6cde243da6f9052d11f59e619ba9266ffe2b62359e7d4a607c11a420c270c88a"
+    },
+    "nori-1.webp": {
+      "source": "docs/r3/raw/garden-friends.png col2 row1; shared scale1.0501193317422435; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 48524,
+      "sha256": "f629881b4d7bc74b930985dbf71cf1c6296a60fd09822458447ecdcd28422e1c"
+    },
+    "nori-2-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col2 row2; shared scale1.0501193317422435; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 27778,
+      "sha256": "dffb5001d028a54c61f5899a39c9ca66e1d0ab84caf90cb73a7935ce963a73b3"
+    },
+    "nori-2.webp": {
+      "source": "docs/r3/raw/garden-friends.png col2 row2; shared scale1.0501193317422435; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 54672,
+      "sha256": "369c4303c7866a1716c72fe576e2aec016afaac2fc7e1e3420664b0680779079"
+    },
+    "lulu-1-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col3 row1; shared scale1.035294117647059; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 22102,
+      "sha256": "27ee804e43ea96848625ada8af4582c3f3a892b9c74d0e72995248916b85a139"
+    },
+    "lulu-1.webp": {
+      "source": "docs/r3/raw/garden-friends.png col3 row1; shared scale1.035294117647059; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 42168,
+      "sha256": "37a540cb9791b751f170b0b7778eb238d64da40a1895c15425830c517db716f7"
+    },
+    "lulu-2-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col3 row2; shared scale1.035294117647059; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 27430,
+      "sha256": "2634c0de56dbe5419d76312c31a5d7e6f4f5e0664b7de8d554c9d461eac26852"
+    },
+    "lulu-2.webp": {
+      "source": "docs/r3/raw/garden-friends.png col3 row2; shared scale1.035294117647059; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 53332,
+      "sha256": "9bde23ae0524723d6bb133f47c6b8b4025f51964f8c76cc1ad3d4248158ce4ec"
+    },
+    "tilo-1-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col4 row1; shared scale1.1827956989247312; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 24486,
+      "sha256": "d090a391b8608929074c8821509d162cea93cf1bb4b24e00447ab475357fed4f"
+    },
+    "tilo-1.webp": {
+      "source": "docs/r3/raw/garden-friends.png col4 row1; shared scale1.1827956989247312; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 45800,
+      "sha256": "2ff8fd8a496f24b0b2d01c9a7dd1690c3126e872a8f0a3151275895247e8115c"
+    },
+    "tilo-2-320.webp": {
+      "source": "docs/r3/raw/garden-friends.png col4 row2; shared scale1.1827956989247312; anchor256,480",
+      "width": 320,
+      "height": 320,
+      "bytes": 27962,
+      "sha256": "6c26046f739a0269aea856610c7099f98a926e5c72ccefcd8880fb58f9098c22"
+    },
+    "tilo-2.webp": {
+      "source": "docs/r3/raw/garden-friends.png col4 row2; shared scale1.1827956989247312; anchor256,480",
+      "width": 512,
+      "height": 512,
+      "bytes": 52246,
+      "sha256": "c3e79f195eb9e81e1e150df46f7bad67dc418b7138dc11e58cb3d541f2f8922d"
+    }
+  },
+  "page4": {
+    "png_before_bytes": 6107917,
+    "webp_after_bytes": 753008
+  },
+  "page6": {
+    "png_before_bytes": 5714968,
+    "webp_static_bytes": 657910,
+    "webp_all_frames_bytes": 808884
+  }
+}

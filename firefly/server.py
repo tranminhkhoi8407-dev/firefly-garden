@@ -44,6 +44,10 @@ def create_app(config: dict, output: Path) -> FastAPI:
 
     @asynccontextmanager
     async def lifespan(app):
+        if config["mode"] == "demo" and config.get("demo_narration", {}).get("provider") == "neural":
+            from .neural_demo_audio import upgrade_demo_books
+
+            upgrade_demo_books(output, config)
         for file in jobs.glob("*.json"):
             job = read_json(file)
             if job["status"] in {"queued", "running"}:
@@ -115,6 +119,32 @@ def create_app(config: dict, output: Path) -> FastAPI:
     def list_photos():
         return [{k: v for k, v in r.items() if k != "path"} for r in photos()]
 
+    @app.get("/api/demo/readiness")
+    def demo_readiness():
+        from .demo_readiness import prepared_book_ready
+
+        ready = []
+        if config["mode"] == "demo":
+            for ident, (folder, result) in books().items():
+                if prepared_book_ready(folder, result):
+                    ready.append((ident, result))
+        rows = []
+        for photo in photos():
+            checksum = digest(photo["path"].read_bytes()) if photo["path"].is_file() else None
+            match = next(
+                (ident for ident, book in ready if checksum and book.get("input_sha256") == checksum), None
+            )
+            rows.append(
+                {
+                    "photo_id": photo["id"],
+                    "main_id": photo.get("main_id"),
+                    "status": "ready" if match else "unavailable",
+                    "book_id": match,
+                    "reason": None if match else "prepared_demo_unavailable",
+                }
+            )
+        return {"mode": config["mode"], "photos": rows, "source": "prepared_authored_demo"}
+
     @app.get("/api/photos/{ident}/image")
     def photo_file(ident: str):
         row = next((r for r in photos() if r["id"] == ident), None)
@@ -154,6 +184,9 @@ def create_app(config: dict, output: Path) -> FastAPI:
             "result": result,
             "stories": {k: read_json(folder / v) for k, v in result["story_files"].items()},
             "audio": read_json(folder / "audio-manifest.json"),
+            "character_audio": read_json(folder / "audio-manifest-character.json")
+            if (folder / "audio-manifest-character.json").exists()
+            else None,
             "quality": {p.parent.name: read_json(p) for p in (folder / "quality").glob("*/result.json")},
             "back_translations": {p.stem: read_json(p) for p in (folder / "back-translation").glob("*.json")},
             "files_url": f"/api/books/{ident}/files/",

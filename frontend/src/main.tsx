@@ -14,6 +14,7 @@ import "@fontsource/lora/latin-500-italic.css";
 import "@fontsource/lora/vietnamese-500-italic.css";
 import App from "./App";
 import "./style.css";
+import "./r3.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>

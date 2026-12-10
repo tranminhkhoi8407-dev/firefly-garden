@@ -1,0 +1,20 @@
+[
+  {
+    "id": "terrain-portrait",
+    "prompt": "Use case: illustration-story. EDIT TARGET supplied original landscape Stream Bridge environment. Make a PORTRAIT 4:5 recomposition for the SAME setting and upper-left warm afternoon light, premium dimensional matte storybook look. Genuinely transparent sky/distant forest behind mid-ground vegetation; keep all near terrain opaque.\nThis is intentional mobile staging, NOT a center crop. Preserve low warm wooden bridge, shallow clear turquoise brook, safe sandy near bank, gentle foliage, sparse flowers. Fit entire essential geography: bridge in UPPER MIDDLE third, low near support at x65% y40%, small mossy stone ribbon ledge at x82–93% y53–58%, separated by a visible shallow narrow water GAP from near bank. The coral ribbon will be overlaid at x77–95%, y53–59%; do NOT paint ribbon. Sand action plane broad lower half, Bobo will stand x5–45% y60–85%, Pip x48–76% y68–85%, do not add animals. Keep corners sparse, quiet stage, left tree branch framing upper left, distant trees removed to transparent alpha. No opaque green halo over distant forest area. Same coherent three-quarter perspective, not isometric, not cliff or waterfall. No props, text, animals, magic or watermark. Storytelling geography and eye/prop readability matter more than dense detail.",
+    "references": [
+      "raw/environment-master.png"
+    ],
+    "transparent_background": true,
+    "raw": "raw/terrain-portrait.png"
+  },
+  {
+    "id": "bobo-support",
+    "prompt": "Use case: identity-preserve. Identity reference: the brown floppy-eared dog Bobo in supplied reference sheet. Create ONE full-body transparent cutout of SAME Bobo, three-quarter facing RIGHT, same matte clay dimensional finish, brown coat, chestnut long drooping ears, cream muzzle/chest, muted BLUE triangular woven scarf with centered cream HEART, short limbs, broad paws, small curled tail. Same upper-left warm afternoon light, same 2.5-head proportion. All paws naturally grounded. Bobo is calmly WATCHING smaller squirrel Pip work on a knot just offscreen at ground level to his lower RIGHT: tilt head DOWN a little, pupils clearly aimed LOWER RIGHT, eyebrows gently attentive, small closed-mouth supportive smile. He is NOT tying or holding any prop, no paw lift or thinking paw to chin. Quiet supportive stance, only Bobo visible, no other character or props. No scenery, text, floor or opaque shadows, no human fingers. Match reference species, color, face, accessories exactly, expressive kind original character.",
+    "references": [
+      "raw/reference.png"
+    ],
+    "transparent_background": true,
+    "raw": "raw/bobo-support.png"
+  }
+]

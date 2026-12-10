@@ -1,4 +1,4 @@
-"""Build three labeled, free demonstration books; export compact presentation copies."""
+"""Build five authored books with native character narration; export presentation copies."""
 
 from __future__ import annotations
 
@@ -15,10 +15,12 @@ from firefly.storage import write_json
 
 
 def main():
-    inputs = [ROOT / f"data/photos/{name}.jpg" for name in ["rabbit-white", "cat-orange", "dog-brown"]]
+    names = ["rabbit-white", "cat-orange", "dog-brown", "duck-yellow", "turtle-brown"]
+    inputs = [ROOT / f"data/photos/{name}.jpg" for name in names]
     working = ROOT / "outputs/demo"
-    summary = run_batch(inputs, working, load_config(ROOT / "config/demo.json"))
-    if summary["completed"] != 3:
+    config = load_config(ROOT / "config/demo-prepare.json")
+    summary = run_batch(inputs, working, config)
+    if summary["completed"] != len(inputs):
         raise RuntimeError(json.dumps(summary, ensure_ascii=True))
     destination = ROOT / "samples/demo"
     destination.mkdir(parents=True, exist_ok=True)
@@ -34,31 +36,71 @@ def main():
             dest = target / file.relative_to(source)
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(file, dest)
-        manifest = json.loads((source / "audio-manifest.json").read_text(encoding="utf-8"))
-        for page in manifest["pages"]:
-            if not page["file"]:
-                raise RuntimeError("Install demo extra to export actual recorded audio.")
-            audio_source = source / page["file"]
-            audio_target = target / Path(page["file"]).with_suffix(".mp3")
-            audio_target.parent.mkdir(parents=True, exist_ok=True)
-            subprocess.run(
-                [
-                    ffmpeg_executable(),
-                    "-v",
-                    "error",
-                    "-y",
-                    "-i",
-                    str(audio_source),
-                    "-codec:a",
-                    "libmp3lame",
-                    "-b:a",
-                    "64k",
-                    str(audio_target),
-                ],
-                check=True,
-            )
-            page["file"] = audio_target.relative_to(target).as_posix()
-        write_json(target / "audio-manifest.json", manifest)
+        exported = {}
+        for manifest_name in ["audio-manifest.json", "audio-manifest-character.json"]:
+            manifest = json.loads((source / manifest_name).read_text(encoding="utf-8"))
+            for page in manifest["pages"]:
+                if not page["file"]:
+                    raise RuntimeError("Recorded narration is required")
+                audio_source = source / page["file"]
+                audio_target = target / Path(page["file"]).with_suffix(".mp3")
+                audio_target.parent.mkdir(parents=True, exist_ok=True)
+                if audio_source.suffix == ".mp3":
+                    shutil.copy2(audio_source, audio_target)
+                else:
+                    subprocess.run(
+                        [
+                            ffmpeg_executable(),
+                            "-v",
+                            "error",
+                            "-y",
+                            "-i",
+                            str(audio_source),
+                            "-codec:a",
+                            "libmp3lame",
+                            "-b:a",
+                            "64k",
+                            str(audio_target),
+                        ],
+                        check=True,
+                    )
+                page["file"] = audio_target.relative_to(target).as_posix()
+            write_json(target / manifest_name, manifest)
+            exported[manifest_name] = manifest
+        manifest = exported["audio-manifest.json"]
+        proof = json.loads((target / "character-voice.json").read_text(encoding="utf-8"))
+        from firefly.storage import digest
+
+        proof["source_manifest_hash"] = digest(manifest)
+        proof["files"] = {
+            p["file"]: digest((target / p["file"]).read_bytes())
+            for p in exported["audio-manifest-character.json"]["pages"]
+        }
+        write_json(target / "character-voice.json", proof)
+        referenced = {p["file"] for m in exported.values() for p in m["pages"]}
+        # Remove only superseded generated recordings inside this export folder.
+        for old in (target / "audio").rglob("*.mp3"):
+            if (
+                old.resolve().is_relative_to(target.resolve())
+                and old.relative_to(target).as_posix() not in referenced
+            ):
+                old.unlink()
+        from firefly.config import world
+        from firefly.models import AudioManifest, Story
+        from firefly.neural_demo_audio import save_provenance, signature
+
+        stories_typed = {
+            lang: Story.model_validate_json((source / path).read_text(encoding="utf-8"))
+            for lang, path in json.loads((source / "result.json").read_text(encoding="utf-8"))[
+                "story_files"
+            ].items()
+        }
+        save_provenance(
+            target,
+            AudioManifest.model_validate(manifest),
+            config["demo_narration"],
+            signature(stories_typed, world(), config),
+        )
         result = json.loads((target / "result.json").read_text(encoding="utf-8"))
         stories = {
             lang: json.loads((target / path).read_text(encoding="utf-8"))
@@ -66,7 +108,9 @@ def main():
         }
         render_viewer(target, result, stories, manifest)
     write_json(destination / "batch-summary.json", summary)
-    print("Exported 3 authored books, 12 story JSON files and 96 recorded page clips. No paid API calls.")
+    print(
+        f"Exported {len(inputs)} authored books and {len(inputs) * 32} neural page clips. Narration preparation is budgeted; playback uses saved files."
+    )
 
 
 if __name__ == "__main__":

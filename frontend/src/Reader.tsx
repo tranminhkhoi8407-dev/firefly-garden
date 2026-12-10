@@ -5,8 +5,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Compass,
-  Flower2,
-  Leaf,
   MapPin,
   Pause,
   Play,
@@ -16,6 +14,7 @@ import {
 } from "lucide-react";
 import { FRIENDS, save, stored } from "./shared";
 import type { Book, World } from "./types";
+import StoryScene from "./StoryScene";
 
 export default function Reader({
   book,
@@ -25,6 +24,8 @@ export default function Reader({
   onComplete,
   onInspect,
   onError,
+  characterVoice = true,
+  suspended = false,
 }: {
   book: Book;
   world: World | null;
@@ -33,60 +34,102 @@ export default function Reader({
   onComplete: () => void;
   onInspect: () => void;
   onError: (message: string) => void;
+  characterVoice?: boolean;
+  suspended?: boolean;
 }) {
   const [page, setPage] = useState(0),
     [playing, setPlaying] = useState(false),
     [word, setWord] = useState(-1),
     [auto, setAuto] = useState(true),
+    [loading, setLoading] = useState(false),
+    [mediaError, setMediaError] = useState(""),
     [guide, setGuide] = useState(!stored("firefly-listened", false));
+  const [performanceCue, setPerformanceCue] = useState(0);
   const audio = useRef<HTMLAudioElement>(null),
     pendingPlay = useRef(false),
     utterance = useRef<SpeechSynthesisUtterance | null>(null);
-  const story = book.stories[locale] || book.stories.vi,
+  const attempt = useRef(0),
+    blocked = useRef(suspended);
+  blocked.current = suspended;
+  const storyLocale = book.stories[locale]
+    ? locale
+    : book.stories.vi
+      ? "vi"
+      : Object.keys(book.stories)[0];
+  const story = book.stories[storyLocale],
     current = story.pages[page],
-    clip = book.audio.pages.find(
-      (c) => c.language === locale && c.page === page + 1,
-    );
+    clip = (
+      characterVoice ? book.character_audio || book.audio : book.audio
+    ).pages.find((c) => c.language === storyLocale && c.page === page + 1);
   const friend = FRIENDS.find((f) => f.id === story.main_id) || FRIENDS[0];
   const file = (path: string) => book.files_url + path;
   const area = (id: string) =>
-    world?.areas.find((a) => a.id === id)?.locales[locale]?.name ||
+    world?.areas.find((a) => a.id === id)?.locales[storyLocale]?.name ||
     id.replaceAll("_", " ");
   function stop() {
+    attempt.current += 1;
     audio.current?.pause();
+    if (utterance.current) utterance.current.onend = null;
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     setPlaying(false);
+    setLoading(false);
     pendingPlay.current = false;
   }
   function ended() {
+    if (blocked.current) return;
     setPlaying(false);
     setWord(-1);
-    if (auto && page < 7) {
+    if (auto && page < story.pages.length - 1) {
       pendingPlay.current = true;
       setPage((p) => p + 1);
-    } else if (page === 7) onComplete();
+    } else if (page === story.pages.length - 1) onComplete();
   }
-  function play(force = false) {
+  function play(force = false, reload = false) {
+    if (blocked.current) return;
     setGuide(false);
     save("firefly-listened", true);
-    if (playing && !force) {
+    if ((playing || loading) && !force) {
       stop();
       return;
     }
+    const request = ++attempt.current;
     if (clip?.file) {
-      void audio.current
-        ?.play()
-        .then(() => setPlaying(true))
-        .catch(() => onError("Chạm nút nghe thêm một lần để mở giọng kể nhé."));
+      const element = audio.current;
+      if (!element) return;
+      if (reload || element.error) element.load();
+      setMediaError("");
+      setLoading(true);
+      void element
+        .play()
+        .then(() => {
+          if (attempt.current !== request || blocked.current) return;
+          setLoading(false);
+          setPlaying(true);
+        })
+        .catch((error: DOMException) => {
+          if (attempt.current !== request || blocked.current) return;
+          setPlaying(false);
+          setLoading(false);
+          if (error.name !== "AbortError")
+            setMediaError(
+              error.name === "NotAllowedError"
+                ? "Thiết bị đang chờ bé chạm nút nghe. Mình thử lại nhé."
+                : "Giọng kể chưa tải được. Kiểm tra kết nối rồi thử tải lại; bé vẫn có thể đọc và chuyển trang.",
+            );
+        });
     } else if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(
         current.segments.map((s) => s.text).join(" "),
       );
-      u.lang = { vi: "vi-VN", en: "en-US" }[locale] || locale;
+      u.lang = { vi: "vi-VN", en: "en-US" }[storyLocale] || storyLocale;
       u.rate = 0.85;
-      u.onend = ended;
-      u.onerror = () => setPlaying(false);
+      u.onend = () => {
+        if (attempt.current === request) ended();
+      };
+      u.onerror = () => {
+        if (attempt.current === request) setPlaying(false);
+      };
       utterance.current = u;
       window.speechSynthesis.speak(u);
       setPlaying(true);
@@ -97,20 +140,36 @@ export default function Reader({
   }
   useEffect(() => {
     const element = audio.current;
+    attempt.current += 1;
     element?.pause();
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    window.scrollTo({ top: 0, behavior: "instant" });
     setPlaying(false);
     setWord(-1);
+    setMediaError("");
+    setLoading(false);
     if (pendingPlay.current) {
       pendingPlay.current = false;
-      const t = setTimeout(() => play(true), 100);
-      return () => clearTimeout(t);
+      const t = setTimeout(() => {
+        if (!blocked.current) play(true);
+      }, 100);
+      return () => {
+        clearTimeout(t);
+        attempt.current += 1;
+        element?.pause();
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      };
     }
     return () => {
+      attempt.current += 1;
       element?.pause();
+      if (utterance.current) utterance.current.onend = null;
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     };
-  }, [book.id, page, locale]);
+  }, [book.id, page, storyLocale, characterVoice]);
+  useEffect(() => {
+    if (suspended) stop();
+  }, [suspended]);
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
       if (
@@ -132,7 +191,6 @@ export default function Reader({
     return () => window.removeEventListener("keydown", key);
   }, [page]);
   let index = 0;
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   return (
     <main className="reader-page">
       <div className="reader-topline">
@@ -146,7 +204,7 @@ export default function Reader({
           <ArrowLeft size={18} />
           Về khu vườn
         </button>
-        <span>
+        <span lang={storyLocale}>
           <BookOpen size={15} />
           {story.title}
         </span>
@@ -160,44 +218,29 @@ export default function Reader({
         </button>
       </div>
       <div className="book-layout">
-        <div className={"picture-page " + friend.tone}>
-          <span className="picture-kicker">
-            <Leaf size={14} />
-            MỘT CUỘC PHIÊU LƯU Ở KHU VƯỜN ĐOM ĐÓM
-          </span>
-          <div className="picture-scene">
-            <span className="picture-sun" />
-            <span className="picture-hill" />
-            <span className="picture-hill second" />
-            {[0, 1, 2, 3, 4, 5].map((i) => (
-              <span key={i} className={"little-firefly firefly-" + i}>
-                ✦
-              </span>
-            ))}
-            <img
-              className="book-character"
-              key={book.id + page}
-              src={file(
-                book.result.illustrations[String(page + 1)] ||
-                  (!reduced && book.result.animation_file
-                    ? book.result.animation_file
-                    : book.result.character_file),
-              )}
-              alt={
-                world?.characters.find((c) => c.id === story.main_id)?.locales[
-                  locale
-                ]?.name || friend.name
-              }
-            />
-            <span className="picture-grass">❧</span>
-            <Flower2 className="picture-flower" size={50} />
-          </div>
-          <div className="location-label">
+        <div className="picture-page integrated-picture">
+          <StoryScene
+            key={book.id + ":" + current.number + ":" + storyLocale}
+            book={book}
+            current={current}
+            playing={playing}
+            cue={performanceCue}
+            suspended={suspended}
+            name={
+              world?.characters.find((c) => c.id === story.main_id)?.locales[
+                storyLocale
+              ]?.name || friend.name
+            }
+          />
+          <div className="location-label" lang={storyLocale}>
             <MapPin size={16} />
             {area(current.area_id)}
           </div>
         </div>
         <div className="text-page">
+          <h1 lang={storyLocale}>
+            {page === 0 ? story.title : area(current.area_id)}
+          </h1>
           <div className="page-heading">
             <span className="chapter-label">
               {
@@ -214,12 +257,12 @@ export default function Reader({
               <small> / 8</small>
             </span>
           </div>
-          <h1>{page === 0 ? story.title : area(current.area_id)}</h1>
-          <div className="story-prose" aria-live="polite">
+          <div className="story-prose" lang={storyLocale}>
             {current.segments.map((segment) => (
               <p
                 className={segment.speaker === "narrator" ? "" : "dialogue"}
                 key={segment.id}
+                data-segment-id={segment.id}
               >
                 {segment.text.split(/\s+/).map((text) => {
                   const n = index++;
@@ -235,13 +278,23 @@ export default function Reader({
               </p>
             ))}
           </div>
-          <div className="page-bottom">
-            <span className="tiny-star">✦</span>Mỗi bước nhỏ đều có bạn bên
-            mình.
-          </div>
         </div>
       </div>
-      <div className="reader-controls">
+      {mediaError && (
+        <div className="audio-recovery" role="alert">
+          <p>{mediaError}</p>
+          <button
+            className="button secondary"
+            onClick={() => {
+              stop();
+              play(true, true);
+            }}
+          >
+            Tải lại giọng kể
+          </button>
+        </div>
+      )}
+      <div className="reader-controls" aria-label="Điều khiển nghe truyện">
         <button
           className="page-arrow"
           disabled={page === 0}
@@ -264,15 +317,16 @@ export default function Reader({
             className={
               "button primary listen-button " + (guide ? "guided" : "")
             }
-            aria-label={playing ? "Tạm dừng" : "Nghe kể chuyện"}
+            aria-label={playing || loading ? "Tạm dừng" : "Nghe kể chuyện"}
+            aria-busy={loading}
             onClick={() => play()}
           >
-            {playing ? (
+            {playing || loading ? (
               <Pause size={22} fill="currentColor" />
             ) : (
               <Play size={22} fill="currentColor" />
             )}
-            {playing ? "Tạm dừng" : "Nghe kể chuyện"}
+            {loading ? "Đang tải…" : playing ? "Tạm dừng" : "Nghe kể chuyện"}
           </button>
           <button
             className="icon-button replay-button"
@@ -280,7 +334,7 @@ export default function Reader({
             onClick={() => {
               stop();
               if (audio.current) audio.current.currentTime = 0;
-              play(true);
+              play(true, !!audio.current?.error || !!mediaError);
             }}
           >
             <RefreshCw size={19} />
@@ -310,7 +364,9 @@ export default function Reader({
                 stop();
                 setPage(i);
               }}
-            />
+            >
+              {p.number}
+            </button>
           ))}
         </div>
         <label className="toggle">
@@ -337,7 +393,7 @@ export default function Reader({
           >
             {i > 0 && <span className="journey-line" />}
             <MapPin size={14} />
-            {area(id)}
+            <span lang={storyLocale}>{area(id)}</span>
           </span>
         ))}
       </div>
@@ -352,12 +408,21 @@ export default function Reader({
         ref={audio}
         src={clip?.file ? file(clip.file) : undefined}
         preload="metadata"
-        onPlay={() => setPlaying(true)}
+        onPlay={() => {
+          if (blocked.current) audio.current?.pause();
+          else {
+            setPlaying(true);
+            setPerformanceCue((c) => c + 1);
+          }
+        }}
         onPause={() => setPlaying(false)}
         onEnded={ended}
         onError={() => {
           setPlaying(false);
-          onError("Giọng kể chưa tải được. Bé có thể thử nghe lại nhé.");
+          setLoading(false);
+          setMediaError(
+            "Giọng kể chưa tải được. Kiểm tra kết nối rồi thử tải lại; bé vẫn có thể đọc và chuyển trang.",
+          );
         }}
         onTimeUpdate={() =>
           setWord(

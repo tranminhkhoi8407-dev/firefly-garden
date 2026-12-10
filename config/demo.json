@@ -2,6 +2,31 @@
   "extends": "default.json",
   "mode": "demo",
   "budget_ledger": null,
-  "alignment": {"provider": "none", "required": false},
-  "bonuses": {"all_language_audio": false, "word_timing": false}
+  "demo_narration": {
+    "provider": "neural",
+    "service": "openai_realtime",
+    "allow_network": false,
+    "dialogue_pause_ms": 180,
+    "voices": {
+      "en": "marin",
+      "vi": "marin",
+      "fr-FR": "marin",
+      "es-ES": "marin"
+    },
+    "supporting_voices": {
+      "en": "cedar",
+      "vi": "cedar",
+      "fr-FR": "cedar",
+      "es-ES": "cedar"
+    },
+    "model": "gpt-realtime-2.1-mini"
+  },
+  "alignment": {
+    "provider": "none",
+    "required": false
+  },
+  "bonuses": {
+    "all_language_audio": false,
+    "word_timing": false
+  }
 }
