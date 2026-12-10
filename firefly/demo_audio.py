@@ -95,6 +95,14 @@ def synthesize(text: str, language: str, supporting: bool):
 
 
 def build_demo_audio(stories, world, config, folder: Path) -> AudioManifest:
+    if config.get("demo_narration", {}).get("provider") == "neural":
+        from .neural_demo_audio import build_neural_audio
+
+        return build_neural_audio(stories, world, config, folder)
+    return build_espeak_audio(stories, world, config, folder)
+
+
+def build_espeak_audio(stories, world, config, folder: Path) -> AudioManifest:
     import importlib.util
 
     available = importlib.util.find_spec("espeakng_loader") is not None

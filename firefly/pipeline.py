@@ -360,6 +360,17 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
                 "timing": config["bonuses"]["word_timing"],
                 "mode": config["mode"],
                 "pronunciation": data,
+                "voice_cast": digest((ROOT / "config/character-voices.json").read_bytes()),
+                "audio_implementation": digest(
+                    {
+                        name: (ROOT / name).read_text(encoding="utf-8")
+                        for name in ["firefly/audio.py", "firefly/voice_cast.py"]
+                    }
+                ),
+                "demo_narration": config.get("demo_narration") if config["mode"] == "demo" else None,
+                "demo_audio_implementation": digest((ROOT / "firefly/neural_demo_audio.py").read_bytes())
+                if config["mode"] == "demo"
+                else None,
                 "prompt": prompt_hash("voice"),
             }
         )
@@ -380,12 +391,43 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
                     Aligner(config["alignment"]),
                 )
             write_json(folder / "audio-manifest.json", manifest.model_dump())
+            if (
+                config["bonuses"]["character_voices"]
+                and manifest.pages
+                and all(page.file for page in manifest.pages)
+            ):
+                from .voice_cast import build_character_narration
+
+                if config["mode"] == "live" and config["voice"]["provider"] == "openai_realtime":
+                    from .voice_cast import build_native_character_narration
+
+                    build_native_character_narration(
+                        folder,
+                        manifest,
+                        stories,
+                        data,
+                        config,
+                        VoiceProvider(config, log, budget),
+                        output / ".cache/audio",
+                        Aligner(config["alignment"]),
+                    )
+                else:
+                    build_character_narration(folder, manifest, stories["en"].main_id)
 
         stage(
             "audio",
             audio_key,
             audio_action,
-            lambda: [folder / "audio-manifest.json"] + list((folder / "audio").rglob("*.wav")),
+            lambda: (
+                [folder / "audio-manifest.json"]
+                + [f for f in (folder / "audio").rglob("*") if f.suffix in {".wav", ".mp3"}]
+                + ([folder / "audio-provenance.json"] if (folder / "audio-provenance.json").exists() else [])
+                + (
+                    [folder / "audio-manifest-character.json", folder / "character-voice.json"]
+                    if (folder / "audio-manifest-character.json").exists()
+                    else []
+                )
+            ),
         )
         manifest = json.loads((folder / "audio-manifest.json").read_text(encoding="utf-8"))
         result = {

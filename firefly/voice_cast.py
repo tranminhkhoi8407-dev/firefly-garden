@@ -167,3 +167,24 @@ def build_character_narration(folder, manifest, main_id):
         },
     )
     return result
+
+
+def build_native_character_narration(folder, manifest, stories, world, config, provider, cache, aligner):
+    """Render real character performances for newly generated stories as well."""
+    from .audio import build_audio
+
+    companion = build_audio(stories, world, config, provider, folder, cache, aligner, companion=True)
+    write_json(folder / "audio-manifest-character.json", companion.model_dump())
+    write_json(
+        folder / "character-voice.json",
+        {
+            "method": "native_openai_performance",
+            "main_id": stories["en"].main_id,
+            "source_manifest_hash": digest(manifest.model_dump()),
+            "profiles_hash": digest(cast()),
+            "profile": cast()["profiles"][stories["en"].main_id],
+            "files": {p.file: digest((folder / p.file).read_bytes()) for p in companion.pages},
+            "note": "Native main character narration; supporting dialogue retained. Fixed narrator remains separate.",
+        },
+    )
+    return companion

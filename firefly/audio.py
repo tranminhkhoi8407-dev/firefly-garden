@@ -233,6 +233,7 @@ class Aligner:
                 self.config["model"],
                 device=self.config["device"],
                 compute_type="int8",
+                cpu_threads=self.config.get("cpu_threads", 4),
                 download_root=str((ROOT / self.config.get("cache_dir", "outputs/.cache/whisper")).resolve()),
             )
         return self.model
@@ -271,7 +272,7 @@ class Aligner:
             samples,
             language=language.split("-")[0],
             word_timestamps=True,
-            beam_size=5,
+            beam_size=self.config.get("beam_size", 5),
             vad_filter=False,
             initial_prompt=expected_text,
             condition_on_previous_text=False,
@@ -291,10 +292,16 @@ def build_audio(
     folder: Path,
     cache: Path,
     aligner: Aligner,
+    companion: bool = False,
 ) -> AudioManifest:
+    import copy
+
+    from .voice_cast import cast
+
     cache.mkdir(parents=True, exist_ok=True)
     out = AudioManifest(mode="live", provider=config["voice"]["provider"], pages=[])
     voice_cfg = config["voice"]
+    native_cast = voice_cfg["provider"] == "openai_realtime" and config["bonuses"]["character_voices"]
     for language in config["audio_languages"]:
         story = stories[language]
         for page in story.pages:
@@ -308,12 +315,19 @@ def build_audio(
                     if config["bonuses"]["character_voices"] and segment.speaker == story.supporting_id
                     else voice_cfg["voices"][language]
                 )
+                delivery = ""
+                if native_cast and (
+                    segment.speaker == story.main_id or (companion and segment.speaker == "narrator")
+                ):
+                    profile = cast()["profiles"][story.main_id]
+                    voice, delivery = profile["openai_voice"], profile["delivery"]
                 voices.append(voice)
                 cache_key = digest(
                     {
                         "spoken": spoken.text,
                         "language": language,
                         "voice": voice,
+                        "delivery": delivery,
                         "config": voice_cfg,
                         "prompt": prompt("voice", language=language),
                         "pronunciation_version": world["version"],
@@ -327,7 +341,10 @@ def build_audio(
                     or digest(cached.read_bytes())
                     != json.loads(metadata_file.read_text(encoding="utf-8")).get("sha256")
                 ):
-                    metadata = voice_provider.synthesize(spoken.text, language, voice, cached)
+                    performer = copy.copy(voice_provider)
+                    performer.config = copy.deepcopy(config)
+                    performer.config["voice"]["delivery"] = delivery
+                    metadata = performer.synthesize(spoken.text, language, voice, cached)
                     write_json(metadata_file, {**metadata, "sha256": digest(cached.read_bytes())})
                 else:
                     voice_provider.log.event(
@@ -370,7 +387,8 @@ def build_audio(
                 offset += duration
                 index_offset += len(spoken.display_words)
                 spoken_parts.append(spoken.text)
-            destination = folder / f"audio/{language}/page-{page.number:02}.wav"
+            suffix = "-character" if companion else ""
+            destination = folder / f"audio/{language}/page-{page.number:02}{suffix}.wav"
             write_wav(destination, b"".join(chunks))
             duration = wav_duration(destination)
             coverage = sum(c * n for c, n in coverage_parts) / max(1, sum(n for _, n in coverage_parts))

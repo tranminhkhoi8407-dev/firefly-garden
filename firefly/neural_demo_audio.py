@@ -9,6 +9,8 @@ from __future__ import annotations
 import json
 import re
 import shutil
+import threading
+from concurrent.futures import ThreadPoolExecutor
 
 from .audio import wav_duration, write_wav
 from .config import ROOT
@@ -67,6 +69,13 @@ def copy_bundled(stories, world, config, folder, library=None):
             manifest = AudioManifest.model_validate_json(manifest_file.read_text(encoding="utf-8"))
             if manifest.provider != PROVIDER or {(p.language, p.page) for p in manifest.pages} != required:
                 continue
+            companion = AudioManifest.model_validate_json(
+                (source / "audio-manifest-character.json").read_text(encoding="utf-8")
+            )
+            if {(p.language, p.page) for p in companion.pages} != required or not {
+                p.file for p in [*manifest.pages, *companion.pages]
+            }.issubset(provenance["files"]):
+                raise ValueError("Bundled narration is missing page evidence")
             artifacts = {**provenance["files"], **provenance.get("json_files", {})}
             for name, checksum in artifacts.items():
                 audio = (source / name).resolve()
@@ -137,6 +146,7 @@ class NeuralSynth:
         cache.mkdir(parents=True, exist_ok=True)
         self.config = copy.deepcopy(load_config())
         self.config["alignment"]["model"] = settings.get("alignment_model", "small")
+        self.config["alignment"]["beam_size"] = settings.get("alignment_beam_size", 1)
         self.config["voice"].update(
             model=settings.get("model", "gpt-realtime-2.1-mini"),
             max_output_tokens=4096,
@@ -147,6 +157,7 @@ class NeuralSynth:
             self.config, log, Budget(budget_path(self.config, ROOT / "outputs"), self.config["max_cost_usd"])
         )
         self.aligner = Aligner(self.config["alignment"])
+        self.aligner_lock = threading.Lock()
 
     def synthesize(self, text, voice, language, delivery=""):
         import wave
@@ -175,8 +186,14 @@ class NeuralSynth:
         if metadata is None:
             if not self.settings.get("allow_network", False):
                 raise RuntimeError("This book needs prepared narration; use scripts/export_demo.py.")
-            self.provider.config["voice"]["delivery"] = delivery
-            metadata = self.provider.synthesize(text, language, voice, audio)
+            import copy
+
+            from .audio import VoiceProvider
+
+            request_config = copy.deepcopy(self.config)
+            request_config["voice"]["delivery"] = delivery
+            provider = VoiceProvider(request_config, self.log, self.provider.budget)
+            metadata = provider.synthesize(text, language, voice, audio)
             transcript = metadata.get("transcript", "")
             if (
                 transcript
@@ -193,7 +210,8 @@ class NeuralSynth:
         if alignment.exists():
             measured = json.loads(alignment.read_text(encoding="utf-8"))
         else:
-            measured = self.aligner.measure(audio, language, text)
+            with self.aligner_lock:
+                measured = self.aligner.measure(audio, language, text)
             write_json(alignment, measured)
         with wave.open(str(audio), "rb") as f:
             raw = f.readframes(f.getnframes())
@@ -245,6 +263,16 @@ def build_neural_audio(stories, world, config, folder):
     synth = NeuralSynth(
         settings, ROOT / "outputs/.cache/neural-demo", EventLog(folder / "events.jsonl", folder.name)
     )
+    requests = {
+        (prepare(block["text"], language, world).text, block["voice"], language, block["delivery"])
+        for companion in (False, True)
+        for language in config["audio_languages"]
+        for block in voice_blocks(stories[language], settings, language, companion)
+    }
+    with ThreadPoolExecutor(max_workers=settings.get("prepare_workers", 3)) as executor:
+        prepared = dict(
+            zip(sorted(requests), executor.map(lambda args: synth.synthesize(*args), sorted(requests)))
+        )
 
     def render_variant(companion):
         mode = "character" if companion else "narrator"
@@ -259,7 +287,7 @@ def build_neural_audio(stories, world, config, folder):
                 for number, block in enumerate(page_blocks):
                     spoken = prepare(block["text"], language, world)
                     voice = block["voice"]
-                    raw, boundaries = synth.synthesize(spoken.text, voice, language, block["delivery"])
+                    raw, boundaries = prepared[(spoken.text, voice, language, block["delivery"])]
                     block["timings"], coverage = map_measured_words(spoken, measured_words(boundaries))
                     block["coverage"] = coverage
                     # The normal reader retains the complete recording if a word
@@ -358,8 +386,10 @@ def upgrade_demo_books(output, config):
         data = world()
         provenance = folder / "audio-provenance.json"
         if current["provider"] == PROVIDER and provenance.exists():
-            if json.loads(provenance.read_text(encoding="utf-8")).get("signature") == signature(
-                stories, data, config
+            previous = json.loads(provenance.read_text(encoding="utf-8"))
+            if previous.get("signature") == signature(stories, data, config) and all(
+                (folder / name).is_file() and digest((folder / name).read_bytes()) == checksum
+                for name, checksum in previous.get("files", {}).items()
             ):
                 continue
         manifest = copy_bundled(stories, data, config, folder)
