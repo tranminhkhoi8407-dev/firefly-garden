@@ -1,0 +1,47 @@
+{
+  "model": "gpt-realtime-2.1-mini",
+  "method": "Native character performance, not pitch shifting",
+  "text": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+  "clips": [
+    {
+      "id": "mimi",
+      "label": "Thỏ Mimi — sáng và nhẹ",
+      "voice": "coral",
+      "file": "/narration/mimi-3dbc9c6c0790.wav",
+      "duration": 8.340875,
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!"
+    },
+    {
+      "id": "nori",
+      "label": "Mèo Nori — mềm và lanh lợi",
+      "voice": "shimmer",
+      "file": "/narration/nori-f466c86345b7.wav",
+      "duration": 8.508041666666667,
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!"
+    },
+    {
+      "id": "bobo",
+      "label": "Chó Bobo — ấm áp và thân thiện",
+      "voice": "ash",
+      "file": "/narration/bobo-9ab7442094a3.wav",
+      "duration": 8.630166666666666,
+      "transcript": "Trong khu vườn Đom Đom, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!"
+    },
+    {
+      "id": "lulu",
+      "label": "Vịt Lulu — vui và lí lắc",
+      "voice": "verse",
+      "file": "/narration/lulu-a78c2da6f003.wav",
+      "duration": 8.276375,
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!"
+    },
+    {
+      "id": "tilo",
+      "label": "Rùa Tilo — trầm và điềm tĩnh",
+      "voice": "sage",
+      "file": "/narration/tilo-38ffd9f6ebf8.wav",
+      "duration": 9.050458333333333,
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!"
+    }
+  ]
+}

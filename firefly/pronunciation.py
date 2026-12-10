@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass
 
 
@@ -71,7 +72,11 @@ def prepare(text: str, language: str, world: dict) -> Spoken:
 
 
 def normalize(text: str) -> str:
-    return "".join(c for c in text.casefold() if c.isalnum())
+    # ASR tone-mark errors do not establish a different acoustic word boundary.
+    # This normalization is used only to align measured times, never to alter
+    # displayed/spoken text or to score pronunciation quality.
+    decomposed = unicodedata.normalize("NFD", text.casefold()).replace("đ", "d")
+    return "".join(c for c in decomposed if c.isalnum() and not unicodedata.combining(c))
 
 
 def map_measured_words(
@@ -88,6 +93,10 @@ def map_measured_words(
     for tag, a0, a1, b0, b1 in matcher.get_opcodes():
         if tag == "equal":
             pairs.extend(zip(range(a0, a1), range(b0, b1)))
+        elif tag == "replace" and "".join(expected[a0:a1]) == "".join(actual[b0:b1]):
+            # E.g. respelled Vietnamese "No ri" recognized as "Nori".
+            # All matched pieces share their real measured group interval.
+            pairs.extend((a, b) for a in range(a0, a1) for b in range(b0, b1))
         elif tag == "replace" and a1 - a0 == b1 - b0:
             for a, b in zip(range(a0, a1), range(b0, b1)):
                 if SequenceMatcher(None, expected[a], actual[b]).ratio() >= 0.72:

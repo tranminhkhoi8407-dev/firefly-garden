@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "profiles": {
+    "mimi": {
+      "label": "Thỏ Mimi — sáng và nhẹ",
+      "semitones": 1.7,
+      "tempo": 1.01,
+      "eq": [
+        [
+          1900,
+          1.1
+        ]
+      ],
+      "delivery": "Light, bright and gently curious. Clear words, a soft smile, never squeaky.",
+      "openai_voice": "coral"
+    },
+    "nori": {
+      "label": "Mèo Nori — mềm và lanh lợi",
+      "semitones": 0.9,
+      "tempo": 0.98,
+      "eq": [
+        [
+          850,
+          1.2
+        ],
+        [
+          3600,
+          -0.8
+        ]
+      ],
+      "delivery": "A soft, nimble cartoon kitten: curious, playful and close, with graceful sentence endings. No meowing or extra words.",
+      "openai_voice": "shimmer"
+    },
+    "bobo": {
+      "label": "Chó Bobo — ấm áp và thân thiện",
+      "semitones": -2.0,
+      "tempo": 0.95,
+      "eq": [
+        [
+          240,
+          1.5
+        ],
+        [
+          3500,
+          -0.7
+        ]
+      ],
+      "delivery": "A warm, friendly puppy: rounded and reassuring, enthusiastic without barking or shouting.",
+      "openai_voice": "ash"
+    },
+    "lulu": {
+      "label": "Vịt Lulu — vui và lí lắc",
+      "semitones": 2.4,
+      "tempo": 1.03,
+      "eq": [
+        [
+          1250,
+          3.0
+        ],
+        [
+          350,
+          -1.0
+        ]
+      ],
+      "delivery": "A cheerful cartoon duck: lightly nasal, bouncy and inventive. Keep every syllable clear; no quacking or added words.",
+      "openai_voice": "verse"
+    },
+    "tilo": {
+      "label": "Rùa Tilo — trầm và điềm tĩnh",
+      "semitones": -2.8,
+      "tempo": 0.88,
+      "eq": [
+        [
+          480,
+          1.0
+        ],
+        [
+          4000,
+          -1.0
+        ]
+      ],
+      "delivery": "A calm, thoughtful turtle: a mellow low tone, unhurried pacing and patient pauses. Never sleepy or slurred.",
+      "openai_voice": "sage"
+    }
+  }
+}

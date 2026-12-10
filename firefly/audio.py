@@ -78,6 +78,8 @@ class VoiceProvider(HTTPProvider):
         key = key_for("openai")
         cfg = self.config["voice"]
         instruction = prompt("voice", language=language)
+        if cfg.get("delivery"):
+            instruction += "\nPerformance direction (do not read it aloud): " + cfg["delivery"]
         for attempt in range(self.config["max_retries"]):
             receipt = self.budget.reserve(cfg["reserve_per_call_usd"], f"tts_{language}")
             try:
@@ -235,7 +237,7 @@ class Aligner:
             )
         return self.model
 
-    def measure(self, path: Path, language: str) -> list[dict]:
+    def measure(self, path: Path, language: str, expected_text: str | None = None) -> list[dict]:
         if self.config["provider"] != "whisper":
             return []
         self.prepare()
@@ -266,7 +268,13 @@ class Aligner:
         if not samples.size:
             raise ValueError("Alignment input decoded to empty audio")
         segments, _ = self.model.transcribe(
-            samples, language=language.split("-")[0], word_timestamps=True, beam_size=5, vad_filter=False
+            samples,
+            language=language.split("-")[0],
+            word_timestamps=True,
+            beam_size=5,
+            vad_filter=False,
+            initial_prompt=expected_text,
+            condition_on_previous_text=False,
         )
         return [
             {"word": word.word.strip(), "start": word.start, "end": word.end}
@@ -343,7 +351,7 @@ def build_audio(
                         if alignment_file.exists():
                             measured = json.loads(alignment_file.read_text(encoding="utf-8"))
                         else:
-                            measured = aligner.measure(cached, language)
+                            measured = aligner.measure(cached, language, spoken.text)
                             write_json(alignment_file, measured)
                         mapped, coverage = map_measured_words(spoken, measured, offset, index_offset)
                         timings.extend(mapped)
