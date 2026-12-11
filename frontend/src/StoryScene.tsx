@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import {
   Maximize2,
-  MessageCircleHeart,
   Minimize2,
   Pause,
   RotateCcw,
@@ -169,7 +168,14 @@ export default function StoryScene({
       return;
     }
     const id = window.setInterval(() => setAnimBeat((b) => !b), 650);
-    return () => window.clearInterval(id);
+    // Automatically sequence character chat when playing story video
+    const t = window.setTimeout(() => {
+      triggerDialogue("main");
+    }, 400);
+    return () => {
+      window.clearInterval(id);
+      window.clearTimeout(t);
+    };
   }, [playing, suspended, reduced]);
 
   useEffect(() => {
@@ -224,6 +230,19 @@ export default function StoryScene({
     return () => document.removeEventListener("visibilitychange", hide);
   }, []);
 
+  const [transitioning, setTransitioning] = useState<"next" | "prev" | null>(null);
+  const prevPageRef = useRef(current.number);
+
+  useEffect(() => {
+    if (prevPageRef.current !== current.number) {
+      const dir = current.number > prevPageRef.current ? "next" : "prev";
+      prevPageRef.current = current.number;
+      setTransitioning(dir);
+      const timer = window.setTimeout(() => setTransitioning(null), 650);
+      return () => window.clearTimeout(timer);
+    }
+  }, [current.number]);
+
   const fallbackPoses: Record<number, [number, number]> = {
     1: [2, 2],
     2: [8, 1],
@@ -237,8 +256,33 @@ export default function StoryScene({
   const hotspots = !failed ? getHotspotsForPage(book, current.number, mode) : [];
   const interaction = getSceneInteraction(book, current, locale, name, "Pip");
 
+  const isAllStarsBook = book.id.includes("festival-all-stars");
+  const activeFriendId =
+    current.skill_used_by?.[0] ||
+    (isAllStarsBook
+      ? current.number <= 6
+        ? "mimi"
+        : current.number <= 12
+          ? "nori"
+          : current.number <= 18
+            ? "bobo"
+            : current.number <= 24
+              ? "lulu"
+              : "tilo"
+      : book.result.main_id);
+
+  const activeFriendName =
+    {
+      mimi: "Thỏ Mimi",
+      nori: "Mèo Nori",
+      bobo: "Chó Bobo",
+      lulu: "Vịt Lulu",
+      tilo: "Rùa Tilo",
+    }[activeFriendId] || name;
+
   const effectiveSpeaker = activeSegment?.speaker || spokenSpeakerId;
   const mainSpeaking =
+    effectiveSpeaker === activeFriendId ||
     effectiveSpeaker === book.result.main_id ||
     hoppingActor === "main" ||
     hoppingActor === "both";
@@ -270,6 +314,11 @@ export default function StoryScene({
         ? 2
         : 8
     : poses[1];
+
+  const activeSpriteName =
+    activeFriendId === "bobo"
+      ? (mode === "bobo-portrait" ? `bobo-${boboPortraitPose}` : `bobo-${boboPortraitPose}`)
+      : `${activeFriendId}-${mainSpriteVariant}`;
 
   function triggerDialogue(starter: "main" | "pip") {
     clearInteractionTimers();
@@ -350,9 +399,13 @@ export default function StoryScene({
         className={
           "video-stage-frame " +
           (isPlayingScene ? "stage-playing " : "") +
-          (theaterMode ? "theater-stage" : "")
+          (theaterMode ? "theater-stage " : "") +
+          (transitioning ? `scene-turning-${transitioning} ` : "")
         }
       >
+        <div className="stage-vignette" aria-hidden="true" />
+        <div className="stage-page-sweep" aria-hidden="true" />
+
         {onToggleTheater && !failed && (
           <button
             type="button"
@@ -378,30 +431,30 @@ export default function StoryScene({
           <div
             className={`story-stage page-${current.number}`}
             role="region"
-            aria-label={`${name} & Pip (${current.pose}, ${current.expression})`}
+            aria-label={`${activeFriendName} & Pip (${current.pose}, ${current.expression})`}
             onErrorCapture={() => setFailed(true)}
           >
             <Scenery />
             {stageAtmosphere}
-            <span className="scene-shadow bobo-shadow" />
-            <span className="scene-shadow pip-shadow" />
+            <span className="scene-shadow bobo-shadow actor-contact-shadow" />
+            <span className="scene-shadow pip-shadow actor-contact-shadow" />
 
             <button
               type="button"
               className={
                 "stage-actor-btn scene-bobo " +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (mainSpeaking ? "actor-active actor-video-speaking " : "") +
+                (mainSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
                 (hoppingActor === "main" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
               }
-              aria-label={`${name} — ${ui.readerTalkTogether}`}
+              aria-label={`${activeFriendName} — ${ui.readerTalkTogether}`}
               onClick={() => triggerDialogue("main")}
             >
               {mainBubble && (
                 <span className="stage-bubble bubble-main" role="status">
-                  <strong>{name}</strong>
+                  <strong>{activeFriendName}</strong>
                   <span>{mainBubble}</span>
                 </span>
               )}
@@ -416,7 +469,7 @@ export default function StoryScene({
               className={
                 "stage-actor-btn scene-pip " +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (pipSpeaking ? "actor-active actor-video-speaking " : "") +
+                (pipSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
                 (hoppingActor === "pip" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
@@ -481,41 +534,37 @@ export default function StoryScene({
               (mode === "demo-r3-portrait" ? "demo-pair-stage" : "")
             }
             role="region"
-            aria-label={`${name} & Pip (${current.pose}, ${current.expression})`}
+            aria-label={`${activeFriendName} & Pip (${current.pose}, ${current.expression})`}
             onErrorCapture={() => setFailed(true)}
           >
             <Scenery />
             {stageAtmosphere}
-            <span className="scene-shadow portrait-shadow-main" />
-            <span className="scene-shadow portrait-shadow-pip" />
+            <span className="scene-shadow portrait-shadow-main actor-contact-shadow" />
+            <span className="scene-shadow portrait-shadow-pip actor-contact-shadow" />
 
             <button
               type="button"
               className={
                 "stage-actor-btn " +
-                (mode === "bobo-portrait" ? "portrait-bobo " : "portrait-main-demo ") +
+                (mode === "bobo-portrait" && activeFriendId === "bobo" ? "portrait-bobo " : "portrait-main-demo ") +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (mainSpeaking ? "actor-active actor-video-speaking " : "") +
+                (mainSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
                 (hoppingActor === "main" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
               }
-              aria-label={`${name} — ${ui.readerTalkTogether}`}
+              aria-label={`${activeFriendName} — ${ui.readerTalkTogether}`}
               onClick={() => triggerDialogue("main")}
             >
               {mainBubble && (
                 <span className="stage-bubble bubble-main" role="status">
-                  <strong>{name}</strong>
+                  <strong>{activeFriendName}</strong>
                   <span>{mainBubble}</span>
                 </span>
               )}
               <CharacterSprite
                 eager
-                name={
-                  mode === "bobo-portrait"
-                    ? `bobo-${boboPortraitPose}`
-                    : `${book.result.main_id}-${mainSpriteVariant}`
-                }
+                name={activeSpriteName}
               />
             </button>
 
@@ -524,7 +573,7 @@ export default function StoryScene({
               className={
                 "stage-actor-btn portrait-pip " +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (pipSpeaking ? "actor-active actor-video-speaking " : "") +
+                (pipSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
                 (hoppingActor === "pip" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
@@ -592,16 +641,6 @@ export default function StoryScene({
                 : ui.readerSceneCaptionSingle}
         </span>
         <div className="art-caption-actions">
-          {!failed && (
-            <button
-              type="button"
-              className="scene-action chat-friends-btn"
-              onClick={() => triggerDialogue(mainBubble ? "pip" : "main")}
-            >
-              <MessageCircleHeart size={16} />
-              {ui.readerTalkTogether}
-            </button>
-          )}
           {action && !failed && (
             <button
               type="button"

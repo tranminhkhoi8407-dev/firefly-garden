@@ -5,10 +5,8 @@ import {
   ChevronLeft,
   ChevronRight,
   Compass,
-  Languages,
   Lightbulb,
   MapPin,
-  Moon,
   Pause,
   Play,
   RefreshCw,
@@ -54,7 +52,6 @@ export default function Reader({
   ambienceOn = false,
   bedtime = false,
   onToggleAmbience,
-  onToggleBedtime,
   onPageSaved,
   onAwardSpark,
   initialPage = 0,
@@ -89,7 +86,7 @@ export default function Reader({
     stored("firefly-highlight-words", true),
   );
   const [playbackRate, setPlaybackRate] = useState<number>(() =>
-    stored("firefly-playback-rate", 0.9),
+    stored("firefly-playback-rate", 1.0),
   );
   const [sleepStopAfterBook, setSleepStopAfterBook] = useState(bedtime);
   const [loading, setLoading] = useState(false);
@@ -262,6 +259,30 @@ export default function Reader({
     duration,
     segmentTimeline.length,
   ]);
+
+  const chapters = useMemo(() => {
+    if (story.pages.length <= 8) return [];
+    const groups: { title: string; startPage: number; endPage: number }[] = [];
+    story.pages.forEach((p, idx) => {
+      const partKey = p.part || `chapter_${Math.floor(idx / 6) + 1}`;
+      const title =
+        ui.readerParts[partKey] ||
+        (partKey.startsWith("chapter_")
+          ? `Chương ${partKey.split("_")[1]}`
+          : partKey);
+      const existing = groups.find((g) => g.title === title);
+      if (!existing) {
+        groups.push({
+          title,
+          startPage: idx,
+          endPage: idx,
+        });
+      } else {
+        existing.endPage = idx;
+      }
+    });
+    return groups;
+  }, [story.pages, ui.readerParts]);
 
   // Source-grounded multilingual vocabulary rows from canonical world & loaded story
   const vocabItems = useMemo(() => {
@@ -747,24 +768,6 @@ export default function Reader({
           {story.title}
         </span>
         <div className="reader-top-actions">
-          <span className="reader-voice-badge">
-            <Languages size={15} />
-            <span>
-              {ui.readerVoiceLangBadge}: {langProfile.languageName}
-            </span>
-          </span>
-          {onToggleBedtime && (
-            <button
-              type="button"
-              className={"reader-chip " + (bedtime ? "active" : "")}
-              aria-pressed={bedtime}
-              aria-label={bedtime ? ui.bedtimeOnAria : ui.bedtimeOffAria}
-              onClick={onToggleBedtime}
-            >
-              <Moon size={16} />
-              <span>{ui.bedtimeShort}</span>
-            </button>
-          )}
         </div>
       </div>
 
@@ -823,7 +826,7 @@ export default function Reader({
             </span>
             <span className="page-counter">
               {page + 1}
-              <small> / 8</small>
+              <small> / {story.pages.length}</small>
             </span>
           </div>
           <div className="story-prose" lang={storyLocale}>
@@ -968,7 +971,7 @@ export default function Reader({
         <button
           type="button"
           className="page-arrow"
-          disabled={page === 7}
+          disabled={page >= story.pages.length - 1}
           aria-label={ui.readerNext}
           onClick={() => {
             stop();
@@ -979,6 +982,31 @@ export default function Reader({
           <ChevronRight size={25} />
         </button>
       </div>
+
+      {chapters.length > 1 && (
+        <nav className="chapter-nav-bar" aria-label="Chapters">
+          {chapters.map((ch, idx) => {
+            const isCurrent = page >= ch.startPage && page <= ch.endPage;
+            return (
+              <button
+                type="button"
+                key={idx}
+                className={"chapter-nav-chip " + (isCurrent ? "active" : "")}
+                onClick={() => {
+                  stop();
+                  soundscape.playPageTurn();
+                  setPage(ch.startPage);
+                }}
+              >
+                <span>{ch.title}</span>
+                <small className="chapter-page-range">
+                  ({ch.startPage + 1}–{ch.endPage + 1})
+                </small>
+              </button>
+            );
+          })}
+        </nav>
+      )}
 
       <div className="reader-options">
         <div className="page-dots" aria-label={ui.readerPageSelect}>
@@ -1023,9 +1051,11 @@ export default function Reader({
             value={playbackRate}
             onChange={(e) => setPlaybackRate(Number(e.target.value))}
           >
+            <option value={0.5}>0.5x</option>
             <option value={0.75}>0.75x</option>
-            <option value={0.9}>0.9x</option>
-            <option value={1}>1.0x</option>
+            <option value={1.0}>1.0x</option>
+            <option value={1.25}>1.25x</option>
+            <option value={1.5}>1.5x</option>
           </select>
         </label>
         {onToggleAmbience && (

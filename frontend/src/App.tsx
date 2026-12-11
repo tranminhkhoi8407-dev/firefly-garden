@@ -190,6 +190,13 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    if (view !== "reader") {
+      soundscape.stopAmbience();
+      setAmbienceOn(false);
+    }
+  }, [view]);
+
+  useEffect(() => {
     save("firefly-locale", locale);
     document.documentElement.lang = locale;
   }, [locale]);

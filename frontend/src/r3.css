@@ -2291,9 +2291,58 @@ body {
 
 .video-stage-frame {
   position: relative;
-  border-radius: 16px;
+  border-radius: 24px;
   overflow: hidden;
-  box-shadow: 0 10px 30px #21372b1f;
+  background: #182b20;
+  border: 3px solid #d8e5cb;
+  box-shadow:
+    0 18px 45px -10px rgba(22, 40, 30, 0.28),
+    0 4px 12px rgba(22, 40, 30, 0.12),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.stage-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 62%,
+    rgba(14, 25, 18, 0.22) 85%,
+    rgba(10, 20, 14, 0.48) 100%
+  );
+}
+.stage-page-sweep {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 246, 204, 0.5) 45%,
+    rgba(255, 230, 140, 0.65) 50%,
+    rgba(255, 246, 204, 0.5) 55%,
+    transparent 100%
+  );
+}
+.scene-turning-next .stage-page-sweep {
+  animation: page-sweep-right 0.65s ease-out forwards;
+}
+.scene-turning-prev .stage-page-sweep {
+  animation: page-sweep-left 0.65s ease-out forwards;
+}
+@keyframes page-sweep-right {
+  0% { opacity: 0; transform: translateX(-100%); }
+  35% { opacity: 0.85; }
+  100% { opacity: 0; transform: translateX(100%); }
+}
+@keyframes page-sweep-left {
+  0% { opacity: 0; transform: translateX(100%); }
+  35% { opacity: 0.85; }
+  100% { opacity: 0; transform: translateX(-100%); }
 }
 .theater-toggle-btn {
   position: absolute;
@@ -2407,6 +2456,37 @@ body {
 .stage-petal.p3 { left: 78%; top: 20%; }
 
 @media (prefers-reduced-motion: no-preference) {
+  .scene-forest {
+    animation: film-kenburns-far 16s ease-in-out infinite alternate;
+  }
+  .scene-terrain {
+    animation: film-kenburns-mid 14s ease-in-out infinite alternate;
+  }
+  .scene-foreground {
+    animation: film-kenburns-near 12s ease-in-out infinite alternate;
+  }
+  .stage-sunbeams, .garden-world .stage-sunbeams {
+    animation: sunbeam-shimmer 7s ease-in-out infinite alternate;
+    opacity: 0.55;
+  }
+  .stage-petal, .garden-world .stage-petal {
+    animation: petal-drift 8s ease-in-out infinite;
+  }
+  .stage-petal.p2 {
+    animation-delay: 2.3s;
+  }
+  .stage-petal.p3 {
+    animation-delay: 4.5s;
+  }
+  .garden-friend, .stage-actor-btn {
+    animation: actor-breathe 3.4s ease-in-out infinite;
+  }
+  .friend-mimi { animation-delay: 0s; }
+  .friend-nori { animation-delay: 0.4s; }
+  .friend-bobo { animation-delay: 0.8s; }
+  .friend-lulu { animation-delay: 1.2s; }
+  .friend-tilo { animation-delay: 1.6s; }
+
   .story-artwork {
     animation: scene-arrival 220ms ease-out;
   }
@@ -2418,27 +2498,6 @@ body {
   }
   .stage-bubble {
     animation: bubble-pop 240ms cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .stage-playing .scene-forest {
-    animation: film-kenburns-far 16s ease-in-out infinite alternate;
-  }
-  .stage-playing .scene-terrain {
-    animation: film-kenburns-mid 14s ease-in-out infinite alternate;
-  }
-  .stage-playing .scene-foreground {
-    animation: film-kenburns-near 12s ease-in-out infinite alternate;
-  }
-  .stage-playing .stage-sunbeams {
-    animation: sunbeam-shimmer 7s ease-in-out infinite alternate;
-  }
-  .stage-playing .stage-petal {
-    animation: petal-drift 8s ease-in-out infinite;
-  }
-  .stage-playing .stage-petal.p2 {
-    animation-delay: 2.3s;
-  }
-  .stage-playing .stage-petal.p3 {
-    animation-delay: 4.5s;
   }
   .actor-video-idle {
     animation: actor-breathe 3.4s ease-in-out infinite;
@@ -2520,6 +2579,98 @@ body {
   to {
     clip-path: inset(0);
   }
+}
+
+/* Ground contact shadows & character speech aura */
+.actor-contact-shadow {
+  background: radial-gradient(ellipse at center, rgba(34, 23, 14, 0.46) 0%, rgba(46, 32, 20, 0.24) 55%, transparent 75%) !important;
+  filter: blur(4px) !important;
+}
+.actor-speech-glow img {
+  filter: drop-shadow(0 0 16px rgba(245, 184, 61, 0.85)) drop-shadow(0 0 28px rgba(245, 184, 61, 0.35)) drop-shadow(0 8px 14px rgba(20, 36, 26, 0.25)) !important;
+  transition: filter 0.25s ease;
+}
+.scene-turning-next .stage-actor-btn {
+  animation: actor-walk-step 0.65s cubic-bezier(0.2, 0.8, 0.3, 1) !important;
+}
+.scene-turning-prev .stage-actor-btn {
+  animation: actor-walk-back-step 0.65s cubic-bezier(0.2, 0.8, 0.3, 1) !important;
+}
+@keyframes actor-walk-step {
+  0% { transform: translateX(0) scale(1); }
+  25% { transform: translateX(20px) translateY(-10px) rotate(2deg) scale(1.03); }
+  60% { transform: translateX(-6px) translateY(-2px) rotate(-1deg) scale(0.99); }
+  100% { transform: translateX(0) translateY(0) rotate(0deg) scale(1); }
+}
+@keyframes actor-walk-back-step {
+  0% { transform: translateX(0) scale(1); }
+  25% { transform: translateX(-20px) translateY(-10px) rotate(-2deg) scale(1.03); }
+  60% { transform: translateX(6px) translateY(-2px) rotate(1deg) scale(0.99); }
+  100% { transform: translateX(0) translateY(0) rotate(0deg) scale(1); }
+}
+
+/* Multi-chapter navigation bar and epic story badge */
+.chapter-nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 8px 14px;
+  background: #fdfaf2;
+  border: 1.5px solid #d4dfc8;
+  border-radius: 18px;
+  margin: 12px 0 8px;
+  box-shadow: 0 4px 14px rgba(35, 50, 40, 0.05);
+}
+.chapter-nav-bar::-webkit-scrollbar {
+  display: none;
+}
+.chapter-nav-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #fffdf7;
+  border: 1.5px solid #c9d8bd;
+  color: var(--soft);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.chapter-nav-chip:hover {
+  background: #f0f6e8;
+  border-color: #a8c298;
+  transform: translateY(-1px);
+}
+.chapter-nav-chip.active {
+  background: linear-gradient(180deg, #ffd86b 0%, #f0a326 100%);
+  color: #2b1902;
+  border-color: #df9018;
+  box-shadow: 0 3px 0 #b36e0e, 0 6px 14px rgba(240, 163, 38, 0.25);
+  font-weight: 800;
+}
+.chapter-page-range {
+  font-size: 11px;
+  opacity: 0.8;
+  font-weight: 800;
+}
+.epic-story-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f7d26b 0%, #f3a82e 100%);
+  color: #2b1802;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  box-shadow: 0 2px 6px rgba(243, 168, 46, 0.35);
+  margin-top: 4px;
 }
 @media (prefers-reduced-motion: reduce) {
   .firefly-shell *,

@@ -80,6 +80,7 @@ export type LibraryBook = {
   species?: string;
   color?: string;
   created_at?: string;
+  pages_count?: number;
 };
 
 export type StorySegment = {

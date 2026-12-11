@@ -714,6 +714,9 @@ export function isVerifiedDemoBookIdentity(
 }
 
 export function resolveSceneMode(book: Book, pageNumber: number): SceneMode {
+  if (book.id.includes("festival-all-stars-demo")) {
+    return "demo-r3-portrait";
+  }
   const registered = presentationFor(book);
   if (registered) {
     return [4, 6].includes(pageNumber) ? "bobo-full" : "bobo-portrait";

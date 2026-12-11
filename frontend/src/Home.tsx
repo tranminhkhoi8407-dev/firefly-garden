@@ -91,9 +91,15 @@ export function StoryCards({
                 <strong lang={book.titles?.[locale] ? locale : "vi"}>
                   {displayTitle}
                 </strong>
+                {book.pages_count && book.pages_count >= 20 && (
+                  <span className="epic-story-badge">
+                    <Sparkles size={13} />
+                    {locale === "vi" ? "Đại Hội 30 Trang · 5 Bạn Nhỏ" : "Epic 30-Page Story · 5 Friends"}
+                  </span>
+                )}
                 <span className="story-meta">
                   <BookOpen size={16} />
-                  {ui.shelfPagesMeta(8, book.languages?.length || 4)}
+                  {ui.shelfPagesMeta(book.pages_count || 8, book.languages?.length || 4)}
                   <ArrowRight size={18} />
                 </span>
                 {(typeof savedPage === "number" || isDone) && (
@@ -295,6 +301,12 @@ export default function Home(p: Props) {
     <main className="garden-home" id="friends">
       <div className="garden-world">
         <Scenery garden />
+        <div className="stage-sunbeams" aria-hidden="true" />
+        <div className="stage-petals" aria-hidden="true">
+          <span className="stage-petal p1" />
+          <span className="stage-petal p2" />
+          <span className="stage-petal p3" />
+        </div>
         {!reduced && !p.bedtime && (
           <div className="garden-fireflies" aria-hidden="true">
             <span className="firefly-orb f1" />

@@ -323,7 +323,7 @@ function preparedBookReady(folder: string, result: BookResult): boolean {
       }>(storyFile);
       if (story.main_id !== result.main_id) return false;
       const nums = story.pages.map((p) => p.number);
-      if (nums.length !== 8 || nums.some((n, i) => n !== i + 1)) return false;
+      if (nums.length < 8 || nums.some((n, i) => n !== i + 1)) return false;
       for (const p of story.pages) {
         required.add(`${lang}::${p.number}`);
       }
@@ -683,6 +683,21 @@ async function startServer() {
           }
         }
       }
+      let pagesCount = 8;
+      for (const rel of Object.values(book.story_files || {})) {
+        const storyTarget = isSafeRelativePath(folder, rel);
+        if (storyTarget && fs.existsSync(storyTarget)) {
+          try {
+            const parsed = readJson<{ pages?: unknown[] }>(storyTarget);
+            if (Array.isArray(parsed.pages) && parsed.pages.length > 0) {
+              pagesCount = parsed.pages.length;
+              break;
+            }
+          } catch {
+            /* ignore malformed story */
+          }
+        }
+      }
       const fallbackTitle = titles.vi || titles.en || Object.values(titles)[0] || book.id;
       const companionFile = book.companion_audio_file || "audio-manifest-character.json";
       result.push({
@@ -698,6 +713,7 @@ async function startServer() {
         image: `/api/books/${ident}/files/character.png`,
         species: book.scan?.species,
         color: book.scan?.color,
+        pages_count: pagesCount,
       });
     }
     res.json(result);
