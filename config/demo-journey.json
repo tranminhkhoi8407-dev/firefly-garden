@@ -1,0 +1,5 @@
+{
+  "extends": "demo-espeak.json",
+  "audio_languages": ["en", "vi"],
+  "companion_narration": false
+}

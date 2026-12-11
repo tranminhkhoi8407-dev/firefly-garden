@@ -2,7 +2,7 @@
 
 A picture-book garden for children aged 5–7: choose an animal photo, open a prepared adventure, read in four languages and listen page by page. **Candidate:** Trần Minh Khôi. AI assistance is disclosed in [AI_TOOLS.md](AI_TOOLS.md).
 
-This checkout runs **Node.js + Express + React/Vite**. The older Python CLI, `firefly/`, `pyproject.toml`, `scripts/bootstrap.py` and Python test scripts are absent from this version. Follow the commands below; the Python commands retained in older evidence documents do not start this checkout. See the [runtime compatibility audit](docs/COMPATIBILITY-AUDIT.md).
+This checkout runs **Node.js + Express + React/Vite**, with a restored **Python worker** for photo-to-book generation. The Node server remains the web entry point. The worker is optional for reading prepared demos; install it below to create new characters and stories. Older evidence documents may describe a different UI or runtime; see [the current rebuild notes](docs/FLOW-REBUILD.md).
 
 ![Firefly Garden](docs/screenshots/home-desktop.webp)
 
@@ -85,7 +85,21 @@ Copy-Item .env.example .env
 
 Do not overwrite an existing `.env`. Restart the server after changing environment variables. Keys are read by the server and must never be committed or put in frontend code. `.env` and runtime output folders are ignored by Git.
 
-The current server exposes optional scan and voice adapters. **The full live story/image batch worker is not included in this checkout**: `/api/health` reports `live_batch_worker: false`, and live generation jobs return an explicit 503. Adding a key does not restore that worker. Leave `FIREFLY_CONFIG` unset to use `config/demo.json` for the local demo.
+Install the worker with Python 3.11+ (verified with 3.12 on Windows):
+
+```powershell
+python scripts/setup_worker.py
+```
+
+This creates `.venv` if needed, installs pinned runtime/CPU YOLO packages and downloads weights into `outputs/.cache/models/`. It makes no paid API call. Doctor still reports a missing key until you set `OPENAI_API_KEY` locally. `npm run dev` remains the web launch command.
+
+New web journeys use `config/web.json`: local YOLO, reference-photo appearance review, OpenAI image editing, bounded story/translation review, and cached EN/VI page audio. The worker pauses after character generation so the child can name the animal. `/api/journeys/capabilities` checks prerequisites without paid requests. The full CLI uses the same pipeline without the interactive naming pause:
+
+```powershell
+.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/web.json --output outputs/live
+```
+
+CLI runs use canonical names; personalized web runs save a per-book name list. Repeating the same CLI command resumes verified checkpoints. The free fixture journey profile `config/demo-journey.json` is for explicitly labeled offline UX testing only; select it through `FIREFLY_JOURNEY_CONFIG`. It is not AI quality evidence. Leave `FIREFLY_CONFIG` unset to keep prepared books available in the app.
 
 With `GEMINI_API_KEY` configured, scanning a photo can invoke a paid request; use empty keys when testing the free sample flow. Voice auditions also require provider credentials and explicit confirmation. Respect the user's approximately $5 budget, estimated $4 application ceiling and reserve; provider billing remains authoritative. Preserve existing ledgers, checkpoints and audio caches.
 
@@ -94,6 +108,8 @@ With `GEMINI_API_KEY` configured, scanning a photo can invoke a paid request; us
 ```text
 server.ts          Express API, prepared demo jobs, optional scan/voice adapters
 scripts/start.mjs  Cross-platform production launcher
+firefly/           Shared Python pipeline, providers, validation, worker and CLI
+journeys.ts        Queued web journeys and the character-name continuation
 frontend/          React/TypeScript garden, reader, adult area and Voice Studio
 config/            World, languages, voices and provider profiles
 prompts/           Retained generation/review prompts
@@ -104,7 +120,7 @@ tests/             Node startup and demo API smoke tests
 docs/              Requirements, architecture, historical results and art evidence
 ```
 
-The [acceptance map](docs/REQUIREMENTS.md) includes the original core and bonus requirements. [Architecture](docs/ARCHITECTURE.md), [results](docs/RESULTS.md), [status](docs/STATUS.md) and [demo guide](docs/DEMO.md) retain evidence from the earlier Python pipeline; they are not proof that its removed worker runs in this checkout. The [compatibility audit](docs/COMPATIBILITY-AUDIT.md) describes the Node import and remaining gaps.
+The [acceptance map](docs/REQUIREMENTS.md) includes the original core and bonus requirements. [Architecture](docs/ARCHITECTURE.md), [results](docs/RESULTS.md), [status](docs/STATUS.md) and [demo guide](docs/DEMO.md) retain evidence from the earlier Python pipeline; they are historical evidence, not a live verification of the restored worker. The [compatibility audit](docs/COMPATIBILITY-AUDIT.md) describes the Node import and remaining gaps.
 
 The [R3 report](docs/r3/REPORT.md) distinguishes prepared presentation artwork from runtime AI outputs. [R4A Voice Studio](docs/r4a/README.md) and the [Voice Bible](VOICE-BIBLE.md) describe recorded references and voice casting. Ungenerated candidates remain labeled. No unexecuted API call, fabricated timing, fixture lookup or unmeasured score should be presented as live evidence.
 

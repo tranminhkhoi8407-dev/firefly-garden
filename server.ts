@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import dotenv from "dotenv";
 import express, { type NextFunction, type Request, type Response } from "express";
 import multer from "multer";
+import { registerJourneys } from "./journeys.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = __dirname;
@@ -560,6 +561,7 @@ async function startServer() {
     const found = new Map<string, { folder: string; result: BookResult }>();
     const roots: [string, string][] = [
       ["", outputDir],
+      ["", path.join(outputDir, "books")],
       ["sample-", path.join(ROOT, "samples/demo")],
       ["sample-", path.join(ROOT, "samples/live")],
     ];
@@ -622,6 +624,8 @@ async function startServer() {
     return null;
   }
 
+  registerJourneys(app, { root: ROOT, output: outputDir, photos: listPhotos, authorize, rateLimit: checkRateLimit });
+
   app.get("/api/health", (_req, res) => {
     res.json({
       ok: true,
@@ -635,7 +639,7 @@ async function startServer() {
         voice_studio: true,
         gemini_tts_adapter: Boolean(ttsAi),
         gemini_vision_scan: Boolean(geminiAi),
-        live_batch_worker: false,
+        live_batch_worker: true,
       },
     });
   });
@@ -688,7 +692,7 @@ async function startServer() {
     const seen = new Set<string>();
     const result = [];
     for (const [ident, { folder, result: book }] of entries) {
-      const sig = `${book.input_sha256}::${book.mode}`;
+      const sig = book.world_file ? book.id : `${book.input_sha256}::${book.mode}`;
       if (seen.has(sig)) continue;
       seen.add(sig);
       const titles: Record<string, string> = {};
@@ -765,6 +769,8 @@ async function startServer() {
       performance,
       quality,
       back_translations: backTranslations,
+      world: result.world_file && isSafeRelativePath(folder, result.world_file as string)
+        ? readJson(isSafeRelativePath(folder, result.world_file as string)!) : loadWorld(),
       files_url: `/api/books/${req.params.ident}/files/`,
     });
   });

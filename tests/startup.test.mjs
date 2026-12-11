@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("../", import.meta.url));
 
 for (const mode of ["development", "production"]) {
-  test(`${mode}: starts and serves a prepared book without API keys`, { timeout: 30_000 }, async (t) => {
+  test(`${mode}: starts and serves a prepared book without API keys`, { timeout: 90_000 }, async (t) => {
     const output = await mkdtemp(path.join(os.tmpdir(), "firefly-startup-"));
     const child = spawn(process.execPath, ["--import", "tsx", mode === "production" ? "scripts/start.mjs" : "server.ts"], {
       cwd: root,
@@ -20,6 +20,7 @@ for (const mode of ["development", "production"]) {
         NODE_ENV: "development",
         PORT: "0",
         FIREFLY_CONFIG: path.join(root, "config/demo.json"),
+        FIREFLY_JOURNEY_CONFIG: path.join(root, "config/demo-journey.json"),
         FIREFLY_OUTPUT: output,
         FIREFLY_ADMIN_TOKEN: "",
         OPENAI_API_KEY: "",
@@ -79,5 +80,38 @@ for (const mode of ["development", "production"]) {
     assert.equal(Object.keys(book.stories).length, 4);
     const audio = await get(`${book.files_url}${book.audio.pages[0].file}`);
     assert.ok((await audio.arrayBuffer()).byteLength > 0);
+    if (mode === "production") {
+      const post = (route, body) => fetch(`${base}${route}`, {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+      });
+      assert.equal((await post("/api/journeys", { photo_id: "missing" })).status, 422);
+      const capabilities = await (await get("/api/journeys/capabilities")).json();
+      assert.equal(capabilities.mode, "demo");
+      assert.equal(capabilities.paid_requests, 0);
+      const response = await post("/api/journeys", { photo_id: "dog-brown", child: { name: "Bông", age: 6 } });
+      assert.equal(response.status, 202);
+      const created = await response.json();
+      const waitFor = async (expected) => {
+        for (let i = 0; i < 120; i++) {
+          const current = await (await get(`/api/journeys/${created.id}`)).json();
+          assert.notEqual(current.status, "failed", JSON.stringify(current));
+          if (current.status === expected) return current;
+          await new Promise((resolve) => setTimeout(resolve, 250));
+        }
+        assert.fail(`Journey never reached ${expected}`);
+      };
+      const named = await waitFor("awaiting_name");
+      assert.ok(named.character_url);
+      assert.equal(named.book_id, null);
+      assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "<script>" })).status, 422);
+      assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "Bắp" })).status, 202);
+      const complete = await waitFor("complete");
+      const personalBook = await (await get(`/api/books/${complete.book_id}`)).json();
+      assert.equal(personalBook.result.personalization.character_name, "Bắp");
+      assert.equal(personalBook.stories.en.pages.length, 8);
+      assert.ok(JSON.stringify(personalBook.stories).includes("Bắp"));
+      assert.equal(personalBook.world.characters.find((c) => c.id === "bobo").given_name, "Bắp");
+      assert.equal((await get(personalBook.files_url + personalBook.audio.pages[0].file)).headers.get("Content-Type"), "audio/wav");
+    }
   });
 }
