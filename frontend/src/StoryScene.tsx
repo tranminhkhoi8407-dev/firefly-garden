@@ -1,7 +1,22 @@
-import { useEffect, useState } from "react";
-import { Pause, RotateCcw } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import {
+  Maximize2,
+  MessageCircleHeart,
+  Minimize2,
+  Pause,
+  RotateCcw,
+  Sparkles,
+} from "lucide-react";
+import { getUi } from "./i18n";
 import { presentationFor, sprite } from "./presentation";
-import type { Book, Page } from "./types";
+import {
+  getHotspotsForPage,
+  getSceneInteraction,
+  resolveSceneMode,
+  type HotspotDef,
+} from "./scenes";
+import { soundscape } from "./soundscape";
+import type { Book, Page, PerformanceSegment } from "./types";
 
 export function useReducedMotion() {
   const [reduced, setReduced] = useState(
@@ -15,6 +30,7 @@ export function useReducedMotion() {
   }, []);
   return reduced;
 }
+
 export function CharacterSprite({
   name,
   className = "",
@@ -40,6 +56,7 @@ export function CharacterSprite({
     />
   );
 }
+
 export function Scenery({ garden = false }: { garden?: boolean }) {
   return (
     <>
@@ -74,6 +91,7 @@ export function Scenery({ garden = false }: { garden?: boolean }) {
     </>
   );
 }
+
 export default function StoryScene({
   book,
   current,
@@ -81,6 +99,16 @@ export default function StoryScene({
   cue,
   suspended,
   name,
+  locale = "vi",
+  activeSegment = null,
+  spokenSpeakerId = null,
+  spokenText = null,
+  spokenSpeakerLabel = null,
+  theaterMode = false,
+  onToggleTheater,
+  onSelectHotspot,
+  selectedHotspotId = null,
+  onAwardSpark,
 }: {
   book: Book;
   current: Page;
@@ -88,15 +116,62 @@ export default function StoryScene({
   cue: number;
   suspended: boolean;
   name: string;
+  locale?: string;
+  activeSegment?: PerformanceSegment | null;
+  spokenSpeakerId?: string | null;
+  spokenText?: string | null;
+  spokenSpeakerLabel?: string | null;
+  theaterMode?: boolean;
+  onToggleTheater?: () => void;
+  onSelectHotspot?: (hotspot: HotspotDef) => void;
+  selectedHotspotId?: string | null;
+  onAwardSpark?: (sparkId: string) => void;
 }) {
+  const ui = getUi(locale);
   const reduced = useReducedMotion();
   const registered = presentationFor(book);
-  const full = !!registered && [4, 6].includes(current.number);
+  const mode = resolveSceneMode(book, current.number);
+  const full = mode === "bobo-full";
   const action = !!registered && current.number === 6;
+
   const [frame, setFrame] = useState(3),
     [active, setActive] = useState(false),
     [manual, setManual] = useState(false),
     [failed, setFailed] = useState(false);
+
+  // Periodic animation beat while playing video narration so characters visibly act
+  const [animBeat, setAnimBeat] = useState(false);
+
+  // Direct character-to-character interaction state
+  const [mainBubble, setMainBubble] = useState<string | null>(null);
+  const [pipBubble, setPipBubble] = useState<string | null>(null);
+  const [hoppingActor, setHoppingActor] = useState<"main" | "pip" | "both" | null>(
+    null,
+  );
+  const interactionTimers = useRef<number[]>([]);
+
+  function clearInteractionTimers() {
+    interactionTimers.current.forEach((id) => window.clearTimeout(id));
+    interactionTimers.current = [];
+  }
+
+  useEffect(() => {
+    clearInteractionTimers();
+    setMainBubble(null);
+    setPipBubble(null);
+    setHoppingActor(null);
+    return clearInteractionTimers;
+  }, [book.id, current.number, locale]);
+
+  useEffect(() => {
+    if (!playing || suspended || reduced) {
+      setAnimBeat(false);
+      return;
+    }
+    const id = window.setInterval(() => setAnimBeat((b) => !b), 650);
+    return () => window.clearInterval(id);
+  }, [playing, suspended, reduced]);
+
   useEffect(() => {
     if (action && playing && cue > 0 && !reduced && !suspended) {
       setFrame(0);
@@ -104,10 +179,12 @@ export default function StoryScene({
       setManual(false);
     }
   }, [cue]);
+
   useEffect(() => {
     if (suspended || reduced || (!playing && !manual)) setActive(false);
     if (reduced) setFrame(3);
   }, [playing, suspended, reduced, manual]);
+
   useEffect(() => {
     if (!active) return;
     if (frame === 3) {
@@ -118,6 +195,7 @@ export default function StoryScene({
     const timer = setTimeout(() => setFrame((f) => f + 1), 400);
     return () => clearTimeout(timer);
   }, [active, frame]);
+
   useEffect(() => {
     if (!action || reduced) return;
     const usefulWidth =
@@ -134,6 +212,7 @@ export default function StoryScene({
       });
     };
   }, [action, reduced]);
+
   useEffect(() => {
     const hide = () => {
       if (document.hidden) {
@@ -144,6 +223,7 @@ export default function StoryScene({
     document.addEventListener("visibilitychange", hide);
     return () => document.removeEventListener("visibilitychange", hide);
   }, []);
+
   const fallbackPoses: Record<number, [number, number]> = {
     1: [2, 2],
     2: [8, 1],
@@ -153,111 +233,401 @@ export default function StoryScene({
     8: [8, 8],
   };
   const poses = fallbackPoses[current.number] || [1, 1];
-  const illustration = book.result.illustrations[String(current.number)];
+  const illustration = book.result.illustrations?.[String(current.number)];
+  const hotspots = !failed ? getHotspotsForPage(book, current.number, mode) : [];
+  const interaction = getSceneInteraction(book, current, locale, name, "Pip");
+
+  const effectiveSpeaker = activeSegment?.speaker || spokenSpeakerId;
+  const mainSpeaking =
+    effectiveSpeaker === book.result.main_id ||
+    hoppingActor === "main" ||
+    hoppingActor === "both";
+  const pipSpeaking =
+    effectiveSpeaker === "pip" ||
+    hoppingActor === "pip" ||
+    hoppingActor === "both";
+  const isPlayingScene = playing && !suspended && !reduced;
+
+  const baseMainVariant = [1, 2, 8].includes(current.number) ? 2 : 1;
+  const mainSpriteVariant = mainSpeaking
+    ? animBeat
+      ? baseMainVariant
+      : baseMainVariant === 1
+        ? 2
+        : 1
+    : baseMainVariant;
+  const boboPortraitPose = mainSpeaking
+    ? animBeat
+      ? poses[0]
+      : poses[0] === 8
+        ? 2
+        : 8
+    : poses[0];
+  const pipPortraitPose = pipSpeaking
+    ? animBeat
+      ? poses[1]
+      : poses[1] === 8
+        ? 2
+        : 8
+    : poses[1];
+
+  function triggerDialogue(starter: "main" | "pip") {
+    clearInteractionTimers();
+    soundscape.playFriendMotif(starter === "main" ? book.result.main_id : "pip");
+    onAwardSpark?.(`chat:${book.id}:${current.number}`);
+
+    if (starter === "main") {
+      setMainBubble(interaction.mainFirst.mainLine);
+      setPipBubble(null);
+      setHoppingActor("main");
+      interactionTimers.current.push(
+        window.setTimeout(() => {
+          soundscape.playHighFiveChime();
+          setPipBubble(interaction.mainFirst.pipReply);
+          setHoppingActor("both");
+        }, 720),
+      );
+    } else {
+      setPipBubble(interaction.pipFirst.pipLine);
+      setMainBubble(null);
+      setHoppingActor("pip");
+      interactionTimers.current.push(
+        window.setTimeout(() => {
+          soundscape.playHighFiveChime();
+          setMainBubble(interaction.pipFirst.mainReply);
+          setHoppingActor("both");
+        }, 720),
+      );
+    }
+
+    interactionTimers.current.push(
+      window.setTimeout(() => {
+        setHoppingActor(null);
+      }, 2400),
+    );
+    interactionTimers.current.push(
+      window.setTimeout(() => {
+        setMainBubble(null);
+        setPipBubble(null);
+      }, 6400),
+    );
+  }
+
+  const stageAtmosphere = !reduced && (
+    <>
+      <div className="stage-sunbeams" aria-hidden="true" />
+      <div className="stage-fireflies" aria-hidden="true">
+        <span className="firefly-orb f1" />
+        <span className="firefly-orb f2" />
+        <span className="firefly-orb f3" />
+        <span className="firefly-orb f4" />
+      </div>
+      <div className="stage-petals" aria-hidden="true">
+        <span className="stage-petal p1" />
+        <span className="stage-petal p2" />
+        <span className="stage-petal p3" />
+      </div>
+    </>
+  );
+
+  const stageSubtitles =
+    playing && !suspended && spokenText ? (
+      <div className="video-subtitle-bar" aria-live="polite">
+        {spokenSpeakerLabel && (
+          <span className="video-subtitle-speaker">{spokenSpeakerLabel}</span>
+        )}
+        <p className="video-subtitle-text">{spokenText}</p>
+      </div>
+    ) : null;
+
   return (
     <div
       className="story-artwork"
-      data-presentation={registered || "runtime"}
+      data-presentation={registered || mode}
       data-performance={action ? "four-frame" : "context-pose"}
     >
-      {full && !failed ? (
-        <div
-          className={`story-stage page-${current.number}`}
-          role="img"
-          aria-label={
-            current.number === 4
-              ? "Bobo và Pip suy nghĩ bên dây leo rơi. Ruy băng coral ngoài tầm với trên phiến đá qua khoảng suối nông; chuông ở trên bờ."
-              : "Pip siết vòng dây leo quanh ruy băng và chuông. Bobo nhìn xuống, chăm chú ủng hộ bạn."
-          }
-          onErrorCapture={() => setFailed(true)}
-        >
-          <Scenery />
-          <span className="scene-shadow bobo-shadow" />
-          <span className="scene-shadow pip-shadow" />
-          <CharacterSprite
-            eager
-            name={current.number === 4 ? "bobo-5" : "bobo-support-1"}
-            className="scene-bobo"
-          />
-          <CharacterSprite
-            eager
-            name={current.number === 4 ? "pip-5" : `pip-action-${frame + 1}`}
-            className="scene-pip"
-          />
-          {current.number === 4 && (
-            <>
-              <span className="scene-shadow bell-shadow" />
-              <img className="scene-ribbon" src={sprite("ribbon")} alt="" />
-              <img className="scene-bell" src={sprite("bell")} alt="" />
-            </>
-          )}
-        </div>
-      ) : registered && !failed ? (
-        <div
-          className="portrait-stage"
-          role="img"
-          aria-label={`Biểu cảm Bobo và Pip: ${current.pose}. Chân dung theo ngữ cảnh, chưa phải minh họa đầy đủ của trang.`}
-          onErrorCapture={() => setFailed(true)}
-        >
-          <CharacterSprite
-            eager
-            name={`bobo-${poses[0]}`}
-            className="portrait-bobo"
-          />
-          <CharacterSprite
-            eager
-            name={`pip-${poses[1]}`}
-            className="portrait-pip"
-          />
-        </div>
-      ) : (
-        <div className="runtime-stage">
-          <img
-            src={book.files_url + (illustration || book.result.character_file)}
-            alt={name}
-            onError={(e) => {
-              e.currentTarget.hidden = true;
-            }}
-          />
-          <span>{name}</span>
-        </div>
-      )}
-      <div className="art-caption">
-        <span>
-          {full && !failed
-            ? ""
-            : illustration && !registered
-              ? "Minh họa của cuốn sách"
-              : registered
-                ? "Chân dung hai người bạn"
-                : "Chân dung nhân vật"}
-        </span>
-        {action && !failed && (
+      <div
+        className={
+          "video-stage-frame " +
+          (isPlayingScene ? "stage-playing " : "") +
+          (theaterMode ? "theater-stage" : "")
+        }
+      >
+        {onToggleTheater && !failed && (
           <button
-            className="scene-action"
-            disabled={reduced || suspended}
+            type="button"
+            className="theater-toggle-btn"
             aria-label={
-              active ? "Tạm dừng hoạt cảnh" : "Xem lại động tác của Pip"
+              theaterMode
+                ? ui.readerVideoExitTheater
+                : ui.readerVideoTheater
             }
-            onClick={() => {
-              if (active) {
-                setActive(false);
-                setManual(false);
-              } else {
-                setFrame(0);
-                setManual(true);
-                setActive(true);
-              }
-            }}
+            aria-pressed={theaterMode}
+            onClick={onToggleTheater}
           >
-            {active ? <Pause size={16} /> : <RotateCcw size={16} />}{" "}
-            {reduced
-              ? "Cảnh tĩnh"
-              : active
-                ? "Dừng động tác"
-                : "Xem Pip thắt vòng"}
+            {theaterMode ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
+            <span>
+              {theaterMode
+                ? ui.readerVideoExitTheater
+                : ui.readerVideoTheater}
+            </span>
           </button>
         )}
+
+        {full && !failed ? (
+          <div
+            className={`story-stage page-${current.number}`}
+            role="region"
+            aria-label={`${name} & Pip (${current.pose}, ${current.expression})`}
+            onErrorCapture={() => setFailed(true)}
+          >
+            <Scenery />
+            {stageAtmosphere}
+            <span className="scene-shadow bobo-shadow" />
+            <span className="scene-shadow pip-shadow" />
+
+            <button
+              type="button"
+              className={
+                "stage-actor-btn scene-bobo " +
+                (isPlayingScene ? "actor-video-idle " : "") +
+                (mainSpeaking ? "actor-active actor-video-speaking " : "") +
+                (hoppingActor === "main" || hoppingActor === "both"
+                  ? "actor-hopping"
+                  : "")
+              }
+              aria-label={`${name} — ${ui.readerTalkTogether}`}
+              onClick={() => triggerDialogue("main")}
+            >
+              {mainBubble && (
+                <span className="stage-bubble bubble-main" role="status">
+                  <strong>{name}</strong>
+                  <span>{mainBubble}</span>
+                </span>
+              )}
+              <CharacterSprite
+                eager
+                name={current.number === 4 ? "bobo-5" : "bobo-support-1"}
+              />
+            </button>
+
+            <button
+              type="button"
+              className={
+                "stage-actor-btn scene-pip " +
+                (isPlayingScene ? "actor-video-idle " : "") +
+                (pipSpeaking ? "actor-active actor-video-speaking " : "") +
+                (hoppingActor === "pip" || hoppingActor === "both"
+                  ? "actor-hopping"
+                  : "")
+              }
+              aria-label={`Pip — ${ui.readerTalkTogether}`}
+              onClick={() => triggerDialogue("pip")}
+            >
+              {pipBubble && (
+                <span className="stage-bubble bubble-pip" role="status">
+                  <strong>Pip</strong>
+                  <span>{pipBubble}</span>
+                </span>
+              )}
+              <CharacterSprite
+                eager
+                name={
+                  current.number === 4
+                    ? "pip-5"
+                    : pipSpeaking && !active
+                      ? `pip-action-${animBeat ? 2 : 4}`
+                      : `pip-action-${frame + 1}`
+                }
+              />
+            </button>
+
+            {current.number === 4 && (
+              <>
+                <span className="scene-shadow bell-shadow" />
+                <img className="scene-ribbon" src={sprite("ribbon")} alt="" />
+                <img className="scene-bell" src={sprite("bell")} alt="" />
+              </>
+            )}
+            {onSelectHotspot &&
+              hotspots.map((spot) => {
+                const info = spot.labels[locale] || spot.labels.en;
+                const isSelected = selectedHotspotId === spot.id;
+                return (
+                  <button
+                    type="button"
+                    key={spot.id}
+                    className={"scene-hotspot " + (isSelected ? "active" : "")}
+                    style={{ left: `${spot.xPercent}%`, top: `${spot.yPercent}%` }}
+                    aria-label={info.title}
+                    aria-pressed={isSelected}
+                    onClick={() => {
+                      onAwardSpark?.(`spot:${book.id}:${current.number}:${spot.id}`);
+                      onSelectHotspot(spot);
+                    }}
+                  >
+                    <span className="hotspot-pulse">
+                      <Sparkles size={13} aria-hidden="true" />
+                    </span>
+                  </button>
+                );
+              })}
+            {stageSubtitles}
+          </div>
+        ) : (mode === "bobo-portrait" || mode === "demo-r3-portrait") && !failed ? (
+          <div
+            className={
+              "portrait-stage enchanted-portrait " +
+              (mode === "demo-r3-portrait" ? "demo-pair-stage" : "")
+            }
+            role="region"
+            aria-label={`${name} & Pip (${current.pose}, ${current.expression})`}
+            onErrorCapture={() => setFailed(true)}
+          >
+            <Scenery />
+            {stageAtmosphere}
+            <span className="scene-shadow portrait-shadow-main" />
+            <span className="scene-shadow portrait-shadow-pip" />
+
+            <button
+              type="button"
+              className={
+                "stage-actor-btn " +
+                (mode === "bobo-portrait" ? "portrait-bobo " : "portrait-main-demo ") +
+                (isPlayingScene ? "actor-video-idle " : "") +
+                (mainSpeaking ? "actor-active actor-video-speaking " : "") +
+                (hoppingActor === "main" || hoppingActor === "both"
+                  ? "actor-hopping"
+                  : "")
+              }
+              aria-label={`${name} — ${ui.readerTalkTogether}`}
+              onClick={() => triggerDialogue("main")}
+            >
+              {mainBubble && (
+                <span className="stage-bubble bubble-main" role="status">
+                  <strong>{name}</strong>
+                  <span>{mainBubble}</span>
+                </span>
+              )}
+              <CharacterSprite
+                eager
+                name={
+                  mode === "bobo-portrait"
+                    ? `bobo-${boboPortraitPose}`
+                    : `${book.result.main_id}-${mainSpriteVariant}`
+                }
+              />
+            </button>
+
+            <button
+              type="button"
+              className={
+                "stage-actor-btn portrait-pip " +
+                (isPlayingScene ? "actor-video-idle " : "") +
+                (pipSpeaking ? "actor-active actor-video-speaking " : "") +
+                (hoppingActor === "pip" || hoppingActor === "both"
+                  ? "actor-hopping"
+                  : "")
+              }
+              aria-label={`Pip — ${ui.readerTalkTogether}`}
+              onClick={() => triggerDialogue("pip")}
+            >
+              {pipBubble && (
+                <span className="stage-bubble bubble-pip" role="status">
+                  <strong>Pip</strong>
+                  <span>{pipBubble}</span>
+                </span>
+              )}
+              <CharacterSprite eager name={`pip-${pipPortraitPose}`} />
+            </button>
+
+            {onSelectHotspot &&
+              hotspots.map((spot) => {
+                const info = spot.labels[locale] || spot.labels.en;
+                const isSelected = selectedHotspotId === spot.id;
+                return (
+                  <button
+                    type="button"
+                    key={spot.id}
+                    className={"scene-hotspot " + (isSelected ? "active" : "")}
+                    style={{ left: `${spot.xPercent}%`, top: `${spot.yPercent}%` }}
+                    aria-label={info.title}
+                    aria-pressed={isSelected}
+                    onClick={() => {
+                      onAwardSpark?.(`spot:${book.id}:${current.number}:${spot.id}`);
+                      onSelectHotspot(spot);
+                    }}
+                  >
+                    <span className="hotspot-pulse">
+                      <Sparkles size={13} aria-hidden="true" />
+                    </span>
+                  </button>
+                );
+              })}
+            {stageSubtitles}
+          </div>
+        ) : (
+          <div className="runtime-stage">
+            <img
+              src={book.files_url + (illustration || book.result.character_file)}
+              alt={name}
+              onError={(e) => {
+                e.currentTarget.hidden = true;
+              }}
+            />
+            <span>{name}</span>
+            {stageSubtitles}
+          </div>
+        )}
+      </div>
+
+      <div className="art-caption">
+        <span className="art-caption-note">
+          {full && !failed
+            ? ui.readerSceneCaptionFull
+            : illustration && !registered
+              ? ui.readerSceneCaptionIllustration
+              : mode === "bobo-portrait" || (mode === "demo-r3-portrait" && !failed)
+                ? ui.readerSceneCaptionPortrait
+                : ui.readerSceneCaptionSingle}
+        </span>
+        <div className="art-caption-actions">
+          {!failed && (
+            <button
+              type="button"
+              className="scene-action chat-friends-btn"
+              onClick={() => triggerDialogue(mainBubble ? "pip" : "main")}
+            >
+              <MessageCircleHeart size={16} />
+              {ui.readerTalkTogether}
+            </button>
+          )}
+          {action && !failed && (
+            <button
+              type="button"
+              className="scene-action"
+              disabled={reduced || suspended}
+              aria-label={active ? ui.readerPipAriaPause : ui.readerPipAriaPlay}
+              onClick={() => {
+                if (active) {
+                  setActive(false);
+                  setManual(false);
+                } else {
+                  setFrame(0);
+                  setManual(true);
+                  setActive(true);
+                }
+              }}
+            >
+              {active ? <Pause size={16} /> : <RotateCcw size={16} />}{" "}
+              {reduced
+                ? ui.readerPipStatic
+                : active
+                  ? ui.readerPipPause
+                  : ui.readerPipPlay}
+            </button>
+          )}
+        </div>
       </div>
     </div>
   );

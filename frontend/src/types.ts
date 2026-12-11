@@ -1,71 +1,162 @@
+export type LocaleCode = "vi" | "en" | "fr-FR" | "es-ES";
+
+export type CharacterLocale = {
+  name: string;
+  species_noun?: string;
+  slogan: string;
+  pronoun?: string;
+  respelling?: string;
+};
+
 export type Character = {
   id: string;
   given_name: string;
   species: string;
+  gender?: string;
   role: string;
   value: string;
-  locales: Record<string, { name: string; slogan: string }>;
+  skill?: string;
+  visual?: string;
+  locales: Record<string, CharacterLocale>;
 };
+
 export type World = {
+  location?: Record<string, string>;
   characters: Character[];
-  areas: { id: string; locales: Record<string, { name: string }> }[];
+  areas: {
+    id: string;
+    description?: string;
+    locales: Record<string, { name: string }>;
+  }[];
 };
+
 export type Photo = {
   id: string;
-  main_id?: string;
-  species: string;
+  main_id?: string | null;
+  species: string | null;
+  color?: string | null;
+  source?: string;
   url: string;
   show_in_picker?: boolean;
 };
+
 export type Health = {
+  ok?: boolean;
   mode: "demo" | "live";
   openai_configured: boolean;
+  gemini_configured?: boolean;
+  azure_configured?: boolean;
   admin_token_required: boolean;
+  capabilities?: {
+    demo_reader: boolean;
+    voice_studio: boolean;
+    gemini_tts_adapter: boolean;
+    live_batch_worker: boolean;
+  };
 };
+
 export type DemoReadiness = {
   mode: "demo" | "live";
   source: "prepared_authored_demo";
   photos: {
     photo_id: string;
-    main_id?: string;
+    main_id?: string | null;
     status: "ready" | "unavailable";
     book_id: string | null;
     reason: string | null;
   }[];
 };
+
 export type LibraryBook = {
   id: string;
   main_id: string;
+  supporting_id?: string;
   title: string;
+  titles?: Record<string, string>;
+  languages?: string[];
+  has_character_audio?: boolean;
   mode: string;
   image: string;
   species?: string;
   color?: string;
+  created_at?: string;
 };
+
+export type StorySegment = {
+  id: string;
+  speaker: string;
+  text: string;
+};
+
 export type Page = {
   number: number;
-  part: string;
+  part: "beginning" | "problem" | "solution" | "happy_ending" | string;
   area_id: string;
-  segments: { id: string; speaker: string; text: string }[];
+  move_reason?: string;
+  skill_used_by?: string[];
+  segments: StorySegment[];
   illustration_prompt: string;
   pose: string;
   expression: string;
 };
+
 export type Story = {
   title: string;
+  language?: string;
   main_id: string;
   supporting_id: string;
+  species?: string;
+  color?: string;
   pages: Page[];
 };
+
+export type WordTiming = {
+  word: string;
+  index: number;
+  start: number;
+  end: number;
+};
+
 export type Clip = {
   page: number;
   language: string;
   file: string;
   duration: number;
-  words: { word: string; index: number; start: number; end: number }[];
+  words: WordTiming[];
   timing_source: string;
-  alignment_coverage: number;
+  alignment_coverage?: number;
+  text?: string;
+  spoken_text?: string;
 };
+
+export type PerformanceSegment = {
+  segment_id: string;
+  speaker: string;
+  voice_id: string | null;
+  provider: string;
+  model: string | null;
+  start: number | null;
+  end: number | null;
+  timing_source: "unmeasured" | "validated_pcm_concatenation" | "provider_segment_events";
+  emotion: string;
+  emotion_source: "editorial";
+  action: string | null;
+  listening_speakers: string[];
+};
+
+export type PerformanceManifest = {
+  version: 1;
+  book_id: string;
+  language: string;
+  page: number;
+  audio_file: string;
+  audio_sha256: string;
+  story_sha256: string;
+  duration: number;
+  segments: PerformanceSegment[];
+  visemes: unknown[];
+};
+
 export type Book = {
   id: string;
   files_url: string;
@@ -77,15 +168,62 @@ export type Book = {
     animation_file: string | null;
     illustrations: Record<string, string>;
     provenance: string;
-    scan: { species: string; color: string; confidence: number };
-    budget: { estimated_committed_usd: number };
+    scan: {
+      species: string;
+      color: string;
+      confidence: number;
+      reason?: string;
+    };
+    budget: { estimated_committed_usd: number; limit_usd?: number };
   };
   stories: Record<string, Story>;
-  audio: { provider: string; pages: Clip[] };
-  character_audio?: { provider: string; pages: Clip[] } | null;
+  audio: { provider: string; model?: string; pages: Clip[] };
+  character_audio?: { provider: string; model?: string; pages: Clip[] } | null;
+  performance?: PerformanceManifest | PerformanceManifest[] | null;
   quality: Record<string, { passed: boolean; repairs: number; review: string }>;
   back_translations: Record<string, { differences: unknown[] }>;
 };
+
+export type InspectorData = {
+  id: string;
+  result: Book["result"];
+  scan: {
+    species: string;
+    color: string;
+    confidence: number;
+    reason?: string;
+    ambiguous_color?: boolean;
+  };
+  status: Record<string, unknown> | null;
+  character_meta: Record<string, unknown> | null;
+  config_used: Record<string, unknown> | null;
+  prompts: Record<string, string> | null;
+  audio_provenance: Record<string, unknown> | null;
+  performance: unknown;
+  events: {
+    at?: string;
+    photo?: string;
+    step?: string;
+    event?: string;
+    duration_seconds?: number;
+    [k: string]: unknown;
+  }[];
+  quality: Record<string, { passed: boolean; repairs: number; review: string }>;
+  back_translations: Record<
+    string,
+    {
+      source?: string;
+      back_translation?: string;
+      differences: unknown[];
+    }
+  >;
+  timing_summary: Record<
+    string,
+    { pages: number; mean_coverage: number; total_duration_s: number }
+  >;
+  artifacts: { file: string; bytes: number; ext: string }[];
+};
+
 export type PhotoState = {
   id: string;
   status: string;
@@ -93,6 +231,7 @@ export type PhotoState = {
   error?: string;
   reason?: string;
 };
+
 export type Job = {
   id: string;
   status: string;
@@ -105,4 +244,14 @@ export type Job = {
     unknown: number;
     failed: number;
   };
+};
+
+export type VoiceProviderInfo = {
+  id: string;
+  label: string;
+  configured: boolean;
+  paid: boolean;
+  models: string[];
+  voices: string[];
+  note: string;
 };

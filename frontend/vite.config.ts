@@ -1,9 +1,25 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
 export default defineConfig({
-  build: { rollupOptions: { input: { main: "index.html", r2: "r2.html", voiceStudio: "voice-studio.html" } } },
+  root: __dirname,
+  build: {
+    outDir: path.resolve(__dirname, "dist"),
+    emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, "index.html"),
+        r2: path.resolve(__dirname, "r2.html"),
+        voiceStudio: path.resolve(__dirname, "voice-studio.html"),
+      },
+    },
+  },
   server: {
-    host: "127.0.0.1",
-    port: 5173,
-    proxy: { "/api": { target: "http://127.0.0.1:8000", changeOrigin: true } },
+    host: "0.0.0.0",
+    port: 3000,
+    allowedHosts: true,
   },
 });
