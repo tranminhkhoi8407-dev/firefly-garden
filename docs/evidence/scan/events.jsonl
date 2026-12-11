@@ -1,0 +1,30 @@
+{"at": "2026-12-11T07:22:18.170024+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:22.539613+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_2e8017e23a5f44e7b6aca8db0c3b0de2"}
+{"at": "2026-12-11T07:22:22.539613+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "end", "duration_seconds": 4.375, "attempt": 1}
+{"at": "2026-12-11T07:22:22.572978+00:00", "photo": "rabbit-brown.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:24.665108+00:00", "photo": "rabbit-brown.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_f4644a0e470b46ff9a3e79f724034cee"}
+{"at": "2026-12-11T07:22:24.666108+00:00", "photo": "rabbit-brown.jpg", "step": "scan_api", "event": "end", "duration_seconds": 2.094, "attempt": 1}
+{"at": "2026-12-11T07:22:24.698500+00:00", "photo": "cat-orange.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:26.746875+00:00", "photo": "cat-orange.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_e19fe1ae049a49269b988c509b333cca"}
+{"at": "2026-12-11T07:22:26.746875+00:00", "photo": "cat-orange.jpg", "step": "scan_api", "event": "end", "duration_seconds": 2.047, "attempt": 1}
+{"at": "2026-12-11T07:22:26.764922+00:00", "photo": "cat-black.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:31.038260+00:00", "photo": "cat-black.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_a4f2d72b854b487c96f67caa20e8d32d"}
+{"at": "2026-12-11T07:22:31.038260+00:00", "photo": "cat-black.jpg", "step": "scan_api", "event": "end", "duration_seconds": 4.282, "attempt": 1}
+{"at": "2026-12-11T07:22:31.057119+00:00", "photo": "dog-brown.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:37.397211+00:00", "photo": "dog-brown.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_599f167d7c164d12aa7bfcf2decdb304"}
+{"at": "2026-12-11T07:22:37.397211+00:00", "photo": "dog-brown.jpg", "step": "scan_api", "event": "end", "duration_seconds": 6.328, "attempt": 1}
+{"at": "2026-12-11T07:22:37.419461+00:00", "photo": "duck-yellow.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:39.168008+00:00", "photo": "duck-yellow.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_5d748b36ba79474ba56b5efb933829c3"}
+{"at": "2026-12-11T07:22:39.168008+00:00", "photo": "duck-yellow.jpg", "step": "scan_api", "event": "end", "duration_seconds": 1.75, "attempt": 1}
+{"at": "2026-12-11T07:22:39.181982+00:00", "photo": "duck-yellow-2.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:43.343682+00:00", "photo": "duck-yellow-2.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_dd86c757814e460dbbc27e96b3b1e602"}
+{"at": "2026-12-11T07:22:43.343682+00:00", "photo": "duck-yellow-2.jpg", "step": "scan_api", "event": "end", "duration_seconds": 4.156, "attempt": 1}
+{"at": "2026-12-11T07:22:43.357284+00:00", "photo": "turtle-brown.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:47.097553+00:00", "photo": "turtle-brown.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_d8c0592b940849ef9ab643d190f5e674"}
+{"at": "2026-12-11T07:22:47.098552+00:00", "photo": "turtle-brown.jpg", "step": "scan_api", "event": "end", "duration_seconds": 3.734, "attempt": 1}
+{"at": "2026-12-11T07:22:47.114575+00:00", "photo": "unknown-horse.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:48.934256+00:00", "photo": "unknown-horse.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_cc31f08d16924fb79988940835d69c81"}
+{"at": "2026-12-11T07:22:48.934256+00:00", "photo": "unknown-horse.jpg", "step": "scan_api", "event": "end", "duration_seconds": 1.828, "attempt": 1}
+{"at": "2026-12-11T07:22:48.949880+00:00", "photo": "unknown-horse-2.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:50.592540+00:00", "photo": "unknown-horse-2.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_4311d752a78d4d449ad62dde416598d1"}
+{"at": "2026-12-11T07:22:50.592540+00:00", "photo": "unknown-horse-2.jpg", "step": "scan_api", "event": "end", "duration_seconds": 1.64, "attempt": 1}

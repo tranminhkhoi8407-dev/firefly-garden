@@ -20,7 +20,7 @@ from .storage import EventLog, digest, write_json
 
 PROVIDER = "prepared_storybook_fixture"
 TIMING = "measured_speech_boundaries"
-VERSION = 3
+VERSION = 4  # Fixed mode keeps narrator AND main dialogue on the same toy voice.
 
 
 def signature(stories, world, config):
@@ -226,7 +226,7 @@ def voice_blocks(story, settings, language, companion=False):
     for page in story.pages:
         for segment in page.segments:
             actor = story.main_id if companion and segment.speaker == "narrator" else segment.speaker
-            if actor == "narrator":
+            if actor == "narrator" or (not companion and actor == story.main_id):
                 voice, delivery = settings["voices"][language], ""
             elif actor in profiles:
                 voice, delivery = profiles[actor]["openai_voice"], profiles[actor]["delivery"]

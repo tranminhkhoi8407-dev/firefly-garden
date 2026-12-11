@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "stage": "R4A preparation; human approval pending",
+  "allow_paid_generation": false,
+  "languages": ["vi", "en"],
+  "runtime_languages_preserved": ["en", "vi", "fr-FR", "es-ES"],
+  "model": "gpt-realtime-2.1-mini",
+  "reference_script": {
+    "vi": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+    "en": "In Firefly Garden, every friend has something wonderful to share. Shall we open our storybook together?"
+  },
+  "performance_rules": "Original fictional performance, never imitate an actor or a recognizable character. Speak the supplied text verbatim. No animal noises, shouting, squeaking, extra words or music. Clear consonants and natural Vietnamese lexical tones. Keep identity stable; emotion changes intention, not the base voice. No pitch conversion.",
+  "emotions": [
+    {"id":"greeting","label":"Chào hỏi","direction":"A welcoming smile; invite one child into the story. Warm, easy onset, no sales-pitch excitement."},
+    {"id":"curiosity","label":"Tò mò","direction":"Notice one new clue. A gentle questioning lift at phrase level; preserve Vietnamese lexical tones."},
+    {"id":"surprise","label":"Ngạc nhiên","direction":"A small delighted discovery, brief pause, then clear words. No gasp or shout unless written."},
+    {"id":"concern","label":"Quan tâm","direction":"Care about the friend, soften intensity without whispering. Reassuring, never frightening."},
+    {"id":"thinking","label":"Suy nghĩ","direction":"An attentive pause before the idea. Thoughtful sentence stress, no filler words."},
+    {"id":"listening","label":"Lắng nghe","direction":"For silent reaction cues, do not synthesize speech. If the script contains a response, acknowledge calmly; never add an uh-huh."},
+    {"id":"encouragement","label":"Động viên","direction":"Patient confidence and a gentle forward lift. Support effort, no pressure to succeed."},
+    {"id":"focused_action","label":"Tập trung","direction":"Steady breath, precise short phrases. Purposeful without rushing the child."},
+    {"id":"happiness","label":"Vui mừng","direction":"A warm smile carried by clear speech. Joyful without shrill pitch or inserted laughter."},
+    {"id":"calm_ending","label":"Kết thúc êm dịu","direction":"A settled, comforting cadence with room after the final sentence; remain audible and awake."}
+  ],
+  "profiles": [
+    {"id":"bobo","name":"Bobo","label":"Chó Bobo","art":"/art/r3/bobo-1.webp","identity":"Warm, friendly, reassuring and sincere. Medium-low rounded register, gentle enthusiasm. Kindness sounds like offering help, never an adult authority ordering a child.","openai_candidates":["ash","sage"],"script":{"vi":"Mình là Chó Bobo. Dải ruy băng ở đâu nhỉ? Đừng lo, mình sẽ giúp bạn. Mình cùng thử thật nhẹ nhàng nhé!","en":"I am Dog Bobo. Where could the ribbon be? Don't worry, I am here to help. Let's try gently, together!"}},
+    {"id":"nori","name":"Nori","label":"Mèo Nori","art":"/art/r3/nori-1.webp","identity":"Bright, playful curiosity. Nimble medium-light register and natural questioning, controlled energy; never breathless or meowing.","openai_candidates":["shimmer","coral"],"script":{"vi":"Mình là Mèo Nori. Có gì sau chiếc lá nhỉ? À, mình thấy một dấu nhỏ! Bạn cùng nhìn kỹ với mình nhé!","en":"I am Cat Nori. What is behind that leaf? Oh, I see a tiny clue! Will you take a careful look with me?"}},
+    {"id":"mimi","name":"Mimi","label":"Thỏ Mimi","art":"/art/r3/mimi-1.webp","identity":"Soft, clear and confidently gentle. Medium-light register, supported consonants. Courage grows from a steady breath; neither aggressive nor excessively timid.","openai_candidates":["coral","shimmer"],"script":{"vi":"Mình là Thỏ Mimi. Bước này hơi cao nhỉ? Mình sẽ hít thở rồi thử. Bạn cứ đi chậm, mình ở đây cùng bạn!","en":"I am Rabbit Mimi. That step looks a little high. I can take a breath and try. Take your time; I am here with you!"}},
+    {"id":"lulu","name":"Lulu","label":"Vịt Lulu","art":"/art/r3/lulu-1.webp","identity":"Cheerful, imaginative and energetic. Rounded medium register, light comic timing through pauses. Never quack, go nasal to the point of obscuring vowels, or squeal.","openai_candidates":["verse","coral"],"script":{"vi":"Mình là Vịt Lulu. Chiếc lá này làm được gì nhỉ? A, một chiếc thuyền bé xíu! Bạn có muốn cùng mình thử không?","en":"I am Duck Lulu. What could we make with this leaf? Ah, a tiny boat! Would you like to try this little idea with me?"}},
+    {"id":"tilo","name":"Tilo","label":"Rùa Tilo","art":"/art/r3/tilo-1.webp","identity":"Calm, patient and comforting, slightly deeper than Bobo. Measured phrases and useful pauses; alert, clear and engaged, never sleepy or slurred.","openai_candidates":["sage","ash"],"script":{"vi":"Mình là Rùa Tilo. Hòn đá này hơi xa nhỉ? Mình sẽ đi từng bước nhỏ. Chậm một chút cũng được, mình vẫn tiến lên!","en":"I am Turtle Tilo. That stone seems a little far away. I will take one small step at a time. We can keep going gently!"}},
+    {"id":"pip","name":"Pip","label":"Sóc Pip","art":"/art/r3/pip-1.webp","identity":"Lively, resourceful and agile. Bright medium register, crisp useful ideas, enthusiasm through rhythm rather than speed. Leave time for children to understand each action.","openai_candidates":["cedar","verse"],"script":{"vi":"Mình là Sóc Pip. Dải ruy băng sắp tuột rồi nhỉ? Mình có một ý! Một vòng dây nhỏ sẽ giữ nó thật chắc nhé!","en":"I am Squirrel Pip. Is the ribbon about to slip? I have an idea! One little loop can hold it safely in place."}},
+    {"id":"narrator","name":"Toy Narrator","label":"Giọng đồ chơi","art":"/art/r3/bell.webp","identity":"Warm, emotionally expressive and comforting children's audiobook storyteller. Clear medium register, attentive phrase stress, stable identity across all main-character dialogue in rubric mode.","openai_candidates":["marin","sage"],"script":{"vi":"Trong khu vườn Đom Đóm, một chiếc chuông nhỏ đang chờ hai người bạn. Dải ruy băng ở đâu nhỉ? Hãy cùng lắng nghe nhé!","en":"In Firefly Garden, a little bell is waiting for two friends. Where could its ribbon be? Let's listen and find out together."}}
+  ],
+  "provider_probes": {
+    "elevenlabs": {"adapter":"not implemented","model":"eleven_v4","design_model":"eleven_ttv_v3","voice_id":null,"status":"original Voice Design proposal; no voice created","alternative":"eleven_v3; use a model with documented Vietnamese support, not multilingual_v2"},
+    "azure": {"adapter":"existing basic REST; no expressive SSML integration yet","model":"standard neural","voices":{"vi":["vi-VN-HoaiMyNeural","vi-VN-NamMinhNeural"],"en":["en-US-JennyNeural","en-US-GuyNeural"]},"status":"unrecorded language controls, not seven distinct identities"}
+  },
+  "mode_contract": {
+    "rubric":{"narrator_and_main":{"en":"marin","vi":"marin","fr-FR":"marin","es-ES":"marin"},"support":{"en":"cedar","vi":"cedar","fr-FR":"cedar","es-ES":"cedar"}},
+    "immersive":{"selection":"human-approved profile per character; not selected in R4A","scope":"optional companion manifest; never overwrite the rubric manifest"}
+  }
+}

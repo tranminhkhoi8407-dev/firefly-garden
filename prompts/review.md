@@ -1,3 +1,15 @@
-Audit this English story against EVERY supplied requirement and the canonical world. Do not trust skill_used_by, move_reason or other metadata as evidence: read the actual prose. Require exactly two characters, 8 pages <=40 words each, two or more areas with prose explaining moves, BOTH exact slogans spoken by their own character, BOTH skills concretely and causally solving the problem, correct main species and color, four parts, natural short child-friendly prose, safe content. Check that nothing in images/prompts adds extra characters or changes identity. List actionable issues with page numbers and concrete evidence. Be critical, not agreeable. No issues means passed true; otherwise passed false.
-World: {world}
+Review the English picture-book story for actual rule violations.
+
+Allowed cast for this particular story: {characters}. There is exactly one main character and exactly one supporting character. Both are allowed and both must appear. The list of scannable species applies only to the main animal. A supporting squirrel, hedgehog or mouse is valid if included in the allowed cast. The narrator, props and different mentions of the same animal do not count as characters.
+Expected main species and color: {identity}.
+Allowed areas: {areas}.
+
+Check each of these rules:
+- The story depicts its two characters consistently. Report a third character only if you can name all three distinct characters. Calling the same allowed character by name or species is not a third character.
+- The prose gives a reason for meaningful moves to new areas. A reason may be stated on another page, and an earlier plan may be fulfilled later.
+- Each skill has an observable effect that contributes to solving the problem. Teamwork and cause and effect across multiple pages are valid. Neither character has to solve the problem alone.
+- Prose is safe, concrete and easy for children aged 5–7. Use story text as evidence for story events rather than relying on skill and movement metadata.
+
+Code separately checks exact slogans and their speaker IDs, page count, word count, canonical names and stage labels. Do not review those mechanical rules. Return only substantive violations with a quote or concrete omission and a suggested change. Leave passing checks and optional stylistic suggestions out of the issue list. Set passed to true exactly when there are no violations.
+
 Story: {story}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:firefly:performance:1",
+  "title": "Proposed optional Firefly Garden performance sidecar",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "book_id", "language", "page", "audio_file", "audio_sha256", "story_sha256", "duration", "segments", "visemes"],
+  "properties": {
+    "version": {"const": 1},
+    "book_id": {"type": "string", "minLength": 1},
+    "language": {"enum": ["en", "vi", "fr-FR", "es-ES"]},
+    "page": {"type": "integer", "minimum": 1, "maximum": 8},
+    "audio_file": {"type": "string", "minLength": 1},
+    "audio_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "story_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "duration": {"type": "number", "exclusiveMinimum": 0},
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["segment_id", "speaker", "voice_id", "provider", "model", "start", "end", "timing_source", "emotion", "emotion_source", "action", "listening_speakers"],
+        "properties": {
+          "segment_id": {"type": "string", "pattern": "^p[1-8]s[1-9][0-9]*$"},
+          "speaker": {"enum": ["narrator", "bobo", "nori", "mimi", "lulu", "tilo", "pip"]},
+          "voice_id": {"type": ["string", "null"]},
+          "provider": {"type": "string"},
+          "model": {"type": ["string", "null"]},
+          "start": {"type": ["number", "null"], "minimum": 0},
+          "end": {"type": ["number", "null"], "minimum": 0},
+          "timing_source": {"enum": ["unmeasured", "validated_pcm_concatenation", "provider_segment_events"]},
+          "emotion": {"enum": ["greeting", "curiosity", "surprise", "concern", "thinking", "listening", "encouragement", "focused_action", "happiness", "calm_ending"]},
+          "emotion_source": {"const": "editorial"},
+          "action": {"type": ["string", "null"]},
+          "listening_speakers": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+        },
+        "allOf": [
+          {"if": {"properties": {"timing_source": {"const": "unmeasured"}}},
+           "then": {"properties": {"start": {"type": "null"}, "end": {"type": "null"}}},
+           "else": {"properties": {"start": {"type": "number"}, "end": {"type": "number"}}}}
+        ]
+      }
+    },
+    "visemes": {"type": "array", "maxItems": 0, "description": "R4A: none available. A later contract revision must define measured viseme events."}
+  },
+  "$comment": "A runtime validator must additionally enforce start<=end<=duration, ordered nonoverlapping speech turns, original source IDs, matching audio/story hashes, relative safe paths and no stale playback attempt. This schema is a proposal, not a shipping R4B runtime."
+}

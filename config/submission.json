@@ -1,0 +1,5 @@
+{
+  "extends": "all-bonuses.json",
+  "alignment": {"model": "small"},
+  "bonuses": {"companion_narration": false}
+}

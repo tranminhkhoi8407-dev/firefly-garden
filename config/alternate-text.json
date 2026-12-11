@@ -1,0 +1,4 @@
+{
+  "extends": "submission.json",
+  "text": {"model": "gpt-5.4-nano"}
+}

@@ -38,7 +38,7 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
     for cid in allowed_ids:
         slogan = chars[cid]["locales"][language]["slogan"]
         if not any(s.speaker == cid and slogan in s.text for p in story.pages for s in p.segments):
-            issues.append(issue("slogan", 0, f"{cid} must say exact canonical slogan in its own dialogue"))
+            issues.append(issue("slogan", 0, f"Add the exact dialogue {slogan!r} with speaker={cid}"))
         if not any(cid in p.skill_used_by for p in story.pages):
             issues.append(
                 issue("skill", 0, f"{cid} has no marked skill use; semantic review must check prose")

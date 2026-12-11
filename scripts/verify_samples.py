@@ -33,7 +33,9 @@ def main():
         for lang, story in stories.items():
             assert not validate_story(story, data, stories["en"] if lang != "en" else None)
         word_counts.extend(len(words(page.text)) for page in stories["en"].pages)
-        primary = AudioManifest.model_validate_json((folder / "audio-manifest.json").read_text(encoding="utf-8"))
+        primary = AudioManifest.model_validate_json(
+            (folder / "audio-manifest.json").read_text(encoding="utf-8")
+        )
         companion_path = folder / "audio-manifest-character.json"
         manifests = {"toy": primary}
         if companion_path.exists():

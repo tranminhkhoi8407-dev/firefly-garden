@@ -1,0 +1,220 @@
+{
+  "mode": "live",
+  "dataset": "data\\photos\\manifest.json",
+  "species_known": {
+    "correct": 8,
+    "total": 8,
+    "accuracy": 1.0
+  },
+  "color_all_known": {
+    "correct": 8,
+    "total": 8,
+    "accuracy": 1.0
+  },
+  "unknown_rejection": {
+    "correct": 2,
+    "total": 2,
+    "accuracy": 1.0
+  },
+  "joint_known": {
+    "correct": 8,
+    "total": 8,
+    "accuracy": 1.0
+  },
+  "api_errors": 0,
+  "confusion": {
+    "rabbit→rabbit": 2,
+    "cat→cat": 2,
+    "dog→dog": 1,
+    "duck→duck": 2,
+    "turtle→turtle": 1,
+    "unknown→unknown": 2
+  },
+  "rows": [
+    {
+      "file": "rabbit-white.jpg",
+      "expected_species": "rabbit",
+      "expected_color": "white",
+      "prediction": {
+        "species": "rabbit",
+        "color": "white",
+        "confidence": 0.99,
+        "reason": "A clearly visible rabbit is the dominant animal in the foreground; its coat is predominantly white with some gray on the ears.",
+        "ambiguous_color": false,
+        "bbox": [
+          0.489,
+          0.347,
+          0.983,
+          0.995
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "rabbit-brown.jpg",
+      "expected_species": "rabbit",
+      "expected_color": "brown",
+      "prediction": {
+        "species": "rabbit",
+        "color": "brown",
+        "confidence": 0.98,
+        "reason": "Clearly visible single rabbit in the foreground with dominant brown fur.",
+        "ambiguous_color": false,
+        "bbox": [
+          0.08,
+          0.12,
+          0.72,
+          0.97
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "cat-orange.jpg",
+      "expected_species": "cat",
+      "expected_color": "orange",
+      "prediction": {
+        "species": "cat",
+        "color": "orange",
+        "confidence": 0.99,
+        "reason": "A clearly dominant foreground cat is visible on the left side of the couch; the other cat in the background does not change the dominant subject. The dominant cat has an orange coat.",
+        "ambiguous_color": false,
+        "bbox": [
+          0.0,
+          0.28,
+          0.56,
+          1.0
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "cat-black.jpg",
+      "expected_species": "cat",
+      "expected_color": "black",
+      "prediction": {
+        "species": "cat",
+        "color": "black",
+        "confidence": 0.99,
+        "reason": "A clearly visible black cat is the dominant foreground animal; no other supported animal is present.",
+        "ambiguous_color": false,
+        "bbox": [
+          0.224,
+          0.14,
+          0.868,
+          0.987
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "dog-brown.jpg",
+      "expected_species": "dog",
+      "expected_color": "brown",
+      "prediction": {
+        "species": "dog",
+        "color": "brown",
+        "confidence": 0.98,
+        "reason": "Clearly visible foreground dog; dominant coat color is brown/tan. Background is non-animal and irrelevant.",
+        "ambiguous_color": false,
+        "bbox": [
+          0.211,
+          0.041,
+          0.834,
+          0.999
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "duck-yellow.jpg",
+      "expected_species": "duck",
+      "expected_color": "yellow",
+      "prediction": {
+        "species": "duck",
+        "color": "yellow",
+        "confidence": 0.99,
+        "reason": "Single dominant foreground duckling with clearly visible yellow down plumage and duck bill.",
+        "ambiguous_color": false,
+        "bbox": [
+          0.25,
+          0.332,
+          0.853,
+          0.998
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "duck-yellow-2.jpg",
+      "expected_species": "duck",
+      "expected_color": "yellow",
+      "prediction": {
+        "species": "duck",
+        "color": "yellow",
+        "confidence": 0.99,
+        "reason": "A single clear duckling is the dominant subject in the foreground; its visible plumage is predominantly yellow.",
+        "ambiguous_color": false,
+        "bbox": [
+          0.29,
+          0.17,
+          0.73,
+          0.85
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "turtle-brown.jpg",
+      "expected_species": "turtle",
+      "expected_color": "brown",
+      "prediction": {
+        "species": "turtle",
+        "color": "brown",
+        "confidence": 0.99,
+        "reason": "A single tortoise/turtle is clearly visible in the foreground; shell is predominantly brown with darker patterning.",
+        "ambiguous_color": true,
+        "bbox": [
+          0.163,
+          0.604,
+          0.439,
+          0.887
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "unknown-horse.jpg",
+      "expected_species": "unknown",
+      "expected_color": null,
+      "prediction": {
+        "species": "unknown",
+        "color": null,
+        "confidence": 0.27,
+        "reason": "The image shows a horse in a field, but horse is not among the allowed species list. No supported animal species can be identified.",
+        "ambiguous_color": false,
+        "bbox": []
+      },
+      "error": null
+    },
+    {
+      "file": "unknown-horse-2.jpg",
+      "expected_species": "unknown",
+      "expected_color": null,
+      "prediction": {
+        "species": "unknown",
+        "color": null,
+        "confidence": 0.18,
+        "reason": "No supported animal from the allowed list is visible; the image shows horses/cattle, which are out of scope.",
+        "ambiguous_color": false,
+        "bbox": []
+      },
+      "error": null
+    }
+  ],
+  "notes": [
+    "All held-out images are counted in denominators, including API failures.",
+    "Confidence threshold is uncalibrated until separately validated.",
+    "Small hand-labeled dataset; these numbers do not establish generalization to the hidden set."
+  ]
+}

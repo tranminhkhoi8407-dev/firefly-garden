@@ -1,0 +1,90 @@
+{
+  "checked_date": "2026-12-11",
+  "currency": "USD",
+  "paid_generation_authorized": false,
+  "initial_bobo_pip_2voices_2languages": {
+    "clips": 8,
+    "characters": 830,
+    "duration_seconds_scenario": [
+      45.7,
+      85.2
+    ],
+    "openai_usd_scenario": [
+      0.0483,
+      0.1117
+    ],
+    "one_attempt_reservation_usd": 0.8,
+    "eleven_v4_or_v3_usd_text_only": 0.0664,
+    "eleven_v4_turbo_or_flash_usd_text_only": 0.0332,
+    "azure_usd_if_16_per_million_assumption": 0.0133
+  },
+  "all_7characters_2voices_2languages": {
+    "clips": 28,
+    "characters": 3034,
+    "duration_seconds_scenario": [
+      165.9,
+      308.8
+    ],
+    "openai_usd_scenario": [
+      0.1748,
+      0.4019
+    ],
+    "one_attempt_reservation_usd": 2.8,
+    "eleven_v4_or_v3_usd_text_only": 0.2427,
+    "eleven_v4_turbo_or_flash_usd_text_only": 0.1214,
+    "azure_usd_if_16_per_million_assumption": 0.0485
+  },
+  "existing_story_dialogue_2voices_2languages": {
+    "clips": 8,
+    "characters": 176,
+    "duration_seconds_scenario": [
+      16.0,
+      30.7
+    ],
+    "openai_usd_scenario": [
+      0.0184,
+      0.0552
+    ],
+    "one_attempt_reservation_usd": 0.8,
+    "eleven_v4_or_v3_usd_text_only": 0.0141,
+    "eleven_v4_turbo_or_flash_usd_text_only": 0.007,
+    "azure_usd_if_16_per_million_assumption": 0.0028
+  },
+  "full_bobo_story_EN_VI": {
+    "clips": 20,
+    "characters": 1789,
+    "duration_seconds_scenario": [
+      101.3,
+      189.1
+    ],
+    "openai_usd_scenario": [
+      0.1076,
+      0.2545
+    ],
+    "one_attempt_reservation_usd": 2.0,
+    "eleven_v4_or_v3_usd_text_only": 0.1431,
+    "eleven_v4_turbo_or_flash_usd_text_only": 0.0716,
+    "azure_usd_if_16_per_million_assumption": 0.0286
+  },
+  "full_bobo_story_4languages": {
+    "clips": 40,
+    "characters": 3781,
+    "duration_seconds_scenario": [
+      211.9,
+      395.1
+    ],
+    "openai_usd_scenario": [
+      0.2244,
+      0.5264
+    ],
+    "one_attempt_reservation_usd": 4.0,
+    "eleven_v4_or_v3_usd_text_only": 0.3025,
+    "eleven_v4_turbo_or_flash_usd_text_only": 0.1512,
+    "azure_usd_if_16_per_million_assumption": 0.0605
+  },
+  "full_story_output_page_files": {
+    "EN_VI": 16,
+    "four_languages": 32
+  },
+  "assumptions": "One take only, no retries, no Voice Design previews/subscription/tax/alignment compute. OpenAI planning scenario: 50 audio tokens/sec at $20/M plus text-input $0.60/M and output $2.40/M; text/duration ranges are assumptions. Azure $16/M is an illustrative input, NOT a verified regional quote; official table withheld a unit price. Eleven $0.08/1k v4/v3, $0.04/1k Turbo/Flash are public API list rates; account terms apply. Recheck prices and account access before approval."
+}

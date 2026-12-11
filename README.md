@@ -1,5 +1,7 @@
 # Firefly Garden · Đom Đóm
 
+Development voice audition tool: [R4A Voice Studio](docs/r4a/README.md), served separately at `/voice-studio.html`. It uses saved genuine references, labels ungenerated candidates and records local preferences without paid generation. See the [Voice Bible](VOICE-BIBLE.md) before approving casting or further API costs.
+
 A photo becomes a picture-book friend, an eight-page adventure, four translations and page-by-page narration. Designed for children aged 5-7: large choices, a short skippable prologue, contextual help and automatic page turning. Adults get uploads, run diagnostics and downloadable evidence.
 
 **Candidate:** Trần Minh Khôi. **Status:** the complete local demo is runnable and browser-tested. Live AI adapters and every bonus path are implemented, but live model quality, scan accuracy and paid usage are **not yet measured**. Add a local API key and follow the live verification steps before submitting this as a completed AI run. See [current evidence](docs/STATUS.md) and [AI tools declaration](AI_TOOLS.md).
@@ -31,7 +33,7 @@ Set-Location ..
 
 On macOS/Linux, use `.venv/bin/python` instead of `.venv\Scripts\python.exe`. The source checkout is the supported installation layout because prompts, configuration and artwork live alongside the package. `pip install -e '.[dev,demo,browser]'` is an alternative for development.
 
-Offline character selection opens a matching **prepared, authored demo book**, not a new AI generation. Readiness is checked through `/api/demo/readiness` against the input hash, four eight-page stories, and the required nonempty audio files (including recorded provenance checksums when present). The packaged set currently has Mimi, Nori and Bobo; Lulu/Tilo offer those ready alternatives. Missing or incomplete assets are not advertised as ready. Arbitrary photo generation remains a separate live-mode pipeline. Existing pipeline/CLI endpoints and narration signature guards are retained.
+Offline character selection opens a matching **prepared, authored demo book**. Mimi, Nori, Bobo, Lulu and Tilo each have an eight-page book and recorded eSpeak audio in all four languages. Readiness checks the input hash, story files and audio files before offering a book. Use live mode below to generate a story from a new photo.
 
 ## Run the real AI pipeline
 
@@ -40,8 +42,7 @@ Copy `.env.example` to `.env`, then set `OPENAI_API_KEY` **locally**. The key is
 ```powershell
 Copy-Item .env.example .env
 .venv\Scripts\python.exe -m pip install -r requirements-alignment.lock
-.venv\Scripts\python.exe -m firefly doctor --config config/all-bonuses.json
-.venv\Scripts\python.exe -m firefly doctor --config config/all-bonuses.json --prepare-alignment
+.venv\Scripts\python.exe -m firefly doctor --config config/submission.json --prepare-alignment
 ```
 
 `doctor` makes no paid request. It checks credentials and local prerequisites; it cannot certify account/model access or speech quality. `--prepare-alignment` downloads/loads local Whisper weights into `outputs/.cache/whisper` before paid work; a missing API key is still reported separately. Otherwise the weights download on first use. The bundled `imageio-ffmpeg` wheel provides ffmpeg when it is absent from PATH.
@@ -49,19 +50,19 @@ Copy-Item .env.example .env
 First run **one** photo to check species/color, character identity, every language and pronunciation before spending on a batch:
 
 ```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/all-bonuses.json --output outputs/live
+.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/submission.json --output outputs/live
 ```
 
 Then the required three-photo batch runs with one command; the first photo resumes:
 
 ```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/all-bonuses.json --output outputs/live
+.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/submission.json --output outputs/live
 ```
 
 For live uploads through the website:
 
 ```powershell
-.venv\Scripts\python.exe -m firefly serve --config config/all-bonuses.json --output outputs/live
+.venv\Scripts\python.exe -m firefly serve --config config/submission.json --output outputs/live
 ```
 
 The default host is `127.0.0.1`. An optional `FIREFLY_ADMIN_TOKEN` protects job creation and uploads; enter it in the adult panel. The local app has no user accounts or internet deployment configuration.
@@ -88,7 +89,9 @@ Detailed [rubric map](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md
 | Config | Purpose |
 |---|---|
 | `demo.json` | Offline playback of prepared authored fixtures; packaged eSpeak recordings or prepared narration with its own provenance; no paid requests |
-| `default.json`, `all-bonuses.json` | Live, four audio locales, reference sprites, reviews/back-translation, required measured alignment |
+| `submission.json` | Live grading run, fixed toy voice and distinct supporting dialogue, four audio locales, reference sprites, reviews/back-translation, local Whisper small word timing |
+| `default.json`, `all-bonuses.json` | Live with the optional extra companion narration variant |
+| `alternate-text.json` | Same submission workflow with the configured LLM changed to `gpt-5.4-nano` |
 | `economy.json` | EN/VI audio, optional alignment; explicitly gives up some speech bonuses |
 | `azure.json` | Alternate real Azure Speech adapter; Azure billing is separate |
 | `compatible.json` | Alternate Responses-compatible endpoint and model from configuration |
@@ -102,11 +105,13 @@ Each input has a separate hash-based folder containing `scan.json`, `character.p
 
 Unknown inputs are skipped kindly; other inputs continue. Invalid images and exhausted provider errors fail only that input. Transient transport/rate-limit errors retry with a bound. The CLI exits `2` on failures or an intentional interruption. Retry the **same command with the same output directory** to resume. A corrupt artifact, changed input, prompt or relevant config invalidates its checkpoint.
 
+`result.json` includes `bonus_failures`. An unavailable sprite, optional narration or retrospective translation report leaves the readable book and its core EN/VI recordings available. `timing-check.json` lists pages with missing measured intervals. A translated draft with unresolved semantic issues remains labeled for review when its structure, cast and safety checks passed.
+
 Demonstrate resume without API cost:
 
 ```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/demo.json --output outputs/resume-demo --stop-after story
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/demo.json --output outputs/resume-demo
+.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/demo-espeak.json --output outputs/resume-demo --stop-after story
+.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/demo-espeak.json --output outputs/resume-demo
 ```
 
 `resume_hit` events show reused steps. The compact copies under `samples/demo` intentionally omit checkpoints: WAVs are transcoded to MP3 for review, so these copies are presentation exports, not resumable working directories.
@@ -130,7 +135,7 @@ To measure **real** recognition with the manually labeled test set:
 
 The evaluator refuses demo mode and includes API failures in denominators. Report known-species, color, joint accuracy, unknown rejection, error counts and the confusion table. Ten images are only a small diagnostic set; the 0.75 confidence threshold is uncalibrated. Expand testing and use a separate validation set before adjusting it. [Photo credits and label caveats](docs/DATA.md) include the ambiguous turtle color. Never report the fixture SHA lookup as model accuracy.
 
-To rebuild the free packaged books, run `python scripts/export_demo.py`. To restore exact photo bytes, run `python scripts/fetch_photos.py`. These commands verify or retain explicit provenance.
+To fill missing offline books with eSpeak, run `python scripts/export_demo.py --offline`. To package completed live results for offline review, run `python scripts/export_live.py`. To restore exact photo bytes, run `python scripts/fetch_photos.py`.
 
 ## Project layout
 
@@ -140,7 +145,7 @@ config/        World, locale glossary, voices, pronunciation and adapter profile
 prompts/       Versioned scan, story, review, repair, translation and image prompts
 frontend/      React/TypeScript reader, garden and adult diagnostics
 data/photos/   Licensed images, exact hashes, labels and provenance
-samples/demo/  Three authored books, four languages, 96 recorded page clips
+samples/demo/  Five authored books, four languages, 160 recorded page clips
 tests/         Failure, repair, resume, budget, provider and API contracts
 scripts/       Setup, photo restoration, demo export and browser checks
 docs/          Architecture, results, rubric, credits and demo instructions

@@ -1,0 +1,406 @@
+[
+  {
+    "character": "bobo",
+    "language": "vi",
+    "candidate": "openai-ash",
+    "reference_sample_ids": [
+      "saved-bobo"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "bobo",
+    "language": "vi",
+    "candidate": "openai-sage",
+    "reference_sample_ids": [
+      "saved-tilo"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "bobo",
+    "language": "vi",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "bobo",
+    "language": "en",
+    "candidate": "openai-ash",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "bobo",
+    "language": "en",
+    "candidate": "openai-sage",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "bobo",
+    "language": "en",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "nori",
+    "language": "vi",
+    "candidate": "openai-shimmer",
+    "reference_sample_ids": [
+      "saved-nori"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "nori",
+    "language": "vi",
+    "candidate": "openai-coral",
+    "reference_sample_ids": [
+      "saved-mimi"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "nori",
+    "language": "vi",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "nori",
+    "language": "en",
+    "candidate": "openai-shimmer",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "nori",
+    "language": "en",
+    "candidate": "openai-coral",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "nori",
+    "language": "en",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "mimi",
+    "language": "vi",
+    "candidate": "openai-coral",
+    "reference_sample_ids": [
+      "saved-mimi"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "mimi",
+    "language": "vi",
+    "candidate": "openai-shimmer",
+    "reference_sample_ids": [
+      "saved-nori"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "mimi",
+    "language": "vi",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "mimi",
+    "language": "en",
+    "candidate": "openai-coral",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "mimi",
+    "language": "en",
+    "candidate": "openai-shimmer",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "mimi",
+    "language": "en",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "lulu",
+    "language": "vi",
+    "candidate": "openai-verse",
+    "reference_sample_ids": [
+      "saved-lulu"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "lulu",
+    "language": "vi",
+    "candidate": "openai-coral",
+    "reference_sample_ids": [
+      "saved-mimi"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "lulu",
+    "language": "vi",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "lulu",
+    "language": "en",
+    "candidate": "openai-verse",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "lulu",
+    "language": "en",
+    "candidate": "openai-coral",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "lulu",
+    "language": "en",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "tilo",
+    "language": "vi",
+    "candidate": "openai-sage",
+    "reference_sample_ids": [
+      "saved-tilo"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "tilo",
+    "language": "vi",
+    "candidate": "openai-ash",
+    "reference_sample_ids": [
+      "saved-bobo"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "tilo",
+    "language": "vi",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "tilo",
+    "language": "en",
+    "candidate": "openai-sage",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "tilo",
+    "language": "en",
+    "candidate": "openai-ash",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "tilo",
+    "language": "en",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "pip",
+    "language": "vi",
+    "candidate": "openai-cedar",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "pip",
+    "language": "vi",
+    "candidate": "openai-verse",
+    "reference_sample_ids": [
+      "saved-lulu"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "pip",
+    "language": "vi",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "pip",
+    "language": "en",
+    "candidate": "openai-cedar",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "pip",
+    "language": "en",
+    "candidate": "openai-verse",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "pip",
+    "language": "en",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "narrator",
+    "language": "vi",
+    "candidate": "openai-marin",
+    "reference_sample_ids": [
+      "saved-narrator"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "narrator",
+    "language": "vi",
+    "candidate": "openai-sage",
+    "reference_sample_ids": [
+      "saved-tilo"
+    ],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "narrator",
+    "language": "vi",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "narrator",
+    "language": "en",
+    "candidate": "openai-marin",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "narrator",
+    "language": "en",
+    "candidate": "openai-sage",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  },
+  {
+    "character": "narrator",
+    "language": "en",
+    "candidate": "eleven-design",
+    "reference_sample_ids": [],
+    "new_script_status": "not_generated",
+    "human_score": null,
+    "production_approval": false
+  }
+]

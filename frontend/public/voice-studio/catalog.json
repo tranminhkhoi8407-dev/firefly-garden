@@ -1,0 +1,1729 @@
+{
+  "version": 1,
+  "stage": "R4A preparation; human approval pending",
+  "profiles": [
+    {
+      "id": "bobo",
+      "name": "Bobo",
+      "label": "Chó Bobo",
+      "art": "/art/r3/bobo-1.webp",
+      "identity": "Warm, friendly, reassuring and sincere. Medium-low rounded register, gentle enthusiasm. Kindness sounds like offering help, never an adult authority ordering a child.",
+      "openai_candidates": [
+        "ash",
+        "sage"
+      ],
+      "script": {
+        "vi": "Mình là Chó Bobo. Dải ruy băng ở đâu nhỉ? Đừng lo, mình sẽ giúp bạn. Mình cùng thử thật nhẹ nhàng nhé!",
+        "en": "I am Dog Bobo. Where could the ribbon be? Don't worry, I am here to help. Let's try gently, together!"
+      },
+      "candidates": [
+        {
+          "id": "openai-ash",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "ash",
+          "label": "OpenAI · ash"
+        },
+        {
+          "id": "openai-sage",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "sage",
+          "label": "OpenAI · sage"
+        },
+        {
+          "id": "eleven-design",
+          "provider": "elevenlabs",
+          "model": "eleven_v4",
+          "voice": null,
+          "label": "ElevenLabs · thiết kế gốc (đề xuất)"
+        },
+        {
+          "id": "espeak-control",
+          "provider": "espeak_fixture",
+          "model": "eSpeak NG",
+          "voice": "role-based toy/support",
+          "label": "eSpeak · trang truyện đối chiếu"
+        }
+      ],
+      "spoken_script": {
+        "vi": "Mình là Chó Bô Bô. Dải ruy băng ở đâu nhỉ? Đừng lo, mình sẽ giúp bạn. Mình cùng thử thật nhẹ nhàng nhé!",
+        "en": "I am Dog Boh-boh. Where could the ribbon be? Don't worry, I am here to help. Let's try gently, together!"
+      }
+    },
+    {
+      "id": "nori",
+      "name": "Nori",
+      "label": "Mèo Nori",
+      "art": "/art/r3/nori-1.webp",
+      "identity": "Bright, playful curiosity. Nimble medium-light register and natural questioning, controlled energy; never breathless or meowing.",
+      "openai_candidates": [
+        "shimmer",
+        "coral"
+      ],
+      "script": {
+        "vi": "Mình là Mèo Nori. Có gì sau chiếc lá nhỉ? À, mình thấy một dấu nhỏ! Bạn cùng nhìn kỹ với mình nhé!",
+        "en": "I am Cat Nori. What is behind that leaf? Oh, I see a tiny clue! Will you take a careful look with me?"
+      },
+      "candidates": [
+        {
+          "id": "openai-shimmer",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "shimmer",
+          "label": "OpenAI · shimmer"
+        },
+        {
+          "id": "openai-coral",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "coral",
+          "label": "OpenAI · coral"
+        },
+        {
+          "id": "eleven-design",
+          "provider": "elevenlabs",
+          "model": "eleven_v4",
+          "voice": null,
+          "label": "ElevenLabs · thiết kế gốc (đề xuất)"
+        }
+      ],
+      "spoken_script": {
+        "vi": "Mình là Mèo Nô Ri. Có gì sau chiếc lá nhỉ? À, mình thấy một dấu nhỏ! Bạn cùng nhìn kỹ với mình nhé!",
+        "en": "I am Cat Nor-ee. What is behind that leaf? Oh, I see a tiny clue! Will you take a careful look with me?"
+      }
+    },
+    {
+      "id": "mimi",
+      "name": "Mimi",
+      "label": "Thỏ Mimi",
+      "art": "/art/r3/mimi-1.webp",
+      "identity": "Soft, clear and confidently gentle. Medium-light register, supported consonants. Courage grows from a steady breath; neither aggressive nor excessively timid.",
+      "openai_candidates": [
+        "coral",
+        "shimmer"
+      ],
+      "script": {
+        "vi": "Mình là Thỏ Mimi. Bước này hơi cao nhỉ? Mình sẽ hít thở rồi thử. Bạn cứ đi chậm, mình ở đây cùng bạn!",
+        "en": "I am Rabbit Mimi. That step looks a little high. I can take a breath and try. Take your time; I am here with you!"
+      },
+      "candidates": [
+        {
+          "id": "openai-coral",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "coral",
+          "label": "OpenAI · coral"
+        },
+        {
+          "id": "openai-shimmer",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "shimmer",
+          "label": "OpenAI · shimmer"
+        },
+        {
+          "id": "eleven-design",
+          "provider": "elevenlabs",
+          "model": "eleven_v4",
+          "voice": null,
+          "label": "ElevenLabs · thiết kế gốc (đề xuất)"
+        }
+      ],
+      "spoken_script": {
+        "vi": "Mình là Thỏ Mi Mi. Bước này hơi cao nhỉ? Mình sẽ hít thở rồi thử. Bạn cứ đi chậm, mình ở đây cùng bạn!",
+        "en": "I am Rabbit Mee-mee. That step looks a little high. I can take a breath and try. Take your time; I am here with you!"
+      }
+    },
+    {
+      "id": "lulu",
+      "name": "Lulu",
+      "label": "Vịt Lulu",
+      "art": "/art/r3/lulu-1.webp",
+      "identity": "Cheerful, imaginative and energetic. Rounded medium register, light comic timing through pauses. Never quack, go nasal to the point of obscuring vowels, or squeal.",
+      "openai_candidates": [
+        "verse",
+        "coral"
+      ],
+      "script": {
+        "vi": "Mình là Vịt Lulu. Chiếc lá này làm được gì nhỉ? A, một chiếc thuyền bé xíu! Bạn có muốn cùng mình thử không?",
+        "en": "I am Duck Lulu. What could we make with this leaf? Ah, a tiny boat! Would you like to try this little idea with me?"
+      },
+      "candidates": [
+        {
+          "id": "openai-verse",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "verse",
+          "label": "OpenAI · verse"
+        },
+        {
+          "id": "openai-coral",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "coral",
+          "label": "OpenAI · coral"
+        },
+        {
+          "id": "eleven-design",
+          "provider": "elevenlabs",
+          "model": "eleven_v4",
+          "voice": null,
+          "label": "ElevenLabs · thiết kế gốc (đề xuất)"
+        }
+      ],
+      "spoken_script": {
+        "vi": "Mình là Vịt Lu Lu. Chiếc lá này làm được gì nhỉ? A, một chiếc thuyền bé xíu! Bạn có muốn cùng mình thử không?",
+        "en": "I am Duck Loo-loo. What could we make with this leaf? Ah, a tiny boat! Would you like to try this little idea with me?"
+      }
+    },
+    {
+      "id": "tilo",
+      "name": "Tilo",
+      "label": "Rùa Tilo",
+      "art": "/art/r3/tilo-1.webp",
+      "identity": "Calm, patient and comforting, slightly deeper than Bobo. Measured phrases and useful pauses; alert, clear and engaged, never sleepy or slurred.",
+      "openai_candidates": [
+        "sage",
+        "ash"
+      ],
+      "script": {
+        "vi": "Mình là Rùa Tilo. Hòn đá này hơi xa nhỉ? Mình sẽ đi từng bước nhỏ. Chậm một chút cũng được, mình vẫn tiến lên!",
+        "en": "I am Turtle Tilo. That stone seems a little far away. I will take one small step at a time. We can keep going gently!"
+      },
+      "candidates": [
+        {
+          "id": "openai-sage",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "sage",
+          "label": "OpenAI · sage"
+        },
+        {
+          "id": "openai-ash",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "ash",
+          "label": "OpenAI · ash"
+        },
+        {
+          "id": "eleven-design",
+          "provider": "elevenlabs",
+          "model": "eleven_v4",
+          "voice": null,
+          "label": "ElevenLabs · thiết kế gốc (đề xuất)"
+        }
+      ],
+      "spoken_script": {
+        "vi": "Mình là Rùa Ti Lô. Hòn đá này hơi xa nhỉ? Mình sẽ đi từng bước nhỏ. Chậm một chút cũng được, mình vẫn tiến lên!",
+        "en": "I am Turtle Tee-loh. That stone seems a little far away. I will take one small step at a time. We can keep going gently!"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "label": "Sóc Pip",
+      "art": "/art/r3/pip-1.webp",
+      "identity": "Lively, resourceful and agile. Bright medium register, crisp useful ideas, enthusiasm through rhythm rather than speed. Leave time for children to understand each action.",
+      "openai_candidates": [
+        "cedar",
+        "verse"
+      ],
+      "script": {
+        "vi": "Mình là Sóc Pip. Dải ruy băng sắp tuột rồi nhỉ? Mình có một ý! Một vòng dây nhỏ sẽ giữ nó thật chắc nhé!",
+        "en": "I am Squirrel Pip. Is the ribbon about to slip? I have an idea! One little loop can hold it safely in place."
+      },
+      "candidates": [
+        {
+          "id": "openai-cedar",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "cedar",
+          "label": "OpenAI · cedar"
+        },
+        {
+          "id": "openai-verse",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "verse",
+          "label": "OpenAI · verse"
+        },
+        {
+          "id": "eleven-design",
+          "provider": "elevenlabs",
+          "model": "eleven_v4",
+          "voice": null,
+          "label": "ElevenLabs · thiết kế gốc (đề xuất)"
+        },
+        {
+          "id": "espeak-control",
+          "provider": "espeak_fixture",
+          "model": "eSpeak NG",
+          "voice": "role-based toy/support",
+          "label": "eSpeak · trang truyện đối chiếu"
+        }
+      ],
+      "spoken_script": {
+        "vi": "Mình là Sóc Píp. Dải ruy băng sắp tuột rồi nhỉ? Mình có một ý! Một vòng dây nhỏ sẽ giữ nó thật chắc nhé!",
+        "en": "I am Squirrel Pip. Is the ribbon about to slip? I have an idea! One little loop can hold it safely in place."
+      }
+    },
+    {
+      "id": "narrator",
+      "name": "Toy Narrator",
+      "label": "Giọng đồ chơi",
+      "art": "/art/r3/bell.webp",
+      "identity": "Warm, emotionally expressive and comforting children's audiobook storyteller. Clear medium register, attentive phrase stress, stable identity across all main-character dialogue in rubric mode.",
+      "openai_candidates": [
+        "marin",
+        "sage"
+      ],
+      "script": {
+        "vi": "Trong khu vườn Đom Đóm, một chiếc chuông nhỏ đang chờ hai người bạn. Dải ruy băng ở đâu nhỉ? Hãy cùng lắng nghe nhé!",
+        "en": "In Firefly Garden, a little bell is waiting for two friends. Where could its ribbon be? Let's listen and find out together."
+      },
+      "candidates": [
+        {
+          "id": "openai-marin",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "marin",
+          "label": "OpenAI · marin"
+        },
+        {
+          "id": "openai-sage",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "sage",
+          "label": "OpenAI · sage"
+        },
+        {
+          "id": "eleven-design",
+          "provider": "elevenlabs",
+          "model": "eleven_v4",
+          "voice": null,
+          "label": "ElevenLabs · thiết kế gốc (đề xuất)"
+        }
+      ],
+      "spoken_script": {
+        "vi": "Trong khu vườn Đom Đóm, một chiếc chuông nhỏ đang chờ hai người bạn. Dải ruy băng ở đâu nhỉ? Hãy cùng lắng nghe nhé!",
+        "en": "In Firefly Garden, a little bell is waiting for two friends. Where could its ribbon be? Let's listen and find out together."
+      }
+    }
+  ],
+  "emotions": [
+    {
+      "id": "greeting",
+      "label": "Chào hỏi",
+      "direction": "A welcoming smile; invite one child into the story. Warm, easy onset, no sales-pitch excitement."
+    },
+    {
+      "id": "curiosity",
+      "label": "Tò mò",
+      "direction": "Notice one new clue. A gentle questioning lift at phrase level; preserve Vietnamese lexical tones."
+    },
+    {
+      "id": "surprise",
+      "label": "Ngạc nhiên",
+      "direction": "A small delighted discovery, brief pause, then clear words. No gasp or shout unless written."
+    },
+    {
+      "id": "concern",
+      "label": "Quan tâm",
+      "direction": "Care about the friend, soften intensity without whispering. Reassuring, never frightening."
+    },
+    {
+      "id": "thinking",
+      "label": "Suy nghĩ",
+      "direction": "An attentive pause before the idea. Thoughtful sentence stress, no filler words."
+    },
+    {
+      "id": "listening",
+      "label": "Lắng nghe",
+      "direction": "For silent reaction cues, do not synthesize speech. If the script contains a response, acknowledge calmly; never add an uh-huh."
+    },
+    {
+      "id": "encouragement",
+      "label": "Động viên",
+      "direction": "Patient confidence and a gentle forward lift. Support effort, no pressure to succeed."
+    },
+    {
+      "id": "focused_action",
+      "label": "Tập trung",
+      "direction": "Steady breath, precise short phrases. Purposeful without rushing the child."
+    },
+    {
+      "id": "happiness",
+      "label": "Vui mừng",
+      "direction": "A warm smile carried by clear speech. Joyful without shrill pitch or inserted laughter."
+    },
+    {
+      "id": "calm_ending",
+      "label": "Kết thúc êm dịu",
+      "direction": "A settled, comforting cadence with room after the final sentence; remain audible and awake."
+    }
+  ],
+  "performance_rules": "Original fictional performance, never imitate an actor or a recognizable character. Speak the supplied text verbatim. No animal noises, shouting, squeaking, extra words or music. Clear consonants and natural Vietnamese lexical tones. Keep identity stable; emotion changes intention, not the base voice. No pitch conversion.",
+  "samples": [
+    {
+      "id": "saved-mimi",
+      "owner": "mimi",
+      "language": "vi",
+      "provider": "openai_realtime",
+      "model": "gpt-realtime-2.1-mini",
+      "voice": "coral",
+      "file": "/narration/mimi-3dbc9c6c0790.wav",
+      "text": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript_matches_text": true,
+      "scope": "Existing common-script audition; original character direction, no R4A emotion take.",
+      "emotion": "reference",
+      "source": "frontend/public/narration/voices.json",
+      "sha256": "5c03dec15a129e7269614be6c52eb470880a4b90b93916cb3a7c23cd42ad58b2",
+      "metrics": {
+        "duration": 8.340875,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -11.82,
+        "rms_dbfs": -25.95,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "unavailable"
+    },
+    {
+      "id": "saved-nori",
+      "owner": "nori",
+      "language": "vi",
+      "provider": "openai_realtime",
+      "model": "gpt-realtime-2.1-mini",
+      "voice": "shimmer",
+      "file": "/narration/nori-f466c86345b7.wav",
+      "text": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript_matches_text": true,
+      "scope": "Existing common-script audition; original character direction, no R4A emotion take.",
+      "emotion": "reference",
+      "source": "frontend/public/narration/voices.json",
+      "sha256": "627b56ec0feaf501e9608f825392a75c95135b14a03b0210eb58d2d6fc27bc94",
+      "metrics": {
+        "duration": 8.508041666666667,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -6.31,
+        "rms_dbfs": -20.01,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "unavailable"
+    },
+    {
+      "id": "saved-bobo",
+      "owner": "bobo",
+      "language": "vi",
+      "provider": "openai_realtime",
+      "model": "gpt-realtime-2.1-mini",
+      "voice": "ash",
+      "file": "/narration/bobo-9ab7442094a3.wav",
+      "text": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript": "Trong khu vườn Đom Đom, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript_matches_text": false,
+      "scope": "Existing common-script audition; original character direction, no R4A emotion take.",
+      "emotion": "reference",
+      "source": "frontend/public/narration/voices.json",
+      "sha256": "3996622843ff8bc34f700d3957e6d086be232e48c23e249f76347c06b06c3720",
+      "metrics": {
+        "duration": 8.630166666666666,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -7.55,
+        "rms_dbfs": -24.91,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "unavailable"
+    },
+    {
+      "id": "saved-lulu",
+      "owner": "lulu",
+      "language": "vi",
+      "provider": "openai_realtime",
+      "model": "gpt-realtime-2.1-mini",
+      "voice": "verse",
+      "file": "/narration/lulu-a78c2da6f003.wav",
+      "text": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript_matches_text": true,
+      "scope": "Existing common-script audition; original character direction, no R4A emotion take.",
+      "emotion": "reference",
+      "source": "frontend/public/narration/voices.json",
+      "sha256": "149b5060759d9283665ce947a68dc7c4efc302f59abdae83fe181a95c091e80a",
+      "metrics": {
+        "duration": 8.276375,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -9.43,
+        "rms_dbfs": -26.92,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "unavailable"
+    },
+    {
+      "id": "saved-tilo",
+      "owner": "tilo",
+      "language": "vi",
+      "provider": "openai_realtime",
+      "model": "gpt-realtime-2.1-mini",
+      "voice": "sage",
+      "file": "/narration/tilo-38ffd9f6ebf8.wav",
+      "text": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript": "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!",
+      "transcript_matches_text": true,
+      "scope": "Existing common-script audition; original character direction, no R4A emotion take.",
+      "emotion": "reference",
+      "source": "frontend/public/narration/voices.json",
+      "sha256": "ac2180ff72e53a6eeb64e0063a1c9b9314a7903cf178bc8ba3cbdc65096011a8",
+      "metrics": {
+        "duration": 9.050458333333333,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -17.07,
+        "rms_dbfs": -32.13,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "unavailable"
+    },
+    {
+      "id": "saved-narrator",
+      "owner": "narrator",
+      "language": "vi",
+      "provider": "openai_realtime",
+      "model": "not recorded in guidance manifest",
+      "voice": "marin",
+      "file": "/narration/guidance-0-63deabd28f.mp3",
+      "text": "Có một khu vườn, nơi mỗi người bạn đều có một điều tuyệt vời để sẻ chia.",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Saved guidance, different script. Provider supported by preparation script; no per-file model receipt.",
+      "source": "frontend/public/narration/guidance.json",
+      "sha256": "85494cd439a2646f3f327f58d33a2a7931e439c24149c27b4e5ef8aefba713ea",
+      "metrics": {
+        "duration": 5.812083333333334,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -6.89,
+        "rms_dbfs": -23.44,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "unavailable"
+    },
+    {
+      "id": "offline-vi-2",
+      "owner": "bobo",
+      "language": "vi",
+      "provider": "espeak_fixture",
+      "model": "eSpeak NG fixture",
+      "voice": "espeak-vi-toy + espeak-vi-toy",
+      "file": "/voice-studio/bobo-p2-vi.mp3",
+      "text": "Có mình giúp đây! Chó Bobo và Sóc Pip muốn treo chuông lên dải ruy băng.",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "33e1e992599761044862c3274bed1cd25cd208cfe5e30114001be000a66e6855",
+      "metrics": {
+        "duration": 5.136041666666666,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -0.34,
+        "rms_dbfs": -18.18,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "espeak_measured_word_events",
+      "words": [
+        {
+          "word": "Có",
+          "start": 0.0,
+          "end": 0.317,
+          "index": 0
+        },
+        {
+          "word": "mình",
+          "start": 0.317,
+          "end": 0.544,
+          "index": 1
+        },
+        {
+          "word": "giúp",
+          "start": 0.544,
+          "end": 0.788,
+          "index": 2
+        },
+        {
+          "word": "đây!",
+          "start": 0.788,
+          "end": 1.0682539682539682,
+          "index": 3
+        },
+        {
+          "word": "Chó",
+          "start": 1.0682539682539682,
+          "end": 1.4252539682539682,
+          "index": 4
+        },
+        {
+          "word": "Bobo",
+          "start": 1.4252539682539682,
+          "end": 2.068253968253968,
+          "index": 5
+        },
+        {
+          "word": "và",
+          "start": 2.068253968253968,
+          "end": 2.3512539682539684,
+          "index": 6
+        },
+        {
+          "word": "Sóc",
+          "start": 2.3512539682539684,
+          "end": 2.6812539682539684,
+          "index": 7
+        },
+        {
+          "word": "Pip",
+          "start": 2.6812539682539684,
+          "end": 2.9232539682539684,
+          "index": 8
+        },
+        {
+          "word": "muốn",
+          "start": 2.9232539682539684,
+          "end": 3.169253968253968,
+          "index": 9
+        },
+        {
+          "word": "treo",
+          "start": 3.169253968253968,
+          "end": 3.4792539682539685,
+          "index": 10
+        },
+        {
+          "word": "chuông",
+          "start": 3.4792539682539685,
+          "end": 3.8432539682539684,
+          "index": 11
+        },
+        {
+          "word": "lên",
+          "start": 3.8432539682539684,
+          "end": 4.086253968253968,
+          "index": 12
+        },
+        {
+          "word": "dải",
+          "start": 4.086253968253968,
+          "end": 4.388253968253968,
+          "index": 13
+        },
+        {
+          "word": "ruy",
+          "start": 4.388253968253968,
+          "end": 4.788253968253969,
+          "index": 14
+        },
+        {
+          "word": "băng.",
+          "start": 4.788253968253969,
+          "end": 5.136009070294785,
+          "index": 15
+        }
+      ]
+    },
+    {
+      "id": "offline-vi-6",
+      "owner": "pip",
+      "language": "vi",
+      "provider": "espeak_fixture",
+      "model": "eSpeak NG fixture",
+      "voice": "espeak-vi-support + espeak-vi-toy",
+      "file": "/voice-studio/bobo-p6-vi.mp3",
+      "text": "Thắt nút nhỏ, giúp việc to! Sóc Pip dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa.",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "4803599d410b13be090cc9c94cf5695a6557a06c045d6880de4d33735aa85c7d",
+      "metrics": {
+        "duration": 9.159291666666666,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -0.53,
+        "rms_dbfs": -19.41,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "espeak_measured_word_events",
+      "words": [
+        {
+          "word": "Thắt",
+          "start": 0.0,
+          "end": 0.238,
+          "index": 0
+        },
+        {
+          "word": "nút",
+          "start": 0.238,
+          "end": 0.45,
+          "index": 1
+        },
+        {
+          "word": "nhỏ,",
+          "start": 0.45,
+          "end": 1.186,
+          "index": 2
+        },
+        {
+          "word": "giúp",
+          "start": 1.186,
+          "end": 1.423,
+          "index": 3
+        },
+        {
+          "word": "việc",
+          "start": 1.423,
+          "end": 1.723,
+          "index": 4
+        },
+        {
+          "word": "to!",
+          "start": 1.723,
+          "end": 2.143219954648526,
+          "index": 5
+        },
+        {
+          "word": "Sóc",
+          "start": 2.143219954648526,
+          "end": 2.474219954648526,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 2.474219954648526,
+          "end": 2.7152199546485263,
+          "index": 7
+        },
+        {
+          "word": "dùng",
+          "start": 2.7152199546485263,
+          "end": 2.987219954648526,
+          "index": 8
+        },
+        {
+          "word": "dây",
+          "start": 2.987219954648526,
+          "end": 3.2622199546485264,
+          "index": 9
+        },
+        {
+          "word": "leo",
+          "start": 3.2622199546485264,
+          "end": 3.514219954648526,
+          "index": 10
+        },
+        {
+          "word": "thắt",
+          "start": 3.514219954648526,
+          "end": 3.753219954648526,
+          "index": 11
+        },
+        {
+          "word": "một",
+          "start": 3.753219954648526,
+          "end": 3.984219954648526,
+          "index": 12
+        },
+        {
+          "word": "vòng",
+          "start": 3.984219954648526,
+          "end": 4.276219954648527,
+          "index": 13
+        },
+        {
+          "word": "chắc",
+          "start": 4.276219954648527,
+          "end": 4.557219954648526,
+          "index": 14
+        },
+        {
+          "word": "chắn",
+          "start": 4.557219954648526,
+          "end": 4.813219954648526,
+          "index": 15
+        },
+        {
+          "word": "quanh",
+          "start": 4.813219954648526,
+          "end": 5.160219954648526,
+          "index": 16
+        },
+        {
+          "word": "dải",
+          "start": 5.160219954648526,
+          "end": 5.462219954648527,
+          "index": 17
+        },
+        {
+          "word": "ruy",
+          "start": 5.462219954648527,
+          "end": 5.863219954648526,
+          "index": 18
+        },
+        {
+          "word": "băng",
+          "start": 5.863219954648526,
+          "end": 6.134219954648526,
+          "index": 19
+        },
+        {
+          "word": "và",
+          "start": 6.134219954648526,
+          "end": 6.4162199546485255,
+          "index": 20
+        },
+        {
+          "word": "chiếc",
+          "start": 6.4162199546485255,
+          "end": 6.740219954648527,
+          "index": 21
+        },
+        {
+          "word": "chuông.",
+          "start": 6.740219954648527,
+          "end": 7.639219954648526,
+          "index": 22
+        },
+        {
+          "word": "Chúng",
+          "start": 7.639219954648526,
+          "end": 7.937219954648526,
+          "index": 23
+        },
+        {
+          "word": "sẽ",
+          "start": 7.937219954648526,
+          "end": 8.236219954648526,
+          "index": 24
+        },
+        {
+          "word": "không",
+          "start": 8.236219954648526,
+          "end": 8.537219954648526,
+          "index": 25
+        },
+        {
+          "word": "tuột",
+          "start": 8.537219954648526,
+          "end": 8.774219954648526,
+          "index": 26
+        },
+        {
+          "word": "nữa.",
+          "start": 8.774219954648526,
+          "end": 9.159274376417233,
+          "index": 27
+        }
+      ]
+    },
+    {
+      "id": "offline-en-2",
+      "owner": "bobo",
+      "language": "en",
+      "provider": "espeak_fixture",
+      "model": "eSpeak NG fixture",
+      "voice": "espeak-en-toy + espeak-en-toy",
+      "file": "/voice-studio/bobo-p2-en.mp3",
+      "text": "I am here to help! Dog Bobo and Squirrel Pip wanted to hang the bell from the ribbon.",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "c26b7b09795160a00ef6e4f9cd80f54473cde9c0acc0da74290f7afab8665c47",
+      "metrics": {
+        "duration": 6.07,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -20.76,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "espeak_measured_word_events",
+      "words": [
+        {
+          "word": "I",
+          "start": 0.0,
+          "end": 0.253,
+          "index": 0
+        },
+        {
+          "word": "here",
+          "start": 0.253,
+          "end": 0.562,
+          "index": 2
+        },
+        {
+          "word": "to",
+          "start": 0.562,
+          "end": 0.73,
+          "index": 3
+        },
+        {
+          "word": "help!",
+          "start": 0.73,
+          "end": 1.3285714285714285,
+          "index": 4
+        },
+        {
+          "word": "Dog",
+          "start": 1.3285714285714285,
+          "end": 1.6545714285714286,
+          "index": 5
+        },
+        {
+          "word": "and",
+          "start": 2.4815714285714288,
+          "end": 2.7315714285714288,
+          "index": 7
+        },
+        {
+          "word": "Squirrel",
+          "start": 2.7315714285714288,
+          "end": 3.224571428571428,
+          "index": 8
+        },
+        {
+          "word": "Pip",
+          "start": 3.224571428571428,
+          "end": 3.6105714285714283,
+          "index": 9
+        },
+        {
+          "word": "wanted",
+          "start": 3.6105714285714283,
+          "end": 4.1375714285714285,
+          "index": 10
+        },
+        {
+          "word": "to",
+          "start": 4.1375714285714285,
+          "end": 4.293571428571428,
+          "index": 11
+        },
+        {
+          "word": "hang",
+          "start": 4.293571428571428,
+          "end": 4.6935714285714285,
+          "index": 12
+        },
+        {
+          "word": "the",
+          "start": 4.6935714285714285,
+          "end": 4.836571428571428,
+          "index": 13
+        },
+        {
+          "word": "bell",
+          "start": 4.836571428571428,
+          "end": 5.183571428571429,
+          "index": 14
+        },
+        {
+          "word": "from",
+          "start": 5.183571428571429,
+          "end": 5.577571428571428,
+          "index": 15
+        },
+        {
+          "word": "ribbon.",
+          "start": 5.577571428571428,
+          "end": 6.069977324263038,
+          "index": 17
+        }
+      ]
+    },
+    {
+      "id": "offline-en-6",
+      "owner": "pip",
+      "language": "en",
+      "provider": "espeak_fixture",
+      "model": "eSpeak NG fixture",
+      "voice": "espeak-en-support + espeak-en-toy",
+      "file": "/voice-studio/bobo-p6-en.mp3",
+      "text": "A little knot helps a lot! Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now.",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "481b36a280f9285f025d955bf3697b28e7769717069881956e8ba36dc36ca4e9",
+      "metrics": {
+        "duration": 8.912708333333333,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -20.23,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "espeak_measured_word_events",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.085,
+          "index": 0
+        },
+        {
+          "word": "little",
+          "start": 0.085,
+          "end": 0.433,
+          "index": 1
+        },
+        {
+          "word": "knot",
+          "start": 0.433,
+          "end": 0.804,
+          "index": 2
+        },
+        {
+          "word": "helps",
+          "start": 0.804,
+          "end": 1.367,
+          "index": 3
+        },
+        {
+          "word": "a",
+          "start": 1.367,
+          "end": 1.455,
+          "index": 4
+        },
+        {
+          "word": "lot!",
+          "start": 1.455,
+          "end": 1.9132426303854875,
+          "index": 5
+        },
+        {
+          "word": "Squirrel",
+          "start": 1.9132426303854875,
+          "end": 2.4052426303854872,
+          "index": 6
+        },
+        {
+          "word": "Pip",
+          "start": 2.4052426303854872,
+          "end": 2.7882426303854873,
+          "index": 7
+        },
+        {
+          "word": "tied",
+          "start": 2.7882426303854873,
+          "end": 3.1662426303854874,
+          "index": 8
+        },
+        {
+          "word": "a",
+          "start": 3.1662426303854874,
+          "end": 3.2432426303854873,
+          "index": 9
+        },
+        {
+          "word": "secure",
+          "start": 3.2432426303854873,
+          "end": 3.8502426303854875,
+          "index": 10
+        },
+        {
+          "word": "vine",
+          "start": 3.8502426303854875,
+          "end": 4.263242630385488,
+          "index": 11
+        },
+        {
+          "word": "loop",
+          "start": 4.263242630385488,
+          "end": 4.558242630385488,
+          "index": 12
+        },
+        {
+          "word": "around",
+          "start": 4.558242630385488,
+          "end": 5.047242630385488,
+          "index": 13
+        },
+        {
+          "word": "the",
+          "start": 5.047242630385488,
+          "end": 5.195242630385487,
+          "index": 14
+        },
+        {
+          "word": "ribbon",
+          "start": 5.195242630385487,
+          "end": 5.7702426303854875,
+          "index": 15
+        },
+        {
+          "word": "and",
+          "start": 5.7702426303854875,
+          "end": 6.001242630385487,
+          "index": 16
+        },
+        {
+          "word": "bell.",
+          "start": 6.001242630385487,
+          "end": 6.929242630385487,
+          "index": 17
+        },
+        {
+          "word": "Nothing",
+          "start": 6.929242630385487,
+          "end": 7.420242630385487,
+          "index": 18
+        },
+        {
+          "word": "could",
+          "start": 7.420242630385487,
+          "end": 7.684242630385487,
+          "index": 19
+        },
+        {
+          "word": "slip",
+          "start": 7.684242630385487,
+          "end": 8.054242630385488,
+          "index": 20
+        },
+        {
+          "word": "away",
+          "start": 8.054242630385488,
+          "end": 8.388242630385488,
+          "index": 21
+        },
+        {
+          "word": "now.",
+          "start": 8.388242630385488,
+          "end": 8.912698412698413,
+          "index": 22
+        }
+      ]
+    }
+  ],
+  "context": {
+    "vi": [
+      {
+        "page": 2,
+        "area_id": "flower_meadow",
+        "segments": [
+          {
+            "id": "p2s1",
+            "speaker": "bobo",
+            "text": "Có mình giúp đây!"
+          },
+          {
+            "id": "p2s2",
+            "speaker": "narrator",
+            "text": "Chó Bobo và Sóc Pip muốn treo chuông lên dải ruy băng."
+          }
+        ],
+        "pose": "smiling",
+        "expression": "hopeful"
+      },
+      {
+        "page": 4,
+        "area_id": "brook_bridge",
+        "segments": [
+          {
+            "id": "p4s1",
+            "speaker": "narrator",
+            "text": "Ở Cầu Suối, dải ruy băng nằm ngoài tầm với. Sóc Pip tìm được một sợi dây leo đã rụng. Hai bạn cùng nghĩ cách lấy lại dải ruy băng."
+          }
+        ],
+        "pose": "looking",
+        "expression": "thoughtful"
+      },
+      {
+        "page": 6,
+        "area_id": "brook_bridge",
+        "segments": [
+          {
+            "id": "p6s1",
+            "speaker": "pip",
+            "text": "Thắt nút nhỏ, giúp việc to!"
+          },
+          {
+            "id": "p6s2",
+            "speaker": "narrator",
+            "text": "Sóc Pip dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa."
+          }
+        ],
+        "pose": "helping",
+        "expression": "pleased"
+      }
+    ],
+    "en": [
+      {
+        "page": 2,
+        "area_id": "flower_meadow",
+        "segments": [
+          {
+            "id": "p2s1",
+            "speaker": "bobo",
+            "text": "I am here to help!"
+          },
+          {
+            "id": "p2s2",
+            "speaker": "narrator",
+            "text": "Dog Bobo and Squirrel Pip wanted to hang the bell from the ribbon."
+          }
+        ],
+        "pose": "smiling",
+        "expression": "hopeful"
+      },
+      {
+        "page": 4,
+        "area_id": "brook_bridge",
+        "segments": [
+          {
+            "id": "p4s1",
+            "speaker": "narrator",
+            "text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan."
+          }
+        ],
+        "pose": "looking",
+        "expression": "thoughtful"
+      },
+      {
+        "page": 6,
+        "area_id": "brook_bridge",
+        "segments": [
+          {
+            "id": "p6s1",
+            "speaker": "pip",
+            "text": "A little knot helps a lot!"
+          },
+          {
+            "id": "p6s2",
+            "speaker": "narrator",
+            "text": "Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now."
+          }
+        ],
+        "pose": "helping",
+        "expression": "pleased"
+      }
+    ]
+  },
+  "matrix": [
+    {
+      "character": "bobo",
+      "language": "vi",
+      "candidate": "openai-ash",
+      "reference_sample_ids": [
+        "saved-bobo"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "bobo",
+      "language": "vi",
+      "candidate": "openai-sage",
+      "reference_sample_ids": [
+        "saved-tilo"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "bobo",
+      "language": "vi",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "bobo",
+      "language": "en",
+      "candidate": "openai-ash",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "bobo",
+      "language": "en",
+      "candidate": "openai-sage",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "bobo",
+      "language": "en",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "nori",
+      "language": "vi",
+      "candidate": "openai-shimmer",
+      "reference_sample_ids": [
+        "saved-nori"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "nori",
+      "language": "vi",
+      "candidate": "openai-coral",
+      "reference_sample_ids": [
+        "saved-mimi"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "nori",
+      "language": "vi",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "nori",
+      "language": "en",
+      "candidate": "openai-shimmer",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "nori",
+      "language": "en",
+      "candidate": "openai-coral",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "nori",
+      "language": "en",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "mimi",
+      "language": "vi",
+      "candidate": "openai-coral",
+      "reference_sample_ids": [
+        "saved-mimi"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "mimi",
+      "language": "vi",
+      "candidate": "openai-shimmer",
+      "reference_sample_ids": [
+        "saved-nori"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "mimi",
+      "language": "vi",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "mimi",
+      "language": "en",
+      "candidate": "openai-coral",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "mimi",
+      "language": "en",
+      "candidate": "openai-shimmer",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "mimi",
+      "language": "en",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "lulu",
+      "language": "vi",
+      "candidate": "openai-verse",
+      "reference_sample_ids": [
+        "saved-lulu"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "lulu",
+      "language": "vi",
+      "candidate": "openai-coral",
+      "reference_sample_ids": [
+        "saved-mimi"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "lulu",
+      "language": "vi",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "lulu",
+      "language": "en",
+      "candidate": "openai-verse",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "lulu",
+      "language": "en",
+      "candidate": "openai-coral",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "lulu",
+      "language": "en",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "tilo",
+      "language": "vi",
+      "candidate": "openai-sage",
+      "reference_sample_ids": [
+        "saved-tilo"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "tilo",
+      "language": "vi",
+      "candidate": "openai-ash",
+      "reference_sample_ids": [
+        "saved-bobo"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "tilo",
+      "language": "vi",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "tilo",
+      "language": "en",
+      "candidate": "openai-sage",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "tilo",
+      "language": "en",
+      "candidate": "openai-ash",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "tilo",
+      "language": "en",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "pip",
+      "language": "vi",
+      "candidate": "openai-cedar",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "pip",
+      "language": "vi",
+      "candidate": "openai-verse",
+      "reference_sample_ids": [
+        "saved-lulu"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "pip",
+      "language": "vi",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "pip",
+      "language": "en",
+      "candidate": "openai-cedar",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "pip",
+      "language": "en",
+      "candidate": "openai-verse",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "pip",
+      "language": "en",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "narrator",
+      "language": "vi",
+      "candidate": "openai-marin",
+      "reference_sample_ids": [
+        "saved-narrator"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "narrator",
+      "language": "vi",
+      "candidate": "openai-sage",
+      "reference_sample_ids": [
+        "saved-tilo"
+      ],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "narrator",
+      "language": "vi",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "narrator",
+      "language": "en",
+      "candidate": "openai-marin",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "narrator",
+      "language": "en",
+      "candidate": "openai-sage",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    },
+    {
+      "character": "narrator",
+      "language": "en",
+      "candidate": "eleven-design",
+      "reference_sample_ids": [],
+      "new_script_status": "not_generated",
+      "human_score": null,
+      "production_approval": false
+    }
+  ],
+  "costs": {
+    "checked_date": "2026-12-11",
+    "currency": "USD",
+    "paid_generation_authorized": false,
+    "initial_bobo_pip_2voices_2languages": {
+      "clips": 8,
+      "characters": 830,
+      "duration_seconds_scenario": [
+        45.7,
+        85.2
+      ],
+      "openai_usd_scenario": [
+        0.0483,
+        0.1117
+      ],
+      "one_attempt_reservation_usd": 0.8,
+      "eleven_v4_or_v3_usd_text_only": 0.0664,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.0332,
+      "azure_usd_if_16_per_million_assumption": 0.0133
+    },
+    "all_7characters_2voices_2languages": {
+      "clips": 28,
+      "characters": 3034,
+      "duration_seconds_scenario": [
+        165.9,
+        308.8
+      ],
+      "openai_usd_scenario": [
+        0.1748,
+        0.4019
+      ],
+      "one_attempt_reservation_usd": 2.8,
+      "eleven_v4_or_v3_usd_text_only": 0.2427,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.1214,
+      "azure_usd_if_16_per_million_assumption": 0.0485
+    },
+    "existing_story_dialogue_2voices_2languages": {
+      "clips": 8,
+      "characters": 176,
+      "duration_seconds_scenario": [
+        16.0,
+        30.7
+      ],
+      "openai_usd_scenario": [
+        0.0184,
+        0.0552
+      ],
+      "one_attempt_reservation_usd": 0.8,
+      "eleven_v4_or_v3_usd_text_only": 0.0141,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.007,
+      "azure_usd_if_16_per_million_assumption": 0.0028
+    },
+    "full_bobo_story_EN_VI": {
+      "clips": 20,
+      "characters": 1789,
+      "duration_seconds_scenario": [
+        101.3,
+        189.1
+      ],
+      "openai_usd_scenario": [
+        0.1076,
+        0.2545
+      ],
+      "one_attempt_reservation_usd": 2.0,
+      "eleven_v4_or_v3_usd_text_only": 0.1431,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.0716,
+      "azure_usd_if_16_per_million_assumption": 0.0286
+    },
+    "full_bobo_story_4languages": {
+      "clips": 40,
+      "characters": 3781,
+      "duration_seconds_scenario": [
+        211.9,
+        395.1
+      ],
+      "openai_usd_scenario": [
+        0.2244,
+        0.5264
+      ],
+      "one_attempt_reservation_usd": 4.0,
+      "eleven_v4_or_v3_usd_text_only": 0.3025,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.1512,
+      "azure_usd_if_16_per_million_assumption": 0.0605
+    },
+    "full_story_output_page_files": {
+      "EN_VI": 16,
+      "four_languages": 32
+    },
+    "assumptions": "One take only, no retries, no Voice Design previews/subscription/tax/alignment compute. OpenAI planning scenario: 50 audio tokens/sec at $20/M plus text-input $0.60/M and output $2.40/M; text/duration ranges are assumptions. Azure $16/M is an illustrative input, NOT a verified regional quote; official table withheld a unit price. Eleven $0.08/1k v4/v3, $0.04/1k Turbo/Flash are public API list rates; account terms apply. Recheck prices and account access before approval."
+  }
+}

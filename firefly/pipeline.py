@@ -10,9 +10,9 @@ from PIL import Image
 
 from .audio import Aligner, VoiceProvider, build_audio
 from .config import ROOT, budget_path, world
-from .content import make_story, scan_photo, story_characters, translate_story
+from .content import back_translate_story, make_story, scan_photo, story_characters, translate_story
 from .demo import fixture_story
-from .models import IdentityCheck, Scan, Story
+from .models import AudioManifest, IdentityCheck, Scan, Story
 from .providers import ImageProvider, TextProvider, prompt
 from .render import render_viewer
 from .storage import Budget, Checkpoints, EventLog, digest, now, write_json
@@ -118,6 +118,9 @@ def create_animation(scan, main, story, images, text, folder):
             duration=[650, 650, 650, 900],
             loop=0,
         )
+    with Image.open(folder / "character.gif") as animation:
+        if animation.n_frames != 4:
+            raise ValueError("Generated GIF does not have four distinct frames")
 
 
 def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = None, notify=None) -> dict:
@@ -143,7 +146,9 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
     }
     write_json(folder / "status.json", state)
 
-    def stage(name, key, action, artifacts):
+    bonus_failures = {}
+
+    def stage(name, key, action, artifacts, *, optional=False):
         state.update(step=name, status="running")
         write_json(folder / "status.json", state)
         if notify:
@@ -151,12 +156,20 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
         if checkpoints.valid(name, key):
             log.event(name, "resume_hit")
         else:
-            with log.span(name):
-                action()
-                files = artifacts() if callable(artifacts) else artifacts
-                checkpoints.finish(name, key, files)
+            try:
+                with log.span(name):
+                    action()
+                    files = artifacts() if callable(artifacts) else artifacts
+                    checkpoints.finish(name, key, files)
+            except Exception as exc:
+                if not optional:
+                    raise
+                bonus_failures[name] = type(exc).__name__
+                log.event(name, "bonus_unavailable", error_type=type(exc).__name__)
+                return False
         if stop_after == name:
             raise Stopped(f"Intentional interruption after {name}; run the same command to resume")
+        return True
 
     try:
         with Image.open(path) as im:
@@ -293,19 +306,38 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
                 )
                 write_json(folder / f"stories/{language}.json", translated.model_dump())
 
+            translate_step = f"translate_{lang}"
+            back_file = folder / f"back-translation/{lang}.json"
+            # Existing checkpoints from before the split already verified the report with the translation.
+            has_verified_back = checkpoints.valid(translate_step, tr_key) and (
+                back_file.relative_to(folder).as_posix() in checkpoints.data[translate_step]["artifacts"]
+            )
             stage(
-                f"translate_{lang}",
+                translate_step,
                 tr_key,
                 tr_action,
                 lambda language=lang: (
                     [folder / f"stories/{language}.json"]
                     + list((folder / f"quality/{language}").rglob("*.json"))
-                    + list((folder / "back-translation").glob(f"{language}.json"))
                 ),
             )
             stories[lang] = Story.model_validate_json(
                 (folder / f"stories/{lang}.json").read_text(encoding="utf-8")
             )
+            review_file = folder / f"quality/{lang}/result.json"
+            if config["mode"] == "live" and config["bonuses"]["translation_review"] and review_file.is_file():
+                review_status = json.loads(review_file.read_text(encoding="utf-8"))
+                if not review_status["passed"]:
+                    bonus_failures[f"translation_review_{lang}"] = "unresolved_review_findings"
+            if config["mode"] == "live" and config["bonuses"]["back_translation"] and not has_verified_back:
+                stage(
+                    f"back_translation_{lang}",
+                    digest({"translation": tr_key, "story": stories[lang].model_dump()}),
+                    lambda: back_translate_story(stories["en"], stories[lang], text, back_file),
+                    [back_file],
+                    optional=True,
+                )
+        animation_ready = False
         if config["bonuses"]["animation"] and config["mode"] == "live":
             sprite_key = digest(
                 {
@@ -316,7 +348,7 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
                     "prompts": prompt_hash("sprite", "identity"),
                 }
             )
-            stage(
+            animation_ready = stage(
                 "animation",
                 sprite_key,
                 lambda: create_animation(scan, main, stories["en"], images, text, folder),
@@ -327,6 +359,7 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
                     folder / "sprites-meta.json",
                     folder / "sprites.prompt.txt",
                 ],
+                optional=True,
             )
         illustration_prompts = {str(p.number): p.illustration_prompt for p in stories["en"].pages}
         write_json(folder / "illustration-prompts.json", illustration_prompts)
@@ -341,21 +374,22 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
                         "config": config["image"],
                     }
                 )
-                stage(
+                ready = stage(
                     f"illustration_{page.number}",
                     key,
                     lambda p=page, d=dest: images.generate(
                         p.illustration_prompt, d, folder / "character.png"
                     ),
                     [dest],
+                    optional=True,
                 )
-                illustrations[str(page.number)] = dest.relative_to(folder).as_posix()
+                if ready:
+                    illustrations[str(page.number)] = dest.relative_to(folder).as_posix()
         audio_key = digest(
             {
                 "stories": {k: v.model_dump() for k, v in stories.items()},
                 "voice": config["voice"],
-                "languages": config["audio_languages"],
-                "alignment": config["alignment"],
+                "alignment": {k: v for k, v in config["alignment"].items() if k != "required"},
                 "speakers": config["bonuses"]["character_voices"],
                 "timing": config["bonuses"]["word_timing"],
                 "mode": config["mode"],
@@ -375,61 +409,108 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
             }
         )
 
-        def audio_action():
-            if config["mode"] == "demo":
-                from .demo_audio import build_demo_audio
+        def read_audio(filename):
+            return AudioManifest.model_validate_json((folder / filename).read_text(encoding="utf-8"))
 
-                manifest = build_demo_audio(stories, data, config, folder)
-            else:
-                manifest = build_audio(
-                    stories,
-                    data,
-                    config,
-                    VoiceProvider(config, log, budget),
-                    folder,
-                    output / ".cache/audio",
-                    Aligner(config["alignment"]),
+        def audio_files(filename):
+            return [folder / filename] + [folder / p.file for p in read_audio(filename).pages if p.file]
+
+        languages = config["audio_languages"]
+        audio_cache = output / ".cache/audio"
+        audio_config = {**config, "alignment": {**config["alignment"], "required": False}}
+        aligner = Aligner(audio_config["alignment"])
+        voice = VoiceProvider(config, log, budget)
+        if config["mode"] == "live":
+            manifest = AudioManifest(mode="live", provider=config["voice"]["provider"], pages=[])
+            for lang in languages:
+                filename = f"audio-manifest-{lang}.json"
+
+                def record_language(language=lang, name=filename):
+                    local_config = {**audio_config, "audio_languages": [language]}
+                    audio = build_audio(stories, data, local_config, voice, folder, audio_cache, aligner)
+                    write_json(folder / name, audio.model_dump())
+
+                ready = stage(
+                    f"audio_{lang}",
+                    digest({"audio": audio_key, "language": lang}),
+                    record_language,
+                    lambda name=filename: audio_files(name),
+                    optional=lang not in {"en", "vi"},
                 )
+                if ready:
+                    manifest.pages.extend(read_audio(filename).pages)
             write_json(folder / "audio-manifest.json", manifest.model_dump())
-            if (
-                config["bonuses"]["character_voices"]
-                and manifest.pages
-                and all(page.file for page in manifest.pages)
-            ):
-                from .voice_cast import build_character_narration
+            if stop_after == "audio":
+                raise Stopped("Intentional interruption after audio; run the same command to resume")
+        else:
+            from .demo_audio import build_demo_audio
 
+            def record_demo():
+                demo = build_demo_audio(stories, data, config, folder)
+                write_json(folder / "audio-manifest.json", demo.model_dump())
+
+            stage(
+                "audio",
+                digest({"audio": audio_key, "languages": languages}),
+                record_demo,
+                lambda: audio_files("audio-manifest.json") + list(folder.glob("audio-provenance.json")),
+            )
+            manifest = read_audio("audio-manifest.json")
+
+        if config["mode"] == "live" and config["bonuses"]["word_timing"]:
+            incomplete = [
+                {
+                    "language": page.language,
+                    "page": page.page,
+                    "expected_words": len(page.text.split()),
+                    "timed_words": len(
+                        {word.index for word in page.words if 0 <= word.start < word.end <= page.duration}
+                    ),
+                }
+                for page in manifest.pages
+            ]
+            incomplete = [row for row in incomplete if row["timed_words"] != row["expected_words"]]
+            missing_languages = sorted(set(languages) - {page.language for page in manifest.pages})
+            write_json(
+                folder / "timing-check.json",
+                {
+                    "pages": len(manifest.pages),
+                    "incomplete_pages": incomplete,
+                    "missing_languages": missing_languages,
+                },
+            )
+            if incomplete or missing_languages:
+                bonus_failures["word_timing"] = "incomplete_word_coverage"
+
+        companion_ready = False
+        if (
+            config["bonuses"]["character_voices"]
+            and config["bonuses"].get("companion_narration", True)
+            and manifest.pages
+            and all(page.file for page in manifest.pages)
+        ):
+            from .voice_cast import build_character_narration, build_native_character_narration
+
+            def record_companion():
                 if config["mode"] == "live" and config["voice"]["provider"] == "openai_realtime":
-                    from .voice_cast import build_native_character_narration
-
+                    companion_config = {
+                        **audio_config,
+                        "audio_languages": list(dict.fromkeys(page.language for page in manifest.pages)),
+                    }
                     build_native_character_narration(
-                        folder,
-                        manifest,
-                        stories,
-                        data,
-                        config,
-                        VoiceProvider(config, log, budget),
-                        output / ".cache/audio",
-                        Aligner(config["alignment"]),
+                        folder, manifest, stories, data, companion_config, voice, audio_cache, aligner
                     )
                 else:
                     build_character_narration(folder, manifest, stories["en"].main_id)
 
-        stage(
-            "audio",
-            audio_key,
-            audio_action,
-            lambda: (
-                [folder / "audio-manifest.json"]
-                + [f for f in (folder / "audio").rglob("*") if f.suffix in {".wav", ".mp3"}]
-                + ([folder / "audio-provenance.json"] if (folder / "audio-provenance.json").exists() else [])
-                + (
-                    [folder / "audio-manifest-character.json", folder / "character-voice.json"]
-                    if (folder / "audio-manifest-character.json").exists()
-                    else []
-                )
-            ),
-        )
-        manifest = json.loads((folder / "audio-manifest.json").read_text(encoding="utf-8"))
+            companion_ready = stage(
+                "companion_audio",
+                digest({"audio": audio_key, "source": manifest.model_dump()}),
+                record_companion,
+                lambda: audio_files("audio-manifest-character.json") + [folder / "character-voice.json"],
+                optional=True,
+            )
+
         result = {
             **state,
             "status": "complete",
@@ -438,20 +519,22 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
             "supporting_id": stories["en"].supporting_id,
             "scan": scan.model_dump(),
             "character_file": "character.png",
-            "animation_file": "character.gif" if (folder / "character.gif").exists() else None,
+            "animation_file": "character.gif" if animation_ready else None,
             "illustrations": illustrations,
             "story_files": {k: f"stories/{k}.json" for k in stories},
             "audio_file": "audio-manifest.json",
+            "companion_audio_file": "audio-manifest-character.json" if companion_ready else None,
+            "bonus_failures": bonus_failures,
             "viewer_file": "viewer.html",
             "budget": budget.summary(),
             "provenance": "live API outputs"
             if config["mode"] == "live"
             else "AUTHORED DEMO — not a scored AI run",
         }
-        write_json(folder / "result.json", result)
         write_json(folder / "config.used.json", config)
-        render_viewer(folder, result, {k: v.model_dump() for k, v in stories.items()}, manifest)
-        state.update(status="complete", step="complete", finished_at=now())
+        render_viewer(folder, result, {k: v.model_dump() for k, v in stories.items()}, manifest.model_dump())
+        write_json(folder / "result.json", result)
+        state.update(status="complete", step="complete", finished_at=now(), bonus_failures=bonus_failures)
     except Stopped as exc:
         state.update(status="interrupted", reason=str(exc))
     except Exception as exc:

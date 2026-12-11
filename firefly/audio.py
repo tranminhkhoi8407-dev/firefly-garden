@@ -316,9 +316,7 @@ def build_audio(
                     else voice_cfg["voices"][language]
                 )
                 delivery = ""
-                if native_cast and (
-                    segment.speaker == story.main_id or (companion and segment.speaker == "narrator")
-                ):
+                if native_cast and companion and segment.speaker in {story.main_id, "narrator"}:
                     profile = cast()["profiles"][story.main_id]
                     voice, delivery = profile["openai_voice"], profile["delivery"]
                 voices.append(voice)

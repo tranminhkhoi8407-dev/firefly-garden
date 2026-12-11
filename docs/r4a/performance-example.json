@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "book_id": "dog-brown-746a342ce5-demo",
+  "language": "vi",
+  "page": 6,
+  "audio_file": "audio/vi/page-06.mp3",
+  "audio_sha256": "4803599d410b13be090cc9c94cf5695a6557a06c045d6880de4d33735aa85c7d",
+  "story_sha256": "2981218cdd4cd848c8d34a49e72764a53be755c12472b3a0df6d004e273b4541",
+  "duration": 9.159274376417233,
+  "segments": [
+    {
+      "segment_id": "p6s1",
+      "speaker": "pip",
+      "voice_id": "espeak-vi-support",
+      "provider": "espeak_fixture",
+      "model": "eSpeak NG fixture",
+      "start": null,
+      "end": null,
+      "timing_source": "unmeasured",
+      "emotion": "focused_action",
+      "emotion_source": "editorial",
+      "action": "tie_vine_loop",
+      "listening_speakers": [
+        "bobo"
+      ]
+    },
+    {
+      "segment_id": "p6s2",
+      "speaker": "narrator",
+      "voice_id": "espeak-vi-toy",
+      "provider": "espeak_fixture",
+      "model": "eSpeak NG fixture",
+      "start": null,
+      "end": null,
+      "timing_source": "unmeasured",
+      "emotion": "focused_action",
+      "emotion_source": "editorial",
+      "action": null,
+      "listening_speakers": [
+        "bobo"
+      ]
+    }
+  ],
+  "visemes": []
+}
