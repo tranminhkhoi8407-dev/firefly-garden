@@ -1,0 +1,14 @@
+{"at": "2026-12-11T07:23:39.440698+00:00", "photo": "turtle-brown.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-11T07:23:39.440698+00:00", "photo": "turtle-brown.jpg", "step": "scan", "event": "end", "duration_seconds": 0.0}
+{"at": "2026-12-11T07:23:39.444372+00:00", "photo": "turtle-brown.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-11T07:23:39.448904+00:00", "photo": "turtle-brown.jpg", "step": "character", "event": "end", "duration_seconds": 0.016}
+{"at": "2026-12-11T07:23:39.448904+00:00", "photo": "turtle-brown.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T07:23:39.455912+00:00", "photo": "turtle-brown.jpg", "step": "story", "event": "end", "duration_seconds": 0.0}
+{"at": "2026-12-11T07:23:39.457731+00:00", "photo": "turtle-brown.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-11T07:23:39.459717+00:00", "photo": "turtle-brown.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 0.0}
+{"at": "2026-12-11T07:23:39.461509+00:00", "photo": "turtle-brown.jpg", "step": "translate_es-ES", "event": "start"}
+{"at": "2026-12-11T07:23:39.463531+00:00", "photo": "turtle-brown.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 0.0}
+{"at": "2026-12-11T07:23:39.465338+00:00", "photo": "turtle-brown.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-11T07:23:39.465338+00:00", "photo": "turtle-brown.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 0.0}
+{"at": "2026-12-11T07:23:39.471122+00:00", "photo": "turtle-brown.jpg", "step": "audio", "event": "start"}
+{"at": "2026-12-11T07:23:39.716752+00:00", "photo": "turtle-brown.jpg", "step": "audio", "event": "end", "duration_seconds": 0.25}

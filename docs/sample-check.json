@@ -1,17 +1,29 @@
 {
   "passed": true,
-  "evidence": "Authored fixture verification; not model accuracy or live TTS quality",
-  "books": 3,
-  "story_json_files": 12,
-  "audio_files_decoded": 96,
-  "audio_seconds": 813.6,
+  "evidence": "Authored sample books; voice providers reported from the decoded manifests",
+  "books": 5,
+  "friends": [
+    "bobo",
+    "lulu",
+    "mimi",
+    "nori",
+    "tilo"
+  ],
+  "story_json_files": 20,
+  "audio_files_decoded": 160,
+  "audio_seconds": 1357.19,
+  "audio_files_by_provider": {
+    "espeak_fixture": 160
+  },
   "english_words_per_page": {
     "min": 17,
     "max": 24
   },
   "measured_word_coverage": {
     "min": 0.8333,
-    "mean": 0.9654
+    "mean": 0.9641
   },
-  "paid_api_calls": 0
+  "pages_below_80_percent_alignment": [],
+  "alignment_note": "Complete recordings retained; only measured matched words highlighted. ASR is not a human pronunciation assessment.",
+  "verification_paid_calls": 0
 }

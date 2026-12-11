@@ -1,0 +1,10 @@
+{
+  "id": "turtle-brown-f96488ed3e-demo",
+  "mode": "demo",
+  "input_name": "turtle-brown.jpg",
+  "input_sha256": "f96488ed3e208aabeb8e48da92b2810ad2672c40b84cd33df944edb46813e45b",
+  "status": "complete",
+  "step": "complete",
+  "started_at": "2026-12-11T07:23:39.430363+00:00",
+  "finished_at": "2026-12-11T07:23:39.718412+00:00"
+}

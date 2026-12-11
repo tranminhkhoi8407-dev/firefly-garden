@@ -2,6 +2,8 @@
 
 Use the local results page with audio; a video is optional under the brief. Clearly state whether the visible output is an authored demo or a verified live run. Start the server before recording; do not spend most of the demo waiting for generation.
 
+The offline garden has one prepared eight-page book per friend, with local eSpeak recordings in all four languages. `python scripts/verify_samples.py` decodes and verifies the packaged copies. Use `python scripts/export_demo.py --offline` to rebuild missing books without paid narration.
+
 | Time | Show | Explain |
 |---|---|---|
 | 0:00-0:30 | Garden, five characters, skip/replay intro | Photo-to-story for ages 5-7; each friend has a value and a useful skill |

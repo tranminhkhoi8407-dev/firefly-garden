@@ -1,17 +1,7 @@
 {
   "mode": "demo",
-  "finished_at": "2026-12-09T16:27:12.820583+00:00",
+  "finished_at": "2026-12-11T07:23:39.718412+00:00",
   "photos": [
-    {
-      "id": "rabbit-white-7183966ba3-demo",
-      "mode": "demo",
-      "input_name": "rabbit-white.jpg",
-      "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
-      "status": "complete",
-      "step": "complete",
-      "started_at": "2026-12-09T16:27:11.490222+00:00",
-      "finished_at": "2026-12-09T16:27:12.168142+00:00"
-    },
     {
       "id": "cat-orange-9faf561ee4-demo",
       "mode": "demo",
@@ -31,9 +21,39 @@
       "step": "complete",
       "started_at": "2026-12-09T16:27:12.527222+00:00",
       "finished_at": "2026-12-09T16:27:12.818805+00:00"
+    },
+    {
+      "id": "duck-yellow-122055ec91-demo",
+      "mode": "demo",
+      "input_name": "duck-yellow.jpg",
+      "input_sha256": "122055ec91da4acdba86bd32a8bb78b901e805e5f730e679e93fd71ca51b1b1c",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-11T07:23:39.003329+00:00",
+      "finished_at": "2026-12-11T07:23:39.430363+00:00"
+    },
+    {
+      "id": "rabbit-white-7183966ba3-demo",
+      "mode": "demo",
+      "input_name": "rabbit-white.jpg",
+      "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-09T16:27:11.490222+00:00",
+      "finished_at": "2026-12-09T16:27:12.168142+00:00"
+    },
+    {
+      "id": "turtle-brown-f96488ed3e-demo",
+      "mode": "demo",
+      "input_name": "turtle-brown.jpg",
+      "input_sha256": "f96488ed3e208aabeb8e48da92b2810ad2672c40b84cd33df944edb46813e45b",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-11T07:23:39.430363+00:00",
+      "finished_at": "2026-12-11T07:23:39.718412+00:00"
     }
   ],
-  "completed": 3,
+  "completed": 5,
   "failed": 0,
   "unknown": 0,
   "interrupted": 0

@@ -1,0 +1,160 @@
+{
+  "title": "La aventura de la cinta",
+  "language": "es-ES",
+  "main_id": "lulu",
+  "supporting_id": "pip",
+  "species": "duck",
+  "color": "yellow",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "En Prado de las Flores, Patita Lulu miraba una bonita cinta. Su color era amarillo. Ardilla Pip traía una campanita."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 1, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "lulu",
+          "text": "¡Probemos otra idea!"
+        },
+        {
+          "id": "p2s2",
+          "speaker": "narrator",
+          "text": "Patita Lulu y Ardilla Pip querían colgar la campanita de la cinta."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 2, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Follow the ribbon to retrieve it",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 3, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking",
+      "expression": "surprised"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 4, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "looking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Patita Lulu unió dos hojas caídas y levantó la cinta con ellas. Ahora los amigos podían llevar su cinta a casa."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 5, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
+        },
+        {
+          "id": "p6s2",
+          "speaker": "narrator",
+          "text": "Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 6, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "Return to hang the repaired bell",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Volvieron a Prado de las Flores para colgar la campanita. Patita Lulu sujetó la cinta mientras Ardilla Pip ataba el lazo."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 7, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking home",
+      "expression": "relieved"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "¡Tilín, tilín! La campanita sonó con la brisa. Patita Lulu y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 8, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "celebrating",
+      "expression": "happy"
+    }
+  ]
+}

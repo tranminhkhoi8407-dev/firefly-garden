@@ -28,15 +28,12 @@ def test_offline_readiness_and_open_never_run_pipeline(tmp_path, monkeypatch):
             for r in result["photos"]
             if r["photo_id"] in {"rabbit-white", "cat-orange", "dog-brown", "duck-yellow", "turtle-brown"}
         }
-        for main in ["mimi", "nori", "bobo"]:
+        for main in ["mimi", "nori", "bobo", "lulu", "tilo"]:
             assert by_main[main]["status"] == "ready"
             book = client.get("/api/books/" + by_main[main]["book_id"]).json()
             assert book["result"]["mode"] == "demo"
             assert len(book["stories"]) == 4
             assert client.get(book["files_url"] + book["audio"]["pages"][0]["file"]).status_code == 200
-        for main in ["lulu", "tilo"]:
-            assert by_main[main]["status"] == "unavailable"
-            assert by_main[main]["book_id"] is None
         assert not list((tmp_path / ".jobs").glob("*.json"))
 
 

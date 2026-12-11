@@ -1,0 +1,38 @@
+{
+  "id": "turtle-brown-f96488ed3e-demo",
+  "mode": "demo",
+  "input_name": "turtle-brown.jpg",
+  "input_sha256": "f96488ed3e208aabeb8e48da92b2810ad2672c40b84cd33df944edb46813e45b",
+  "status": "complete",
+  "step": "audio",
+  "started_at": "2026-12-11T07:23:39.430363+00:00",
+  "finished_at": "2026-12-11T07:23:39.718412+00:00",
+  "main_id": "tilo",
+  "supporting_id": "pip",
+  "scan": {
+    "species": "turtle",
+    "color": "brown",
+    "confidence": 1.0,
+    "reason": "AUTHORED FIXTURE LABEL — not a model prediction",
+    "ambiguous_color": true,
+    "bbox": []
+  },
+  "character_file": "character.png",
+  "animation_file": null,
+  "illustrations": {},
+  "story_files": {
+    "en": "stories/en.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json",
+    "vi": "stories/vi.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 0,
+    "calls": 0,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "provenance": "AUTHORED DEMO — not a scored AI run"
+}

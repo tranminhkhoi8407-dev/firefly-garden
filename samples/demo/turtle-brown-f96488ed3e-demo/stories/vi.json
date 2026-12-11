@@ -1,0 +1,160 @@
+{
+  "title": "Cuộc phiêu lưu của dải ruy băng",
+  "language": "vi",
+  "main_id": "tilo",
+  "supporting_id": "pip",
+  "species": "turtle",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Ở Bãi Hoa, Rùa Tilo ngắm dải ruy băng xinh xắn. Rùa Tilo có màu nâu. Sóc Pip mang đến một chiếc chuông bé xíu."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 1, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "tilo",
+          "text": "Từng bước, mình tới!"
+        },
+        {
+          "id": "p2s2",
+          "speaker": "narrator",
+          "text": "Rùa Tilo và Sóc Pip muốn treo chuông lên dải ruy băng."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 2, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Follow the ribbon to retrieve it",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Vù! Một cơn gió cuốn dải ruy băng về phía Cầu Suối. Hai bạn đi theo để mang dải ruy băng về."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 3, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking",
+      "expression": "surprised"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Ở Cầu Suối, dải ruy băng nằm ngoài tầm với. Sóc Pip tìm được một sợi dây leo đã rụng. Hai bạn cùng nghĩ cách lấy lại dải ruy băng."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 4, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "looking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Rùa Tilo nhớ lối đi khô ráo và từng bước đến chỗ dải ruy băng. Giờ hai bạn đã có thể mang dải ruy băng về nhà."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 5, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "pip",
+          "text": "Thắt nút nhỏ, giúp việc to!"
+        },
+        {
+          "id": "p6s2",
+          "speaker": "narrator",
+          "text": "Sóc Pip dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 6, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "Return to hang the repaired bell",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Hai bạn trở về Bãi Hoa để treo chiếc chuông nhỏ. Rùa Tilo giữ dải ruy băng còn Sóc Pip buộc vòng dây."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 7, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "walking home",
+      "expression": "relieved"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Leng keng! Chiếc chuông nhỏ ngân trong gió. Rùa Tilo và Sóc Pip mỉm cười. Mỗi bạn góp một tài năng, cùng làm nên điều thật đẹp."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache, page 8, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "pose": "celebrating",
+      "expression": "happy"
+    }
+  ]
+}
