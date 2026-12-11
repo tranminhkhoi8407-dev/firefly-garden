@@ -1,0 +1,75 @@
+{
+  "language": "es-ES",
+  "pages": [
+    "At Leaf Gate, Bunny Mimi, with one folded ear and a tiny leaf-star badge, smiled beneath the big leaves. She looked at the path and decided to go to Lantern Tree for story time.\n\n\"Let’s try it!\"",
+    "Bunny Mimi hopped across the smooth stones in Flower Meadow. The little flowers swayed in the breeze, and she felt happy on the safe path to find Squirrel Pip by the bridge.",
+    "At Brook Bridge, Bunny Mimi found Squirrel Pip, with a fluffy tail and a small woven belt. A vine cord hung loose beside the reading nook basket across the brook, and Bunny Mimi’s bookmark got stuck on the opposite bank.",
+    "Up on Breezy Hill, Squirrel Pip found a fallen vine. He made a secure loop so the loop could reach the loose cord safely.\n\n\"A little knot helps a lot!\"",
+    "Back at Brook Bridge, Bunny Mimi said, \"Let’s try it!\" Then she jumped high, hooked the looped vine onto the basket corner, and pulled the loose cord closer.\n\n\"Let’s try it!\"",
+    "At Lantern Tree, Bunny Mimi and Squirrel Pip gently pulled together. The bookmark came free, and the cozy reading nook shone again with the warm lantern light.",
+    "Bunny Mimi settled into the nook, and Squirrel Pip curled up beside her. They smiled at the lantern glow and the tidy basket, glad their teamwork worked so well.",
+    "At Leaf Gate, Bunny Mimi waved and Squirrel Pip smiled. They went home happy, ready for another day.\n\n\"Let’s try it!\"\n\n\"A little knot helps a lot!\""
+  ],
+  "differences": [
+    {
+      "code": "name",
+      "page": 1,
+      "detail": "Translated the place/title wording and character naming naturally, but the English original uses the story title 'Mimi and Pip’s Lantern-Reading Path'; the back translation shifts to a more literal 'Lantern Tree for story time' phrasing within the page text. No meaning change beyond wording.",
+      "group": "harmless"
+    },
+    {
+      "code": "gender",
+      "page": 1,
+      "detail": "Original says 'She looked down the path'; back translation says 'She looked at the path.' This is a harmless compression, but the pronoun/agent reference remains Mimi.",
+      "group": "harmless"
+    },
+    {
+      "code": "wording",
+      "page": 1,
+      "detail": "\"Let’s give it a try!\" was rendered as \"Let’s try it!\" in the back translation, which is a harmless paraphrase.",
+      "group": "harmless"
+    },
+    {
+      "code": "wording",
+      "page": 2,
+      "detail": "\"smooth stepping stones\" became \"smooth stones\" and \"meet Squirrel Pip near the bridge\" became \"find Squirrel Pip by the bridge.\" Meaning preserved.",
+      "group": "harmless"
+    },
+    {
+      "code": "wording",
+      "page": 3,
+      "detail": "\"shallow brook\" became \"opposite bank\" / \"across the brook\" in the back translation; still conveys the same location and obstacle, with no substantive change.",
+      "group": "harmless"
+    },
+    {
+      "code": "skill",
+      "page": 4,
+      "detail": "Original says Pip 'tied a secure loop so the loop could reach the loose cord safely'; back translation is broadly equivalent, though 'reach the loose cord' slightly simplifies the mechanism. No real action change.",
+      "group": "harmless"
+    },
+    {
+      "code": "wording",
+      "page": 5,
+      "detail": "Original says Mimi 'hooked the looped vine over the basket corner, and brought the loose cord within reach.' Back translation says she 'hooked the looped vine onto the basket corner, and pulled the loose cord closer.' Same action, slightly different wording.",
+      "group": "harmless"
+    },
+    {
+      "code": "wording",
+      "page": 6,
+      "detail": "'The bookmark came free' / 'warm lantern light' are faithful paraphrases of the original's 'bookmark came free' and 'glowed again with warm lantern light.'",
+      "group": "harmless"
+    },
+    {
+      "code": "wording",
+      "page": 7,
+      "detail": "'tidy basket' matches the original meaning; no meaningful difference.",
+      "group": "harmless"
+    },
+    {
+      "code": "wording",
+      "page": 8,
+      "detail": "Final line keeps the closing sentiments but back-translates the repeated dialogue as 'Let’s try it!' and 'A little knot helps a lot!' instead of the original wording. Content is unchanged.",
+      "group": "harmless"
+    }
+  ]
+}

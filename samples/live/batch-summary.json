@@ -1,0 +1,50 @@
+{
+  "mode": "live",
+  "finished_at": "2026-12-11T07:51:11.073606+00:00",
+  "photos": [
+    {
+      "id": "rabbit-white-7183966ba3-live",
+      "mode": "live",
+      "input_name": "rabbit-white.jpg",
+      "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-11T07:50:28.219196+00:00",
+      "finished_at": "2026-12-11T07:50:40.629998+00:00",
+      "bonus_failures": {
+        "translation_review_fr-FR": "unresolved_review_findings"
+      }
+    },
+    {
+      "id": "cat-orange-9faf561ee4-live",
+      "mode": "live",
+      "input_name": "cat-orange.jpg",
+      "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-11T07:50:40.655843+00:00",
+      "finished_at": "2026-12-11T07:50:50.990610+00:00",
+      "bonus_failures": {
+        "translation_review_es-ES": "unresolved_review_findings",
+        "word_timing": "incomplete_word_coverage"
+      }
+    },
+    {
+      "id": "dog-brown-746a342ce5-live",
+      "mode": "live",
+      "input_name": "dog-brown.jpg",
+      "input_sha256": "746a342ce5d95168ba353cc0ad0fc19eb6de130216fe5cbf39dc27c6c08750c5",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-11T07:50:51.009107+00:00",
+      "finished_at": "2026-12-11T07:51:11.036002+00:00",
+      "bonus_failures": {
+        "translation_review_vi": "unresolved_review_findings"
+      }
+    }
+  ],
+  "completed": 3,
+  "failed": 0,
+  "unknown": 0,
+  "interrupted": 0
+}

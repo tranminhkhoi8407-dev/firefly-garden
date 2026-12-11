@@ -32,7 +32,7 @@ def export_book(source: Path, destination: Path, result: dict):
     assert len(actual_pages) == len(audio.pages), source
 
     # Keep the working manifests and WAV hashes in the original output directory.
-    prefixes = {"stories", "quality", "back-translation", "illustrations"}
+    prefixes = {"stories", "illustrations"}
     files = {
         "input.jpg",
         "scan.json",
@@ -51,6 +51,22 @@ def export_book(source: Path, destination: Path, result: dict):
         files.update(
             {"sprites.png", "sprites-meta.json", "sprites-check.json", "sprites.prompt.txt", "character.gif"}
         )
+    if (source / "back-translation").exists():
+        for path in (source / "back-translation").glob("*.json"):
+            if f"back_translation_{path.stem}" not in result.get("bonus_failures", {}):
+                files.add(path.relative_to(source).as_posix())
+    for review in (source / "quality").glob("*/result.json"):
+        decision = json.loads(review.read_text(encoding="utf-8"))
+        files.add(review.relative_to(source).as_posix())
+        for n in range(decision["repairs"] + 1):
+            pass_file = review.with_name(f"review-{n}.json")
+            evidence = json.loads(pass_file.read_text(encoding="utf-8"))
+            for related in (
+                pass_file,
+                review.with_name(f"version-{n}.json"),
+                review.with_name(evidence.get("version", f"version-{n}.json")),
+            ):
+                files.add(related.relative_to(source).as_posix())
     for path in source.rglob("*"):
         relative = path.relative_to(source)
         if path.is_file() and (relative.as_posix() in files or relative.parts[0] in prefixes):

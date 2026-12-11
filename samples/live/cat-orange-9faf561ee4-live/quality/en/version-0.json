@@ -1,0 +1,179 @@
+{
+  "title": "Nori and Pip Find the Missing Page",
+  "language": "en",
+  "main_id": "nori",
+  "supporting_id": "pip",
+  "species": "cat",
+  "color": "orange",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Nori wants to visit the Lantern Tree reading nook because she heard a new picture book is there.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, orange Cat Nori looks up through broad leaves, spots glittery pollen on the path, and adjusts her small explorer satchel. She smiles, ready to go."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "nori",
+          "text": "Look closely, find wonders!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with a curled tail and small fabric explorer satchel, looking up under broad leaves near a wooden gate, expression curious and bright, pose alert and stepping forward, soft garden path, no text.",
+      "pose": "alert and stepping forward",
+      "expression": "curious and bright"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Nori follows the safe stepping-stone path through the meadow to look for the book trail without leaving the garden path.",
+      "skill_used_by": [
+        "nori",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "In Flower Meadow, Nori notices one stepping stone turned sideways and finds a torn page with a lantern drawing. Squirrel Pip waits by the flowers and points to the stone."
+        },
+        {
+          "id": "p2s2",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene in Flower Meadow: orange Cat Nori with satchel and Squirrel Pip with fluffy tail and little woven belt beside flowers and stepping stones, one stone turned sideways, torn page with lantern drawing on the ground, Nori thoughtful, Pip helpful, no text.",
+      "pose": "Nori leans toward the clue while Pip points at the stone",
+      "expression": "thoughtful and helpful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Nori and Pip walk the low bridge path because the page corner shows the lantern drawing must have come from the Lantern Tree side of the garden.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "On Brook Bridge, they find a curly vine ribbon snagged on the rail. The torn page feels slippery, so Pip wraps the pieces together to keep them from sliding away."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Brook Bridge: orange Cat Nori holding torn page pieces, Squirrel Pip on the low wooden bridge by a sparkling brook, curly vine ribbon snagged on the rail, both concentrating, no text.",
+      "pose": "both leaning over the bridge rail",
+      "expression": "careful and focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They take the gentle uphill path to Breezy Hill because the wind there can help them understand where the loose page might have drifted.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "At Breezy Hill, Nori studies fluttering leaves and paper bits. They all point toward Lantern Tree, so she knows the missing page likely drifted there, and the book can be fixed in order."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Breezy Hill: orange Cat Nori with satchel standing on grassy hill while paper bits and leaves flutter toward Lantern Tree direction, Squirrel Pip beside her, both watching the wind, no text.",
+      "pose": "Nori stands thinking while Pip watches the wind",
+      "expression": "alert and understanding"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "Pip stays on the grassy path near the hilltop to gather the vine safely without crossing the brook again.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Pip uses the fallen vine to make a secure loop around the torn page pieces. The neat holder keeps the pieces together while they walk to Lantern Tree."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Breezy Hill: Squirrel Pip tying a fallen vine into a secure loop around torn page pieces while orange Cat Nori watches with relief, grassy hill and drifting leaves, neat holder visible, no text.",
+      "pose": "Pip knits the vine loop while Nori watches",
+      "expression": "proud and relieved"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "Nori leads the way along the smooth path to Lantern Tree because the clues all point there and it is the reading nook they wanted to visit.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "At Lantern Tree, Nori spots the missing page tucked between two warm lantern cushions. She compares the torn edges with Pip’s vine holder, and the pieces match exactly."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "nori",
+          "text": "Look closely, find wonders!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori with satchel pointing to a hidden page between warm lantern cushions, Squirrel Pip nearby holding the vine loop, cozy reading nook under the old tree, both smiling, no text.",
+      "pose": "Nori points to the hidden page while Pip holds the loop",
+      "expression": "excited and satisfied"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They remain at Lantern Tree to enjoy the finished book in the safe, cozy nook.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Nori and Pip settle under the lantern glow and read the repaired picture book together. All the pages are in the right order, and the nook feels extra cheerful."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori and Squirrel Pip sitting close in a cozy reading nook under lantern glow, repaired picture book open between them, both relaxed and happy, no text.",
+      "pose": "both sitting and reading",
+      "expression": "peaceful and happy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "They take the same safe path back to Leaf Gate because it is the calm, familiar way home after their garden adventure.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Back at Leaf Gate, Nori tucks her satchel close and Pip smooths his woven belt. They wave to the garden, glad teamwork helped them find the missing page."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with curled tail and small satchel standing beside Squirrel Pip with fluffy tail and woven belt, both waving near the wooden gate under broad leaves, calm homecoming, no text.",
+      "pose": "both waving goodbye",
+      "expression": "content and proud"
+    }
+  ]
+}

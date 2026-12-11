@@ -1,0 +1,23 @@
+{"at": "2026-12-11T07:46:50.971516+00:00", "photo": "duck-yellow.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-11T07:46:51.001580+00:00", "photo": "duck-yellow.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:46:53.443787+00:00", "photo": "duck-yellow.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_4eb96f06d1ee46b5ba577d3a7de169f6"}
+{"at": "2026-12-11T07:46:53.444788+00:00", "photo": "duck-yellow.jpg", "step": "scan_api", "event": "end", "duration_seconds": 2.437, "attempt": 1}
+{"at": "2026-12-11T07:46:53.454853+00:00", "photo": "duck-yellow.jpg", "step": "scan", "event": "end", "duration_seconds": 2.485}
+{"at": "2026-12-11T07:46:53.456591+00:00", "photo": "duck-yellow.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-11T07:46:53.459220+00:00", "photo": "duck-yellow.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:46:58.757591+00:00", "photo": "duck-yellow.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_64f5fba4c7ab4a608d864aaef3fe5987"}
+{"at": "2026-12-11T07:46:58.757591+00:00", "photo": "duck-yellow.jpg", "step": "image_api", "event": "end", "duration_seconds": 5.297, "attempt": 1}
+{"at": "2026-12-11T07:46:58.821846+00:00", "photo": "duck-yellow.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:47:01.219135+00:00", "photo": "duck-yellow.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_7c6caa84fcc54e31b00d74e5eaa39871"}
+{"at": "2026-12-11T07:47:01.219135+00:00", "photo": "duck-yellow.jpg", "step": "character_identity", "event": "end", "duration_seconds": 2.406, "attempt": 1}
+{"at": "2026-12-11T07:47:01.228997+00:00", "photo": "duck-yellow.jpg", "step": "character", "event": "error", "duration_seconds": 7.765, "error_type": "ValueError"}
+{"at": "2026-12-11T07:47:01.228997+00:00", "photo": "duck-yellow.jpg", "step": "character", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T07:48:48.729038+00:00", "photo": "duck-yellow.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:48:48.730223+00:00", "photo": "duck-yellow.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-11T07:48:48.741552+00:00", "photo": "duck-yellow.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:48:54.214466+00:00", "photo": "duck-yellow.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_eae35af28f394e0f8e37a82e087c197e"}
+{"at": "2026-12-11T07:48:54.214466+00:00", "photo": "duck-yellow.jpg", "step": "image_api", "event": "end", "duration_seconds": 5.484, "attempt": 1}
+{"at": "2026-12-11T07:48:54.307749+00:00", "photo": "duck-yellow.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:48:56.027666+00:00", "photo": "duck-yellow.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_4ffbd1e128f243e186cb5a91d4bc059c"}
+{"at": "2026-12-11T07:48:56.027666+00:00", "photo": "duck-yellow.jpg", "step": "character_identity", "event": "end", "duration_seconds": 1.734, "attempt": 1}
+{"at": "2026-12-11T07:48:56.049424+00:00", "photo": "duck-yellow.jpg", "step": "character", "event": "end", "duration_seconds": 7.313}

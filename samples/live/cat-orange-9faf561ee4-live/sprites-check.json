@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 4,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "Reference and sprite both depict an orange cat with matching anatomy, curled tail, and small fabric explorer satchel. All four full-body panels keep the same species, color, face style, and accessory. Panel 1 shows a curious, alert step forward; panel 2 shows careful leaning over a bridge rail; panel 3 shows the cat handling the vine wreath with a proud/relieved expression; panel 4 shows a cheerful wave goodbye. No incompatible body-feature changes are visible."
+}

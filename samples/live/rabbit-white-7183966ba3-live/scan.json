@@ -1,0 +1,13 @@
+{
+  "species": "rabbit",
+  "color": "white",
+  "confidence": 0.99,
+  "reason": "A white rabbit is the clearly dominant animal in the foreground.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.517,
+    0.345,
+    0.999,
+    0.999
+  ]
+}

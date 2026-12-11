@@ -1,0 +1,86 @@
+{
+  "round": 0,
+  "passed": false,
+  "deterministic_issues": [
+    {
+      "code": "canonical_name",
+      "page": 0,
+      "detail": "Missing canonical species-before-name for pip",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 2,
+      "detail": "Use Squirrel Pip rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 3,
+      "detail": "Use Rabbit Mimi rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 3,
+      "detail": "Use Rabbit Mimi rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 3,
+      "detail": "Use Squirrel Pip rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 4,
+      "detail": "Use Squirrel Pip rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 5,
+      "detail": "Use Rabbit Mimi rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 6,
+      "detail": "Use Rabbit Mimi rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 6,
+      "detail": "Use Squirrel Pip rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 7,
+      "detail": "Use Rabbit Mimi rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 7,
+      "detail": "Use Squirrel Pip rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 8,
+      "detail": "Use Rabbit Mimi rather than a bare given name",
+      "group": "accurate_consistent"
+    },
+    {
+      "code": "species_before_name",
+      "page": 8,
+      "detail": "Use Squirrel Pip rather than a bare given name",
+      "group": "accurate_consistent"
+    }
+  ],
+  "semantic_review": null,
+  "kind": "live_review"
+}

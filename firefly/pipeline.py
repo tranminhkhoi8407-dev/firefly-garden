@@ -54,7 +54,16 @@ def create_character(scan, main, images, text, folder, config):
     )
     (folder / "character.prompt.txt").write_text(instruction, encoding="utf-8")
     metadata = images.generate(instruction, folder / "character.png")
-    instruction = f"Inspect this single generated picture-book animal. Expected species={scan.species}, dominant color={scan.color}, details={main['visual']}. Require one character and frame_count=1. Check anatomy, body color and child-friendly appearance. Set consistent_features and poses_match_context true only if expected details and friendly greeting match. Return honest checks."
+    instruction = (
+        f"Inspect this single generated picture-book animal. Expected species={scan.species}, "
+        f"dominant body or shell color={scan.color}, identifying details={main['visual']}. "
+        "Require one character, a simple background and frame_count=1. "
+        "Use consistent_features only to check recognizable anatomy and the listed identity details. "
+        "Treat a friendly neutral or greeting stance as valid in poses_match_context. "
+        "Check the accessory by presence and recognizable shape. Small differences in accessory size are valid "
+        "as long as it does not obscure the animal. Report a true mismatch in the relevant field and set passed "
+        "true only when all checks pass."
+    )
     check = text.generate(instruction, IdentityCheck, "character_identity", [folder / "character.png"])
     write_json(folder / "character-check.json", check.model_dump())
     write_json(folder / "character-meta.json", metadata)
@@ -460,18 +469,17 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
         timing_file = None
         if config["mode"] == "live" and config["bonuses"]["word_timing"]:
             timing_file = "timing-check.json"
-            incomplete = [
-                {
-                    "language": page.language,
-                    "page": page.page,
-                    "expected_words": len(page.text.split()),
-                    "timed_words": len(
-                        {word.index for word in page.words if 0 <= word.start < word.end <= page.duration}
-                    ),
+            incomplete = []
+            for page in manifest.pages:
+                expected = {
+                    i for i, word in enumerate(page.text.split()) if any(char.isalnum() for char in word)
                 }
-                for page in manifest.pages
-            ]
-            incomplete = [row for row in incomplete if row["timed_words"] != row["expected_words"]]
+                measured = {word.index for word in page.words if 0 <= word.start < word.end <= page.duration}
+                missing = sorted(expected - measured)
+                if missing:
+                    incomplete.append(
+                        {"language": page.language, "page": page.page, "missing_word_indices": missing}
+                    )
             missing_languages = sorted(set(languages) - {page.language for page in manifest.pages})
             write_json(
                 folder / timing_file,

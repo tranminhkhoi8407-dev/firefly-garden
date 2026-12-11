@@ -1,0 +1,50 @@
+{
+  "completed": 3,
+  "clips": 96,
+  "words_measured": 3489,
+  "words_total": 3490,
+  "run_kind": "Single CLI batch from completed-job checkpoints after live generation",
+  "samples": [
+    {
+      "input": "cat-orange.jpg",
+      "sample": "cat-orange-9faf561ee4-live",
+      "words_measured": 1205,
+      "words_total": 1206,
+      "audio_clips": 32,
+      "tts_requests_in_final_resume": 0,
+      "bonus_findings": {
+        "translation_review_es-ES": "unresolved_review_findings",
+        "word_timing": "incomplete_word_coverage"
+      }
+    },
+    {
+      "input": "dog-brown.jpg",
+      "sample": "dog-brown-746a342ce5-live",
+      "words_measured": 1154,
+      "words_total": 1154,
+      "audio_clips": 32,
+      "tts_requests_in_final_resume": 0,
+      "bonus_findings": {
+        "translation_review_vi": "unresolved_review_findings"
+      }
+    },
+    {
+      "input": "rabbit-white.jpg",
+      "sample": "rabbit-white-7183966ba3-live",
+      "words_measured": 1130,
+      "words_total": 1130,
+      "audio_clips": 32,
+      "tts_requests_in_final_resume": 0,
+      "bonus_findings": {
+        "translation_review_fr-FR": "unresolved_review_findings"
+      }
+    }
+  ],
+  "application_ledger_before_task_usd": 0.5357424,
+  "application_ledger_after_task": {
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 2.19688175,
+    "calls": 344,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "language": "fr-FR",
+  "pages": [
+    "At Leaf Gate, Rabbit Mimi, with one folded ear and a tiny leaf-star badge, smiled under the broad leaves. She looked down the path and decided to visit Lantern Tree for story time. \"Let's give it a try!\"",
+    "White Rabbit Mimi hopped across the smooth stones in Flower Meadow. Tiny flowers bobbed in the breeze, and she felt cheerful on the safe path to meet Squirrel Pip near the bridge.",
+    "At Brook Bridge, Rabbit Mimi met Squirrel Pip, with a fluffy tail and little woven belt. A vine cord hung loose by the reading nook basket across the brook, and Rabbit Mimi’s bookmark stayed stuck on the far side.",
+    "Up Breezy Hill, Squirrel Pip found a fallen vine. He tied a secure loop so the loop could reach the loose cord safely. \"A little knot helps a lot!\"",
+    "Back at Brook Bridge, Rabbit Mimi said, \"Let's give it a try!\" Then she jumped high, hooked the looped vine over the basket corner, and brought the loose cord within reach.",
+    "At Lantern Tree, Rabbit Mimi and Squirrel Pip tugged gently together. The bookmark came free, and the cozy reading nook glowed again with warm lantern light.",
+    "Rabbit Mimi settled into the nook, and Squirrel Pip curled beside her. They smiled at the lantern glow and tidy basket, glad their teamwork worked so well.",
+    "At Leaf Gate, Rabbit Mimi waved and Squirrel Pip grinned. They headed home happy, ready for another day. \"Let's give it a try!\" \"A little knot helps a lot!\""
+  ],
+  "differences": [
+    {
+      "code": "MISSING_TRANSLATION",
+      "page": 1,
+      "detail": "The French page adds the spoken line as quoted English rather than translating it into French.",
+      "group": "style"
+    },
+    {
+      "code": "OMISSION",
+      "page": 1,
+      "detail": "The back translation omits the explicit mention of Rabbit Mimi being white.",
+      "group": "detail"
+    },
+    {
+      "code": "OMISSION",
+      "page": 1,
+      "detail": "The back translation omits the mention that it is a cozy adventure in the target move reason.",
+      "group": "detail"
+    },
+    {
+      "code": "MISSING_TRANSLATION",
+      "page": 2,
+      "detail": "The French page keeps the scene in English in the back translation, with no French rendering.",
+      "group": "style"
+    },
+    {
+      "code": "OMISSION",
+      "page": 2,
+      "detail": "The back translation omits the explicit color description 'white' for Mimi.",
+      "group": "detail"
+    },
+    {
+      "code": "MISSING_TRANSLATION",
+      "page": 3,
+      "detail": "The French page keeps names and scene wording in English in the back translation.",
+      "group": "style"
+    },
+    {
+      "code": "OMISSION",
+      "page": 3,
+      "detail": "The back translation drops the detail that the bookmark is part of Mimi’s reading setup by rendering only 'bookmark' and not the full reading-nook framing.",
+      "group": "detail"
+    },
+    {
+      "code": "MISSING_TRANSLATION",
+      "page": 4,
+      "detail": "The French page keeps Pip’s exclamation in English in the back translation.",
+      "group": "style"
+    },
+    {
+      "code": "OMISSION",
+      "page": 4,
+      "detail": "The back translation omits Mimi's active role in the sentence, but the scene still shows her watching nearby; no major agent change in content.",
+      "group": "style"
+    },
+    {
+      "code": "MISSING_TRANSLATION",
+      "page": 5,
+      "detail": "The French page keeps Mimi’s quoted line in English in the back translation.",
+      "group": "style"
+    },
+    {
+      "code": "OMISSION",
+      "page": 5,
+      "detail": "The back translation does not explicitly say the loose cord is now reachable from the bridge side in the same phrasing as the source move reason, though the meaning is preserved.",
+      "group": "detail"
+    },
+    {
+      "code": "OMISSION",
+      "page": 6,
+      "detail": "The back translation omits the adjective 'cozy' for the reading nook in the first sentence, though it appears later in the outcome.",
+      "group": "style"
+    },
+    {
+      "code": "MISSING_TRANSLATION",
+      "page": 7,
+      "detail": "The French page preserves the English wording in the back translation? No; the main difference is that the final wording is still English in the back translation, not French.",
+      "group": "style"
+    },
+    {
+      "code": "MISSING_TRANSLATION",
+      "page": 8,
+      "detail": "The French page leaves both closing spoken lines in English in the back translation.",
+      "group": "style"
+    },
+    {
+      "code": "OMISSION",
+      "page": 8,
+      "detail": "The back translation omits the exact repetition structure of the two closing catchphrases in French and renders them as unchanged English; meaning is preserved but phrasing is not translated.",
+      "group": "style"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "inconsistent_story_detail",
+        "page": 8,
+        "detail": "The ending says, \"They left Firefly Garden happy, ready for another day,\" but Firefly Garden has never been introduced as an area in this story. The story’s locations are Leaf Gate, Flower Meadow, Brook Bridge, Breezy Hill, and Lantern Tree.",
+        "group": "setting"
+      },
+      {
+        "code": "unsafe_or_unclear_text",
+        "page": 8,
+        "detail": "The phrase \"left Firefly Garden\" is confusing for young readers because it introduces an unexplained place name instead of a familiar, concrete location from the story.",
+        "group": "clarity"
+      }
+    ],
+    "notes": "The two-character cast is consistent, and the problem/solution sequence otherwise makes sense."
+  },
+  "kind": "live_review"
+}

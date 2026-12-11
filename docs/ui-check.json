@@ -2,8 +2,9 @@
   "passed": true,
   "mode": "authored demo; zero paid API calls",
   "checks": [
-    "intro skip and contextual guide",
-    "friend -> automatic pipeline -> reader",
+    "immediate garden and all five accessible friends",
+    "reopen and skip spoken introduction",
+    "friend -> prepared-book readiness -> reader, no new AI generation",
     "recorded audio playback",
     "measured word highlight",
     "automatic page turn continuing playback",
@@ -11,12 +12,16 @@
     "completion flower persisted",
     "desktop 1440 and mobile 390 no horizontal overflow",
     "adult inspector accessible on mobile",
+    "approved p4/p6 scenes integrated in actual reader",
+    "four-frame performance pause and live reduced-motion static fallback",
     "no browser runtime errors"
   ],
   "screenshots": [
     "home-desktop.png",
     "home-mobile.png",
     "reader-desktop.png",
-    "reader-mobile.png"
+    "reader-mobile.png",
+    "r3-problem-mobile.png",
+    "r3-solution-mobile.png"
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "id": "duck-yellow-122055ec91-live",
+  "mode": "live",
+  "input_name": "duck-yellow.jpg",
+  "input_sha256": "122055ec91da4acdba86bd32a8bb78b901e805e5f730e679e93fd71ca51b1b1c",
+  "status": "interrupted",
+  "step": "character",
+  "started_at": "2026-12-11T07:48:48.726040+00:00",
+  "reason": "Intentional interruption after character; run the same command to resume"
+}

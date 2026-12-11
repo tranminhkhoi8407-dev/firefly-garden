@@ -51,6 +51,8 @@ def main():
             if alignment["provider"] == "whisper":
                 try:
                     Aligner(alignment).prepare()
+                    if fallback_model := alignment.get("fallback_model"):
+                        Aligner({**alignment, "model": fallback_model}).prepare()
                     result["alignment_weights_ready"] = True
                 except Exception as exc:
                     result["ok"] = False

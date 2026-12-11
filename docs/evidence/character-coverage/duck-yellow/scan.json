@@ -1,0 +1,13 @@
+{
+  "species": "duck",
+  "color": "yellow",
+  "confidence": 0.99,
+  "reason": "A single dominant foreground duckling is clearly visible; its plumage is predominantly yellow.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.28,
+    0.26,
+    0.9,
+    0.98
+  ]
+}

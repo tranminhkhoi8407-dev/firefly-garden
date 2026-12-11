@@ -1,0 +1,87 @@
+{
+  "language": "fr-FR",
+  "pages": [
+    "At Leaf Gate, orange Cat Nori looks up through broad leaves, spots glittery pollen on the path, and adjusts her small explorer satchel. She smiles, ready to go. “Look closely, find wonders!”",
+    "In Flower Meadow, Cat Nori notices one stepping stone turned sideways and finds a torn page with a lantern drawing. Squirrel Pip waits by the flowers and points to the stone. “A little knot helps a lot!”",
+    "On Brook Bridge, they find a curly vine ribbon snagged on the rail. The torn page feels slippery, so Squirrel Pip wraps the pieces together to keep them from sliding away.",
+    "At Breezy Hill, Cat Nori studies fluttering leaves and paper bits. They all point toward Lantern Tree, so she knows the missing page likely drifted there, and the book can be fixed in order.",
+    "Squirrel Pip uses the fallen vine to make a secure loop around the torn page pieces. The neat holder keeps the pieces together while they walk to Lantern Tree. “A little knot helps a lot!”",
+    "At Lantern Tree, Cat Nori spots the missing page tucked between two warm lantern cushions. She compares the torn edges with Squirrel Pip’s vine holder, and the pieces match exactly. “Look closely, find wonders!”",
+    "Cat Nori and Squirrel Pip settle under the lantern glow and read the repaired picture book together. All the pages are in the right order, and the nook feels extra cheerful.",
+    "Back at Leaf Gate, Cat Nori tucks her satchel close and Squirrel Pip smooths his woven belt. They wave to the garden, glad teamwork helped them find the missing page."
+  ],
+  "differences": [
+    {
+      "code": "SPEAKER_TEXT_LOSS",
+      "page": 1,
+      "detail": "The back translation omits the French rendering of Nori's spoken line; otherwise the page content is preserved.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 1,
+      "detail": "French uses gendered noun phrase 'la Chatte Nori' for Nori; the English original simply says 'orange Cat Nori'. No story-role change.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 2,
+      "detail": "French uses 'la Chatte Nori' and 'L’Écureuil Pip', adding grammatical gender markers that are not explicit in English.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "SPEAKER_TEXT_LOSS",
+      "page": 2,
+      "detail": "The back translation omits the French rendering of Pip's spoken line; plot meaning remains the same.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 3,
+      "detail": "French uses gendered species labels ('l’Écureuil Pip'); no change in agent or action.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 4,
+      "detail": "French uses 'la Chatte Nori'; otherwise the scene matches the original.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 5,
+      "detail": "French uses 'L’Écureuil Pip'; no meaningful narrative change.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "SPEAKER_TEXT_LOSS",
+      "page": 5,
+      "detail": "The back translation omits the French rendering of Pip's spoken line; the action remains the same.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 6,
+      "detail": "French uses 'la Chatte Nori' and 'l’Écureuil Pip'; no change in storyline.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "SPEAKER_TEXT_LOSS",
+      "page": 6,
+      "detail": "The back translation omits the French rendering of Nori's spoken line; no meaningful change.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 7,
+      "detail": "French uses gendered animal nouns ('La Chatte', 'l’Écureuil'); content otherwise aligns.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "GENDER_NOUN",
+      "page": 8,
+      "detail": "French uses 'la Chatte Nori' and 'l’Écureuil Pip'; no change in meaning.",
+      "group": "harmless wording"
+    }
+  ]
+}

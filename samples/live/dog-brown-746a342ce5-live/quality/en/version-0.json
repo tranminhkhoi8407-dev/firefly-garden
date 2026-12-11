@@ -1,0 +1,180 @@
+{
+  "title": "Bobo and Pip's Lantern Path",
+  "language": "en",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bobo wants to bring a picture book to the Lantern Tree reading nook for a quiet visit.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, a brown Dog Bobo with floppy ears and a muted green heart kerchief finds Pip by the wooden gate under broad leaves. Bobo smiles."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with floppy ears and muted green heart kerchief, and Squirrel Pip with fluffy tail and little woven belt, both visible by a wooden gate under broad leaves; Bobo stands smiling, Pip points ahead, bright calm garden, no text, pose and expression clear.",
+      "pose": "Bobo stands upright with a helpful wave; Pip points down the sunny path.",
+      "expression": "Bobo is warm and eager; Pip is cheerful and encouraging."
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "They walk the smooth stepping-stone path through Flower Meadow because it is the safest, clearest way to reach the bridge and avoid the thicker grass.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "They follow the smooth stepping stones through Flower Meadow, the safest, clearest way to the bridge. Tiny flowers sparkle like little stars as Bobo carries the book carefully and Pip hops beside him, quiet and happy."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene in Flower Meadow: brown Dog Bobo with muted green heart kerchief carrying a picture book carefully, and Squirrel Pip with fluffy tail hopping beside him; tiny flowers and stepping stones, sunny quiet meadow, no text, both visible, pose and expression clear.",
+      "pose": "Bobo walks carefully with the book held in both paws; Pip hops lightly beside him.",
+      "expression": "Both look calm, focused, and pleased."
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "They need to cross Brook Bridge to reach Lantern Tree, but a fallen vine has slipped across the path and made the walkway look messy and blocked.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "At Brook Bridge, a fallen vine lies across the walkway, making it look blocked. Bobo stops, listens carefully, and hears a soft tap-tap where the vine brushes the rail."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief and Squirrel Pip near a low wooden bridge over a sparkling brook; a fallen vine lies across the boards, Bobo listens with head tilted, Pip watches, no text, pose and expression clear.",
+      "pose": "Bobo leans forward, head tilted to listen; Pip pauses behind him.",
+      "expression": "Bobo looks thoughtful and alert; Pip looks concerned but trusting."
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They move to Breezy Hill by the gentle grass path because the wind can help them gather the vine without stepping on the brook edge.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "They go to Breezy Hill by the gentle grass path, because the wind can help them gather the vine safely. The vine keeps sliding away, so Pip crouches and studies it."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene on Breezy Hill: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt beside a long fallen vine in grassy wind; Pip crouches tying a secure loop, Bobo watches, leaves flutter, no text, pose and expression clear.",
+      "pose": "Pip crouches low to tie the vine; Bobo stands ready nearby.",
+      "expression": "Pip looks clever and determined; Bobo looks hopeful and supportive."
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "They return to Brook Bridge by the same safe wooden path to use Pip's loop and clear the walkway together.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Back at Brook Bridge, Bobo holds the vine steady while Pip pulls the loop into place. The vine lifts off the walking boards, and they set it neatly beside the bridge."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief holding a vine steady, and Squirrel Pip with fluffy tail pulling a loop to lift the vine off the bridge boards; sparkling brook below, both visible, no text, pose and expression clear.",
+      "pose": "Bobo braces the vine with both paws; Pip tugs the loop upward.",
+      "expression": "Bobo looks steady and kind; Pip looks focused and proud."
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "With the bridge clear, they follow the straight path to Lantern Tree because that is the gentle, safe route to the reading nook.",
+      "skill_used_by": [
+        "bobo",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "With the bridge clear, they follow the straight path to Lantern Tree, the gentle safe route to the reading nook. There, Bobo listens for the soft rustle of pages and leaves, while Pip checks the vine loop helps hold the book ribbon tidy on the shelf."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail in a cozy reading nook under warm lanterns; Bobo listens near a shelf, Pip checks a tidy ribbon loop, book nearby, no text, pose and expression clear.",
+      "pose": "Bobo leans in listening; Pip adjusts the ribbon loop on the shelf.",
+      "expression": "Both look careful, satisfied, and peaceful."
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They stay at Lantern Tree to enjoy the peaceful nook now that the path is open and their job is done.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Bobo and Pip sit under the warm lanterns and share the picture book together. The nook feels extra bright and snug, and their teamwork makes the quiet place shine."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail sitting together under warm lanterns in a cozy nook, sharing a picture book, peaceful setting, no text, pose and expression clear.",
+      "pose": "Both sit close together with the open book between them.",
+      "expression": "Bobo and Pip smile softly, relaxed and happy."
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "They walk back to Leaf Gate along the same safe route, because it is time to head home after their happy visit.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, Bobo waves goodbye to the garden path."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        },
+        {
+          "id": "p8s3",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt by the wooden gate under broad leaves; Bobo waves goodbye, Pip nods cheerfully, cozy garden homeward feel, no text, pose and expression clear.",
+      "pose": "Bobo waves one paw; Pip gives a cheerful nod.",
+      "expression": "Both look proud, cozy, and content."
+    }
+  ]
+}

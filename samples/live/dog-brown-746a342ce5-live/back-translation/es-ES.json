@@ -1,0 +1,63 @@
+{
+  "language": "es-ES",
+  "pages": [
+    "At Leaf Gate, brown Dog Bobo, with floppy ears and a soft muted green kerchief with a heart, finds Squirrel Pip beside the wooden gate under large leaves. Bobo smiles. \"I’m here to help!\"",
+    "They follow the smooth stones through Flower Meadow, the safest and clearest route to the bridge. The little flowers shine like tiny stars while Bobo carefully carries the book and Pip hops along beside him, quiet and content.",
+    "At Brook Bridge, a fallen vine lies across the walkway and seems to block it. Bobo stops, listens closely, and hears a soft tap-tap where the vine rubs the railing.",
+    "They go to Breezy Hill along the gentle grass path, because the wind can help them gather up the vine safely. The vine keeps slipping away, so Pip crouches down and studies it carefully. \"A little knot helps a lot!\"",
+    "Back at Brook Bridge, Bobo holds the vine steady while Pip places the loop in the right spot. The vine lifts off the boards of the bridge, and they set it neatly beside it. \"I’m here to help!\"",
+    "With the bridge clear, they follow the straight path to Lantern Tree, the gentle and safe route to the reading nook. \"I’m here to help!\"",
+    "Bobo and Pip sit beneath the warm lanterns and share the storybook together. The nook looks brighter and cozier, and their teamwork makes the quiet place glow.",
+    "At Leaf Gate, Bobo says goodbye to the garden path. \"I’m here to help!\" \"A little knot helps a lot!\""
+  ],
+  "differences": [
+    {
+      "code": "NO_CHANGE",
+      "page": 1,
+      "detail": "The content is equivalent; only minor wording differences such as 'I am here to help' vs 'I’m here to help' and 'muted green heart kerchief' vs 'soft muted green kerchief with a heart'.",
+      "group": "verbatim"
+    },
+    {
+      "code": "NO_CHANGE",
+      "page": 2,
+      "detail": "Equivalent meaning; wording is slightly compressed ('smooth stepping stones' vs 'smooth stones', 'quiet and happy' vs 'quiet and content').",
+      "group": "verbatim"
+    },
+    {
+      "code": "NO_CHANGE",
+      "page": 3,
+      "detail": "Equivalent meaning; 'rail' vs 'railing' and 'blocked' vs 'block it' are harmless wording shifts.",
+      "group": "verbatim"
+    },
+    {
+      "code": "NO_CHANGE",
+      "page": 4,
+      "detail": "Equivalent meaning; 'gather the vine' vs 'gather up the vine' and 'studies it' vs 'observes it' are harmless wording differences.",
+      "group": "verbatim"
+    },
+    {
+      "code": "NO_CHANGE",
+      "page": 5,
+      "detail": "Equivalent meaning; 'pulls the loop into place' vs 'places the loop in the right spot' and 'walking boards' vs 'boards of the bridge' are harmless.",
+      "group": "verbatim"
+    },
+    {
+      "code": "NO_CHANGE",
+      "page": 6,
+      "detail": "Equivalent meaning; 'Lantern Tree' and 'reading nook' are preserved, with only minor rephrasing.",
+      "group": "verbatim"
+    },
+    {
+      "code": "NO_CHANGE",
+      "page": 7,
+      "detail": "Equivalent meaning; 'picture book' vs 'storybook' and 'bright and snug' vs 'brighter and cozier' are harmless wording changes.",
+      "group": "verbatim"
+    },
+    {
+      "code": "NO_CHANGE",
+      "page": 8,
+      "detail": "Equivalent meaning overall; the farewell wording is compressed, but no meaningful content is added or omitted.",
+      "group": "verbatim"
+    }
+  ]
+}

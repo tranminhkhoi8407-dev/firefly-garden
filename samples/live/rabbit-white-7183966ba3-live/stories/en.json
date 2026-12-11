@@ -1,0 +1,179 @@
+{
+  "title": "Mimi and Pip’s Lantern-Reading Path",
+  "language": "en",
+  "main_id": "mimi",
+  "supporting_id": "pip",
+  "species": "rabbit",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Leaf Gate welcomes them in, so Mimi starts there to plan a cozy adventure to Lantern Tree.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, white Rabbit Mimi, with one folded ear and a tiny leaf-star badge, smiled under the broad leaves. She looked down the path and decided to visit Lantern Tree for story time."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "mimi",
+          "text": "Let’s give it a try!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with one folded ear and a tiny leaf-star badge, alone beneath broad leaves, smiling and looking down a path toward adventure, calm morning light, no text, pose and expression show hopeful planning and cheerful curiosity.",
+      "pose": "standing at the gate, one paw lifted",
+      "expression": "hopeful smile"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "She chooses the smooth stepping stones through Flower Meadow because they are a safe, easy way onward.",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "White Rabbit Mimi hopped across the smooth stones in Flower Meadow. Tiny flowers bobbed in the breeze, and she felt cheerful on the safe path to meet Squirrel Pip near the bridge."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene in Flower Meadow: white Rabbit Mimi with one folded ear and tiny leaf-star badge hopping over smooth stepping stones among tiny flowers, bright sunny meadow, no text, pose and expression show light jumping and happy focus.",
+      "pose": "mid-hop across stones",
+      "expression": "cheerful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "They cross Brook Bridge because it is the safe way over the shallow brook on the way to Lantern Tree.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "At Brook Bridge, Rabbit Mimi met Squirrel Pip, with a fluffy tail and little woven belt. A vine cord hung loose by the reading nook basket across the brook, and Rabbit Mimi’s bookmark stayed stuck on the far side."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with folded ear and leaf-star badge beside squirrel Pip with fluffy tail and little woven belt, looking across a low wooden bridge at a dangling vine cord and a stuck bookmark, shallow sparkling brook below, no text, poses and expressions show concern and thinking.",
+      "pose": "Mimi reaching toward the brook, Pip peering ahead",
+      "expression": "worried and alert"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They take the grassy side path up Breezy Hill because it is safer than slipping near the water.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Up Breezy Hill, Squirrel Pip found a fallen vine. He tied a secure loop so the loop could reach the loose cord safely."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Breezy Hill: squirrel Pip with fluffy tail and little woven belt tying a secure loop with a fallen vine while white Rabbit Mimi watches nearby, grassy hill with fluttering leaves, no text, pose and expression show careful hands and determined teamwork.",
+      "pose": "Pip kneeling to tie vine, Mimi watching",
+      "expression": "focused and encouraging"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Mimi returns to Brook Bridge because the looped vine can now help reach the stuck bookmark safely from the bridge side.",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Back at Brook Bridge, Rabbit Mimi said, Let’s give it a try! Then she jumped high, hooked the looped vine over the basket corner, and brought the loose cord within reach."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "mimi",
+          "text": "Let’s give it a try!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with one folded ear and leaf-star badge springing upward to hook a looped vine over a basket corner while squirrel Pip watches from the bridge, shallow brook below, no text, pose and expression show brave jumping and hopeful concentration.",
+      "pose": "jumping upward with outstretched paw",
+      "expression": "brave and determined"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "They follow the flat path to Lantern Tree because the loose cord is now easy to guide there without tricky steps.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "At Lantern Tree, Rabbit Mimi and Squirrel Pip tugged gently together. The bookmark came free, and the cozy reading nook glowed again with warm lantern light."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Lantern Tree: white Rabbit Mimi with folded ear and leaf-star badge and squirrel Pip with fluffy tail and little woven belt gently tugging together near a warm reading nook with lanterns glowing, old tree trunk, no text, pose and expression show teamwork and relief.",
+      "pose": "both pulling gently on vine",
+      "expression": "relieved and happy"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They stay at Lantern Tree because it is the calm, perfect place to enjoy the story now that everything is fixed.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Rabbit Mimi settled into the nook, and Squirrel Pip curled beside her. They smiled at the lantern glow and tidy basket, glad their teamwork worked so well."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene inside Lantern Tree reading nook: white Rabbit Mimi with folded ear and leaf-star badge sitting cozy while squirrel Pip with fluffy tail curls beside her, lanterns glowing warmly, no text, pose and expression show resting and contentment.",
+      "pose": "Mimi seated with book, Pip curled beside",
+      "expression": "peaceful smiles"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "They head home by the same safe path because it is a gentle, familiar way after their cozy visit.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, Rabbit Mimi waved and Squirrel Pip grinned. They headed home happy, ready for another day."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "mimi",
+          "text": "Let’s give it a try!"
+        },
+        {
+          "id": "p8s3",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with folded ear and leaf-star badge waving goodbye beside squirrel Pip with fluffy tail and little woven belt, broad leaves overhead, safe path home, no text, pose and expression show cheerful farewell and friendly pride.",
+      "pose": "Mimi waving, Pip grinning",
+      "expression": "happy and proud"
+    }
+  ]
+}

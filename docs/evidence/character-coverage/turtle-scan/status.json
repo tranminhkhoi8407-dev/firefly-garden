@@ -1,0 +1,10 @@
+{
+  "id": "turtle-brown-f96488ed3e-live",
+  "mode": "live",
+  "input_name": "turtle-brown.jpg",
+  "input_sha256": "f96488ed3e208aabeb8e48da92b2810ad2672c40b84cd33df944edb46813e45b",
+  "status": "interrupted",
+  "step": "character",
+  "started_at": "2026-12-11T07:48:56.052421+00:00",
+  "reason": "Intentional interruption after character; run the same command to resume"
+}

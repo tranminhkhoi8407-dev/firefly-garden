@@ -1,0 +1,179 @@
+{
+  "title": "Con đường đọc đèn lồng của Thỏ Mimi và Sóc Pip",
+  "language": "vi",
+  "main_id": "mimi",
+  "supporting_id": "pip",
+  "species": "rabbit",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Cổng Lá chào đón họ vào trong, nên Thỏ Mimi bắt đầu ở đó để lên kế hoạch cho một chuyến đi ấm cúng đến Cây Đèn.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Ở Cổng Lá, Thỏ Mimi trắng, với một tai cụp và chiếc huy hiệu ngôi sao lá nhỏ xíu, mỉm cười dưới những tán lá lớn. Cô ấy nhìn con đường và quyết định đến Cây Đèn để giờ kể chuyện."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "mimi",
+          "text": "Mình thử nhé!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with one folded ear and a tiny leaf-star badge, alone beneath broad leaves, smiling and looking down a path toward adventure, calm morning light, no text, pose and expression show hopeful planning and cheerful curiosity.",
+      "pose": "standing at the gate, one paw lifted",
+      "expression": "hopeful smile"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Cô ấy chọn những phiến đá bước chân phẳng qua Bãi Hoa vì đó là một cách an toàn, dễ đi tiếp.",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi nhảy qua những phiến đá phẳng ở Bãi Hoa. Những bông hoa nhỏ lắc lư trong gió, và cô ấy thấy vui trên con đường an toàn để gặp Sóc Pip gần cây cầu."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene in Flower Meadow: white Rabbit Mimi with one folded ear and tiny leaf-star badge hopping over smooth stepping stones among tiny flowers, bright sunny meadow, no text, pose and expression show light jumping and happy focus.",
+      "pose": "mid-hop across stones",
+      "expression": "cheerful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Họ băng qua Cầu Suối vì đó là lối an toàn để vượt qua con suối cạn trên đường đến Cây Đèn.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Ở Cầu Suối, Thỏ Mimi gặp Sóc Pip, với cái đuôi bông xù và chiếc thắt lưng đan nhỏ. Một sợi dây leo bị tuột ở giỏ góc đọc sách bên kia suối, và dấu trang của Thỏ Mimi bị mắc ở phía bên kia."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with folded ear and leaf-star badge beside squirrel Pip with fluffy tail and little woven belt, looking across a low wooden bridge at a dangling vine cord and a stuck bookmark, shallow sparkling brook below, no text, poses and expressions show concern and thinking.",
+      "pose": "Mimi reaching toward the brook, Pip peering ahead",
+      "expression": "worried and alert"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "Họ đi theo lối cỏ bên Đồi Gió vì an toàn hơn là trượt gần nước.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Lên Đồi Gió, Sóc Pip tìm thấy một dây leo rơi xuống. Cậu ấy buộc thành một vòng chắc để vòng ấy có thể chạm tới sợi dây tuột một cách an toàn."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "Thắt nút nhỏ, giúp việc to!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Breezy Hill: squirrel Pip with fluffy tail and little woven belt tying a secure loop with a fallen vine while white Rabbit Mimi watches nearby, grassy hill with fluttering leaves, no text, pose and expression show careful hands and determined teamwork.",
+      "pose": "Pip kneeling to tie vine, Mimi watching",
+      "expression": "focused and encouraging"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Mimi quay lại Cầu Suối vì sợi dây đã có vòng buộc, giờ có thể giúp chạm tới dấu trang bị mắc an toàn từ phía cầu.",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Quay lại Cầu Suối, Thỏ Mimi nói: Mình thử nhé! Rồi cô ấy nhảy cao, móc vòng dây leo lên góc giỏ, và kéo sợi dây tuột vào tầm với."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "mimi",
+          "text": "Mình thử nhé!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with one folded ear and leaf-star badge springing upward to hook a looped vine over a basket corner while squirrel Pip watches from the bridge, shallow brook below, no text, pose and expression show brave jumping and hopeful concentration.",
+      "pose": "jumping upward with outstretched paw",
+      "expression": "brave and determined"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "Họ đi theo con đường phẳng đến Cây Đèn vì sợi dây tuột giờ đã dễ dẫn tới đó mà không cần bước khó.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Tại Cây Đèn, Thỏ Mimi và Sóc Pip kéo nhẹ cùng nhau. Dấu trang được tháo ra, và góc đọc ấm cúng lại sáng lên dưới ánh đèn lồng dịu dàng."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Lantern Tree: white Rabbit Mimi with folded ear and leaf-star badge and squirrel Pip with fluffy tail and little woven belt gently tugging together near a warm reading nook with lanterns glowing, old tree trunk, no text, pose and expression show teamwork and relief.",
+      "pose": "both pulling gently on vine",
+      "expression": "relieved and happy"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Họ ở lại Cây Đèn vì đó là nơi yên bình, hoàn hảo để thưởng thức câu chuyện sau khi mọi thứ đã được sửa xong.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi ngồi vào góc đọc, và Sóc Pip cuộn tròn bên cạnh cô ấy. Họ mỉm cười nhìn ánh đèn lồng và chiếc giỏ gọn gàng, vui vì làm việc nhóm rất tốt."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene inside Lantern Tree reading nook: white Rabbit Mimi with folded ear and leaf-star badge sitting cozy while squirrel Pip with fluffy tail curls beside her, lanterns glowing warmly, no text, pose and expression show resting and contentment.",
+      "pose": "Mimi seated with book, Pip curled beside",
+      "expression": "peaceful smiles"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "Họ về nhà bằng chính con đường an toàn ấy vì đó là lối đi quen thuộc, dịu dàng sau chuyến thăm ấm cúng.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Ở Cổng Lá, Thỏ Mimi vẫy tay và Sóc Pip cười tươi. Họ vui vẻ trở về nhà, sẵn sàng cho một ngày mới."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "mimi",
+          "text": "Mình thử nhé!"
+        },
+        {
+          "id": "p8s3",
+          "speaker": "pip",
+          "text": "Thắt nút nhỏ, giúp việc to!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with folded ear and leaf-star badge waving goodbye beside squirrel Pip with fluffy tail and little woven belt, broad leaves overhead, safe path home, no text, pose and expression show cheerful farewell and friendly pride.",
+      "pose": "Mimi waving, Pip grinning",
+      "expression": "happy and proud"
+    }
+  ]
+}

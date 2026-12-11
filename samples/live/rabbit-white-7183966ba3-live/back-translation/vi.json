@@ -1,0 +1,51 @@
+{
+  "language": "vi",
+  "pages": [
+    "At Leaf Gate, white Rabbit Mimi, with one folded ear and a tiny leaf-star badge, smiled under the broad leaves. She looked down the path and decided to visit Lantern Tree for story time. \"Let’s give it a try!\"",
+    "White Rabbit Mimi hopped across the smooth stones in Flower Meadow. Tiny flowers bobbed in the breeze, and she felt cheerful on the safe path to meet Squirrel Pip near the bridge.",
+    "At Brook Bridge, Rabbit Mimi met Squirrel Pip, with a fluffy tail and little woven belt. A vine cord hung loose by the reading nook basket across the brook, and Rabbit Mimi’s bookmark stayed stuck on the far side.",
+    "Up Breezy Hill, Squirrel Pip found a fallen vine. He tied a secure loop so the loop could reach the loose cord safely. \"A little knot helps a lot!\"",
+    "Back at Brook Bridge, Rabbit Mimi said, Let’s give it a try! Then she jumped high, hooked the looped vine over the basket corner, and brought the loose cord within reach. \"Let’s give it a try!\"",
+    "At Lantern Tree, Rabbit Mimi and Squirrel Pip tugged gently together. The bookmark came free, and the cozy reading nook glowed again with warm lantern light.",
+    "Rabbit Mimi settled into the nook, and Squirrel Pip curled beside her. They smiled at the lantern glow and tidy basket, glad their teamwork worked so well.",
+    "At Leaf Gate, Rabbit Mimi waved and Squirrel Pip grinned. They headed home happy, ready for another day. \"Let’s give it a try!\" \"A little knot helps a lot!\""
+  ],
+  "differences": [
+    {
+      "code": "omission",
+      "page": 1,
+      "detail": "The Vietnamese version omits the narration’s explicit phrasing that Mimi is planning a cozy adventure to Lantern Tree and the direct speech is translated more loosely as a separate English sentence.",
+      "group": "meaning"
+    },
+    {
+      "code": "change",
+      "page": 3,
+      "detail": "The bookmark is described as being on the far side/stuck across the brook rather than the original wording that it stayed stuck on the far side; overall meaning is preserved.",
+      "group": "location"
+    },
+    {
+      "code": "change",
+      "page": 4,
+      "detail": "Pip’s line is changed from 'A little knot helps a lot!' to the Vietnamese equivalent. No substantive story change.",
+      "group": "style"
+    },
+    {
+      "code": "omission",
+      "page": 5,
+      "detail": "The Vietnamese version adds a repeated English sentence for Mimi’s speech instead of translating it; the action remains the same.",
+      "group": "style"
+    },
+    {
+      "code": "change",
+      "page": 6,
+      "detail": "'The bookmark came free' matches the original meaning, but the Vietnamese text frames the result less directly as the cozy nook glowing again; no major narrative change.",
+      "group": "style"
+    },
+    {
+      "code": "omission",
+      "page": 8,
+      "detail": "The Vietnamese version appends untranslated English dialogue lines at the end of the page, but the scene itself matches the original.",
+      "group": "style"
+    }
+  ]
+}

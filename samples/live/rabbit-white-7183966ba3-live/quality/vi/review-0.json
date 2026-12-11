@@ -1,0 +1,12 @@
+{
+  "round": 0,
+  "version": "version-0.json",
+  "passed": true,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": true,
+    "issues": [],
+    "notes": "No concrete defects found."
+  },
+  "kind": "live_review"
+}

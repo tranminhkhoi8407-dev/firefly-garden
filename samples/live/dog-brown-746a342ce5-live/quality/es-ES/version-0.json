@@ -1,0 +1,185 @@
+{
+  "title": "El camino de farolillos de Perrito Bobo y Ardilla Pip",
+  "language": "es-ES",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Perrito Bobo quiere llevar un libro de cuentos al rincón de lectura del Árbol de los Farolillos para una visita tranquila.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "En la Puerta de las Hojas, Perrito Bobo, marrón, con orejas caídas y un pañuelito verde suave con un corazón, encuentra a Ardilla Pip junto a la puerta de madera, bajo unas hojas grandes. Perrito Bobo sonríe."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with floppy ears and muted green heart kerchief, and Squirrel Pip with fluffy tail and little woven belt, both visible by a wooden gate under broad leaves; Bobo stands smiling, Pip points ahead, bright calm garden, no text, pose and expression clear.",
+      "pose": "Bobo stands upright with a helpful wave; Pip points down the sunny path.",
+      "expression": "Bobo is warm and eager; Pip is cheerful and encouraging."
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Caminan por el sendero de piedras lisas a través del Prado de las Flores porque es la forma más segura y clara de llegar al puente y evitar la hierba más espesa.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Siguen las piedras lisas por el Prado de las Flores, el camino más seguro y claro hasta el puente. Las florecitas brillan como estrellitas mientras Perrito Bobo lleva el libro con cuidado y Ardilla Pip salta a su lado, callada y contenta."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene in Flower Meadow: brown Dog Bobo with muted green heart kerchief carrying a picture book carefully, and Squirrel Pip with fluffy tail hopping beside him; tiny flowers and stepping stones, sunny quiet meadow, no text, both visible, pose and expression clear.",
+      "pose": "Bobo walks carefully with the book held in both paws; Pip hops lightly beside him.",
+      "expression": "Both look calm, focused, and pleased."
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Necesitan cruzar el Puente del Arroyo para llegar al Árbol de los Farolillos, pero una enredadera caída se ha deslizado por el camino y hace que la pasarela parezca bloqueada y desordenada.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "En el Puente del Arroyo, una enredadera caída yace sobre la pasarela y parece cerrarla. Perrito Bobo se detiene, escucha con cuidado y oye un suave tap-tap donde la enredadera roza la barandilla."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief and Squirrel Pip near a low wooden bridge over a sparkling brook; a fallen vine lies across the boards, Bobo listens with head tilted, Pip watches, no text, pose and expression clear.",
+      "pose": "Bobo leans forward, head tilted to listen; Pip pauses behind him.",
+      "expression": "Bobo looks thoughtful and alert; Pip looks concerned but trusting."
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "Van a la Colina del Viento por el sendero suave de hierba porque el viento puede ayudarles a recoger la enredadera sin pisar el borde del arroyo.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Van a la Colina del Viento por el sendero suave de hierba, porque el viento puede ayudarles a recoger la enredadera con seguridad. La enredadera sigue resbalando, así que Ardilla Pip se agacha y la observa con atención."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene on Breezy Hill: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt beside a long fallen vine in grassy wind; Pip crouches tying a secure loop, Bobo watches, leaves flutter, no text, pose and expression clear.",
+      "pose": "Pip crouches low to tie the vine; Bobo stands ready nearby.",
+      "expression": "Pip looks clever and determined; Bobo looks hopeful and supportive."
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Vuelven al Puente del Arroyo por el mismo camino seguro de madera para usar el lazo de Pip y despejar la pasarela juntos.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "De vuelta en el Puente del Arroyo, Perrito Bobo sujeta la enredadera mientras Ardilla Pip coloca el lazo en su sitio. La enredadera se levanta de las tablas del paso y la dejan bien colocada junto al puente."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief holding a vine steady, and Squirrel Pip with fluffy tail pulling a loop to lift the vine off the bridge boards; sparkling brook below, both visible, no text, pose and expression clear.",
+      "pose": "Bobo braces the vine with both paws; Pip tugs the loop upward.",
+      "expression": "Bobo looks steady and kind; Pip looks focused and proud."
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "Con el puente despejado, siguen el camino recto hasta el Árbol de los Farolillos porque es la ruta suave y segura hacia el rincón de lectura.",
+      "skill_used_by": [
+        "bobo",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Con el puente despejado, siguen el camino recto hasta el Árbol de los Farolillos, la ruta suave y segura hacia el rincón de lectura."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail in a cozy reading nook under warm lanterns; Bobo listens near a shelf, Pip checks a tidy ribbon loop, book nearby, no text, pose and expression clear.",
+      "pose": "Bobo leans in listening; Pip adjusts the ribbon loop on the shelf.",
+      "expression": "Both look careful, satisfied, and peaceful."
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Se quedan en el Árbol de los Farolillos para disfrutar del rincón tranquilo ahora que el camino está libre y su trabajo ya terminó.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Perrito Bobo y Ardilla Pip se sientan bajo los farolillos cálidos y comparten juntos el libro de cuentos. El rincón se ve más brillante y acogedor, y su trabajo en equipo hace que el lugar tranquilo reluzca."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail sitting together under warm lanterns in a cozy nook, sharing a picture book, peaceful setting, no text, pose and expression clear.",
+      "pose": "Both sit close together with the open book between them.",
+      "expression": "Bobo and Pip smile softly, relaxed and happy."
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "Vuelven a la Puerta de las Hojas por la misma ruta segura, porque ya es hora de ir a casa después de su visita feliz.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "En la Puerta de las Hojas, Perrito Bobo se despide con la pata del camino del jardín."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        },
+        {
+          "id": "p8s3",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt by the wooden gate under broad leaves; Bobo waves goodbye, Pip nods cheerfully, cozy garden homeward feel, no text, pose and expression clear.",
+      "pose": "Bobo waves one paw; Pip gives a cheerful nod.",
+      "expression": "Both look proud, cozy, and content."
+    }
+  ]
+}

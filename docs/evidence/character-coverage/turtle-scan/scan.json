@@ -1,0 +1,13 @@
+{
+  "species": "turtle",
+  "color": "black",
+  "confidence": 0.99,
+  "reason": "A single tortoise/turtle is clearly visible in the foreground; its shell appears predominantly dark brown-black. No other supported animal is present.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.191,
+    0.62,
+    0.44,
+    0.95
+  ]
+}

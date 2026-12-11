@@ -1,0 +1,185 @@
+{
+  "title": "Le chemin des lanternes de Bobo et Pip",
+  "language": "fr-FR",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "chien",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bobo veut apporter un livre d’images au coin lecture de l’Arbre aux Lanternes pour une visite tranquille.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "À la Porte des Feuilles, Chien Bobo, brun aux oreilles tombantes et au foulard cœur vert doux, trouve Écureuil Pip près de la porte en bois, sous de larges feuilles. Chien Bobo sourit."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with floppy ears and muted green heart kerchief, and Squirrel Pip with fluffy tail and little woven belt, both visible by a wooden gate under broad leaves; Bobo stands smiling, Pip points ahead, bright calm garden, no text, pose and expression clear.",
+      "pose": "Bobo stands upright with a helpful wave; Pip points down the sunny path.",
+      "expression": "Bobo is warm and eager; Pip is cheerful and encouraging."
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Ils marchent sur le chemin lisse des pierres dans la Prairie des Fleurs, car c’est la route la plus sûre et la plus claire pour atteindre le pont et éviter l’herbe plus épaisse.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Ils suivent les pierres plates lisses à travers la Prairie des Fleurs, la route la plus sûre et la plus claire jusqu’au pont. Les toutes petites fleurs brillent comme des étoiles pendant que Chien Bobo porte le livre avec soin et qu’Écureuil Pip trottine à côté de lui, calme et heureux."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene in Flower Meadow: brown Dog Bobo with muted green heart kerchief carrying a picture book carefully, and Squirrel Pip with fluffy tail hopping beside him; tiny flowers and stepping stones, sunny quiet meadow, no text, both visible, pose and expression clear.",
+      "pose": "Bobo walks carefully with the book held in both paws; Pip hops lightly beside him.",
+      "expression": "Both look calm, focused, and pleased."
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Ils doivent traverser le Pont du Ruisseau pour rejoindre l’Arbre aux Lanternes, mais une liane tombée s’est glissée sur le chemin et le rend en désordre et bloqué.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Au Pont du Ruisseau, une liane tombée est posée sur le passage et donne l’impression qu’il est bloqué. Chien Bobo s’arrête, écoute bien et entend un petit tap-tap là où la liane frotte la rambarde."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief and Squirrel Pip near a low wooden bridge over a sparkling brook; a fallen vine lies across the boards, Bobo listens with head tilted, Pip watches, no text, pose and expression clear.",
+      "pose": "Bobo leans forward, head tilted to listen; Pip pauses behind him.",
+      "expression": "Bobo looks thoughtful and alert; Pip looks concerned but trusting."
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "Ils vont sur la Colline du Vent par le doux sentier d’herbe, car le vent peut les aider à rassembler la liane sans marcher au bord du ruisseau.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Ils vont sur la Colline du Vent par le doux sentier d’herbe, car le vent peut les aider à rassembler la liane en sécurité. La liane glisse sans cesse, alors Écureuil Pip s’accroupit et l’observe."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "Un petit nœud nous aide !"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene on Breezy Hill: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt beside a long fallen vine in grassy wind; Pip crouches tying a secure loop, Bobo watches, leaves flutter, no text, pose and expression clear.",
+      "pose": "Pip crouches low to tie the vine; Bobo stands ready nearby.",
+      "expression": "Pip looks clever and determined; Bobo looks hopeful and supportive."
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Ils reviennent au Pont du Ruisseau par le même chemin en bois sûr pour utiliser la boucle de Pip et dégager le passage ensemble.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "De retour au Pont du Ruisseau, Chien Bobo tient la liane bien en place pendant qu’Écureuil Pip met la boucle comme il faut. La liane se soulève des planches du passage, et ils la posent bien sagement à côté du pont."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief holding a vine steady, and Squirrel Pip with fluffy tail pulling a loop to lift the vine off the bridge boards; sparkling brook below, both visible, no text, pose and expression clear.",
+      "pose": "Bobo braces the vine with both paws; Pip tugs the loop upward.",
+      "expression": "Bobo looks steady and kind; Pip looks focused and proud."
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "Le pont dégagé, ils suivent le chemin tout droit jusqu’à l’Arbre aux Lanternes, parce que c’est la route douce et sûre vers le coin lecture.",
+      "skill_used_by": [
+        "bobo",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Le pont dégagé, ils suivent le chemin tout droit jusqu’à l’Arbre aux Lanternes, la route douce et sûre vers le coin lecture."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail in a cozy reading nook under warm lanterns; Bobo listens near a shelf, Pip checks a tidy ribbon loop, book nearby, no text, pose and expression clear.",
+      "pose": "Bobo leans in listening; Pip adjusts the ribbon loop on the shelf.",
+      "expression": "Both look careful, satisfied, and peaceful."
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Ils restent à l’Arbre aux Lanternes pour profiter du coin paisible maintenant que le chemin est ouvert et que leur travail est terminé.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Chien Bobo et Écureuil Pip s’assoient sous les lanternes chaudes et lisent le livre d’images ensemble. Le coin paraît encore plus lumineux et douillet, et leur travail d’équipe fait briller ce lieu calme."
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail sitting together under warm lanterns in a cozy nook, sharing a picture book, peaceful setting, no text, pose and expression clear.",
+      "pose": "Both sit close together with the open book between them.",
+      "expression": "Bobo and Pip smile softly, relaxed and happy."
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "Ils retournent à la Porte des Feuilles par le même chemin sûr, car il est temps de rentrer après leur belle visite.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "À la Porte des Feuilles, Chien Bobo fait signe au revoir au chemin du jardin."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        },
+        {
+          "id": "p8s3",
+          "speaker": "pip",
+          "text": "Un petit nœud nous aide !"
+        }
+      ],
+      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt by the wooden gate under broad leaves; Bobo waves goodbye, Pip nods cheerfully, cozy garden homeward feel, no text, pose and expression clear.",
+      "pose": "Bobo waves one paw; Pip gives a cheerful nod.",
+      "expression": "Both look proud, cozy, and content."
+    }
+  ]
+}

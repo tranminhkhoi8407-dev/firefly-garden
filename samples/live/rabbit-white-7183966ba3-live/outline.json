@@ -1,0 +1,77 @@
+{
+  "title": "Mimi and Pip’s Lantern-Reading Path",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Mimi starts at Leaf Gate because it is the welcoming entrance to Firefly Garden and the best place to plan a small adventure.",
+      "beat": "Rabbit Mimi smiles at the broad leaves and looks down the path. She says, “Let’s give it a try!” and decides to visit the Lantern Tree to enjoy a cozy story time.",
+      "skill_used_by": []
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Mimi takes the smooth stepping stones through Flower Meadow because they make a safe, easy path toward the next stop.",
+      "beat": "White Rabbit Mimi hops along the stones, watching tiny flowers bob in the breeze. She is cheerful and ready to meet Pip near the bridge.",
+      "skill_used_by": [
+        "mimi"
+      ]
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Mimi and Pip move to Brook Bridge because it is the safe way to cross the shallow brook on the way to Lantern Tree.",
+      "beat": "At the bridge, they find a little vine cord hanging loose from the reading nook basket across the brook. Mimi cannot reach it from the ground, so their story book bookmark is stuck on the far side.",
+      "skill_used_by": []
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They walk up Breezy Hill by the grassy side path because it is the safest way to reach the fallen vine and avoid slipping near the water.",
+      "beat": "Pip spots a long fallen vine on the hill. He says, “A little knot helps a lot!” and carefully ties a secure loop with the vine so it can be used to pull the loose cord within reach.",
+      "skill_used_by": [
+        "pip"
+      ]
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Mimi returns to Brook Bridge because the looped vine can now help them reach the stuck bookmark safely from the bridge side.",
+      "beat": "Mimi says, “Let’s give it a try!” Then she uses her jumping to reach a high place, springing up to hook the looped vine over the basket corner so the bookmark can be drawn closer.",
+      "skill_used_by": [
+        "mimi"
+      ]
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "They follow the flat path from the bridge to Lantern Tree because the loose cord is now easy to guide there without any tricky steps.",
+      "beat": "Mimi and Pip tug gently together, and the bookmark comes free. The cozy reading nook at Lantern Tree is ready again, with the lanterns shining warm and bright.",
+      "skill_used_by": [
+        "pip"
+      ]
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They stay at Lantern Tree because it is the perfect calm place to enjoy the story now that everything is set right.",
+      "beat": "Mimi settles into the nook and Pip curls beside her. They smile at the lantern glow and the tidy basket, glad their teamwork worked so well.",
+      "skill_used_by": []
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "They head back to Leaf Gate by the same safe path because it is a gentle, familiar way home after their cozy visit.",
+      "beat": "At the gate, Mimi waves and Pip grins. Mimi says, “Let’s give it a try!” and Pip says, “A little knot helps a lot!” as they leave Firefly Garden happy and ready for another day.",
+      "skill_used_by": []
+    }
+  ]
+}

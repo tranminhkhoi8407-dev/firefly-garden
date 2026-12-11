@@ -1,0 +1,49 @@
+{
+  "id": "cat-orange-9faf561ee4-live",
+  "mode": "live",
+  "input_name": "cat-orange.jpg",
+  "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
+  "status": "complete",
+  "step": "audio_es-ES",
+  "started_at": "2026-12-11T07:50:40.655843+00:00",
+  "finished_at": "2026-12-11T07:50:50.976313+00:00",
+  "main_id": "nori",
+  "supporting_id": "pip",
+  "scan": {
+    "species": "cat",
+    "color": "orange",
+    "confidence": 0.99,
+    "reason": "A clearly dominant foreground cat is visible on the couch; the smaller cat in the background does not change the main subject. Its coat is predominantly orange.",
+    "ambiguous_color": false,
+    "bbox": [
+      0.0,
+      0.29,
+      0.61,
+      1.0
+    ]
+  },
+  "character_file": "character.png",
+  "animation_file": "character.gif",
+  "timing_file": "timing-check.json",
+  "illustrations": {},
+  "story_files": {
+    "en": "stories/en.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json",
+    "vi": "stories/vi.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "companion_audio_file": null,
+  "bonus_failures": {
+    "translation_review_es-ES": "unresolved_review_findings",
+    "word_timing": "incomplete_word_coverage"
+  },
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 2.19688175,
+    "calls": 344,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "provenance": "live API outputs"
+}

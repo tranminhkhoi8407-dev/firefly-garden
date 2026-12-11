@@ -1,0 +1,179 @@
+{
+  "title": "Nori y Pip encuentran la página perdida",
+  "language": "es-ES",
+  "main_id": "nori",
+  "supporting_id": "pip",
+  "species": "cat",
+  "color": "orange",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Nori quiere visitar el rincón de lectura del Árbol de los Farolillos porque oyó que allí hay un libro nuevo de imágenes.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "En la Puerta de las Hojas, la Gatita Nori naranja mira entre hojas grandes, ve polen brillante en el camino y ajusta su pequeña bolsa de exploradora. Sonríe, lista para salir."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "nori",
+          "text": "¡Mira bien y descubre!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with a curled tail and small fabric explorer satchel, looking up under broad leaves near a wooden gate, expression curious and bright, pose alert and stepping forward, soft garden path, no text.",
+      "pose": "alert and stepping forward",
+      "expression": "curious and bright"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Nori sigue el camino seguro de piedras por el prado para buscar la pista del libro sin salir del sendero del jardín.",
+      "skill_used_by": [
+        "nori",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "En el Prado de las Flores, la Gatita Nori nota que una piedra del camino está girada y encuentra una página rota con un dibujo de un farolillo. La Ardilla Pip espera junto a las flores y señala la piedra."
+        },
+        {
+          "id": "p2s2",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene in Flower Meadow: orange Cat Nori with satchel and Squirrel Pip with fluffy tail and little woven belt beside flowers and stepping stones, one stone turned sideways, torn page with lantern drawing on the ground, Nori thoughtful, Pip helpful, no text.",
+      "pose": "Nori leans toward the clue while Pip points at the stone",
+      "expression": "thoughtful and helpful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Nori y Pip caminan por el puente bajo porque la esquina de la página muestra que el dibujo del farolillo debió venir de la parte del Árbol de los Farolillos del jardín.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "En el Puente del Arroyo, encuentran una cinta de enredadera rizada enganchada en la baranda. La página rota resbala, así que la Ardilla Pip envuelve los trozos juntos para que no se escapen."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Brook Bridge: orange Cat Nori holding torn page pieces, Squirrel Pip on the low wooden bridge by a sparkling brook, curly vine ribbon snagged on the rail, both concentrating, no text.",
+      "pose": "both leaning over the bridge rail",
+      "expression": "careful and focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "Toman el camino suave cuesta arriba hasta la Colina del Viento porque allí el aire puede ayudarles a entender hacia dónde pudo volar la página suelta.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "En la Colina del Viento, la Gatita Nori observa hojas que aletean y trocitos de papel. Todos señalan hacia el Árbol de los Farolillos, así que sabe que la página perdida quizá fue hasta allí, y que el libro puede ordenarse bien."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Breezy Hill: orange Cat Nori with satchel standing on grassy hill while paper bits and leaves flutter toward Lantern Tree direction, Squirrel Pip beside her, both watching the wind, no text.",
+      "pose": "Nori stands thinking while Pip watches the wind",
+      "expression": "alert and understanding"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "Pip se queda en el sendero de hierba cerca de la cima para recoger la enredadera con cuidado sin cruzar otra vez el arroyo.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "La Ardilla Pip usa la enredadera caída para hacer un lazo seguro alrededor de los trozos de la página rota. El sujetador ordenado mantiene juntos los trozos mientras caminan hacia el Árbol de los Farolillos."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene on Breezy Hill: Squirrel Pip tying a fallen vine into a secure loop around torn page pieces while orange Cat Nori watches with relief, grassy hill and drifting leaves, neat holder visible, no text.",
+      "pose": "Pip knits the vine loop while Nori watches",
+      "expression": "proud and relieved"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "Nori guía el camino por el sendero liso hasta el Árbol de los Farolillos porque todas las pistas apuntan allí y es el rincón de lectura que querían visitar.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "En el Árbol de los Farolillos, la Gatita Nori ve la página perdida entre dos cojines de farolillo cálidos. Compara los bordes rotos con el sujetador de enredadera de la Ardilla Pip, y las piezas encajan exactamente."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "nori",
+          "text": "¡Mira bien y descubre!"
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori with satchel pointing to a hidden page between warm lantern cushions, Squirrel Pip nearby holding the vine loop, cozy reading nook under the old tree, both smiling, no text.",
+      "pose": "Nori points to the hidden page while Pip holds the loop",
+      "expression": "excited and satisfied"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Se quedan en el Árbol de los Farolillos para disfrutar del libro terminado en el rincón seguro y acogedor.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Gatita Nori y Ardilla Pip se sientan bajo la luz de los farolillos y leen juntas el libro de imágenes arreglado. Todas las páginas están en el orden correcto, y el rincón se siente más alegre."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori and Squirrel Pip sitting close in a cozy reading nook under lantern glow, repaired picture book open between them, both relaxed and happy, no text.",
+      "pose": "both sitting and reading",
+      "expression": "peaceful and happy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "Vuelven por el mismo camino seguro hasta la Puerta de las Hojas porque es el trayecto tranquilo y conocido de regreso a casa después de su aventura en el jardín.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "De vuelta en la Puerta de las Hojas, la Gatita Nori guarda su bolsa cerca y la Ardilla Pip alisa su cinturón tejido. Saludan al jardín, contentos de que el trabajo en equipo les ayudara a encontrar la página perdida."
+        }
+      ],
+      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with curled tail and small satchel standing beside Squirrel Pip with fluffy tail and woven belt, both waving near the wooden gate under broad leaves, calm homecoming, no text.",
+      "pose": "both waving goodbye",
+      "expression": "content and proud"
+    }
+  ]
+}

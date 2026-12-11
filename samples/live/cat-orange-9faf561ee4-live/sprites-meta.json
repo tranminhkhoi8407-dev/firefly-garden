@@ -1,0 +1,45 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.6-flare",
+  "size": "1536x1024",
+  "quality": "low",
+  "seed": null,
+  "seed_supported": false,
+  "reference": "character.png",
+  "usage": {
+    "input_tokens": 1819,
+    "input_tokens_details": {
+      "image_tokens": 1536,
+      "text_tokens": 283
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 2483
+  },
+  "contexts": [
+    {
+      "page": 1,
+      "pose": "alert and stepping forward",
+      "expression": "curious and bright"
+    },
+    {
+      "page": 3,
+      "pose": "both leaning over the bridge rail",
+      "expression": "careful and focused"
+    },
+    {
+      "page": 5,
+      "pose": "Pip knits the vine loop while Nori watches",
+      "expression": "proud and relieved"
+    },
+    {
+      "page": 8,
+      "pose": "both waving goodbye",
+      "expression": "content and proud"
+    }
+  ],
+  "method": "Reference image editing plus visual review; frames are not claimed identical merely because a seed is fixed."
+}

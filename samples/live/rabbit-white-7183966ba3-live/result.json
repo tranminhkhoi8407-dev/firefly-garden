@@ -1,0 +1,48 @@
+{
+  "id": "rabbit-white-7183966ba3-live",
+  "mode": "live",
+  "input_name": "rabbit-white.jpg",
+  "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+  "status": "complete",
+  "step": "audio_es-ES",
+  "started_at": "2026-12-11T07:50:28.219196+00:00",
+  "finished_at": "2026-12-11T07:50:40.613996+00:00",
+  "main_id": "mimi",
+  "supporting_id": "pip",
+  "scan": {
+    "species": "rabbit",
+    "color": "white",
+    "confidence": 0.99,
+    "reason": "A white rabbit is the clearly dominant animal in the foreground.",
+    "ambiguous_color": false,
+    "bbox": [
+      0.517,
+      0.345,
+      0.999,
+      0.999
+    ]
+  },
+  "character_file": "character.png",
+  "animation_file": "character.gif",
+  "timing_file": "timing-check.json",
+  "illustrations": {},
+  "story_files": {
+    "en": "stories/en.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json",
+    "vi": "stories/vi.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "companion_audio_file": null,
+  "bonus_failures": {
+    "translation_review_fr-FR": "unresolved_review_findings"
+  },
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 2.19688175,
+    "calls": 344,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "provenance": "live API outputs"
+}

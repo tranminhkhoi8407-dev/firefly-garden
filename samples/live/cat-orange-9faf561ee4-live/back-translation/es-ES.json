@@ -1,0 +1,81 @@
+{
+  "language": "es-ES",
+  "pages": [
+    "At Leaf Gate, orange Cat Nori looks among the broad leaves, sees glittering pollen on the path, and adjusts her little explorer bag. She smiles, ready to set off.\n\"Look closely and discover!\"",
+    "In Flower Meadow, Cat Nori notices that one stone in the path has been turned and finds a torn page with a lantern picture. Squirrel Pip waits beside the flowers and points at the stone.\n\"A little knot helps us!\"",
+    "At Brook Bridge, they find a curly vine ribbon caught on the railing. The torn page slips, so Squirrel Pip wraps the pieces together so they won’t get away.",
+    "On Breezy Hill, Cat Nori watches leaves flutter and little scraps of paper. They all point toward Lantern Tree, so she knows the lost page may have gone there, and the book can be put in order.",
+    "Squirrel Pip uses the fallen vine to make a safe loop around the torn page pieces. The tidy fastener keeps the pieces together as they walk toward Lantern Tree.\n\"A little knot helps us!\"",
+    "At Lantern Tree, Cat Nori sees the missing page between two warm lantern cushions. She matches the torn edges with Squirrel Pip’s vine fastener, and the pieces fit exactly.\n\"Look closely and discover!\"",
+    "Cat Nori and Squirrel Pip sit under the lantern light and read the repaired picture book together. All the pages are in the correct order, and the nook feels happier.",
+    "Back at Leaf Gate, Cat Nori keeps her bag close and Squirrel Pip smooths his woven belt. They wave to the garden, happy that teamwork helped them find the missing page."
+  ],
+  "differences": [
+    {
+      "code": "C1",
+      "page": 1,
+      "detail": "Translatees the invitation as a different slogan: original says 'Look closely, find wonders!' while back translation says 'Look closely and discover!'",
+      "group": "wording"
+    },
+    {
+      "code": "C2",
+      "page": 1,
+      "detail": "Adds 'set off' for readiness; harmless elaboration.",
+      "group": "wording"
+    },
+    {
+      "code": "C3",
+      "page": 2,
+      "detail": "'find the torn page with a lantern picture' slightly weakens 'finds a torn page with a lantern drawing'; no meaningful change.",
+      "group": "wording"
+    },
+    {
+      "code": "C4",
+      "page": 2,
+      "detail": "Dialogue is paraphrased from 'A little knot helps a lot!' to 'A little knot helps us!' which changes the saying but not the intent.",
+      "group": "wording"
+    },
+    {
+      "code": "C5",
+      "page": 3,
+      "detail": "'keeps them from getting away' is a mild paraphrase of 'keep them from sliding away'; no meaningful change.",
+      "group": "wording"
+    },
+    {
+      "code": "C6",
+      "page": 4,
+      "detail": "'book can be put in order' is a paraphrase of 'the book can be fixed in order'; no meaningful change.",
+      "group": "wording"
+    },
+    {
+      "code": "C7",
+      "page": 5,
+      "detail": "'safe loop' / 'tidy fastener' are paraphrases of 'secure loop' / 'neat holder'; no substantive change.",
+      "group": "wording"
+    },
+    {
+      "code": "C8",
+      "page": 5,
+      "detail": "Dialogue again paraphrases the repeated line from 'A little knot helps a lot!' to 'A little knot helps us!'; meaning remains close but wording differs.",
+      "group": "wording"
+    },
+    {
+      "code": "C9",
+      "page": 6,
+      "detail": "'vines fastener' corresponds to 'vine holder'; no meaningful change.",
+      "group": "wording"
+    },
+    {
+      "code": "C10",
+      "page": 7,
+      "detail": "'happier' is a mild paraphrase of 'extra cheerful'; no meaningful change.",
+      "group": "wording"
+    },
+    {
+      "code": "C11",
+      "page": 8,
+      "detail": "'keeps her bag close' is a paraphrase of 'tucks her satchel close'; no meaningful change.",
+      "group": "wording"
+    }
+  ]
+}

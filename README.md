@@ -1,5 +1,7 @@
 # Firefly Garden · Đom Đóm
 
+Development voice audition tool: [R4A Voice Studio](docs/r4a/README.md), served separately at `/voice-studio.html`. It uses saved genuine references, labels ungenerated candidates and records local preferences without paid generation. See the [Voice Bible](VOICE-BIBLE.md) before approving casting or further API costs.
+
 A photo becomes a picture-book friend, an eight-page adventure, four translations and page-by-page narration. Designed for children aged 5-7: large choices, a short skippable prologue, contextual help and automatic page turning. Adults get uploads, run diagnostics and downloadable evidence.
 
 **Candidate:** Trần Minh Khôi. Start with the offline garden, or follow the submission commands with your own API key. The [results report](docs/RESULTS.md) records generated output and remaining verification, and the [AI tools declaration](AI_TOOLS.md) explains how each tool was used.
@@ -32,6 +34,8 @@ Set-Location ..
 On macOS/Linux, use `.venv/bin/python` instead of `.venv\Scripts\python.exe`. The source checkout is the supported installation layout because prompts, configuration and artwork live alongside the package. `pip install -e '.[dev,demo,browser]'` is an alternative for development.
 
 Offline character selection opens a matching **prepared, authored demo book**. Mimi, Nori, Bobo, Lulu and Tilo each have an eight-page book and recorded eSpeak audio in all four languages. Readiness checks the input hash, story files and audio files before offering a book. Use live mode below to generate a story from a new photo.
+
+To review the **three packaged live AI results** without a key, launch the same app and open **Tủ sách của bé** (Bookshelf). The [results report](docs/RESULTS.md#three-complete-live-results) identifies the real runs and links to their quality reports, sprite checks and logs.
 
 ## Run the real AI pipeline
 
@@ -87,7 +91,7 @@ Detailed [rubric map](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md
 | Config | Purpose |
 |---|---|
 | `demo.json` | Offline playback of prepared authored fixtures; packaged eSpeak recordings or prepared narration with its own provenance; no paid requests |
-| `submission.json` | Live grading run, fixed toy voice and distinct supporting dialogue, four audio locales, reference sprites, reviews/back-translation, local Whisper small word timing |
+| `submission.json` | Live grading run, fixed toy voice and distinct supporting dialogue, four audio locales, reference sprites, reviews/back-translation, local Whisper small and base word timing |
 | `default.json`, `all-bonuses.json` | Live with the optional extra companion narration variant |
 | `alternate-text.json` | Same submission workflow with the configured LLM changed to `gpt-5.4-nano` |
 | `economy.json` | EN/VI audio, optional alignment; explicitly gives up some speech bonuses |
@@ -144,6 +148,7 @@ prompts/       Versioned scan, story, review, repair, translation and image prom
 frontend/      React/TypeScript reader, garden and adult diagnostics
 data/photos/   Licensed images, exact hashes, labels and provenance
 samples/demo/  Five authored books, four languages, 160 recorded page clips
+samples/live/  Three verified AI runs with 96 recorded page clips and per-photo logs
 tests/         Failure, repair, resume, budget, provider and API contracts
 scripts/       Setup, photo restoration, demo export and browser checks
 docs/          Architecture, results, rubric, credits and demo instructions

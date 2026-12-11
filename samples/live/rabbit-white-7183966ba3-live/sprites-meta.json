@@ -1,0 +1,45 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.6-flare",
+  "size": "1536x1024",
+  "quality": "low",
+  "seed": null,
+  "seed_supported": false,
+  "reference": "character.png",
+  "usage": {
+    "input_tokens": 1828,
+    "input_tokens_details": {
+      "image_tokens": 1536,
+      "text_tokens": 292
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 2492
+  },
+  "contexts": [
+    {
+      "page": 1,
+      "pose": "standing at the gate, one paw lifted",
+      "expression": "hopeful smile"
+    },
+    {
+      "page": 3,
+      "pose": "Mimi reaching toward the brook, Pip peering ahead",
+      "expression": "worried and alert"
+    },
+    {
+      "page": 5,
+      "pose": "jumping upward with outstretched paw",
+      "expression": "brave and determined"
+    },
+    {
+      "page": 8,
+      "pose": "Mimi waving, Pip grinning",
+      "expression": "happy and proud"
+    }
+  ],
+  "method": "Reference image editing plus visual review; frames are not claimed identical merely because a seed is fixed."
+}

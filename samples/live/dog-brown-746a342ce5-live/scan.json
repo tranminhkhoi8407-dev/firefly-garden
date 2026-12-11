@@ -1,0 +1,13 @@
+{
+  "species": "dog",
+  "color": "brown",
+  "confidence": 0.99,
+  "reason": "Clearly visible foreground dog; dominant coat color is brown/tan with some darker facial markings. The tongue is ignored.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.249,
+    0.041,
+    0.824,
+    0.999
+  ]
+}

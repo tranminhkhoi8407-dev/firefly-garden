@@ -1,0 +1,82 @@
+{
+  "title": "Nori and Pip Find the Missing Page",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Nori wants to visit the Lantern Tree reading nook because she heard a new picture book is there.",
+      "beat": "At the Leaf Gate, orange Cat Nori looks up at the broad leaves and spots a tiny trail of glittery pollen on the path. She smiles, adjusts her small explorer satchel, and says, \"Look closely, find wonders!\"",
+      "skill_used_by": [
+        "nori"
+      ]
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Nori follows the safe stepping-stone path through the meadow to look for the book trail without leaving the garden path.",
+      "beat": "In the Flower Meadow, Nori notices one stepping stone is turned a little sideways, and beside it lies a torn picture-book page with a drawing of a lantern. Pip is there by the flowers, and he says, \"A little knot helps a lot!\"",
+      "skill_used_by": [
+        "nori",
+        "pip"
+      ]
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Nori and Pip walk the low bridge path because the page corner shows the lantern drawing must have come from the Lantern Tree side of the garden.",
+      "beat": "On Brook Bridge, they find another clue: a curly vine ribbon snagged on the rail. The torn page is too slippery to carry well, so they need a careful way to keep the pieces together while they keep moving.",
+      "skill_used_by": [
+        "pip"
+      ]
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They take the gentle uphill path to Breezy Hill because the wind there can help them understand where the loose page might have drifted.",
+      "beat": "On Breezy Hill, Nori studies the leaves and notices the fluttering paper bits all point the same way, toward Lantern Tree. She realizes the missing page likely floated there, and the book can be fixed if they collect the pieces in order.",
+      "skill_used_by": [
+        "nori"
+      ]
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "Pip stays on the grassy path near the hilltop to gather the vine safely without crossing the brook again.",
+      "beat": "Pip uses a fallen vine to tie a secure loop around the torn page pieces, making a neat little holder so the pieces will not slip away. This helps them carry the page safely to the Lantern Tree. \"A little knot helps a lot!\"",
+      "skill_used_by": [
+        "pip"
+      ]
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "lantern_tree",
+      "move_reason": "Nori leads the way along the smooth path to Lantern Tree because the clues all point there and it is the reading nook they wanted to visit.",
+      "beat": "At Lantern Tree, Nori uses careful observation to find hidden clues: she spots the missing page tucked between two warm lantern cushions, then checks the torn edges against Pip’s vine holder. The pieces match, so the book can be set back together. \"Look closely, find wonders!\"",
+      "skill_used_by": [
+        "nori"
+      ]
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They remain at Lantern Tree to enjoy the finished book in the safe, cozy nook.",
+      "beat": "Nori and Pip settle under the lantern glow and look at the repaired picture book together. The story pages are all in the right order now, and the little reading nook feels extra cheerful.",
+      "skill_used_by": []
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "They take the same safe path back to Leaf Gate because it is the calm, familiar way home after their garden adventure.",
+      "beat": "Back at Leaf Gate, Nori tucks her satchel close and Pip smooths his woven belt. They wave to the garden, happy that teamwork helped them find the missing page and finish their gentle adventure.",
+      "skill_used_by": []
+    }
+  ]
+}

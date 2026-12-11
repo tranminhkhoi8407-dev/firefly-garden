@@ -6,7 +6,7 @@ Latest verification: **2026-12-11, Asia/Bangkok**. Environment: Windows x64, Pyt
 
 | Check | Observed result | Evidence |
 |---|---|---|
-| Python suite | **42 passed**, including explicit optional-stage failures and resume | `python -m pytest -q`; `tests/` |
+| Python suite | **43 passed**, including optional-stage failure, resume and page-context word alignment | `python -m pytest -q` |
 | Python static checks | Passed | `python -m ruff check firefly tests scripts` |
 | TypeScript + production build | Passed | `npm run build` in `frontend/` |
 | Real browser flow | Passed at 1440px desktop and 390px mobile | [ui-check.json](ui-check.json), [screenshots](screenshots/) |
@@ -14,8 +14,8 @@ Latest verification: **2026-12-11, Asia/Bangkok**. Environment: Windows x64, Pyt
 | Page word counts | **17-24 English words/page**, below the 40-word limit | `scripts/verify_samples.py` |
 | Demo audio length | **1357.19 seconds** across four languages and five books | Recorded eSpeak fixtures; every MP3 decoded successfully |
 | Demo word timing coverage | Minimum **83.33%**, mean **96.41%** across fixture pages | eSpeak word events mapped to original display words |
-| Free preflight | Local alignment package and Whisper small weights prepared | `python -m firefly doctor --config config/submission.json --prepare-alignment` |
-| Clean checkout setup | Passed from a fresh Git archive, new virtualenv and new frontend dependencies; zero key | [clean-check.json](clean-check.json); initial full setup/check took 113.6 s on this host |
+| Free preflight | Local Whisper small and base weights available | `python -m firefly doctor --config config/submission.json --prepare-alignment` |
+| Clean checkout setup | Passed from a fresh Git archive with a new virtualenv, new frontend dependencies and no API key. All five books were ready. | [clean-check.json](clean-check.json) |
 
 [An earlier Whisper base diagnostic](alignment-check.json) mapped **89.47%** of English and **36%** of Vietnamese display words on one eSpeak page per locale. The submission profile uses Whisper small and publishes exact counts of words with measured intervals. Audio cache permits changing the alignment model without paying to synthesize the same speech again.
 
@@ -34,16 +34,28 @@ Python tests cover schema requests, usage reconciliation, unknown handling, boun
 | API errors | **0/10** |
 | Total scan request latency | **32.234 s** across 10 successful requests |
 
-See the [dataset and run evidence](evidence/scan/README.md). The evaluator includes API failures in the denominator when present. The ten labeled photos cover all five colors and species; the two out-of-scope images are horses. The 0.75 confidence threshold has not been calibrated on a separate set.
+See the [dataset and run evidence](evidence/scan/README.md). The evaluator includes API failures in the denominator when present. The ten labeled photos cover all five colors and species. Both out-of-scope images are horses. A later scan of the same ambiguously colored tortoise returned black instead of the labeled brown, so the first run's score should be treated as a small-set observation. The 0.75 confidence threshold has not been calibrated on a separate set.
 
 The [alternate config](../config/alternate-text.json) changed the LLM from `gpt-5.4-mini` to `gpt-5.4-nano` without code changes. [A real scan of the rabbit](evidence/model-swap/scan.json) returned rabbit/white and was [stopped after the scan checkpoint](evidence/model-swap/status.json).
 
-## Complete the live evidence
+## Three complete live results
 
-1. Set the key locally and install the alignment extra; run `doctor` without paid requests.
-2. Run one photo with `config/all-bonuses.json`. Inspect the generated character, four sprite frames, story causality, every translation, pronunciation and voice roles. Inspect real alignment coverage.
-3. Resume the same output directory with the full three-photo command. Keep its budget ledger, all files, per-step/TTS logs, quality versions/reviews and back-translations. Do not erase cost history to bypass the ceiling.
-4. Run the real recognition evaluator, update the table with correct/total figures and errors, and document actual costs and latency. Expand/validate the dataset if time permits.
-5. Use the results page with real audio or record the [under-five-minute demo](DEMO.md). Preserve the AI tools declaration. Only then describe the live deliverables as complete.
+Each included output has a real scan, generated image, four-frame context sprite, an eight-page story in EN/VI/FR/ES, eight illustration prompts, three back-translation reports, and 32 genuine OpenAI Realtime page recordings. The fixed toy/main voice is `marin` and supporting dialogue uses `cedar`. The results are playable from the offline app bookshelf after setup, including without API credentials.
+
+| Input | Art and narration | Outstanding review |
+|---|---|---|
+| Rabbit / white | [Result](../samples/live/rabbit-white-7183966ba3-live/result.json), [sprite check](../samples/live/rabbit-white-7183966ba3-live/sprites-check.json), [log](../samples/live/rabbit-white-7183966ba3-live/events.jsonl) | [French semantic findings](../samples/live/rabbit-white-7183966ba3-live/quality/fr-FR/result.json) |
+| Cat / orange | [Result](../samples/live/cat-orange-9faf561ee4-live/result.json), [sprite check](../samples/live/cat-orange-9faf561ee4-live/sprites-check.json), [log](../samples/live/cat-orange-9faf561ee4-live/events.jsonl) | [Spanish semantic findings](../samples/live/cat-orange-9faf561ee4-live/quality/es-ES/result.json) and [one Spanish word without a measured interval](../samples/live/cat-orange-9faf561ee4-live/timing-check.json) |
+| Dog / brown | [Result](../samples/live/dog-brown-746a342ce5-live/result.json), [sprite check](../samples/live/dog-brown-746a342ce5-live/sprites-check.json), [log](../samples/live/dog-brown-746a342ce5-live/events.jsonl) | [Vietnamese semantic findings](../samples/live/dog-brown-746a342ce5-live/quality/vi/result.json) |
+
+Additional live character checks reached the image checkpoint for [yellow duck](evidence/character-coverage/duck-yellow/character-check.json) and [dark-shell turtle](evidence/character-coverage/turtle-scan/character-check.json). These supplement the three full runs. The turtle image follows the color returned by that scan.
+
+The English revisions for Mimi and Bobo passed after [two](../samples/live/rabbit-white-7183966ba3-live/quality/en/result.json) and [one](../samples/live/dog-brown-746a342ce5-live/quality/en/result.json) rounds respectively. All nine translations ran through review and back-translation. Six passed semantic review. Three kept readable drafts with outstanding findings after the repair limit. Readability validation and automated review leave room for human evaluation of translation and pronunciation.
+
+All **96 published audio clips decoded**. Of **3,490 lexical words**, **3,489** have measured start and end intervals. The Spanish article `El` on the cat's page 5 remains unmatched. The pipeline recovered intervals by decoding the real page waveform with surrounding context when isolated segments were ambiguous. The reader skips unmatched words.
+
+The live work began with a rabbit pilot, continued with separately checkpointed cat and dog jobs, and then ran **one CLI invocation with all three inputs** from those checkpoints. The final batch reported 3 complete, 0 failed, 0 interrupted and made no new TTS requests. Original checkpoints and audio caches stay in the working output directories. The packaged MP3s are offline review copies with measured timings and decode/hash checks. See the [batch summary](../samples/live/batch-summary.json) and [submission verification](evidence/submission-check.json).
+
+The shared ledger increased by about **$1.66 estimated** during the scan, pipeline runs, retries and checks described here. It ended at about **$2.20 estimated cumulative** against the $4 application ceiling. Use the provider dashboard for actual billing.
 
 See [STATUS.md](STATUS.md) for the status of each bonus and [ARCHITECTURE.pdf](ARCHITECTURE.pdf) for the two-page design handoff.

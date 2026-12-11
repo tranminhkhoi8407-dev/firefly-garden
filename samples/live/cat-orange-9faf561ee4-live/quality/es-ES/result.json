@@ -1,0 +1,21 @@
+{
+  "passed": false,
+  "available_for_review": true,
+  "repairs": 2,
+  "version": "normalized-2.json",
+  "review": "review-2.json",
+  "issues": [
+    {
+      "code": "faithful",
+      "page": 7,
+      "detail": "Change the number to match the source: \"leen juntas\" implies only the two characters, while the source says they read the repaired picture book together (with no gender-specific wording needed). Small fix: use a neutral phrasing like \"leen el libro de imágenes arreglado juntos\".",
+      "group": "faithful"
+    },
+    {
+      "code": "natural",
+      "page": 7,
+      "detail": "\"leen juntas\" is unnatural here because it forces feminine agreement for a mixed pair and sounds less idiomatic than a neutral collective form. Small fix: change to \"leen el libro de imágenes arreglado juntos\" or \"leen juntos el libro de imágenes arreglado\".",
+      "group": "natural"
+    }
+  ]
+}

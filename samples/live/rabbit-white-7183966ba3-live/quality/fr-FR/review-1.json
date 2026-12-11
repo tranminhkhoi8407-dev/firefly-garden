@@ -1,0 +1,37 @@
+{
+  "round": 1,
+  "version": "version-1.json",
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "mistranslation",
+        "page": 3,
+        "detail": "“petit ruisseau” weakens the source’s “shallow brook” and removes the clear child-friendly image of shallow water; use a closer concrete equivalent.",
+        "group": "faithful"
+      },
+      {
+        "code": "mistranslation",
+        "page": 4,
+        "detail": "“la lanière libre” changes the object from the source’s loose cord/vine to a strap, which alters the scene and action. Keep the same item as a cord or rope.",
+        "group": "faithful"
+      },
+      {
+        "code": "mistranslation",
+        "page": 6,
+        "detail": "“sans marches difficiles” changes the source’s meaning: the original says the cord is easy to guide there, not that there are no difficult steps. Replace with an equivalent about easy guiding.",
+        "group": "faithful"
+      },
+      {
+        "code": "mistranslation",
+        "page": 7,
+        "detail": "“au panier bien rangé” changes the source’s “tidy basket” into a basket that has been put away. Keep the meaning of a neat/tidy basket.",
+        "group": "faithful"
+      }
+    ],
+    "notes": "French guillemets are acceptable."
+  },
+  "kind": "live_review"
+}

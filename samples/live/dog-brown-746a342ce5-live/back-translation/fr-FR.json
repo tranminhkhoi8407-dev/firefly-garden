@@ -1,0 +1,63 @@
+{
+  "language": "fr-FR",
+  "pages": [
+    "At Leaf Gate, Dog Bobo, brown with floppy ears and a muted green heart kerchief, finds Squirrel Pip by the wooden gate under broad leaves. Dog Bobo smiles. \"I am here to help!\"",
+    "They follow the smooth stepping stones through Flower Meadow, the safest, clearest way to the bridge. Tiny flowers sparkle like little stars as Dog Bobo carries the book carefully and Squirrel Pip hops beside him, quiet and happy.",
+    "At Brook Bridge, a fallen vine lies across the walkway, making it look blocked. Dog Bobo stops, listens carefully, and hears a soft tap-tap where the vine brushes the rail.",
+    "They go to Breezy Hill by the gentle grass path, because the wind can help them gather the vine safely. The vine keeps sliding away, so Squirrel Pip crouches and studies it. \"A little knot helps a lot!\"",
+    "Back at Brook Bridge, Dog Bobo holds the vine steady while Squirrel Pip pulls the loop into place. The vine lifts off the walking boards, and they set it neatly beside the bridge. \"I am here to help!\"",
+    "With the bridge clear, they follow the straight path to Lantern Tree, the gentle safe route to the reading nook. \"I am here to help!\"",
+    "Dog Bobo and Squirrel Pip sit under the warm lanterns and share the picture book together. The nook feels extra bright and snug, and their teamwork makes the quiet place shine.",
+    "At Leaf Gate, Dog Bobo waves goodbye to the garden path. \"I am here to help!\" \"A little knot helps a lot!\""
+  ],
+  "differences": [
+    {
+      "code": "OK",
+      "page": 1,
+      "detail": "No meaningful difference; names and roles match, with only normal wording variation.",
+      "group": "none"
+    },
+    {
+      "code": "OK",
+      "page": 2,
+      "detail": "No meaningful difference; the route and actions are preserved.",
+      "group": "none"
+    },
+    {
+      "code": "OK",
+      "page": 3,
+      "detail": "No meaningful difference; the blocked path and listening action are preserved.",
+      "group": "none"
+    },
+    {
+      "code": "OK",
+      "page": 4,
+      "detail": "No meaningful difference; Pip’s problem-solving line is equivalent.",
+      "group": "none"
+    },
+    {
+      "code": "OK",
+      "page": 5,
+      "detail": "No meaningful difference; the same teamwork solution is preserved.",
+      "group": "none"
+    },
+    {
+      "code": "OK",
+      "page": 6,
+      "detail": "No meaningful difference; the route to Lantern Tree and helping role are preserved.",
+      "group": "none"
+    },
+    {
+      "code": "OK",
+      "page": 7,
+      "detail": "No meaningful difference; only harmless wording variation.",
+      "group": "none"
+    },
+    {
+      "code": "OK",
+      "page": 8,
+      "detail": "No meaningful difference; goodbye scene and closing lines are preserved.",
+      "group": "none"
+    }
+  ]
+}

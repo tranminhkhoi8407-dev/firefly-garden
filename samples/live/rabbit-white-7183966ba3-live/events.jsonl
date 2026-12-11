@@ -1,0 +1,479 @@
+{"at": "2026-12-11T07:22:18.136135+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-11T07:22:18.140443+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:22.106611+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_67fc8e8ec94448048bf7776c56d3a56e"}
+{"at": "2026-12-11T07:22:22.106611+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "end", "duration_seconds": 3.969, "attempt": 1}
+{"at": "2026-12-11T07:22:22.115113+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "end", "duration_seconds": 3.969}
+{"at": "2026-12-11T07:22:22.115113+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-11T07:22:22.120233+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:30.127167+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_706cb89a271f4cdd99d5dc9afb1c68f1"}
+{"at": "2026-12-11T07:22:30.127167+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 8.0, "attempt": 1}
+{"at": "2026-12-11T07:22:30.183312+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:32.001171+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_390b43247924439d9f40af5b1fe69c01"}
+{"at": "2026-12-11T07:22:32.002179+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "end", "duration_seconds": 1.813, "attempt": 1}
+{"at": "2026-12-11T07:22:32.010668+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "end", "duration_seconds": 9.906}
+{"at": "2026-12-11T07:22:32.015047+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T07:22:32.021310+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:40.054347+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_7ebdca126d604948bf526baec68cec77"}
+{"at": "2026-12-11T07:22:40.054347+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "end", "duration_seconds": 8.047, "attempt": 1}
+{"at": "2026-12-11T07:22:40.070348+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:22:54.126875+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_bae2f9a25fc24f1e9afa13364171829c"}
+{"at": "2026-12-11T07:22:54.126875+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "end", "duration_seconds": 14.047, "attempt": 1}
+{"at": "2026-12-11T07:22:54.140721+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:23:00.130550+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_01c5740c82ca44c4816969d2cebe78d9"}
+{"at": "2026-12-11T07:23:00.130550+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 5.985, "attempt": 1}
+{"at": "2026-12-11T07:23:00.142240+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:23:08.315854+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_b253a3cf56e84eefb3cabbbd57306d6a"}
+{"at": "2026-12-11T07:23:08.315854+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 8.172, "attempt": 1}
+{"at": "2026-12-11T07:23:08.315854+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:23:15.216439+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_4659805a48644de0bc9df87fd7bfd2a5"}
+{"at": "2026-12-11T07:23:15.217484+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 6.906, "attempt": 1}
+{"at": "2026-12-11T07:23:15.228039+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:23:24.273661+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "http", "status": 200, "request_id": "req_539fd7966c854cf790ae6f133d875c4b"}
+{"at": "2026-12-11T07:23:24.273661+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "end", "duration_seconds": 9.047, "attempt": 1}
+{"at": "2026-12-11T07:23:24.287366+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:23:30.075114+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "http", "status": 200, "request_id": "req_0d44f3ebc0ed48209e6082e06a1deab6"}
+{"at": "2026-12-11T07:23:30.075114+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 5.797, "attempt": 1}
+{"at": "2026-12-11T07:23:30.079403+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "error", "duration_seconds": 58.063, "error_type": "ValueError"}
+{"at": "2026-12-11T07:23:30.079403+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T07:24:34.715948+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:24:34.720298+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:24:34.720298+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T07:24:34.727188+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:24:42.751555+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_eabc3c57ecd04d45a96512f1e7fc63d2"}
+{"at": "2026-12-11T07:24:42.751555+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "end", "duration_seconds": 8.016, "attempt": 1}
+{"at": "2026-12-11T07:24:42.764666+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:24:51.861021+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_d784e47efd404b9a85e8a40635bd82d5"}
+{"at": "2026-12-11T07:24:51.861021+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "end", "duration_seconds": 9.094, "attempt": 1}
+{"at": "2026-12-11T07:24:51.873423+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:24:54.720880+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_95223e8c416844a0b40f29d275b7745d"}
+{"at": "2026-12-11T07:24:54.720880+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 2.843, "attempt": 1}
+{"at": "2026-12-11T07:24:54.734647+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:25:02.391228+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_404b978fd8044a2182e9c94e01f93918"}
+{"at": "2026-12-11T07:25:02.392222+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 7.656, "attempt": 1}
+{"at": "2026-12-11T07:25:02.406618+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:25:05.389184+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_bc1153735ddd44e58227c758fd11a032"}
+{"at": "2026-12-11T07:25:05.389184+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 2.984, "attempt": 1}
+{"at": "2026-12-11T07:25:05.409774+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:25:13.606673+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "http", "status": 200, "request_id": "req_5d2f4b7941cd420a92077ca6380c198d"}
+{"at": "2026-12-11T07:25:13.606673+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "end", "duration_seconds": 8.203, "attempt": 1}
+{"at": "2026-12-11T07:25:13.620770+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:25:15.784949+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "http", "status": 200, "request_id": "req_1fd62ec89a2e4a2e87c4e2061ba75de1"}
+{"at": "2026-12-11T07:25:15.784949+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 2.156, "attempt": 1}
+{"at": "2026-12-11T07:25:15.794683+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "error", "duration_seconds": 41.079, "error_type": "ValueError"}
+{"at": "2026-12-11T07:25:15.794683+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T07:25:55.731299+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:25:55.731299+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:25:55.738728+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T07:25:55.743793+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:26:03.139414+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_8768a7dc2a62467e9e962867cd003e34"}
+{"at": "2026-12-11T07:26:03.139414+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "end", "duration_seconds": 7.39, "attempt": 1}
+{"at": "2026-12-11T07:26:03.155116+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:26:13.114438+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_cdd2cc5d7b4a4efc8dfafe64ad3118cb"}
+{"at": "2026-12-11T07:26:13.114438+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "end", "duration_seconds": 9.953, "attempt": 1}
+{"at": "2026-12-11T07:26:13.121621+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "error", "duration_seconds": 17.391, "error_type": "ValueError"}
+{"at": "2026-12-11T07:26:13.121621+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T07:28:17.814191+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:28:17.817485+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:28:17.818884+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T07:28:17.828827+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:28:27.122822+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_c33bb24f89f14ca6ac113b0cc6fde08b"}
+{"at": "2026-12-11T07:28:27.123422+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "end", "duration_seconds": 9.297, "attempt": 1}
+{"at": "2026-12-11T07:28:27.132257+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:28:35.032817+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_5e39cefb1c764a16a21d9d165763e04a"}
+{"at": "2026-12-11T07:28:35.032817+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "end", "duration_seconds": 7.906, "attempt": 1}
+{"at": "2026-12-11T07:28:35.054079+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:28:41.187549+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_6c5fbfdbe9464947ace54c465bead783"}
+{"at": "2026-12-11T07:28:41.188052+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 6.14, "attempt": 1}
+{"at": "2026-12-11T07:28:41.202437+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:28:44.011087+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_f76e9d5a4d5e4980b421ee3193b2a0cb"}
+{"at": "2026-12-11T07:28:44.012087+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 2.812, "attempt": 1}
+{"at": "2026-12-11T07:28:44.026169+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:28:49.655783+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "http", "status": 200, "request_id": "req_0b887a512165413eadbff19eaceccd4e"}
+{"at": "2026-12-11T07:28:49.655783+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2", "event": "end", "duration_seconds": 5.625, "attempt": 1}
+{"at": "2026-12-11T07:28:49.670786+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:28:51.801925+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "http", "status": 200, "request_id": "req_66bb4ce9bd354ca59f23cd492442b788"}
+{"at": "2026-12-11T07:28:51.803202+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 2.125, "attempt": 1}
+{"at": "2026-12-11T07:28:51.815572+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "end", "duration_seconds": 34.0}
+{"at": "2026-12-11T07:28:51.816967+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-11T07:28:51.822917+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:29:03.619861+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "request_id": "req_28eba8c9103e4af98774cffdf4457d6f"}
+{"at": "2026-12-11T07:29:03.619861+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 11.797, "attempt": 1}
+{"at": "2026-12-11T07:29:03.636781+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:29:10.006163+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "request_id": "req_01b6038edefd43d98acdbea9140ed88c"}
+{"at": "2026-12-11T07:29:10.006163+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 6.36, "attempt": 1}
+{"at": "2026-12-11T07:29:10.020383+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:29:15.854183+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "http", "status": 200, "request_id": "req_81af4ec0b64b4650b40133e9b49dee16"}
+{"at": "2026-12-11T07:29:15.859302+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "end", "duration_seconds": 5.844, "attempt": 1}
+{"at": "2026-12-11T07:29:15.868208+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "error", "duration_seconds": 24.063, "error_type": "ValueError"}
+{"at": "2026-12-11T07:29:15.868208+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T07:30:05.022239+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:30:05.029256+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:30:05.034024+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-11T07:30:05.035883+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-11T07:30:05.042480+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:30:17.265929+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "request_id": "req_faeb5dda3634413fa0e109b491d8c3fd"}
+{"at": "2026-12-11T07:30:17.272008+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 12.218, "attempt": 1}
+{"at": "2026-12-11T07:30:17.286294+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:30:23.855817+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "request_id": "req_b9eacb52f2224cb1acfdb57c07285d9f"}
+{"at": "2026-12-11T07:30:23.855817+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 6.578, "attempt": 1}
+{"at": "2026-12-11T07:30:23.873722+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:30:30.267881+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "request_id": "req_3eda290b2f354fff80ba10e5324f1705"}
+{"at": "2026-12-11T07:30:30.267881+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 6.39, "attempt": 1}
+{"at": "2026-12-11T07:30:30.281846+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:30:36.037406+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "http", "status": 200, "request_id": "req_ee752fad123745dca06c80a025d53f5e"}
+{"at": "2026-12-11T07:30:36.037406+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "end", "duration_seconds": 5.75, "attempt": 1}
+{"at": "2026-12-11T07:30:36.053992+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:30:43.092813+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "http", "status": 200, "request_id": "req_5c7e8515a6e848b8b4909ffe6065a5b5"}
+{"at": "2026-12-11T07:30:43.092813+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "end", "duration_seconds": 7.046, "attempt": 1}
+{"at": "2026-12-11T07:30:43.099780+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "error", "duration_seconds": 38.062, "error_type": "ValueError"}
+{"at": "2026-12-11T07:30:43.099780+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T07:31:32.435206+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:31:32.442393+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:31:32.442393+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-11T07:31:32.447770+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-11T07:31:32.455718+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:31:44.708457+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "request_id": "req_542fbe24d4804bcb9680e34916ed5d17"}
+{"at": "2026-12-11T07:31:44.708457+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 12.25, "attempt": 1}
+{"at": "2026-12-11T07:31:44.726063+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:31:50.332767+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "request_id": "req_89bf756632424a9e9b8ceda9e7b61208"}
+{"at": "2026-12-11T07:31:50.332767+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 5.61, "attempt": 1}
+{"at": "2026-12-11T07:31:50.348805+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:31:52.533154+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "request_id": "req_d284494733f2446c83ffe5807849e765"}
+{"at": "2026-12-11T07:31:52.533154+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 2.188, "attempt": 1}
+{"at": "2026-12-11T07:31:52.561910+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:31:58.868370+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "http", "status": 200, "request_id": "req_e1d786574b0a4204b24b85f5bd4b0726"}
+{"at": "2026-12-11T07:31:58.868370+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "end", "duration_seconds": 6.313, "attempt": 1}
+{"at": "2026-12-11T07:31:58.876919+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:01.129663+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "http", "status": 200, "request_id": "req_29dcfe400f224b119241d1f21306eb0b"}
+{"at": "2026-12-11T07:32:01.129663+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "end", "duration_seconds": 2.25, "attempt": 1}
+{"at": "2026-12-11T07:32:01.146708+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:05.628005+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_fr-FR", "event": "http", "status": 200, "request_id": "req_76bafab61ecc490782afe9690b71382e"}
+{"at": "2026-12-11T07:32:05.628005+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_fr-FR", "event": "end", "duration_seconds": 4.485, "attempt": 1}
+{"at": "2026-12-11T07:32:05.639142+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 33.187}
+{"at": "2026-12-11T07:32:05.639142+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "start"}
+{"at": "2026-12-11T07:32:05.655002+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:16.772561+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "http", "status": 200, "request_id": "req_ec1cebade66944019188876920d5ec69"}
+{"at": "2026-12-11T07:32:16.772561+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 11.109, "attempt": 1}
+{"at": "2026-12-11T07:32:16.793891+00:00", "photo": "rabbit-white.jpg", "step": "repair_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:22.737965+00:00", "photo": "rabbit-white.jpg", "step": "repair_es-ES_1", "event": "http", "status": 200, "request_id": "req_6ab7e70566ff4ae58037a21268652d8f"}
+{"at": "2026-12-11T07:32:22.737965+00:00", "photo": "rabbit-white.jpg", "step": "repair_es-ES_1", "event": "end", "duration_seconds": 5.937, "attempt": 1}
+{"at": "2026-12-11T07:32:22.752238+00:00", "photo": "rabbit-white.jpg", "step": "review_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:24.166754+00:00", "photo": "rabbit-white.jpg", "step": "review_es-ES_1", "event": "http", "status": 200, "request_id": "req_0b5ba119a6954145b47b250e19499cdc"}
+{"at": "2026-12-11T07:32:24.166754+00:00", "photo": "rabbit-white.jpg", "step": "review_es-ES_1", "event": "end", "duration_seconds": 1.422, "attempt": 1}
+{"at": "2026-12-11T07:32:24.206134+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:31.435814+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_es-ES", "event": "http", "status": 200, "request_id": "req_c7291e9c5a804a4d9f3a3709111429ed"}
+{"at": "2026-12-11T07:32:31.435814+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_es-ES", "event": "end", "duration_seconds": 7.234, "attempt": 1}
+{"at": "2026-12-11T07:32:31.446861+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 25.813}
+{"at": "2026-12-11T07:32:31.451252+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-11T07:32:31.458841+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:38.203680+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "http", "status": 200, "request_id": "req_c01b23a6f8c1428f864bdf6be295c0e3"}
+{"at": "2026-12-11T07:32:38.203680+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 6.75, "attempt": 1}
+{"at": "2026-12-11T07:32:38.228751+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:39.930447+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "http", "status": 200, "request_id": "req_3983dead4be2459bb252e4f64cda14fd"}
+{"at": "2026-12-11T07:32:39.930447+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "end", "duration_seconds": 1.688, "attempt": 1}
+{"at": "2026-12-11T07:32:39.944426+00:00", "photo": "rabbit-white.jpg", "step": "repair_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:45.740095+00:00", "photo": "rabbit-white.jpg", "step": "repair_vi_1", "event": "http", "status": 200, "request_id": "req_06c0b053b89542409682fb99e7c042c9"}
+{"at": "2026-12-11T07:32:45.740095+00:00", "photo": "rabbit-white.jpg", "step": "repair_vi_1", "event": "end", "duration_seconds": 5.797, "attempt": 1}
+{"at": "2026-12-11T07:32:45.756784+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:47.006649+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_1", "event": "http", "status": 200, "request_id": "req_659b57c396f64e4ea3db7d53c85fa349"}
+{"at": "2026-12-11T07:32:47.006649+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_1", "event": "end", "duration_seconds": 1.25, "attempt": 1}
+{"at": "2026-12-11T07:32:47.022380+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:32:51.591427+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "http", "status": 200, "request_id": "req_205578cfea99464caaf028c57486d539"}
+{"at": "2026-12-11T07:32:51.592432+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "end", "duration_seconds": 4.578, "attempt": 1}
+{"at": "2026-12-11T07:32:51.596166+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "error", "duration_seconds": 20.14, "error_type": "ValueError"}
+{"at": "2026-12-11T07:32:51.598595+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T07:33:41.213145+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:33:41.217151+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:33:41.217151+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-11T07:33:41.225801+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "resume_hit"}
+{"at": "2026-12-11T07:33:41.229260+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "resume_hit"}
+{"at": "2026-12-11T07:33:41.229260+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-11T07:33:41.292076+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:33:47.744026+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "http", "status": 200, "request_id": "req_5ee4d25007f947cebf8b07f068da692c"}
+{"at": "2026-12-11T07:33:47.745023+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 6.453, "attempt": 1}
+{"at": "2026-12-11T07:33:47.759699+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:33:49.122249+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "http", "status": 200, "request_id": "req_b32aca81edaa42c685bb129493537314"}
+{"at": "2026-12-11T07:33:49.123249+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "end", "duration_seconds": 1.36, "attempt": 1}
+{"at": "2026-12-11T07:33:49.135606+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 7.906}
+{"at": "2026-12-11T07:33:49.137606+00:00", "photo": "rabbit-white.jpg", "step": "back_translation_vi", "event": "start"}
+{"at": "2026-12-11T07:33:49.146891+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:33:54.113089+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "http", "status": 200, "request_id": "req_f749790b8613421ead3f0dfa97336b80"}
+{"at": "2026-12-11T07:33:54.113089+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "end", "duration_seconds": 4.969, "attempt": 1}
+{"at": "2026-12-11T07:33:54.122637+00:00", "photo": "rabbit-white.jpg", "step": "back_translation_vi", "event": "end", "duration_seconds": 4.985}
+{"at": "2026-12-11T07:33:54.122637+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "start"}
+{"at": "2026-12-11T07:33:54.127244+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:34:03.642111+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_de533c47c4c34042a4a2efc4159d0748"}
+{"at": "2026-12-11T07:34:03.642111+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 9.515, "attempt": 1}
+{"at": "2026-12-11T07:34:03.729556+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:34:06.955649+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "http", "status": 200, "request_id": "req_c59323dd64ef42abbc9d38b3a6b89b3c"}
+{"at": "2026-12-11T07:34:06.955649+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "end", "duration_seconds": 3.219, "attempt": 1}
+{"at": "2026-12-11T07:34:06.963753+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "error", "duration_seconds": 12.843, "error_type": "ValueError"}
+{"at": "2026-12-11T07:34:06.964680+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "bonus_unavailable", "error_type": "ValueError"}
+{"at": "2026-12-11T07:34:06.966733+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "start"}
+{"at": "2026-12-11T07:34:06.982722+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:34:23.577590+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 16.594, "error_type": "ProviderError", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:34:23.577590+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "error", "duration_seconds": 16.61, "error_type": "ProviderError"}
+{"at": "2026-12-11T07:34:23.577590+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "photo_failed", "error_type": "ProviderError"}
+{"at": "2026-12-11T07:35:54.258642+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:35:54.262507+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:35:54.264499+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-11T07:35:54.268168+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "resume_hit"}
+{"at": "2026-12-11T07:35:54.268168+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "resume_hit"}
+{"at": "2026-12-11T07:35:54.277819+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:35:54.277819+00:00", "photo": "rabbit-white.jpg", "step": "back_translation_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:35:54.283708+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "start"}
+{"at": "2026-12-11T07:35:54.292149+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:36:03.733741+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_3b517fe2825b4dc19648e70ebe65d3bd"}
+{"at": "2026-12-11T07:36:03.733741+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 9.437, "attempt": 1}
+{"at": "2026-12-11T07:36:03.824023+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:36:06.890563+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "http", "status": 200, "request_id": "req_48d76f64e70e46658e0a28c5b53618c0"}
+{"at": "2026-12-11T07:36:06.890563+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "end", "duration_seconds": 3.062, "attempt": 1}
+{"at": "2026-12-11T07:36:07.104850+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "end", "duration_seconds": 12.828}
+{"at": "2026-12-11T07:36:07.104850+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "start"}
+{"at": "2026-12-11T07:36:07.128335+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:13.365913+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.234, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:18.165190+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:22.474539+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.312, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:24.302967+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:30.080386+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.781, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:33.077238+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:38.952019+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.875, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:42.797935+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:47.645248+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.843, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:36:50.146848+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:36:54.638241+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.5, "language": "en", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:36:56.457793+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:01.919387+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.469, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:04.995438+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:37:05.006783+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:10.090163+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.093, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:12.993101+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:18.015435+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.031, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:21.131748+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:25.924113+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.797, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:28.215705+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:37:28.215705+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:37:28.229685+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "end", "duration_seconds": 81.125}
+{"at": "2026-12-11T07:37:28.229685+00:00", "photo": "rabbit-white.jpg", "step": "audio_vi", "event": "start"}
+{"at": "2026-12-11T07:37:28.239984+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:33.878100+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.641, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:38.282487+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:42.785464+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.5, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:44.545134+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:51.198947+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.656, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:37:55.030820+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:00.577274+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.547, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:05.079840+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:12.649832+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 7.562, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:16.802698+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:38:21.413944+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.609, "language": "vi", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:38:23.393009+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:29.002112+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.61, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:32.286941+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:38:32.299791+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:37.419006+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.125, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:40.801039+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:45.996704+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.203, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:49.020266+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:54.323665+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.313, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:38:57.578882+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:38:57.578882+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:38:57.594460+00:00", "photo": "rabbit-white.jpg", "step": "audio_vi", "event": "end", "duration_seconds": 89.359}
+{"at": "2026-12-11T07:38:57.595616+00:00", "photo": "rabbit-white.jpg", "step": "audio_fr-FR", "event": "start"}
+{"at": "2026-12-11T07:38:57.604174+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:03.329127+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.719, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:07.546858+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:11.859544+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.312, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:13.662727+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:19.109577+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.453, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:22.341271+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:27.985941+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.641, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:32.221759+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:37.497920+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.282, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:40.594384+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:39:44.976110+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.375, "language": "fr-FR", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:39:46.712326+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:52.006485+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.297, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:39:55.288937+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:39:55.297946+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:01.134014+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.828, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:04.566612+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:10.374374+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.813, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:14.387284+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:19.498006+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.11, "language": "fr-FR", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:22.647850+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:40:22.650818+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:40:22.667188+00:00", "photo": "rabbit-white.jpg", "step": "audio_fr-FR", "event": "end", "duration_seconds": 85.079}
+{"at": "2026-12-11T07:40:22.679136+00:00", "photo": "rabbit-white.jpg", "step": "audio_es-ES", "event": "start"}
+{"at": "2026-12-11T07:40:22.692513+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:28.263485+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.578, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:32.110028+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:36.820507+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.703, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:38.742641+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:44.200473+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.469, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:47.735672+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:40:53.919102+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.188, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:00.245013+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:05.361027+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.109, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:09.215326+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:41:13.701660+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.485, "language": "es-ES", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T07:41:15.867481+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:21.625521+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.766, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:27.500405+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:41:27.528749+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:33.101090+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.562, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:39.703469+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:45.647776+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.937, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:51.453146+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:41:56.559722+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.109, "language": "es-ES", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T07:42:00.740473+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:42:00.740473+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:42:00.764346+00:00", "photo": "rabbit-white.jpg", "step": "audio_es-ES", "event": "end", "duration_seconds": 98.093}
+{"at": "2026-12-11T07:43:55.698026+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.700945+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.700945+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.711794+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.711794+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.711794+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.711794+00:00", "photo": "rabbit-white.jpg", "step": "back_translation_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.728128+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "resume_hit"}
+{"at": "2026-12-11T07:43:55.728128+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "start"}
+{"at": "2026-12-11T07:43:55.742155+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:43:55.742155+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:43:55.742155+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:43:55.742155+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:43:55.757972+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:43:55.757972+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:43:55.767276+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:43:55.767276+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:43:55.771285+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:43:55.776916+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:43:55.780925+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:43:55.782928+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:43:55.785158+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:43:55.789550+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "end", "duration_seconds": 0.063}
+{"at": "2026-12-11T07:43:55.789550+00:00", "photo": "rabbit-white.jpg", "step": "audio_vi", "event": "start"}
+{"at": "2026-12-11T07:43:55.805223+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:43:55.805223+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:43:55.805223+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:43:55.805223+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:43:55.821029+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:43:55.821029+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:43:55.821029+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:43:55.821029+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:43:55.836885+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:43:55.836885+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:43:55.836885+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:43:55.836885+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:43:55.836885+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:43:55.852668+00:00", "photo": "rabbit-white.jpg", "step": "audio_vi", "event": "end", "duration_seconds": 0.062}
+{"at": "2026-12-11T07:43:55.852668+00:00", "photo": "rabbit-white.jpg", "step": "audio_fr-FR", "event": "start"}
+{"at": "2026-12-11T07:43:55.868463+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:43:55.868463+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:44:03.701961+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:44:03.701961+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:44:03.718114+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:44:03.718114+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:44:03.718114+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:44:03.718114+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:44:07.357603+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:44:07.357603+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:44:07.357603+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:44:07.357603+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:44:07.357603+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:44:11.704515+00:00", "photo": "rabbit-white.jpg", "step": "audio_fr-FR", "event": "end", "duration_seconds": 15.86}
+{"at": "2026-12-11T07:44:11.708642+00:00", "photo": "rabbit-white.jpg", "step": "audio_es-ES", "event": "start"}
+{"at": "2026-12-11T07:44:11.712656+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:44:11.714664+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:44:11.714664+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:44:11.728537+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:44:11.734564+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:44:11.734564+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:44:11.734564+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:44:11.744391+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:44:11.748405+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:44:11.752414+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:44:11.754419+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:44:11.756426+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:44:11.758431+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:44:11.763093+00:00", "photo": "rabbit-white.jpg", "step": "audio_es-ES", "event": "end", "duration_seconds": 0.062}
+{"at": "2026-12-11T07:47:17.121743+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.125090+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.128862+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.131973+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.135292+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.139293+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.140293+00:00", "photo": "rabbit-white.jpg", "step": "back_translation_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.142293+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.149359+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.157937+00:00", "photo": "rabbit-white.jpg", "step": "audio_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.164793+00:00", "photo": "rabbit-white.jpg", "step": "audio_fr-FR", "event": "resume_hit"}
+{"at": "2026-12-11T07:47:17.169509+00:00", "photo": "rabbit-white.jpg", "step": "audio_es-ES", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.223617+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.224623+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.224623+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.232931+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.232931+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.238173+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.238173+00:00", "photo": "rabbit-white.jpg", "step": "back_translation_vi", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.246692+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "resume_hit"}
+{"at": "2026-12-11T07:50:28.246692+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "start"}
+{"at": "2026-12-11T07:50:28.252073+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:50:28.254119+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:50:28.258304+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:50:28.259177+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:50:28.265253+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:50:28.266405+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:50:28.267888+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:50:28.270288+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:50:28.273247+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:50:28.275896+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:50:28.275896+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:50:28.279503+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:50:28.280222+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:50:28.291204+00:00", "photo": "rabbit-white.jpg", "step": "audio_en", "event": "end", "duration_seconds": 0.031}
+{"at": "2026-12-11T07:50:28.292204+00:00", "photo": "rabbit-white.jpg", "step": "audio_vi", "event": "start"}
+{"at": "2026-12-11T07:50:28.294202+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:50:28.296209+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:50:28.299209+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:50:28.299944+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:50:28.299944+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:50:28.299944+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:50:28.299944+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:50:28.299944+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:50:28.314206+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:50:28.314206+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:50:28.314206+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:50:28.321164+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:50:28.322180+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:50:28.333208+00:00", "photo": "rabbit-white.jpg", "step": "audio_vi", "event": "end", "duration_seconds": 0.047}
+{"at": "2026-12-11T07:50:28.334659+00:00", "photo": "rabbit-white.jpg", "step": "audio_fr-FR", "event": "start"}
+{"at": "2026-12-11T07:50:28.334659+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:50:28.334659+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:50:34.211790+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:50:34.218828+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:50:34.223838+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:50:34.225160+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:50:34.225160+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:50:34.225160+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:50:37.321060+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:50:37.322373+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:50:37.322373+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:50:37.328091+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:50:37.328091+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "fr-FR", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:50:40.557426+00:00", "photo": "rabbit-white.jpg", "step": "audio_fr-FR", "event": "end", "duration_seconds": 12.219}
+{"at": "2026-12-11T07:50:40.557426+00:00", "photo": "rabbit-white.jpg", "step": "audio_es-ES", "event": "start"}
+{"at": "2026-12-11T07:50:40.557426+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 1, "segment": "p1s1"}
+{"at": "2026-12-11T07:50:40.557426+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 1, "segment": "p1s2"}
+{"at": "2026-12-11T07:50:40.557426+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 2, "segment": "p2s1"}
+{"at": "2026-12-11T07:50:40.572634+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 3, "segment": "p3s1"}
+{"at": "2026-12-11T07:50:40.578257+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 4, "segment": "p4s1"}
+{"at": "2026-12-11T07:50:40.578257+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 4, "segment": "p4s2"}
+{"at": "2026-12-11T07:50:40.578257+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 5, "segment": "p5s1"}
+{"at": "2026-12-11T07:50:40.578257+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 5, "segment": "p5s2"}
+{"at": "2026-12-11T07:50:40.586504+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 6, "segment": "p6s1"}
+{"at": "2026-12-11T07:50:40.586504+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 7, "segment": "p7s1"}
+{"at": "2026-12-11T07:50:40.592058+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s1"}
+{"at": "2026-12-11T07:50:40.592058+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T07:50:40.593737+00:00", "photo": "rabbit-white.jpg", "step": "tts_cache", "event": "hit", "language": "es-ES", "page": 8, "segment": "p8s3"}
+{"at": "2026-12-11T07:50:40.602998+00:00", "photo": "rabbit-white.jpg", "step": "audio_es-ES", "event": "end", "duration_seconds": 0.046}

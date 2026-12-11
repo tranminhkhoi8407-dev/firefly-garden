@@ -1,0 +1,48 @@
+{
+  "id": "dog-brown-746a342ce5-live",
+  "mode": "live",
+  "input_name": "dog-brown.jpg",
+  "input_sha256": "746a342ce5d95168ba353cc0ad0fc19eb6de130216fe5cbf39dc27c6c08750c5",
+  "status": "complete",
+  "step": "audio_es-ES",
+  "started_at": "2026-12-11T07:50:51.009107+00:00",
+  "finished_at": "2026-12-11T07:51:11.018561+00:00",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "scan": {
+    "species": "dog",
+    "color": "brown",
+    "confidence": 0.99,
+    "reason": "Clearly visible foreground dog; dominant coat color is brown/tan with some darker facial markings. The tongue is ignored.",
+    "ambiguous_color": false,
+    "bbox": [
+      0.249,
+      0.041,
+      0.824,
+      0.999
+    ]
+  },
+  "character_file": "character.png",
+  "animation_file": "character.gif",
+  "timing_file": "timing-check.json",
+  "illustrations": {},
+  "story_files": {
+    "en": "stories/en.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json",
+    "vi": "stories/vi.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "companion_audio_file": null,
+  "bonus_failures": {
+    "translation_review_vi": "unresolved_review_findings"
+  },
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 2.19688175,
+    "calls": 344,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "provenance": "live API outputs"
+}

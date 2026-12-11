@@ -1,0 +1,45 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.6-flare",
+  "size": "1536x1024",
+  "quality": "low",
+  "seed": null,
+  "seed_supported": false,
+  "reference": "character.png",
+  "usage": {
+    "input_tokens": 1884,
+    "input_tokens_details": {
+      "image_tokens": 1536,
+      "text_tokens": 348
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 2548
+  },
+  "contexts": [
+    {
+      "page": 1,
+      "pose": "Bobo stands upright with a helpful wave; Pip points down the sunny path.",
+      "expression": "Bobo is warm and eager; Pip is cheerful and encouraging."
+    },
+    {
+      "page": 3,
+      "pose": "Bobo leans forward, head tilted to listen; Pip pauses behind him.",
+      "expression": "Bobo looks thoughtful and alert; Pip looks concerned but trusting."
+    },
+    {
+      "page": 5,
+      "pose": "Bobo braces the vine with both paws; Pip tugs the loop upward.",
+      "expression": "Bobo looks steady and kind; Pip looks focused and proud."
+    },
+    {
+      "page": 8,
+      "pose": "Bobo waves one paw; Pip gives a cheerful nod.",
+      "expression": "Both look proud, cozy, and content."
+    }
+  ],
+  "method": "Reference image editing plus visual review; frames are not claimed identical merely because a seed is fixed."
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "Single turtle character with a simple background. Black body/shell, rounded spiral shell, and a visible leaf collar accessory. Friendly neutral waving pose is valid."
+}

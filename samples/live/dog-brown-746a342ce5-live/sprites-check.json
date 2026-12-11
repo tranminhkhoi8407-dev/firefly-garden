@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 4,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "Reference and all four panels show the same brown dog with floppy ears, rounded puppy anatomy, and the muted green heart kerchief. Face design stays consistent: large eyes, dark nose, friendly smile. Panel 1 shows a raised paw wave and upright stance, matching the sunny path greeting. Panel 2 shows a forward-leaning, attentive pose with a calmer/concerned expression. Panel 3 shows both paws engaged on the vine, matching the bracing/tugging action. Panel 4 shows a raised paw wave with a cheerful, content expression. Background omission of the path, vine context, and supporting character is acceptable for this check."
+}

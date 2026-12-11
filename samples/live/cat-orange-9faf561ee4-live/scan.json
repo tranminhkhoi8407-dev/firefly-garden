@@ -1,0 +1,13 @@
+{
+  "species": "cat",
+  "color": "orange",
+  "confidence": 0.99,
+  "reason": "A clearly dominant foreground cat is visible on the couch; the smaller cat in the background does not change the main subject. Its coat is predominantly orange.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.0,
+    0.29,
+    0.61,
+    1.0
+  ]
+}

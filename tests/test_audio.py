@@ -3,8 +3,10 @@ import json
 
 import pytest
 
-from firefly.audio import VoiceProvider, wav_duration
-from firefly.config import load_config
+from firefly.audio import VoiceProvider, build_audio, wav_duration, write_wav
+from firefly.config import load_config, world
+from firefly.demo import fixture_story
+from firefly.models import Segment
 from firefly.storage import Budget, EventLog
 
 
@@ -73,3 +75,38 @@ def test_fixture_voices_have_real_events_in_four_locales():
         raw, rate, events = synthesize(text, lang, False)
         assert len(raw) > rate and events
         assert 0 <= events[0]["start"] < events[-1]["end"] <= len(raw) / (rate * 2) + 0.1
+
+
+def test_page_context_recovers_measured_words_in_short_dialogue(tmp_path):
+    config = load_config()
+    config["audio_languages"] = ["en"]
+    config["alignment"]["required"] = False
+    data = world()
+    story = fixture_story("mimi", "white", "en", data)
+    story.pages = story.pages[:1]
+    story.pages[0].segments = [
+        Segment(id="p1s1", speaker="narrator", text="Hello."),
+        Segment(id="p1s2", speaker="mimi", text="Goodbye."),
+    ]
+
+    class Voice:
+        log = EventLog(tmp_path / "events.jsonl", "test")
+
+        def synthesize(self, text, language, voice, path):
+            write_wav(path, b"\x00\x01" * 24000)
+            return {}
+
+    class Alignment:
+        def measure(self, path, language, text):
+            if text == "Hello. Goodbye.":
+                return [{"word": "Goodbye.", "start": 1.2, "end": 1.7}]
+            if text == "Hello.":
+                return [{"word": "Hello.", "start": 0.1, "end": 0.4}]
+            return []
+
+    page = build_audio({"en": story}, data, config, Voice(), tmp_path, tmp_path / "cache", Alignment()).pages[
+        0
+    ]
+    assert page.alignment_coverage == 1
+    assert page.timing_source == "whisper_segment_and_page"
+    assert [(word.index, word.start, word.end) for word in page.words] == [(0, 0.1, 0.4), (1, 1.2, 1.7)]

@@ -180,7 +180,9 @@ class VoiceProvider(HTTPProvider):
                                         "tts_api",
                                         "incomplete",
                                         language=language,
-                                        reason=reason if reason in {"max_output_tokens", "content_filter"} else "other",
+                                        reason=reason
+                                        if reason in {"max_output_tokens", "content_filter"}
+                                        else "other",
                                         pcm_bytes=len(raw),
                                     )
                                     if response.get("status") == "incomplete" and reason != "content_filter":
@@ -315,13 +317,18 @@ def build_audio(
     cache.mkdir(parents=True, exist_ok=True)
     out = AudioManifest(mode="live", provider=config["voice"]["provider"], pages=[])
     voice_cfg = config["voice"]
+    alignment_config = config["alignment"]
+    segment_alignment_key = digest({k: v for k, v in alignment_config.items() if k != "fallback_model"})[:12]
+    page_aligners = [aligner]
+    if fallback_model := alignment_config.get("fallback_model"):
+        page_aligners.append(Aligner({**alignment_config, "model": fallback_model}))
     native_cast = voice_cfg["provider"] == "openai_realtime" and config["bonuses"]["character_voices"]
     for language in config["audio_languages"]:
         story = stories[language]
         for page in story.pages:
             chunks, timings, spoken_parts, voices = [], [], [], []
             offset, index_offset = 0.0, 0
-            coverage_parts = []
+            segment_windows = {}
             for segment in page.segments:
                 spoken = prepare(segment.text, language, world)
                 voice = (
@@ -373,9 +380,7 @@ def build_audio(
                         raise ValueError("Expected 24kHz audio")
                     chunks.append(f.readframes(f.getnframes()))
                 if config["bonuses"]["word_timing"]:
-                    alignment_file = cache / (
-                        cache_key + "-" + digest(config["alignment"])[:12] + "-alignment.json"
-                    )
+                    alignment_file = cache / (cache_key + "-" + segment_alignment_key + "-alignment.json")
                     try:
                         if alignment_file.exists():
                             measured = json.loads(alignment_file.read_text(encoding="utf-8"))
@@ -395,7 +400,8 @@ def build_audio(
                         raise ValueError(
                             f"Measured word alignment coverage {coverage:.0%} below 80% on {language} page {page.number}"
                         )
-                    coverage_parts.append((coverage, len(spoken.display_words)))
+                    for index in range(index_offset, index_offset + len(spoken.display_words)):
+                        segment_windows[index] = (offset, offset + duration)
                 offset += duration
                 index_offset += len(spoken.display_words)
                 spoken_parts.append(spoken.text)
@@ -403,7 +409,36 @@ def build_audio(
             destination = folder / f"audio/{language}/page-{page.number:02}{suffix}.wav"
             write_wav(destination, b"".join(chunks))
             duration = wav_duration(destination)
-            coverage = sum(c * n for c, n in coverage_parts) / max(1, sum(n for _, n in coverage_parts))
+            expected = {i for i, word in enumerate(page.text.split()) if any(char.isalnum() for char in word)}
+            timed = {row["index"]: row for row in timings if 0 <= row["start"] < row["end"] <= duration}
+            recovered = False
+            if config["bonuses"]["word_timing"] and expected - timed.keys():
+                # A short dialogue can confuse the decoder in isolation. Use the actual
+                # page waveform for context and keep existing segment-level intervals.
+                spoken_page = prepare(page.text, language, world)
+                for page_aligner in page_aligners:
+                    if not (expected - timed.keys()):
+                        break
+                    try:
+                        page_measured = page_aligner.measure(destination, language, spoken_page.text)
+                        page_words, _ = map_measured_words(spoken_page, page_measured)
+                    except Exception:
+                        voice_provider.log.event(
+                            "alignment", "page_unavailable", language=language, page=page.number
+                        )
+                        continue
+                    for row in page_words:
+                        index = row["index"]
+                        if index in timed or index not in expected:
+                            continue
+                        left, right = segment_windows[index]
+                        if left - 0.15 <= row["start"] < row["end"] <= min(right + 0.15, duration):
+                            timed[index] = row
+                            recovered = True
+            coverage = len(expected & timed.keys()) / max(1, len(expected))
+            timing_source = "unavailable"
+            if timed:
+                timing_source = "whisper_segment_and_page" if recovered else "whisper_measured"
             out.pages.append(
                 AudioPage(
                     page=page.number,
@@ -413,8 +448,8 @@ def build_audio(
                     file=destination.relative_to(folder).as_posix(),
                     duration=duration,
                     voices=voices,
-                    words=[WordTiming(**w) for w in timings],
-                    timing_source="whisper_measured" if timings else "unavailable",
+                    words=[WordTiming(**timed[i]) for i in sorted(timed)],
+                    timing_source=timing_source,
                     alignment_coverage=coverage,
                     valid=True,
                 )

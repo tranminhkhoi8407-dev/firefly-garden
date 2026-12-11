@@ -4,6 +4,8 @@ Use the local results page with audio; a video is optional under the brief. Clea
 
 The offline garden has one prepared eight-page book per friend, with local eSpeak recordings in all four languages. `python scripts/verify_samples.py` decodes and verifies the packaged copies. Use `python scripts/export_demo.py --offline` to rebuild missing books without paid narration.
 
+For the submission walkthrough, open **Tủ sách của bé** (Bookshelf) and pick one of the three [live results](RESULTS.md#three-complete-live-results). The bundled results play without a key and include the original run events, identity review and toy voice manifest. The reviewer can open the standalone viewer or download the ZIP in the adult inspector.
+
 | Time | Show | Explain |
 |---|---|---|
 | 0:00-0:30 | Garden, five characters, skip/replay intro | Photo-to-story for ages 5-7; each friend has a value and a useful skill |

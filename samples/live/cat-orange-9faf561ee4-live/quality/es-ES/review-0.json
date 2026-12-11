@@ -1,0 +1,27 @@
+{
+  "round": 0,
+  "version": "version-0.json",
+  "passed": false,
+  "deterministic_issues": [
+    {
+      "code": "identity",
+      "page": 0,
+      "detail": "Main species/color does not match canonical input",
+      "group": "requirements"
+    },
+    {
+      "code": "source_identity",
+      "page": 0,
+      "detail": "Translation changed source identity",
+      "group": "faithful"
+    },
+    {
+      "code": "immutable_identity",
+      "page": 0,
+      "detail": "Restore locale/main/support/species/color: ('es-ES', 'nori', 'pip', 'cat', 'orange')",
+      "group": "accurate_consistent"
+    }
+  ],
+  "semantic_review": null,
+  "kind": "live_review"
+}
