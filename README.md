@@ -97,7 +97,11 @@ python scripts/setup_worker.py
 
 This creates `.venv` if needed, installs pinned runtime/CPU YOLO packages and downloads weights into `outputs/.cache/models/`. It makes no paid API call. Doctor still reports a missing key until you set `OPENAI_API_KEY` locally. `npm run dev` remains the web launch command.
 
-New web journeys use `config/web.json`: local YOLO, reference-photo appearance review, OpenAI image editing, bounded story/translation review, and cached EN/VI page audio. The worker pauses after character generation so the child can name the animal. `/api/journeys/capabilities` checks prerequisites without paid requests. The full CLI uses the same pipeline without the interactive naming pause:
+New web journeys use `config/web.json`: local YOLO, reference-photo appearance review, OpenAI image editing, bounded story/translation review, and cached EN/VI page audio. The worker pauses after character generation so the child can name the animal. `/api/journeys/capabilities` checks prerequisites without paid requests.
+
+The startup log's `mode: demo` describes the prepared-book service. New photo journeys independently use the live web profile unless `FIREFLY_JOURNEY_CONFIG` selects a demo profile; check the adult setup panel for that journey capability.
+
+The full CLI uses the same pipeline without the interactive naming pause:
 
 ```powershell
 .venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/web.json --output outputs/live
