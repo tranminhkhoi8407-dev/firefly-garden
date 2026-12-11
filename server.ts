@@ -437,6 +437,10 @@ function estimateVoiceAuditionCost(provider: string, model: string, text: string
 }
 
 async function startServer() {
+  const distDir = path.join(ROOT, "frontend/dist");
+  if (process.env.NODE_ENV === "production" && !fs.existsSync(path.join(distDir, "index.html"))) {
+    throw new Error("Frontend build not found. Run npm run build before npm start, or use npm run dev.");
+  }
   const config = loadConfig();
   const outputDir = path.resolve(
     process.env.FIREFLY_OUTPUT || path.join(ROOT, "outputs", config.mode),
@@ -1711,7 +1715,6 @@ async function startServer() {
   };
 
   if (process.env.NODE_ENV === "production") {
-    const distDir = path.join(ROOT, "frontend/dist");
     app.use(express.static(distDir));
     app.use((req: Request, res: Response, next: NextFunction) => {
       if (!isSpaHtmlRequest(req)) {
@@ -1753,9 +1756,20 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, HOST, () => {
-    console.log(`Firefly Garden server listening on http://${HOST}:${PORT} (mode: ${config.mode})`);
+  const server = app.listen(PORT, HOST, () => {
+    const address = server.address();
+    const port = address && typeof address === "object" ? address.port : PORT;
+    console.log(`Firefly Garden server listening on http://localhost:${port} (mode: ${config.mode})`);
+  });
+  server.on("error", (error: NodeJS.ErrnoException) => {
+    console.error(error.code === "EADDRINUSE"
+      ? `Port ${PORT} is already in use. Stop the other server or set PORT to another port (see README.md).`
+      : `Could not start Firefly Garden: ${error.message}`);
+    process.exit(1);
   });
 }
 
-void startServer();
+void startServer().catch((error: unknown) => {
+  console.error(`Could not start Firefly Garden: ${error instanceof Error ? error.message : String(error)}`);
+  process.exit(1);
+});

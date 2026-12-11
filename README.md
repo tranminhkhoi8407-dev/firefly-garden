@@ -1,167 +1,111 @@
 # Firefly Garden · Đom Đóm
 
-Development voice audition tool: [R4A Voice Studio](docs/r4a/README.md), served separately at `/voice-studio.html`. It uses saved genuine references, labels ungenerated candidates and records local preferences without paid generation. See the [Voice Bible](VOICE-BIBLE.md) before approving casting or further API costs.
+A picture-book garden for children aged 5–7: choose an animal photo, open a prepared adventure, read in four languages and listen page by page. **Candidate:** Trần Minh Khôi. AI assistance is disclosed in [AI_TOOLS.md](AI_TOOLS.md).
 
-A photo becomes a picture-book friend, an eight-page adventure, four translations and page-by-page narration. Designed for children aged 5-7: large choices, a short skippable prologue, contextual help and automatic page turning. Adults get uploads, run diagnostics and downloadable evidence.
-
-**Candidate:** Trần Minh Khôi. **Status:** the complete local demo is runnable and browser-tested. Live AI adapters and every bonus path are implemented, but live model quality, scan accuracy and paid usage are **not yet measured**. Add a local API key and follow the live verification steps before submitting this as a completed AI run. See [current evidence](docs/STATUS.md) and [AI tools declaration](AI_TOOLS.md).
+This checkout runs **Node.js + Express + React/Vite**. The older Python CLI, `firefly/`, `pyproject.toml`, `scripts/bootstrap.py` and Python test scripts are absent from this version. Follow the commands below; the Python commands retained in older evidence documents do not start this checkout. See the [runtime compatibility audit](docs/COMPATIBILITY-AUDIT.md).
 
 ![Firefly Garden](docs/screenshots/home-desktop.webp)
 
-## Run locally
+## Chạy trên Windows / Run locally
 
-Requires **Python 3.11+** (verified with 3.12 on Windows x64) and **Node.js 22.12+ or 24 LTS**, with npm. From this repository:
+Requires **Node.js 22.12+ within version 22, or Node.js 24+**, with npm. This checkout was checked with Node.js 24.15.0 on Windows. Python and Bun are not required to read the bundled demo books.
 
-```powershell
-python scripts/bootstrap.py
-```
-
-Open **http://127.0.0.1:8000**. Setup creates `.venv`, installs the recorded dependency versions, builds React and starts a local server. Bundled samples work without an API key and make **zero paid requests**. After the first setup, `python scripts/bootstrap.py --no-install` launches the existing build.
-
-Manual setup, Windows PowerShell:
+Open PowerShell in the repository root (the folder containing `server.ts` and `package.json`):
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.lock
-.venv\Scripts\python.exe -m pip install -e . --no-deps
-Set-Location frontend
+cd C:\Users\Admin\Desktop\game
 npm ci
-npm run build
-Set-Location ..
-.venv\Scripts\python.exe -m firefly serve --config config/demo.json
+npm run dev
 ```
 
-On macOS/Linux, use `.venv/bin/python` instead of `.venv\Scripts\python.exe`. The source checkout is the supported installation layout because prompts, configuration and artwork live alongside the package. `pip install -e '.[dev,demo,browser]'` is an alternative for development.
+Open **http://localhost:3000**. Keep the terminal running. Stop the server with **Ctrl+C**. On later launches, only run `npm run dev`; repeat `npm ci` after dependency changes or on a fresh checkout.
 
-Offline character selection opens a matching **prepared, authored demo book**. Mimi, Nori, Bobo, Lulu and Tilo each have an eight-page book and recorded eSpeak audio in all four languages. Readiness checks the input hash, story files and audio files before offering a book. Use live mode below to generate a story from a new photo.
+The Express server serves both the API and Vite frontend on the same port. Install dependencies at the **repository root**, not inside `frontend/`. The root `package-lock.json` records the current complete app dependencies; `frontend/package-lock.json` and `bun.lock` are older import artifacts.
 
-## Run the real AI pipeline
+For the bundled demo, leave API keys empty. Enter a name or skip the welcome screen, choose a sample photo, then open its prepared book. These are authored fixtures with recorded audio; they do not demonstrate live AI generation or recognition accuracy. No paid request is needed for this flow.
 
-Copy `.env.example` to `.env`, then set `OPENAI_API_KEY` **locally**. The key is read only by Python; never paste it into the browser, source code or a commit. Optional Azure and compatible-endpoint variables are documented in the example.
+The current reader excludes legacy eSpeak clips and uses browser speech when a preferred recording or optional API voice is unavailable. Listening therefore depends on the browser/OS having a voice for the selected language; the included eSpeak files remain available in book downloads and through the API. Opening and reading the sample books requires no speech provider.
+
+## Run a production build locally
+
+```powershell
+npm run build
+npm start
+```
+
+Open the same **http://localhost:3000**. `npm start` works in PowerShell, cmd and macOS/Linux shells. Rebuild after editing the frontend. If a build is missing, the server reports the required command instead of serving an empty site.
+
+## Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| `'tsx' is not recognized` or a missing package | Run `npm ci` at the repository root, then `npm run dev`. |
+| `npm ci` reports `EPERM` on `esbuild.exe` | Stop the running development server with Ctrl+C before reinstalling dependencies, then run `npm ci` again. |
+| `npm ci` cannot find `package.json` or a matching lockfile | Check that the terminal is in the root folder containing `server.ts`, then update to this revision. |
+| PowerShell blocks `npm.ps1` | Use `npm.cmd ci` and `npm.cmd run dev` (or `npm.cmd start` for a built app). |
+| `node` / `npm` is not recognized | Install the required Node.js version and reopen the terminal. |
+| `NODE_ENV` is not recognized | Use this revision's `npm start`; the production launcher sets the variable inside Node. |
+| Port 3000 is already in use | Stop the previous server with Ctrl+C, or use another port as shown below. |
+| `Frontend build not found` | Run `npm run build` before `npm start`, or use `npm run dev`. |
+| `scripts/bootstrap.py` / `firefly` not found | Those belong to the earlier Python checkout. Use the root npm commands above. |
+
+Choose another port in PowerShell:
+
+```powershell
+$env:PORT = "3001"
+npm run dev
+```
+
+Then open **http://localhost:3001**. For a built app, use `npm start` in place of `npm run dev`. `Remove-Item Env:PORT` restores the default for subsequent launches in that terminal.
+
+## Verify this checkout
+
+```powershell
+npm run lint
+npm run build
+npm test
+```
+
+`lint` checks server and frontend TypeScript. `build` produces `frontend/dist/`. The Node startup tests launch development and production servers on temporary ports, check the homepage and Voice Studio, submit an offline demo job, load its four-language book and fetch a real audio file. They use temporary output folders and empty provider keys. Build before running the tests.
+
+Useful pages:
+
+- Main app: http://localhost:3000/
+- Voice auditions: http://localhost:3000/voice-studio.html
+- Recorded voice references: http://localhost:3000/voices.html
+- Server health and capability flags: http://localhost:3000/api/health
+
+## Optional API configuration and current limits
+
+No `.env` is required for prepared demo playback. To configure optional live adapters, copy the template once and edit it locally:
 
 ```powershell
 Copy-Item .env.example .env
-.venv\Scripts\python.exe -m pip install -r requirements-alignment.lock
-.venv\Scripts\python.exe -m firefly doctor --config config/submission.json --prepare-alignment
 ```
 
-`doctor` makes no paid request. It checks credentials and local prerequisites; it cannot certify account/model access or speech quality. `--prepare-alignment` downloads/loads local Whisper weights into `outputs/.cache/whisper` before paid work; a missing API key is still reported separately. Otherwise the weights download on first use. The bundled `imageio-ffmpeg` wheel provides ffmpeg when it is absent from PATH.
+Do not overwrite an existing `.env`. Restart the server after changing environment variables. Keys are read by the server and must never be committed or put in frontend code. `.env` and runtime output folders are ignored by Git.
 
-First run **one** photo to check species/color, character identity, every language and pronunciation before spending on a batch:
+The current server exposes optional scan and voice adapters. **The full live story/image batch worker is not included in this checkout**: `/api/health` reports `live_batch_worker: false`, and live generation jobs return an explicit 503. Adding a key does not restore that worker. Leave `FIREFLY_CONFIG` unset to use `config/demo.json` for the local demo.
 
-```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/submission.json --output outputs/live
-```
+With `GEMINI_API_KEY` configured, scanning a photo can invoke a paid request; use empty keys when testing the free sample flow. Voice auditions also require provider credentials and explicit confirmation. Respect the user's approximately $5 budget, estimated $4 application ceiling and reserve; provider billing remains authoritative. Preserve existing ledgers, checkpoints and audio caches.
 
-Then the required three-photo batch runs with one command; the first photo resumes:
-
-```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/submission.json --output outputs/live
-```
-
-For live uploads through the website:
-
-```powershell
-.venv\Scripts\python.exe -m firefly serve --config config/submission.json --output outputs/live
-```
-
-The default host is `127.0.0.1`. An optional `FIREFLY_ADMIN_TOKEN` protects job creation and uploads; enter it in the adult panel. The local app has no user accounts or internet deployment configuration.
-
-## Core and bonuses
-
-| Area | Implementation |
-|---|---|
-| Scan | Five species and five colors, explicit unknown, optional bounding box, confidence threshold and real evaluation command |
-| Character | Runtime image API, negative instructions, reference editing and identity review; model/size/seed support retained |
-| Animation bonuses | Four story-driven sprite frames, reference comparison and contextual pose checks; GIF export |
-| Story | Outline → eight pages → deterministic + semantic review → bounded repair; versions and reports retained |
-| Illustration bonus | An identity-aware image prompt for every page; actual page image generation is optional |
-| Translation | EN → fr-FR/es-ES/VI, canonical names, pronouns and locale punctuation; review/repair and back-translation differences |
-| Speech | Fixed narrator/main voice, distinct supporting voice, code-level pronunciation aliases, slow reading, hash cache and duration checks |
-| Speech bonuses | All four audio languages, measured word timing and synchronized highlighting |
-| Pipeline bonuses | Hash-verified checkpoints/resume; configurable text, image and speech adapters |
-| Viewer bonus | Character, page navigation, language switching and individual page audio; standalone HTML and full React reader |
-
-Detailed [rubric map](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md), [results](docs/RESULTS.md), [five-minute demo guide](docs/DEMO.md). Bonus implementation does not establish earned points; live evidence and the part-specific core threshold still matter.
-
-## Profiles and budget
-
-| Config | Purpose |
-|---|---|
-| `demo.json` | Offline playback of prepared authored fixtures; packaged eSpeak recordings or prepared narration with its own provenance; no paid requests |
-| `submission.json` | Live grading run, fixed toy voice and distinct supporting dialogue, four audio locales, reference sprites, reviews/back-translation, local Whisper small word timing |
-| `default.json`, `all-bonuses.json` | Live with the optional extra companion narration variant |
-| `alternate-text.json` | Same submission workflow with the configured LLM changed to `gpt-5.4-nano` |
-| `economy.json` | EN/VI audio, optional alignment; explicitly gives up some speech bonuses |
-| `azure.json` | Alternate real Azure Speech adapter; Azure billing is separate |
-| `compatible.json` | Alternate Responses-compatible endpoint and model from configuration |
-| `comfyui.json` | Real ComfyUI workflow adapter; local SDXL checkpoint required. Its supplied basic workflow does not use reference-image editing; do not claim the same identity guarantee as the default adapter. |
-
-The app reserves estimated cost before a request and reconciles available usage. Uncertain requests retain their reservation. Its default **$4 estimated ceiling** leaves roughly $1 of the user's $5 for reserve. Live CLI batches, web jobs and recognition evaluation share `outputs/budget-ledger.json`, even when their output folders differ. Demo ledgers stay separate. It cannot observe other applications, enforce an account-wide cap or guarantee a fixed final price. The provider dashboard is authoritative; inspect `outputs/budget-ledger.json`. Quality checks and translations finish before paid audio; cache and resume prevent unnecessary calls. Do not delete the ledger/cache to work around a budget stop.
-
-## Outputs and recovery
-
-Each input has a separate hash-based folder containing `scan.json`, `character.png`, story JSON per locale, quality versions/reviews, back-translations, illustration prompts, audio manifest/files, a standalone `viewer.html`, `events.jsonl`, `config.used.json` and checkpoints. Live sprites additionally produce `sprites.png`, identity evidence and `character.gif`.
-
-Unknown inputs are skipped kindly; other inputs continue. Invalid images and exhausted provider errors fail only that input. Transient transport/rate-limit errors retry with a bound. The CLI exits `2` on failures or an intentional interruption. Retry the **same command with the same output directory** to resume. A corrupt artifact, changed input, prompt or relevant config invalidates its checkpoint.
-
-`result.json` includes `bonus_failures`. An unavailable sprite, optional narration or retrospective translation report leaves the readable book and its core EN/VI recordings available. `timing-check.json` lists pages with missing measured intervals. A translated draft with unresolved semantic issues remains labeled for review when its structure, cast and safety checks passed.
-
-Demonstrate resume without API cost:
-
-```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/demo-espeak.json --output outputs/resume-demo --stop-after story
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg --config config/demo-espeak.json --output outputs/resume-demo
-```
-
-`resume_hit` events show reused steps. The compact copies under `samples/demo` intentionally omit checkpoints: WAVs are transcoded to MP3 for review, so these copies are presentation exports, not resumable working directories.
-
-## Verify and evaluate
-
-```powershell
-.venv\Scripts\python.exe -m pytest -q
-.venv\Scripts\python.exe -m ruff check firefly tests scripts
-.venv\Scripts\python.exe scripts/check_ui.py
-.venv\Scripts\python.exe scripts/verify_samples.py
-```
-
-The browser check uses installed Chrome/Edge on Windows. Elsewhere, first run `python -m playwright install chromium`. It launches an isolated demo server and checks real playback, word highlighting, auto-turn, locale pause, completion flowers and mobile overflow. Its screenshots and JSON report go to `.cache/ui`.
-
-To measure **real** recognition with the manually labeled test set:
-
-```powershell
-.venv\Scripts\python.exe -m firefly evaluate --config config/default.json --manifest data/photos/manifest.json --output outputs/evaluation
-```
-
-The evaluator refuses demo mode and includes API failures in denominators. Report known-species, color, joint accuracy, unknown rejection, error counts and the confusion table. Ten images are only a small diagnostic set; the 0.75 confidence threshold is uncalibrated. Expand testing and use a separate validation set before adjusting it. [Photo credits and label caveats](docs/DATA.md) include the ambiguous turtle color. Never report the fixture SHA lookup as model accuracy.
-
-To fill missing offline books with eSpeak, run `python scripts/export_demo.py --offline`. To package completed live results for offline review, run `python scripts/export_live.py`. To restore exact photo bytes, run `python scripts/fetch_photos.py`.
-
-## Project layout
+## Project layout and evidence
 
 ```text
-firefly/       Python providers, schemas, validators, pipeline, CLI and API
-config/        World, locale glossary, voices, pronunciation and adapter profiles
-prompts/       Versioned scan, story, review, repair, translation and image prompts
-frontend/      React/TypeScript reader, garden and adult diagnostics
-data/photos/   Licensed images, exact hashes, labels and provenance
-samples/demo/  Five authored books, four languages, 160 recorded page clips
-tests/         Failure, repair, resume, budget, provider and API contracts
-scripts/       Setup, photo restoration, demo export and browser checks
-docs/          Architecture, results, rubric, credits and demo instructions
+server.ts          Express API, prepared demo jobs, optional scan/voice adapters
+scripts/start.mjs  Cross-platform production launcher
+frontend/          React/TypeScript garden, reader, adult area and Voice Studio
+config/            World, languages, voices and provider profiles
+prompts/           Retained generation/review prompts
+samples/demo/      Prepared story JSON, artwork and recorded audio
+public/            Additional imported assets
+data/photos/       Labeled source photos and provenance
+tests/             Node startup and demo API smoke tests
+docs/              Requirements, architecture, historical results and art evidence
 ```
 
-Development uses meaningful feature commits under the candidate's identity, with AI assistance disclosed in [AI_TOOLS.md](AI_TOOLS.md). The recruiter's initial commit is preserved.
+The [acceptance map](docs/REQUIREMENTS.md) includes the original core and bonus requirements. [Architecture](docs/ARCHITECTURE.md), [results](docs/RESULTS.md), [status](docs/STATUS.md) and [demo guide](docs/DEMO.md) retain evidence from the earlier Python pipeline; they are not proof that its removed worker runs in this checkout. The [compatibility audit](docs/COMPATIBILITY-AUDIT.md) describes the Node import and remaining gaps.
 
-## Integrated R3 storybook
+The [R3 report](docs/r3/REPORT.md) distinguishes prepared presentation artwork from runtime AI outputs. [R4A Voice Studio](docs/r4a/README.md) and the [Voice Bible](VOICE-BIBLE.md) describe recorded references and voice casting. Ungenerated candidates remain labeled. No unexecuted API call, fabricated timing, fixture lookup or unmeasured score should be presented as live evidence.
 
-The main screen now opens directly into the garden. Choose Bobo to check and open the prepared ribbon adventure, listen in four languages, visit the approved page-4/page-6 scenes, plant the completion flower and reopen the same book from the shelf. Other pages use contextual portraits where a complete scene has not been prepared. Family settings and technical evidence have separate tabs under the clearly labeled adult entry.
-
-For a local prepared demo on the review port after building the frontend:
-
-```powershell
-.venv\Scripts\python.exe -m firefly serve --port 8140 --config config/demo-espeak.json --output outputs/r3-preview
-.venv\Scripts\python.exe scripts/check_ui.py --url http://127.0.0.1:8140
-```
-
-This configuration plays authored, recorded eSpeak fixtures without a paid generation request. R3 does not replace live pipeline outputs with branding assets. [R3 verification, measurements, provenance and remaining scope](docs/r3/REPORT.md) distinguish the integrated presentation from automated AI evidence. The R3 task intentionally leaves changes uncommitted and stops before R4.
+Development uses the candidate's verified Git identity and preserves the recruiter's initial commit, with AI assistance disclosed in [AI_TOOLS.md](AI_TOOLS.md).
