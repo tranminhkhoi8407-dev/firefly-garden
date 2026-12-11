@@ -1,0 +1,615 @@
+{
+  "title": "El Gran Festival de Luciérnagas & La Sinfonía del Jardín",
+  "language": "es-ES",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "all_friends",
+  "color": "golden",
+  "pages": [
+    {
+      "number": 1,
+      "part": "chapter_1",
+      "area_id": "flower_meadow",
+      "move_reason": "Journey milestone page 1",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "En Prado de las Flores bajo el atardecer, Ardilla Pip y Conejita Mimi encontraron la Linterna Estrella para el gran Festival de Luciérnagas."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 1, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "chapter_1",
+      "area_id": "flower_meadow",
+      "move_reason": "Journey milestone page 2",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "pip",
+          "text": "¡Oh no, el mapa salió volando!"
+        },
+        {
+          "id": "p2s2",
+          "speaker": "narrator",
+          "text": "Una ráfaga llevó el mapa hacia una roca resbaladiza al otro lado del arroyo. La corriente rápida asustaba a Pip."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 2, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "worried"
+    },
+    {
+      "number": 3,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 3",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "mimi",
+          "text": "¡Vamos a intentarlo!"
+        },
+        {
+          "id": "p3s2",
+          "speaker": "narrator",
+          "text": "Conejita Mimi movió sus largas orejas, respiró hondo y sonrió. Ser valiente es dar un paso adelante aunque el corazón lata deprisa."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 3, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 4,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 4",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Conejita Mimi tomó impulso. Con un salto ágil y certero, cruzó el agua y aterrizó suavemente sobre la roca verde."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 4, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 5,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 5",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "mimi",
+          "text": "¡Tengo el mapa, Pip!"
+        },
+        {
+          "id": "p5s2",
+          "speaker": "narrator",
+          "text": "Mimi enrolló el mapa con cuidado. Pip aplaudió encantado el salto valiente de su amiga conejita blanca."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 5, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 6,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 6",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Los dos amigos sonrieron felices. El valor de Mimi había encendido la primera chispa de alegría para la gran aventura."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 6, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 7,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 7",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Mimi y Pip subieron a Colina del Viento. Las cañas doradas se mecían, trayendo un silbido misterioso como de flauta partida."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 7, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "curious"
+    },
+    {
+      "number": 8,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 8",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Gato Nori apareció con una lupa de hoja. Sus ojos ámbar examinaban cada brizna inclinada y cada huella en el camino."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 8, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 9,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 9",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "nori",
+          "text": "¡A ver, a ver!"
+        },
+        {
+          "id": "p9s2",
+          "speaker": "narrator",
+          "text": "Nori movió su colita naranja: ¡Cada murmullo del jardín guarda un secreto si miramos con atención!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 9, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 10,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 10",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "narrator",
+          "text": "Con paciencia, Nori descubrió granos de polen brillante que giraban hacia una caña de bambú hueca entre las rocas."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 10, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 11,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 11",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Era la Flauta Mágica del Viento – el instrumento de apertura de la fiesta, tapada por una hojita de arce seca."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 11, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "hopeful"
+    },
+    {
+      "number": 12,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 12",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p12s1",
+          "speaker": "narrator",
+          "text": "Con su patita suave, Nori quitó la hoja. El viento sopló por el bambú en una melodía cristalina. ¡La curiosidad abrió las puertas del asombro!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 12, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 13,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 13",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p13s1",
+          "speaker": "narrator",
+          "text": "Los amigos cruzaron la Puerta de las Hojas hacia el Bosque Antiguo. En una zanja profunda con espinas, alguien susurraba con angustia."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 13, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "curious"
+    },
+    {
+      "number": 14,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 14",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p14s1",
+          "speaker": "narrator",
+          "text": "Una familia de hormigas estaba atrapada por un derrumbe en su caminito. No podían cruzar las espinas con su bolsa de Semillas Brillantes."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 14, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "worried"
+    },
+    {
+      "number": 15,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 15",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p15s1",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        },
+        {
+          "id": "p15s2",
+          "speaker": "narrator",
+          "text": "Perrito Bobo se acercó con ternura y su pañuelo verde: ¡Su problema también es el nuestro!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 15, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 16,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 16",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p16s1",
+          "speaker": "narrator",
+          "text": "Bobo se recostó con suavidad para servir de apoyo seguro. Pip y Mimi colocaron ramitas y paja dorada formando un puente firme."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 16, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "focused"
+    },
+    {
+      "number": 17,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 17",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p17s1",
+          "speaker": "narrator",
+          "text": "Las hormiguitas cruzaron el puente en fila llena de alegría. ¡Todas las semillas brillantes llegaron intactas!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 17, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking home",
+      "expression": "relieved"
+    },
+    {
+      "number": 18,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 18",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p18s1",
+          "speaker": "narrator",
+          "text": "Las hormiguitas regalaron a Bobo una Campanita de Plata. ¡La bondad sincera llenó de calidez todo el bosque!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 18, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 19,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 19",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p19s1",
+          "speaker": "narrator",
+          "text": "Los amigos llegaron al Estanque de Lotos. Salía la luna, pero campanitas, linternas y bolsas pesaban demasiado para subirlas a pie."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 19, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 20,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 20",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p20s1",
+          "speaker": "narrator",
+          "text": "Patita Lulu nadaba contenta, inclinando su piquito amarillo para examinar cáscaras de coco secas, cañas y plantas flotantes."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 20, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "curious"
+    },
+    {
+      "number": 21,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 21",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p21s1",
+          "speaker": "lulu",
+          "text": "¡Tengo una idea genial!"
+        },
+        {
+          "id": "p21s2",
+          "speaker": "narrator",
+          "text": "Lulu batió las alitas con alegría: ¡Estas hojas y cañas caídas son tesoros para construir un carruaje flotante!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 21, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "greeting",
+      "expression": "hopeful"
+    },
+    {
+      "number": 22,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 22",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p22s1",
+          "speaker": "narrator",
+          "text": "Con gran ingenio, Lulu trenzó tallos de loto como cuerdas y unió cáscaras de coco en un carruaje liviano y flotante."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 22, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 23,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 23",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p23s1",
+          "speaker": "narrator",
+          "text": "¡El Barco-Carruaje de Loto estaba listo! Todos los instrumentos y linternas se cargaron con suavidad, deslizándose como nubes en el agua."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 23, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 24,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 24",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p24s1",
+          "speaker": "narrator",
+          "text": "Todos aplaudieron a Lulu con admiración. ¡La creatividad convierte las cosas sencillas de la naturaleza en soluciones mágicas!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 24, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 25,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 25",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p25s1",
+          "speaker": "narrator",
+          "text": "Los amigos llegaron al pie del Gran Roble de las Luciérnagas. Raíces gigantes con musgo subían en cientos de peldaños hacia el cielo nocturno."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 25, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "curious"
+    },
+    {
+      "number": 26,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 26",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p26s1",
+          "speaker": "narrator",
+          "text": "La brisa nocturna refrescó y las patitas se sintieron cansadas tras el largo día. Pip suspiró mirando la copa tan alta en el cielo."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 26, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "worried"
+    },
+    {
+      "number": 27,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 27",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p27s1",
+          "speaker": "tilo",
+          "text": "¡Paso a paso!"
+        },
+        {
+          "id": "p27s2",
+          "speaker": "narrator",
+          "text": "Tortuga Tilo sonrió con serenidad y su fuerte caparazón: ¡La constancia es nuestra mayor fuerza! No hace falta correr, solo no rendirse."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 27, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 28,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 28",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p28s1",
+          "speaker": "narrator",
+          "text": "Tilo llevó a Pip sobre su caparazón seguro. Mimi, Nori, Bobo y Lulu se tomaron de las manos, siguiendo ese ritmo firme y tranquilo."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 28, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 29,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 29",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p29s1",
+          "speaker": "narrator",
+          "text": "¡Paso a paso, los cinco amigos coronaron la Gran Cima! Juntos alzaron bien alto la radiante Linterna Estrella y la campanita de plata."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 29, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 30,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 30",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p30s1",
+          "speaker": "narrator",
+          "text": "¡Todo el jardín brilló en oro y estrellas! Miles de luciérnagas iluminaron la noche. La flauta de Nori, la campana de Bobo, el ingenio de Lulu, el salto de Mimi y la paciencia de Tilo se unieron en la Gran Sinfonía de las Luciérnagas!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 30, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    }
+  ]
+}

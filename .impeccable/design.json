@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T17:50:01.207566+00:00",
+  "generatedAt": "2026-12-11T16:46:32.751222+00:00",
   "title": "Design System: Firefly Garden / Đom Đóm",
   "extensions": {
     "colorMeta": {
@@ -8,182 +8,375 @@
         "role": "neutral",
         "displayName": "Warm Paper",
         "tonalRamp": [
-          "oklch(15% 0.0082 91.48)",
-          "oklch(27% 0.0082 91.48)",
-          "oklch(38% 0.0082 91.48)",
+          "oklch(15% 0.0033 91.48)",
+          "oklch(27% 0.0057 91.48)",
+          "oklch(38% 0.0074 91.48)",
           "oklch(50% 0.0082 91.48)",
           "oklch(61% 0.0082 91.48)",
-          "oklch(73% 0.0082 91.48)",
-          "oklch(84% 0.0082 91.48)",
-          "oklch(95% 0.0082 91.48)"
-        ]
+          "oklch(73% 0.0074 91.48)",
+          "oklch(84% 0.0053 91.48)",
+          "oklch(95% 0.0029 91.48)"
+        ],
+        "canonical": "#faf8f2"
       },
       "leaf": {
         "role": "primary",
         "displayName": "Deep Leaf",
         "tonalRamp": [
-          "oklch(15% 0.0524 163.82)",
-          "oklch(27% 0.0524 163.82)",
-          "oklch(38% 0.0524 163.82)",
+          "oklch(15% 0.0210 163.82)",
+          "oklch(27% 0.0367 163.82)",
+          "oklch(38% 0.0472 163.82)",
           "oklch(50% 0.0524 163.82)",
           "oklch(61% 0.0524 163.82)",
-          "oklch(73% 0.0524 163.82)",
-          "oklch(84% 0.0524 163.82)",
-          "oklch(95% 0.0524 163.82)"
-        ]
+          "oklch(73% 0.0472 163.82)",
+          "oklch(84% 0.0341 163.82)",
+          "oklch(95% 0.0183 163.82)"
+        ],
+        "canonical": "#315746"
       },
       "ink": {
         "role": "neutral",
         "displayName": "Forest Ink",
         "tonalRamp": [
-          "oklch(15% 0.0387 160.76)",
-          "oklch(27% 0.0387 160.76)",
-          "oklch(38% 0.0387 160.76)",
+          "oklch(15% 0.0155 160.76)",
+          "oklch(27% 0.0271 160.76)",
+          "oklch(38% 0.0348 160.76)",
           "oklch(50% 0.0387 160.76)",
           "oklch(61% 0.0387 160.76)",
-          "oklch(73% 0.0387 160.76)",
-          "oklch(84% 0.0387 160.76)",
-          "oklch(95% 0.0387 160.76)"
-        ]
+          "oklch(73% 0.0348 160.76)",
+          "oklch(84% 0.0252 160.76)",
+          "oklch(95% 0.0135 160.76)"
+        ],
+        "canonical": "#263f32"
       },
       "soft": {
         "role": "neutral",
         "displayName": "Quiet Woodland Ink",
         "tonalRamp": [
-          "oklch(15% 0.0371 143.60)",
-          "oklch(27% 0.0371 143.60)",
-          "oklch(38% 0.0371 143.60)",
+          "oklch(15% 0.0148 143.60)",
+          "oklch(27% 0.0260 143.60)",
+          "oklch(38% 0.0334 143.60)",
           "oklch(50% 0.0371 143.60)",
           "oklch(61% 0.0371 143.60)",
-          "oklch(73% 0.0371 143.60)",
-          "oklch(84% 0.0371 143.60)",
-          "oklch(95% 0.0371 143.60)"
-        ]
+          "oklch(73% 0.0334 143.60)",
+          "oklch(84% 0.0241 143.60)",
+          "oklch(95% 0.0130 143.60)"
+        ],
+        "canonical": "#526451"
       },
       "line": {
         "role": "neutral",
         "displayName": "Soft Leaf Line",
         "tonalRamp": [
-          "oklch(15% 0.0191 130.20)",
-          "oklch(27% 0.0191 130.20)",
-          "oklch(38% 0.0191 130.20)",
+          "oklch(15% 0.0076 130.20)",
+          "oklch(27% 0.0134 130.20)",
+          "oklch(38% 0.0172 130.20)",
           "oklch(50% 0.0191 130.20)",
           "oklch(61% 0.0191 130.20)",
-          "oklch(73% 0.0191 130.20)",
-          "oklch(84% 0.0191 130.20)",
-          "oklch(95% 0.0191 130.20)"
-        ]
+          "oklch(73% 0.0172 130.20)",
+          "oklch(84% 0.0124 130.20)",
+          "oklch(95% 0.0067 130.20)"
+        ],
+        "canonical": "#d3dacd"
       },
       "wash": {
         "role": "neutral",
         "displayName": "Pale Leaf Wash",
         "tonalRamp": [
-          "oklch(15% 0.0176 117.30)",
-          "oklch(27% 0.0176 117.30)",
-          "oklch(38% 0.0176 117.30)",
+          "oklch(15% 0.0070 117.30)",
+          "oklch(27% 0.0123 117.30)",
+          "oklch(38% 0.0158 117.30)",
           "oklch(50% 0.0176 117.30)",
           "oklch(61% 0.0176 117.30)",
-          "oklch(73% 0.0176 117.30)",
-          "oklch(84% 0.0176 117.30)",
-          "oklch(95% 0.0176 117.30)"
-        ]
+          "oklch(73% 0.0158 117.30)",
+          "oklch(84% 0.0114 117.30)",
+          "oklch(95% 0.0061 117.30)"
+        ],
+        "canonical": "#e9ecdf"
       },
       "sheet": {
         "role": "neutral",
         "displayName": "Warm Clay Sheet",
         "tonalRamp": [
-          "oklch(15% 0.0156 86.43)",
-          "oklch(27% 0.0156 86.43)",
-          "oklch(38% 0.0156 86.43)",
+          "oklch(15% 0.0063 86.43)",
+          "oklch(27% 0.0109 86.43)",
+          "oklch(38% 0.0141 86.43)",
           "oklch(50% 0.0156 86.43)",
           "oklch(61% 0.0156 86.43)",
-          "oklch(73% 0.0156 86.43)",
-          "oklch(84% 0.0156 86.43)",
-          "oklch(95% 0.0156 86.43)"
-        ]
+          "oklch(73% 0.0141 86.43)",
+          "oklch(84% 0.0102 86.43)",
+          "oklch(95% 0.0055 86.43)"
+        ],
+        "canonical": "#eee9de"
       },
       "focus": {
         "role": "neutral",
         "displayName": "Clay Focus",
         "tonalRamp": [
-          "oklch(15% 0.1054 34.43)",
-          "oklch(27% 0.1054 34.43)",
-          "oklch(38% 0.1054 34.43)",
+          "oklch(15% 0.0422 34.43)",
+          "oklch(27% 0.0738 34.43)",
+          "oklch(38% 0.0949 34.43)",
           "oklch(50% 0.1054 34.43)",
           "oklch(61% 0.1054 34.43)",
-          "oklch(73% 0.1054 34.43)",
-          "oklch(84% 0.1054 34.43)",
-          "oklch(95% 0.1054 34.43)"
-        ]
+          "oklch(73% 0.0949 34.43)",
+          "oklch(84% 0.0685 34.43)",
+          "oklch(95% 0.0369 34.43)"
+        ],
+        "canonical": "#9d513f"
       },
       "primary-on": {
         "role": "neutral",
         "displayName": "Cream Action Ink",
         "tonalRamp": [
-          "oklch(15% 0.0107 95.16)",
-          "oklch(27% 0.0107 95.16)",
-          "oklch(38% 0.0107 95.16)",
+          "oklch(15% 0.0043 95.16)",
+          "oklch(27% 0.0075 95.16)",
+          "oklch(38% 0.0097 95.16)",
           "oklch(50% 0.0107 95.16)",
           "oklch(61% 0.0107 95.16)",
-          "oklch(73% 0.0107 95.16)",
-          "oklch(84% 0.0107 95.16)",
-          "oklch(95% 0.0107 95.16)"
-        ]
+          "oklch(73% 0.0097 95.16)",
+          "oklch(84% 0.0070 95.16)",
+          "oklch(95% 0.0038 95.16)"
+        ],
+        "canonical": "#fffdf5"
       },
       "primary-hover": {
         "role": "primary",
         "displayName": "Shaded Leaf",
         "tonalRamp": [
-          "oklch(15% 0.0506 163.40)",
-          "oklch(27% 0.0506 163.40)",
-          "oklch(38% 0.0506 163.40)",
+          "oklch(15% 0.0202 163.40)",
+          "oklch(27% 0.0354 163.40)",
+          "oklch(38% 0.0455 163.40)",
           "oklch(50% 0.0506 163.40)",
           "oklch(61% 0.0506 163.40)",
-          "oklch(73% 0.0506 163.40)",
-          "oklch(84% 0.0506 163.40)",
-          "oklch(95% 0.0506 163.40)"
-        ]
+          "oklch(73% 0.0455 163.40)",
+          "oklch(84% 0.0329 163.40)",
+          "oklch(95% 0.0177 163.40)"
+        ],
+        "canonical": "#244838"
       },
       "light-fill": {
         "role": "neutral",
         "displayName": "Warm Light Fill",
         "tonalRamp": [
-          "oklch(15% 0.0208 88.72)",
-          "oklch(27% 0.0208 88.72)",
-          "oklch(38% 0.0208 88.72)",
+          "oklch(15% 0.0083 88.72)",
+          "oklch(27% 0.0146 88.72)",
+          "oklch(38% 0.0187 88.72)",
           "oklch(50% 0.0208 88.72)",
           "oklch(61% 0.0208 88.72)",
-          "oklch(73% 0.0208 88.72)",
-          "oklch(84% 0.0208 88.72)",
-          "oklch(95% 0.0208 88.72)"
-        ]
+          "oklch(73% 0.0187 88.72)",
+          "oklch(84% 0.0135 88.72)",
+          "oklch(95% 0.0073 88.72)"
+        ],
+        "canonical": "#fbf5e6"
       },
       "field-fill": {
         "role": "neutral",
         "displayName": "Field Paper",
         "tonalRamp": [
-          "oklch(15% 0.0082 91.48)",
-          "oklch(27% 0.0082 91.48)",
-          "oklch(38% 0.0082 91.48)",
+          "oklch(15% 0.0033 91.48)",
+          "oklch(27% 0.0057 91.48)",
+          "oklch(38% 0.0074 91.48)",
           "oklch(50% 0.0082 91.48)",
           "oklch(61% 0.0082 91.48)",
-          "oklch(73% 0.0082 91.48)",
-          "oklch(84% 0.0082 91.48)",
-          "oklch(95% 0.0082 91.48)"
-        ]
+          "oklch(73% 0.0074 91.48)",
+          "oklch(84% 0.0053 91.48)",
+          "oklch(95% 0.0029 91.48)"
+        ],
+        "canonical": "#fffdf7"
       },
       "field-line": {
         "role": "neutral",
         "displayName": "Field Edge",
         "tonalRamp": [
-          "oklch(15% 0.0266 123.46)",
-          "oklch(27% 0.0266 123.46)",
-          "oklch(38% 0.0266 123.46)",
+          "oklch(15% 0.0106 123.46)",
+          "oklch(27% 0.0186 123.46)",
+          "oklch(38% 0.0239 123.46)",
           "oklch(50% 0.0266 123.46)",
           "oklch(61% 0.0266 123.46)",
-          "oklch(73% 0.0266 123.46)",
-          "oklch(84% 0.0266 123.46)",
-          "oklch(95% 0.0266 123.46)"
+          "oklch(73% 0.0239 123.46)",
+          "oklch(84% 0.0173 123.46)",
+          "oklch(95% 0.0093 123.46)"
+        ],
+        "canonical": "#d8dfcc"
+      },
+      "entry-paper": {
+        "role": "neutral",
+        "displayName": "Entry Paper",
+        "canonical": "#fcf8ef",
+        "tonalRamp": [
+          "oklch(15% 0.0051 86.83)",
+          "oklch(27% 0.0088 86.83)",
+          "oklch(38% 0.0114 86.83)",
+          "oklch(50% 0.0126 86.83)",
+          "oklch(61% 0.0126 86.83)",
+          "oklch(73% 0.0114 86.83)",
+          "oklch(84% 0.0082 86.83)",
+          "oklch(95% 0.0044 86.83)"
+        ]
+      },
+      "entry-ink": {
+        "role": "neutral",
+        "displayName": "Entry Forest Ink",
+        "canonical": "#183c2a",
+        "tonalRamp": [
+          "oklch(15% 0.0212 159.54)",
+          "oklch(27% 0.0371 159.54)",
+          "oklch(38% 0.0477 159.54)",
+          "oklch(50% 0.0531 159.54)",
+          "oklch(61% 0.0531 159.54)",
+          "oklch(73% 0.0477 159.54)",
+          "oklch(84% 0.0345 159.54)",
+          "oklch(95% 0.0186 159.54)"
+        ]
+      },
+      "entry-soft": {
+        "role": "neutral",
+        "displayName": "Entry Quiet Ink",
+        "canonical": "#53614e",
+        "tonalRamp": [
+          "oklch(15% 0.0138 137.48)",
+          "oklch(27% 0.0242 137.48)",
+          "oklch(38% 0.0311 137.48)",
+          "oklch(50% 0.0345 137.48)",
+          "oklch(61% 0.0345 137.48)",
+          "oklch(73% 0.0311 137.48)",
+          "oklch(84% 0.0224 137.48)",
+          "oklch(95% 0.0121 137.48)"
+        ]
+      },
+      "entry-leaf": {
+        "role": "primary",
+        "displayName": "Entry Leaf",
+        "canonical": "#315d38",
+        "tonalRamp": [
+          "oklch(15% 0.0311 147.77)",
+          "oklch(27% 0.0545 147.77)",
+          "oklch(38% 0.0701 147.77)",
+          "oklch(50% 0.0778 147.77)",
+          "oklch(61% 0.0778 147.77)",
+          "oklch(73% 0.0701 147.77)",
+          "oklch(84% 0.0506 147.77)",
+          "oklch(95% 0.0272 147.77)"
+        ]
+      },
+      "entry-field-line": {
+        "role": "neutral",
+        "displayName": "Entry Field Edge",
+        "canonical": "#99ad8e",
+        "tonalRamp": [
+          "oklch(15% 0.0197 134.45)",
+          "oklch(27% 0.0344 134.45)",
+          "oklch(38% 0.0442 134.45)",
+          "oklch(50% 0.0492 134.45)",
+          "oklch(61% 0.0492 134.45)",
+          "oklch(73% 0.0442 134.45)",
+          "oklch(84% 0.0320 134.45)",
+          "oklch(95% 0.0172 134.45)"
+        ]
+      },
+      "entry-upload-line": {
+        "role": "neutral",
+        "displayName": "Entry Upload Edge",
+        "canonical": "#8fa382",
+        "tonalRamp": [
+          "oklch(15% 0.0209 133.17)",
+          "oklch(27% 0.0365 133.17)",
+          "oklch(38% 0.0470 133.17)",
+          "oklch(50% 0.0522 133.17)",
+          "oklch(61% 0.0522 133.17)",
+          "oklch(73% 0.0470 133.17)",
+          "oklch(84% 0.0339 133.17)",
+          "oklch(95% 0.0183 133.17)"
+        ]
+      },
+      "entry-gold-light": {
+        "role": "primary",
+        "displayName": "Firefly Gold Light",
+        "canonical": "#ffdb70",
+        "tonalRamp": [
+          "oklch(15% 0.0528 91.01)",
+          "oklch(27% 0.0925 91.01)",
+          "oklch(38% 0.1189 91.01)",
+          "oklch(50% 0.1321 91.01)",
+          "oklch(61% 0.1321 91.01)",
+          "oklch(73% 0.1189 91.01)",
+          "oklch(84% 0.0859 91.01)",
+          "oklch(95% 0.0462 91.01)"
+        ]
+      },
+      "entry-gold": {
+        "role": "primary",
+        "displayName": "Firefly Gold",
+        "canonical": "#f5b534",
+        "tonalRamp": [
+          "oklch(15% 0.0613 80.01)",
+          "oklch(27% 0.1074 80.01)",
+          "oklch(38% 0.1380 80.01)",
+          "oklch(50% 0.1534 80.01)",
+          "oklch(61% 0.1534 80.01)",
+          "oklch(73% 0.1380 80.01)",
+          "oklch(84% 0.0997 80.01)",
+          "oklch(95% 0.0537 80.01)"
+        ]
+      },
+      "entry-gold-edge": {
+        "role": "primary",
+        "displayName": "Firefly Gold Edge",
+        "canonical": "#c18416",
+        "tonalRamp": [
+          "oklch(15% 0.0534 74.84)",
+          "oklch(27% 0.0935 74.84)",
+          "oklch(38% 0.1203 74.84)",
+          "oklch(50% 0.1336 74.84)",
+          "oklch(61% 0.1336 74.84)",
+          "oklch(73% 0.1203 74.84)",
+          "oklch(84% 0.0869 74.84)",
+          "oklch(95% 0.0468 74.84)"
+        ]
+      },
+      "entry-action-ink": {
+        "role": "neutral",
+        "displayName": "Entry Action Ink",
+        "canonical": "#193623",
+        "tonalRamp": [
+          "oklch(15% 0.0198 153.65)",
+          "oklch(27% 0.0346 153.65)",
+          "oklch(38% 0.0445 153.65)",
+          "oklch(50% 0.0494 153.65)",
+          "oklch(61% 0.0494 153.65)",
+          "oklch(73% 0.0445 153.65)",
+          "oklch(84% 0.0321 153.65)",
+          "oklch(95% 0.0173 153.65)"
+        ]
+      },
+      "entry-error-ink": {
+        "role": "neutral",
+        "displayName": "Entry Recovery Ink",
+        "canonical": "#7c3929",
+        "tonalRamp": [
+          "oklch(15% 0.0390 34.65)",
+          "oklch(27% 0.0682 34.65)",
+          "oklch(38% 0.0876 34.65)",
+          "oklch(50% 0.0974 34.65)",
+          "oklch(61% 0.0974 34.65)",
+          "oklch(73% 0.0876 34.65)",
+          "oklch(84% 0.0633 34.65)",
+          "oklch(95% 0.0341 34.65)"
+        ]
+      },
+      "entry-error-fill": {
+        "role": "neutral",
+        "displayName": "Entry Recovery Paper",
+        "canonical": "#f9e9df",
+        "tonalRamp": [
+          "oklch(15% 0.0088 54.34)",
+          "oklch(27% 0.0154 54.34)",
+          "oklch(38% 0.0198 54.34)",
+          "oklch(50% 0.0220 54.34)",
+          "oklch(61% 0.0220 54.34)",
+          "oklch(73% 0.0198 54.34)",
+          "oklch(84% 0.0143 54.34)",
+          "oklch(95% 0.0077 54.34)"
         ]
       }
     },
@@ -215,6 +408,26 @@
       "note": {
         "displayName": "Quiet context",
         "purpose": "Honest provenance and supporting information."
+      },
+      "entry-display": {
+        "displayName": "Entry invitation",
+        "purpose": "Short entry heading, balanced at desktop and mobile sizes."
+      },
+      "entry-headline": {
+        "displayName": "Entry job heading",
+        "purpose": "Quieter naming, progress and readiness heading."
+      },
+      "entry-body": {
+        "displayName": "Entry guidance",
+        "purpose": "Short lead with a 46ch maximum measure."
+      },
+      "entry-label": {
+        "displayName": "Entry form label",
+        "purpose": "Strong contextual labels for child profile and animal naming."
+      },
+      "entry-control": {
+        "displayName": "Golden entry action",
+        "purpose": "Full-width next action, 19px desktop and 17px mobile."
       }
     },
     "shadows": [
@@ -237,6 +450,11 @@
         "name": "modal",
         "value": "0 25px 90px #1e2b3250",
         "purpose": "Soft separation for the existing modal."
+      },
+      {
+        "name": "entry-action-rest",
+        "value": "0 5px 15px #86611c1a",
+        "purpose": "Diffuse golden entry action shadow; fields and age choices are flat."
       }
     ],
     "motion": [
@@ -259,6 +477,21 @@
         "name": "control-state",
         "value": "180ms",
         "purpose": "Existing button state feedback; removed for reduced motion."
+      },
+      {
+        "name": "entry-action-feedback",
+        "value": "160ms ease",
+        "purpose": "Brightness filter feedback on the main entry action; removed for reduced motion."
+      },
+      {
+        "name": "entry-character-arrival",
+        "value": "450ms ease-out",
+        "purpose": "One clipped reveal of the actual generated character; removed for reduced motion."
+      },
+      {
+        "name": "entry-processing-indicator",
+        "value": "1.5s linear infinite",
+        "purpose": "Spinner only while processing; removed for reduced motion."
       }
     ],
     "breakpoints": [
@@ -273,6 +506,29 @@
       {
         "name": "narrow-phone",
         "value": "360px"
+      },
+      {
+        "name": "entry-wide-center",
+        "value": "1700px"
+      },
+      {
+        "name": "entry-intermediate",
+        "value": "1100px"
+      },
+      {
+        "name": "entry-task-first",
+        "value": "800px"
+      },
+      {
+        "name": "entry-narrow-phone",
+        "value": "380px"
+      }
+    ],
+    "gradients": [
+      {
+        "name": "entry-primary",
+        "value": "linear-gradient(180deg, #ffdb70, #f5b534)",
+        "purpose": "Golden main entry action; scoped to entry controls."
       }
     ]
   },
@@ -310,35 +566,12 @@
       "refersTo": "field"
     },
     {
-      "name": "Native story language",
-      "kind": "input",
-      "description": "Adult native select preserves ordinary keyboard and pointer behavior.",
-      "html": "<label class=\"ds-field-label\">Ngôn ngữ<select class=\"ds-field\"><option>Tiếng Việt</option><option>English</option><option>Français</option><option>Español</option></select></label>",
-      "css": ".ds-field-label{display:block;font:800 16px Nunito,sans-serif;color:var(--ink,#263f32)}.ds-field{display:block;width:100%;margin-top:9px;border:1px solid #d8dfcc;background:#fffdf7;padding:12px 14px;border-radius:9px;color:var(--leaf,#315746);font:400 16px Nunito,sans-serif}.ds-field:focus-visible{outline:3px solid var(--focus,#9d513f);outline-offset:4px;}",
-      "refersTo": "field"
-    },
-    {
-      "name": "Family and technical tabs",
-      "kind": "nav",
-      "description": "Existing separately named adult tasks; selected state is explicit.",
-      "html": "<div class=\"ds-tabs\" role=\"group\" aria-label=\"Khu vực người lớn\"><button type=\"button\" aria-pressed=\"true\">Gia đình</button><button type=\"button\" aria-pressed=\"false\">Kỹ thuật</button></div>",
-      "css": ".ds-tabs{display:flex;flex-wrap:wrap;gap:10px}.ds-tabs button{min-height:48px;border:1px solid var(--line,#d3dacd);border-radius:8px;padding:10px 18px;background:transparent;color:var(--leaf,#315746);font:400 16px Nunito,sans-serif;cursor:pointer}.ds-tabs button[aria-pressed=\"true\"]{background:var(--leaf,#315746);border-color:var(--leaf,#315746);color:var(--paper,#faf8f2)}.ds-tabs button:focus-visible{outline:3px solid var(--focus,#9d513f);outline-offset:4px;}.ds-tabs button:active{transform:translateY(1px)}",
-      "refersTo": "adult-tab"
-    },
-    {
       "name": "Book cover container",
       "kind": "card",
       "description": "Asset-free preview of the existing shelf container. The actual cover must use the book artifact or an exact authorized authored match; the empty image area is not substitute art.",
       "html": "<button class=\"ds-book\" type=\"button\"><span class=\"ds-book-cover\" aria-hidden=\"true\"></span><span class=\"ds-book-details\"><strong>Cuộc phiêu lưu của Bobo</strong><span>8 trang · 4 ngôn ngữ</span></span></button>",
       "css": ".ds-book{display:block;width:300px;max-width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;text-align:left;background:var(--wash,#e9ecdf);color:var(--ink,#263f32);cursor:pointer;box-shadow:none}.ds-book-cover{display:block;height:250px;background:var(--sheet,#eee9de)}.ds-book-details{display:block;padding:20px}.ds-book-details strong{display:block;font:500 23px/1.4 Lora,serif}.ds-book-details>span{display:block;margin-top:14px;font:400 14px Nunito,sans-serif;color:var(--soft,#526451)}.ds-book:hover{background:#dee6d6;box-shadow:none;transform:none}.ds-book:focus-visible{outline:3px solid var(--focus,#9d513f);outline-offset:4px;}",
       "refersTo": "book-card"
-    },
-    {
-      "name": "Auto-turn toggle",
-      "kind": "input",
-      "description": "Labeled native checkbox, using the existing track. The label is the hit area.",
-      "html": "<label class=\"ds-toggle\"><input type=\"checkbox\" checked><span class=\"ds-toggle-track\" aria-hidden=\"true\"></span>Tự sang trang</label>",
-      "css": ".ds-toggle{display:flex;align-items:center;gap:8px;min-height:44px;position:relative;color:#56644f;font:400 16px Nunito,sans-serif;cursor:pointer}.ds-toggle input{position:absolute;opacity:0;width:30px;height:20px}.ds-toggle-track{position:relative;display:block;width:31px;height:19px;border-radius:20px;background:#c7cfbb;pointer-events:none}.ds-toggle-track:after{content:\"\";position:absolute;top:3px;left:3px;width:13px;height:13px;border-radius:50%;background:#fffdf4;transition:transform .2s}.ds-toggle input:checked+.ds-toggle-track{background:#80966c}.ds-toggle input:checked+.ds-toggle-track:after{transform:translateX(12px)}.ds-toggle input:focus-visible+.ds-toggle-track{outline:3px solid #315746;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-toggle-track:after{transition:none}}"
     },
     {
       "name": "Numbered page choices",
@@ -349,20 +582,46 @@
       "refersTo": "page-choice"
     },
     {
-      "name": "Photo upload",
+      "name": "Golden entry action",
+      "kind": "button",
+      "refersTo": "entry-primary",
+      "description": "Scoped next action for creation, naming, readiness or recovery; this preview uses the desktop values.",
+      "html": "<button class=\"ds-entry-primary\" type=\"button\">Tạo bạn thú của bé<svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5l7 7-7 7\"/></svg></button>",
+      "css": ".ds-entry-primary{box-sizing:border-box;display:flex;justify-content:center;align-items:center;gap:11px;width:100%;min-height:61px;border:1px solid #c18416;border-radius:14px;padding:14px 20px;background:linear-gradient(180deg,#ffdb70,#f5b534);color:#193623;font:900 19px/1.35 Nunito,sans-serif;box-shadow:0 5px 15px #86611c1a;cursor:pointer;transition:filter 160ms ease}.ds-entry-primary svg{margin-left:auto;flex-shrink:0}.ds-entry-primary:hover{filter:brightness(.97)}.ds-entry-primary:focus-visible{outline:3px solid #9d513f;outline-offset:4px}.ds-entry-primary:active{transform:none}.ds-entry-primary:disabled{opacity:.65;cursor:wait}@media(max-width:800px){.ds-entry-primary{min-height:57px;padding:12px 17px;font-size:17px}}@media(prefers-reduced-motion:reduce){.ds-entry-primary{transition:none}}"
+    },
+    {
+      "name": "Entry name field",
       "kind": "input",
-      "description": "Existing adult file control; previews native selection only, without upload processing.",
-      "html": "<label class=\"ds-upload\"><strong>Thêm ảnh của bé</strong><span>JPEG, PNG hoặc WebP · tối đa 10 MB/ảnh</span><input type=\"file\" accept=\"image/jpeg,image/png,image/webp\" aria-label=\"Thêm ảnh của bé\" multiple></label>",
-      "css": ".ds-upload{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:162px;padding:15px;text-align:center;border:1px dashed #a8b798;border-radius:13px;background:#e9eede;color:var(--ink,#263f32);font:400 16px Nunito,sans-serif;cursor:pointer}.ds-upload strong{font-size:14px}.ds-upload>span{font-size:14px;color:#56644f}.ds-upload input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.ds-upload:focus-within{outline:3px solid #315746;outline-offset:3px}"
+      "refersTo": "entry-field",
+      "description": "Native child or animal-name input with a visible label and generous target.",
+      "html": "<label class=\"ds-entry-label\">Tên của bé<input class=\"ds-entry-field\" autocomplete=\"given-name\" maxlength=\"28\" placeholder=\"Bé tên là gì?\"></label>",
+      "css": ".ds-entry-label{display:block;color:#183c2a;font:800 17px/1.5 Nunito,sans-serif}.ds-entry-field{box-sizing:border-box;display:block;margin-top:9px;width:100%;min-height:55px;padding:12px 16px;border:1.5px solid #99ad8e;border-radius:12px;background:transparent;color:#183c2a;caret-color:#183c2a;font:400 18px/1.6 Nunito,sans-serif}.ds-entry-field::placeholder{color:#68715e;opacity:1}.ds-entry-field:hover,.ds-entry-field:active{border-color:#99ad8e}.ds-entry-field:focus-visible{outline:3px solid #9d513f;outline-offset:4px}@media(max-width:800px){.ds-entry-label{font-size:16px}.ds-entry-field{min-height:51px}}"
+    },
+    {
+      "name": "Entry age choices",
+      "kind": "input",
+      "refersTo": "entry-age",
+      "description": "Three explicit profile-age targets; the selected age is also marked with aria-pressed.",
+      "html": "<fieldset class=\"ds-entry-ages\"><legend>Bé mấy tuổi?</legend><div><button type=\"button\" aria-pressed=\"false\">5 tuổi</button><button type=\"button\" aria-pressed=\"true\">6 tuổi</button><button type=\"button\" aria-pressed=\"false\">7 tuổi</button></div></fieldset>",
+      "css": ".ds-entry-ages{border:0;padding:0;margin:22px 0;min-width:0;color:#183c2a;font:800 17px/1.5 Nunito,sans-serif}.ds-entry-ages legend{padding:0;margin-bottom:9px}.ds-entry-ages>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.ds-entry-ages button{min-height:55px;border:1.5px solid #99ad8e;border-radius:12px;background:transparent;color:#183c2a;font:800 18px Nunito,sans-serif;box-shadow:none;cursor:pointer}.ds-entry-ages button[aria-pressed=\"true\"]{background:#315d38;border-color:#315d38;color:#fffdf5}.ds-entry-ages button:hover{border-color:#315d38}.ds-entry-ages button:focus-visible{outline:3px solid #9d513f;outline-offset:4px}.ds-entry-ages button:active{transform:none}@media(max-width:800px){.ds-entry-ages{margin:19px 0;font-size:16px}.ds-entry-ages button{min-height:51px;font-size:17px}}"
+    },
+    {
+      "name": "Entry photo target",
+      "kind": "input",
+      "refersTo": "entry-photo",
+      "description": "Asset-free photo upload and camera affordance. In the app the target shows the selected source photo; this preview makes the native file input selectable.",
+      "html": "<div class=\"ds-entry-photo\"><label class=\"ds-entry-upload\"><svg width=\"35\" height=\"35\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M14.5 4h-5L7.5 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3.5z\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/></svg><strong>Chụp hoặc chọn ảnh bạn thú</strong><span>Chó, mèo, thỏ, vịt hoặc rùa</span><input type=\"file\" accept=\"image/jpeg,image/png,image/webp\" aria-label=\"Chọn ảnh bạn thú\"></label><button class=\"ds-entry-camera\" type=\"button\">Mở máy ảnh</button></div>",
+      "css": ".ds-entry-photo{box-sizing:border-box;min-height:160px;overflow:hidden;border:1.5px dashed #8fa382;border-radius:14px;text-align:center;color:#183c2a;font:400 16px/1.6 Nunito,sans-serif}.ds-entry-upload{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:115px;padding:18px 12px 7px;cursor:pointer}.ds-entry-upload strong{font-size:18px;font-weight:800}.ds-entry-upload>span{font-size:14px;color:#53614e}.ds-entry-upload input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}.ds-entry-upload:hover,.ds-entry-upload:active{background:transparent}.ds-entry-upload:focus-within{outline:3px solid #9d513f;outline-offset:-5px}.ds-entry-camera{min-height:44px;padding:6px 15px;border:0;background:transparent;color:#183c2a;font:400 14px Nunito,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.ds-entry-camera:hover,.ds-entry-camera:active{background:transparent}.ds-entry-camera:focus-visible{outline:3px solid #9d513f;outline-offset:4px}@media(max-width:800px){.ds-entry-photo{min-height:145px}.ds-entry-upload{min-height:106px;padding-top:14px}.ds-entry-upload strong{font-size:16px}}"
     }
   ],
   "narrative": {
     "northStar": "A small living story stage",
-    "overview": "Original matte-clay animal friends inhabit a warm, layered picture-book world. Soft sculpted volumes, expressive faces and tactile accessories carry the magic; quiet paper surfaces, leaf-colored actions and generous reading text make the experience approachable for children aged 5–7. This is the approved R2 visual direction adopted by the integrated R3 application on 11 December 2026, not a new world or an R4 expansion.\n\nThe garden and reader let the artwork lead. Family preferences, photo uploads and technical evidence use the same materials with calmer task-oriented structure. Their existing controls remain recognizable and semantic. The product's confirmed rejection of generic SaaS presentation, excessive cards, glassmorphism and meaningless motion applies here; legitimate book covers and adult form containers still have a purpose.\n\nAuthority: [PRODUCT.md](PRODUCT.md), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual R3 styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. This adoption does not claim finished production art for every page: the registered Bobo/Pip story has full layered scenes on pages 4 and 6; its other six pages have labeled contextual portraits. No child usability study, lip-sync certification or live AI quality result follows from this visual record.",
+    "overview": "Original matte-clay animal friends inhabit a warm, layered picture-book world. Soft sculpted volumes, expressive faces and tactile accessories carry the magic; quiet paper surfaces, woodland ink and generous reading text make the experience approachable for children aged 5–7. The approved R2 direction became the integrated R3 foundation on 11 December 2026. The subsequent authorized photo-to-book entry extends that world with a golden main action; it preserves the garden and reader rather than replacing their established tokens.\n\nThe garden and reader let the artwork lead. The independent entry uses the same original materials around native profile and photo controls, with a static illustrated garden and actual job artifacts in processing states. Family preferences and technical evidence use calmer task-oriented structure. Controls remain recognizable and semantic. The product's confirmed rejection of generic SaaS presentation, excessive cards, glassmorphism and meaningless motion applies here; legitimate book covers and adult form containers still have a purpose.\n\nAuthority: [PRODUCT.md](PRODUCT.md), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual [entry styles](frontend/src/entry.css) and R3 styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. This record does not claim finished production art for every page: the registered Bobo/Pip story has full layered scenes on pages 4 and 6; its other six pages have labeled contextual portraits. The entry plate is generated static presentation art with [provenance](frontend/public/art/entry/provenance.json), separate from a child's generated character. No child usability study, lip-sync certification or live AI quality result follows from this visual record.",
     "keyCharacteristics": [
       "Original matte-clay characters, shared warm light and recognizable accessories.",
       "Independent environment, actor and prop layers with readable story action.",
       "Warm paper, woodland ink and restrained controls.",
+      "A scoped golden entry action with clear profile and photo controls.",
       "Large semantic actions, visible focus and reachable playback.",
       "Brief purposeful performances with a calm still alternative.",
       "Honest distinction between authored artwork and runtime book artifacts."
@@ -370,7 +629,7 @@
     "rules": [
       {
         "name": "The Identity Color Rule",
-        "body": "Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal.",
+        "body": "Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal. In reference-photo generation, observed coat markings, ears, eyes and visible accessories take precedence over stock visual accessories; canonical species, values, skills and stable IDs remain product contracts.",
         "section": "colors"
       },
       {
@@ -395,20 +654,23 @@
       }
     ],
     "dos": [
-      "**Do** use the approved matte-clay world as the R3 application foundation and preserve its source provenance.",
+      "**Do** use the approved matte-clay world as the application foundation and preserve its source provenance.",
       "**Do** keep story text, playback and semantic actions readable around the artwork.",
       "**Do** preserve runtime species, color and book imagery outside exact authored presentation matches.",
       "**Do** adapt real layers and local staging to keep narrative action visible on portrait screens.",
       "**Do** retain large core controls, visible focus, reduced-motion stills and manual reading/navigation.",
-      "**Do** label authored demos, contextual portraits and development artwork honestly."
+      "**Do** label authored demos, contextual portraits and development artwork honestly.",
+      "**Do** scope Entry Paper, Entry Forest Ink and Firefly Gold to the photo-to-book entry while retaining the reader/garden tokens.",
+      "**Do** show the actual source photo and job character during transformation, and preserve observed photo identity in personalized books."
     ],
     "donts": [
-      "**Don't** turn garden friends into generic sprite cards or add marketing sections before selection.",
+      "**Don't** turn garden friends into generic sprite cards or add marketing sections before the entry's profile/photo task.",
       "**Don't** reintroduce decorative eyebrow labels, glass panels or hard zero-blur button shelves.",
       "**Don't** replace a live or unmatched book's imagery with a default clay friend.",
       "**Don't** promote benchmark coordinates, one page's composition or R4 assets into universal rules.",
       "**Don't** run decorative loops or parallax beside reading text.",
-      "**Don't** claim eight full production scenes, lip-sync, child-study validation or live AI accuracy from this adoption."
+      "**Don't** claim eight full production scenes, lip-sync, child-study validation or live AI accuracy from this adoption.",
+      "**Don't** bypass the explicit animal-naming step, automatically reopen a saved job, or present the static entry plate as a generated result for the child's photo."
     ]
   }
 }

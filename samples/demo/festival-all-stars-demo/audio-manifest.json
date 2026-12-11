@@ -1,0 +1,1806 @@
+{
+  "mode": "demo",
+  "provider": "espeak_fixture",
+  "pages": [
+    {
+      "page": 1,
+      "language": "en",
+      "text": "At Flower Meadow shimmering under the sunset, Squirrel Pip and Rabbit Mimi found the Star Lantern for tonight's Great Firefly Festival.",
+      "spoken_text": "At Flower Meadow shimmering under the sunset, Squirrel Pip and Rabbit Mimi found the Star Lantern for tonight's Great Firefly Festival.",
+      "file": "audio/en/page-01.mp3",
+      "duration": 9.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "en",
+      "text": "Oh no, the festival map flew away! A sudden breeze carried the festival map across Brook Bridge onto a slippery mossy rock. The rushing water made Pip nervous.",
+      "spoken_text": "Oh no, the festival map flew away! A sudden breeze carried the festival map across Brook Bridge onto a slippery mossy rock. The rushing water made Pip nervous.",
+      "file": "audio/en/page-02.mp3",
+      "duration": 11.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "en",
+      "text": "Let's try! Rabbit Mimi twitched her long ears, took a deep breath and smiled. Mimi knew courage means taking a step even when your heart flutters.",
+      "spoken_text": "Let's try! Rabbit Mimi twitched her long ears, took a deep breath and smiled. Mimi knew courage means taking a step even when your heart flutters.",
+      "file": "audio/en/page-03.mp3",
+      "duration": 10.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "en",
+      "text": "Rabbit Mimi gathered her bounce. With a light and graceful leap, Mimi cleared the rushing stream and landed softly on the mossy stone.",
+      "spoken_text": "Rabbit Mimi gathered her bounce. With a light and graceful leap, Mimi cleared the rushing stream and landed softly on the mossy stone.",
+      "file": "audio/en/page-04.mp3",
+      "duration": 9.571428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "en",
+      "text": "I got the map, Pip! Mimi rolled the map to safety. Pip clapped his paws in delight, celebrating the white rabbit's brave leap.",
+      "spoken_text": "I got the map, Pip! Mimi rolled the map to safety. Pip clapped his paws in delight, celebrating the white rabbit's brave leap.",
+      "file": "audio/en/page-05.mp3",
+      "duration": 9,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "en",
+      "text": "Both friends beamed with joy. Mimi's courage had lit the first spark of confidence for the garden's great adventure.",
+      "spoken_text": "Both friends beamed with joy. Mimi's courage had lit the first spark of confidence for the garden's great adventure.",
+      "file": "audio/en/page-06.mp3",
+      "duration": 8.285714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "en",
+      "text": "Mimi and Pip climbed up Windy Hill. Golden reeds swayed like waves, carrying a strange whistling tune like a broken flute.",
+      "spoken_text": "Mimi and Pip climbed up Windy Hill. Golden reeds swayed like waves, carrying a strange whistling tune like a broken flute.",
+      "file": "audio/en/page-07.mp3",
+      "duration": 8.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "en",
+      "text": "Cat Nori appeared with a leaf magnifying glass. Nori's bright amber eyes studied every tilted blade of grass and tiny trail.",
+      "spoken_text": "Cat Nori appeared with a leaf magnifying glass. Nori's bright amber eyes studied every tilted blade of grass and tiny trail.",
+      "file": "audio/en/page-08.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "en",
+      "text": "Let me see! Nori swished an orange tail: Every sound in our garden tells a secret story if we look and listen closely!",
+      "spoken_text": "Let me see! Nori swished an orange tail: Every sound in our garden tells a secret story if we look and listen closely!",
+      "file": "audio/en/page-09.mp3",
+      "duration": 8.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "en",
+      "text": "Through patient observation, Nori spotted glowing pollen grains swirling into a hollow bamboo tube wedged inside a stone crevice.",
+      "spoken_text": "Through patient observation, Nori spotted glowing pollen grains swirling into a hollow bamboo tube wedged inside a stone crevice.",
+      "file": "audio/en/page-10.mp3",
+      "duration": 9.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "en",
+      "text": "It was the Magical Wind Horn – the overture instrument for the festival, clogged by a single dried maple leaf.",
+      "spoken_text": "It was the Magical Wind Horn – the overture instrument for the festival, clogged by a single dried maple leaf.",
+      "file": "audio/en/page-11.mp3",
+      "duration": 7.857142857142857,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 12,
+      "language": "en",
+      "text": "Nori gently flicked the dry leaf away. Wind poured through the bamboo, singing a sweet crystal melody across the hill. Curiosity unlocked the wonder!",
+      "spoken_text": "Nori gently flicked the dry leaf away. Wind poured through the bamboo, singing a sweet crystal melody across the hill. Curiosity unlocked the wonder!",
+      "file": "audio/en/page-12.mp3",
+      "duration": 10.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 13,
+      "language": "en",
+      "text": "The friends passed through Leaf Gate into Ancient Woods. Down inside a deep thorny ditch, anxious rustling sounds called out.",
+      "spoken_text": "The friends passed through Leaf Gate into Ancient Woods. Down inside a deep thorny ditch, anxious rustling sounds called out.",
+      "file": "audio/en/page-13.mp3",
+      "duration": 8.928571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 14,
+      "language": "en",
+      "text": "A tiny ant family was trapped because rainwater had washed away their trail. They couldn't carry the festival's Glowing Seed Pouch past the briars.",
+      "spoken_text": "A tiny ant family was trapped because rainwater had washed away their trail. They couldn't carry the festival's Glowing Seed Pouch past the briars.",
+      "file": "audio/en/page-14.mp3",
+      "duration": 10.5,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 15,
+      "language": "en",
+      "text": "I am here to help! Dog Bobo stepped forward with gentle eyes and a green heart kerchief: Your difficulty is our difficulty too!",
+      "spoken_text": "I am here to help! Dog Bobo stepped forward with gentle eyes and a green heart kerchief: Your difficulty is our difficulty too!",
+      "file": "audio/en/page-15.mp3",
+      "duration": 9.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 16,
+      "language": "en",
+      "text": "Bobo gently lay down to form a sturdy, soft bridgehead. Pip and Mimi quickly arranged golden straws and bark strips into a safe bridge.",
+      "spoken_text": "Bobo gently lay down to form a sturdy, soft bridgehead. Pip and Mimi quickly arranged golden straws and bark strips into a safe bridge.",
+      "file": "audio/en/page-16.mp3",
+      "duration": 9.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 17,
+      "language": "en",
+      "text": "The little ants marched across the bridge in cheerful harmony. Every single glowing seed arrived safely without a scratch!",
+      "spoken_text": "The little ants marched across the bridge in cheerful harmony. Every single glowing seed arrived safely without a scratch!",
+      "file": "audio/en/page-17.mp3",
+      "duration": 8.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 18,
+      "language": "en",
+      "text": "The ants presented Bobo with a Silver Bell of Gratitude. Kindness given freely brought the warmest glow to the entire garden.",
+      "spoken_text": "The ants presented Bobo with a Silver Bell of Gratitude. Kindness given freely brought the warmest glow to the entire garden.",
+      "file": "audio/en/page-18.mp3",
+      "duration": 8.928571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 19,
+      "language": "en",
+      "text": "The friends gathered at the Lotus Pond. The moon was rising, but all the flower bells, lanterns, and seed pouches were far too heavy to haul uphill.",
+      "spoken_text": "The friends gathered at the Lotus Pond. The moon was rising, but all the flower bells, lanterns, and seed pouches were far too heavy to haul uphill.",
+      "file": "audio/en/page-19.mp3",
+      "duration": 10.571428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 20,
+      "language": "en",
+      "text": "Duck Lulu paddled happily in ripples, tilting her yellow bill to inspect dry coconut husks, sturdy reeds, and floating pond vines.",
+      "spoken_text": "Duck Lulu paddled happily in ripples, tilting her yellow bill to inspect dry coconut husks, sturdy reeds, and floating pond vines.",
+      "file": "audio/en/page-20.mp3",
+      "duration": 9.285714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 21,
+      "language": "en",
+      "text": "I have a wonderful idea! Lulu flapped her wings with glee: Fallen leaves and reeds from the pond are treasures to build a floating carriage!",
+      "spoken_text": "I have a wonderful idea! Lulu flapped her wings with glee: Fallen leaves and reeds from the pond are treasures to build a floating carriage!",
+      "file": "audio/en/page-21.mp3",
+      "duration": 10,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 22,
+      "language": "en",
+      "text": "With bright creativity, Lulu braided lotus stems into towlines and fitted coconut husks into a buoyant, feather-light carriage.",
+      "spoken_text": "With bright creativity, Lulu braided lotus stems into towlines and fitted coconut husks into a buoyant, feather-light carriage.",
+      "file": "audio/en/page-22.mp3",
+      "duration": 9.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 23,
+      "language": "en",
+      "text": "The Lotus Boat-Cart was born! Every instrument, lantern, and bell was neatly loaded, gliding smoothly over the water like clouds in the sky.",
+      "spoken_text": "The Lotus Boat-Cart was born! Every instrument, lantern, and bell was neatly loaded, gliding smoothly over the water like clouds in the sky.",
+      "file": "audio/en/page-23.mp3",
+      "duration": 10,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 24,
+      "language": "en",
+      "text": "The friends cheered in admiration. Creativity turns everyday gifts of nature into magical solutions that lift everyone up!",
+      "spoken_text": "The friends cheered in admiration. Creativity turns everyday gifts of nature into magical solutions that lift everyone up!",
+      "file": "audio/en/page-24.mp3",
+      "duration": 8.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 25,
+      "language": "en",
+      "text": "The friends arrived at the base of the Great Firefly Oak. Giant mossy roots wound upwards like hundreds of stairs reaching toward the deep night sky.",
+      "spoken_text": "The friends arrived at the base of the Great Firefly Oak. Giant mossy roots wound upwards like hundreds of stairs reaching toward the deep night sky.",
+      "file": "audio/en/page-25.mp3",
+      "duration": 10.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 26,
+      "language": "en",
+      "text": "A cool night breeze blew, and little paws grew weary after the long day. Pip sighed, looking up at the towering canopy high above.",
+      "spoken_text": "A cool night breeze blew, and little paws grew weary after the long day. Pip sighed, looking up at the towering canopy high above.",
+      "file": "audio/en/page-26.mp3",
+      "duration": 9.285714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 27,
+      "language": "en",
+      "text": "Step by step! Turtle Tilo smiled serenely with a sturdy shell: Perseverance is our greatest strength. No need to rush, just don't stop!",
+      "spoken_text": "Step by step! Turtle Tilo smiled serenely with a sturdy shell: Perseverance is our greatest strength. No need to rush, just don't stop!",
+      "file": "audio/en/page-27.mp3",
+      "duration": 9.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 28,
+      "language": "en",
+      "text": "Tilo carried Pip on his steady shell. Mimi, Nori, Bobo, and Lulu held hands, following the calm, rhythmic cadence step by step.",
+      "spoken_text": "Tilo carried Pip on his steady shell. Mimi, Nori, Bobo, and Lulu held hands, following the calm, rhythmic cadence step by step.",
+      "file": "audio/en/page-28.mp3",
+      "duration": 9.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 29,
+      "language": "en",
+      "text": "Step by patient step, all five friends reached the Great Summit! Together, they raised high the luminous Star Lantern and the silver bell.",
+      "spoken_text": "Step by patient step, all five friends reached the Great Summit! Together, they raised high the luminous Star Lantern and the silver bell.",
+      "file": "audio/en/page-29.mp3",
+      "duration": 9.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 30,
+      "language": "en",
+      "text": "The entire garden burst into light! Thousands of fireflies illuminated the starlit sky. Nori's horn, Bobo's bell, Lulu's craft, Mimi's leap, and Tilo's perseverance blossomed into the Grand Firefly Symphony!",
+      "spoken_text": "The entire garden burst into light! Thousands of fireflies illuminated the starlit sky. Nori's horn, Bobo's bell, Lulu's craft, Mimi's leap, and Tilo's perseverance blossomed into the Grand Firefly Symphony!",
+      "file": "audio/en/page-30.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "fr-FR",
+      "text": "À Prairie des Fleurs dorée par le couchant, Écureuil Pip et Lapine Mimi trouvèrent la Lanterne Étoile pour la grande Fête des Lucioles.",
+      "spoken_text": "À Prairie des Fleurs dorée par le couchant, Écureuil Pip et Lapine Mimi trouvèrent la Lanterne Étoile pour la grande Fête des Lucioles.",
+      "file": "audio/fr-FR/page-01.mp3",
+      "duration": 9.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "fr-FR",
+      "text": "Oh non, la carte s'est envolée ! Un coup de vent emporta la carte vers un rocher glissant de l'autre côté du ruisseau. Le courant rapide inquiétait Pip.",
+      "spoken_text": "Oh non, la carte s'est envolée ! Un coup de vent emporta la carte vers un rocher glissant de l'autre côté du ruisseau. Le courant rapide inquiétait Pip.",
+      "file": "audio/fr-FR/page-02.mp3",
+      "duration": 10.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "fr-FR",
+      "text": "On essaye ! Lapine Mimi dressa ses longues oreilles, respira profondément et sourit. Être courageux, c'est oser avancer même avec le cœur battant.",
+      "spoken_text": "On essaye ! Lapine Mimi dressa ses longues oreilles, respira profondément et sourit. Être courageux, c'est oser avancer même avec le cœur battant.",
+      "file": "audio/fr-FR/page-03.mp3",
+      "duration": 10.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "fr-FR",
+      "text": "Lapine Mimi prit son élan. D'un bond agile et précis, elle franchit le ruisseau et se posa délicatement sur la mousse.",
+      "spoken_text": "Lapine Mimi prit son élan. D'un bond agile et précis, elle franchit le ruisseau et se posa délicatement sur la mousse.",
+      "file": "audio/fr-FR/page-04.mp3",
+      "duration": 8.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "fr-FR",
+      "text": "J'ai la carte, Pip ! Mimi roula la carte en lieu sûr. Pip applaudit avec enthousiasme le saut courageux de son amie lapine blanche.",
+      "spoken_text": "J'ai la carte, Pip ! Mimi roula la carte en lieu sûr. Pip applaudit avec enthousiasme le saut courageux de son amie lapine blanche.",
+      "file": "audio/fr-FR/page-05.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "fr-FR",
+      "text": "Les deux amis rayonnaient de joie. Le courage de Mimi avait allumé la première étincelle d'espoir pour la grande aventure.",
+      "spoken_text": "Les deux amis rayonnaient de joie. Le courage de Mimi avait allumé la première étincelle d'espoir pour la grande aventure.",
+      "file": "audio/fr-FR/page-06.mp3",
+      "duration": 8.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "fr-FR",
+      "text": "Mimi et Pip grimpèrent sur Colline du Vent. Les roseaux dansaient, portant un sifflement mystérieux semblable à une flûte brisée.",
+      "spoken_text": "Mimi et Pip grimpèrent sur Colline du Vent. Les roseaux dansaient, portant un sifflement mystérieux semblable à une flûte brisée.",
+      "file": "audio/fr-FR/page-07.mp3",
+      "duration": 9.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "fr-FR",
+      "text": "Chat Nori arriva avec une loupe en feuille. Ses yeux vifs observaient chaque brin d'herbe penché et chaque trace sur le chemin.",
+      "spoken_text": "Chat Nori arriva avec une loupe en feuille. Ses yeux vifs observaient chaque brin d'herbe penché et chaque trace sur le chemin.",
+      "file": "audio/fr-FR/page-08.mp3",
+      "duration": 9.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "fr-FR",
+      "text": "Laisse-moi voir ! Nori remua sa queue rousse : Chaque murmure du jardin raconte un secret quand on ouvre grand les yeux !",
+      "spoken_text": "Laisse-moi voir ! Nori remua sa queue rousse : Chaque murmure du jardin raconte un secret quand on ouvre grand les yeux !",
+      "file": "audio/fr-FR/page-09.mp3",
+      "duration": 8.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "fr-FR",
+      "text": "Avec patience, Nori remarqua des grains de pollen brillants aspirés dans un bambou creux coincé entre deux roches.",
+      "spoken_text": "Avec patience, Nori remarqua des grains de pollen brillants aspirés dans un bambou creux coincé entre deux roches.",
+      "file": "audio/fr-FR/page-10.mp3",
+      "duration": 8.142857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "fr-FR",
+      "text": "C'était la Flûte du Vent Céleste – l'instrument ouvrant la fête, simplement bouchée par une feuille d'érable sèche.",
+      "spoken_text": "C'était la Flûte du Vent Céleste – l'instrument ouvrant la fête, simplement bouchée par une feuille d'érable sèche.",
+      "file": "audio/fr-FR/page-11.mp3",
+      "duration": 8.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 12,
+      "language": "fr-FR",
+      "text": "D'un coup de patte précis, Nori retira la feuille. Le vent traversa le bambou en une douce mélodie cristalline. La curiosité avait accompli des merveilles !",
+      "spoken_text": "D'un coup de patte précis, Nori retira la feuille. Le vent traversa le bambou en une douce mélodie cristalline. La curiosité avait accompli des merveilles !",
+      "file": "audio/fr-FR/page-12.mp3",
+      "duration": 11.142857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 13,
+      "language": "fr-FR",
+      "text": "Les amis franchirent la Porte des Feuilles. Au fond d'un fossé d'épines sombres, des bruissements inquiets se faisaient entendre.",
+      "spoken_text": "Les amis franchirent la Porte des Feuilles. Au fond d'un fossé d'épines sombres, des bruissements inquiets se faisaient entendre.",
+      "file": "audio/fr-FR/page-13.mp3",
+      "duration": 9.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 14,
+      "language": "fr-FR",
+      "text": "Une famille de fourmis était bloquée par l'éboulement de leur sentier. Elles ne pouvaient plus porter le sac de Graines Lumineuses.",
+      "spoken_text": "Une famille de fourmis était bloquée par l'éboulement de leur sentier. Elles ne pouvaient plus porter le sac de Graines Lumineuses.",
+      "file": "audio/fr-FR/page-14.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 15,
+      "language": "fr-FR",
+      "text": "Je suis là pour aider ! Chien Bobo s'avança d'un pas réconfortant avec son foulard cœur : Votre peine est aussi la nôtre !",
+      "spoken_text": "Je suis là pour aider ! Chien Bobo s'avança d'un pas réconfortant avec son foulard cœur : Votre peine est aussi la nôtre !",
+      "file": "audio/fr-FR/page-15.mp3",
+      "duration": 8.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 16,
+      "language": "fr-FR",
+      "text": "Bobo s'allongea pour offrir un appui doux et rassurant. Pip et Mimi disposèrent des brins de paille dorée pour former une passerelle solide.",
+      "spoken_text": "Bobo s'allongea pour offrir un appui doux et rassurant. Pip et Mimi disposèrent des brins de paille dorée pour former une passerelle solide.",
+      "file": "audio/fr-FR/page-16.mp3",
+      "duration": 10,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 17,
+      "language": "fr-FR",
+      "text": "Les fourmis traversèrent le pont en joyeuse file indienne. Toutes les graines lumineuses arrivèrent saines et sauves !",
+      "spoken_text": "Les fourmis traversèrent le pont en joyeuse file indienne. Toutes les graines lumineuses arrivèrent saines et sauves !",
+      "file": "audio/fr-FR/page-17.mp3",
+      "duration": 8.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 18,
+      "language": "fr-FR",
+      "text": "Les fourmis offrirent à Bobo une Clochette d'Argent de Gratitude. La bonté sincère réchauffait le cœur de toute la forêt.",
+      "spoken_text": "Les fourmis offrirent à Bobo une Clochette d'Argent de Gratitude. La bonté sincère réchauffait le cœur de toute la forêt.",
+      "file": "audio/fr-FR/page-18.mp3",
+      "duration": 8.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 19,
+      "language": "fr-FR",
+      "text": "Les amis arrivèrent à l'Étang des Lotus. La lune montait, mais clochettes, lanternes et sacs étaient bien trop lourds pour monter la colline.",
+      "spoken_text": "Les amis arrivèrent à l'Étang des Lotus. La lune montait, mais clochettes, lanternes et sacs étaient bien trop lourds pour monter la colline.",
+      "file": "audio/fr-FR/page-19.mp3",
+      "duration": 10.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 20,
+      "language": "fr-FR",
+      "text": "Cane Lulu nageait avec entrain, penchant son bec jaune pour examiner coques de noix de coco sèches, roseaux et lianes d'eau.",
+      "spoken_text": "Cane Lulu nageait avec entrain, penchant son bec jaune pour examiner coques de noix de coco sèches, roseaux et lianes d'eau.",
+      "file": "audio/fr-FR/page-20.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 21,
+      "language": "fr-FR",
+      "text": "J'ai une idée géniale ! Lulu battit des ailes : Ces roseaux et feuilles flottantes sont des trésors pour créer notre carrosse sur l'eau !",
+      "spoken_text": "J'ai une idée géniale ! Lulu battit des ailes : Ces roseaux et feuilles flottantes sont des trésors pour créer notre carrosse sur l'eau !",
+      "file": "audio/fr-FR/page-21.mp3",
+      "duration": 9.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 22,
+      "language": "fr-FR",
+      "text": "Avec ingéniosité, Lulu tressa des tiges de lotus en cordages et assembla les coques de coco en un carrosse ultra-léger.",
+      "spoken_text": "Avec ingéniosité, Lulu tressa des tiges de lotus en cordages et assembla les coques de coco en un carrosse ultra-léger.",
+      "file": "audio/fr-FR/page-22.mp3",
+      "duration": 8.5,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 23,
+      "language": "fr-FR",
+      "text": "Le Bateau-Carrosse de Lotus était né ! Tous les instruments et lanternes furent installés, glissant sur l'eau comme un nuage.",
+      "spoken_text": "Le Bateau-Carrosse de Lotus était né ! Tous les instruments et lanternes furent installés, glissant sur l'eau comme un nuage.",
+      "file": "audio/fr-FR/page-23.mp3",
+      "duration": 8.928571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 24,
+      "language": "fr-FR",
+      "text": "Tous acclamèrent Lulu avec émerveillement. La créativité transforme les dons simples de la nature en solutions magiques pour tous !",
+      "spoken_text": "Tous acclamèrent Lulu avec émerveillement. La créativité transforme les dons simples de la nature en solutions magiques pour tous !",
+      "file": "audio/fr-FR/page-24.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 25,
+      "language": "fr-FR",
+      "text": "Les amis arrivèrent au pied du Grand Chêne aux Lucioles. Des racines moussues s'élevaient en spirale comme des centaines de marches vers la nuit.",
+      "spoken_text": "Les amis arrivèrent au pied du Grand Chêne aux Lucioles. Des racines moussues s'élevaient en spirale comme des centaines de marches vers la nuit.",
+      "file": "audio/fr-FR/page-25.mp3",
+      "duration": 10.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 26,
+      "language": "fr-FR",
+      "text": "La brise nocturne fraîchit et les petites pattes se fatiguaient après une longue journée. Pip soupira en contemplant la cime majestueuse.",
+      "spoken_text": "La brise nocturne fraîchit et les petites pattes se fatiguaient après une longue journée. Pip soupira en contemplant la cime majestueuse.",
+      "file": "audio/fr-FR/page-26.mp3",
+      "duration": 9.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 27,
+      "language": "fr-FR",
+      "text": "Pas à pas, un pas après l'autre ! Tortue Tilo sourit sereinement avec sa solide carapace : La persévérance est notre plus grande force. Pas besoin de courir, avançons ensemble !",
+      "spoken_text": "Pas à pas, un pas après l'autre ! Tortue Tilo sourit sereinement avec sa solide carapace : La persévérance est notre plus grande force. Pas besoin de courir, avançons ensemble !",
+      "file": "audio/fr-FR/page-27.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 28,
+      "language": "fr-FR",
+      "text": "Tilo porta Pip sur son dos robuste. Mimi, Nori, Bobo et Lulu se tinrent la main, suivant ce rythme paisible et assuré.",
+      "spoken_text": "Tilo porta Pip sur son dos robuste. Mimi, Nori, Bobo et Lulu se tinrent la main, suivant ce rythme paisible et assuré.",
+      "file": "audio/fr-FR/page-28.mp3",
+      "duration": 8.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 29,
+      "language": "fr-FR",
+      "text": "Pas après pas, les cinq amis atteignirent enfin le Sommet Majestueux ! Ensemble, ils hissèrent bien haut la brillante Lanterne Étoile.",
+      "spoken_text": "Pas après pas, les cinq amis atteignirent enfin le Sommet Majestueux ! Ensemble, ils hissèrent bien haut la brillante Lanterne Étoile.",
+      "file": "audio/fr-FR/page-29.mp3",
+      "duration": 9.571428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 30,
+      "language": "fr-FR",
+      "text": "Tout le jardin s'illumina d'or ! Des milliers de lucioles dansèrent dans la nuit étoilée. La flûte de Nori, la clochette de Bobo, l'ingéniosité de Lulu, le bond de Mimi et la patience de Tilo formèrent la Grande Symphonie des Lucioles !",
+      "spoken_text": "Tout le jardin s'illumina d'or ! Des milliers de lucioles dansèrent dans la nuit étoilée. La flûte de Nori, la clochette de Bobo, l'ingéniosité de Lulu, le bond de Mimi et la patience de Tilo formèrent la Grande Symphonie des Lucioles !",
+      "file": "audio/fr-FR/page-30.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "es-ES",
+      "text": "En Prado de las Flores bajo el atardecer, Ardilla Pip y Conejita Mimi encontraron la Linterna Estrella para el gran Festival de Luciérnagas.",
+      "spoken_text": "En Prado de las Flores bajo el atardecer, Ardilla Pip y Conejita Mimi encontraron la Linterna Estrella para el gran Festival de Luciérnagas.",
+      "file": "audio/es-ES/page-01.mp3",
+      "duration": 10,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "es-ES",
+      "text": "¡Oh no, el mapa salió volando! Una ráfaga llevó el mapa hacia una roca resbaladiza al otro lado del arroyo. La corriente rápida asustaba a Pip.",
+      "spoken_text": "¡Oh no, el mapa salió volando! Una ráfaga llevó el mapa hacia una roca resbaladiza al otro lado del arroyo. La corriente rápida asustaba a Pip.",
+      "file": "audio/es-ES/page-02.mp3",
+      "duration": 10.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "es-ES",
+      "text": "¡Vamos a intentarlo! Conejita Mimi movió sus largas orejas, respiró hondo y sonrió. Ser valiente es dar un paso adelante aunque el corazón lata deprisa.",
+      "spoken_text": "¡Vamos a intentarlo! Conejita Mimi movió sus largas orejas, respiró hondo y sonrió. Ser valiente es dar un paso adelante aunque el corazón lata deprisa.",
+      "file": "audio/es-ES/page-03.mp3",
+      "duration": 10.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "es-ES",
+      "text": "Conejita Mimi tomó impulso. Con un salto ágil y certero, cruzó el agua y aterrizó suavemente sobre la roca verde.",
+      "spoken_text": "Conejita Mimi tomó impulso. Con un salto ágil y certero, cruzó el agua y aterrizó suavemente sobre la roca verde.",
+      "file": "audio/es-ES/page-04.mp3",
+      "duration": 8.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "es-ES",
+      "text": "¡Tengo el mapa, Pip! Mimi enrolló el mapa con cuidado. Pip aplaudió encantado el salto valiente de su amiga conejita blanca.",
+      "spoken_text": "¡Tengo el mapa, Pip! Mimi enrolló el mapa con cuidado. Pip aplaudió encantado el salto valiente de su amiga conejita blanca.",
+      "file": "audio/es-ES/page-05.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "es-ES",
+      "text": "Los dos amigos sonrieron felices. El valor de Mimi había encendido la primera chispa de alegría para la gran aventura.",
+      "spoken_text": "Los dos amigos sonrieron felices. El valor de Mimi había encendido la primera chispa de alegría para la gran aventura.",
+      "file": "audio/es-ES/page-06.mp3",
+      "duration": 8.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "es-ES",
+      "text": "Mimi y Pip subieron a Colina del Viento. Las cañas doradas se mecían, trayendo un silbido misterioso como de flauta partida.",
+      "spoken_text": "Mimi y Pip subieron a Colina del Viento. Las cañas doradas se mecían, trayendo un silbido misterioso como de flauta partida.",
+      "file": "audio/es-ES/page-07.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "es-ES",
+      "text": "Gato Nori apareció con una lupa de hoja. Sus ojos ámbar examinaban cada brizna inclinada y cada huella en el camino.",
+      "spoken_text": "Gato Nori apareció con una lupa de hoja. Sus ojos ámbar examinaban cada brizna inclinada y cada huella en el camino.",
+      "file": "audio/es-ES/page-08.mp3",
+      "duration": 8.285714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "es-ES",
+      "text": "¡A ver, a ver! Nori movió su colita naranja: ¡Cada murmullo del jardín guarda un secreto si miramos con atención!",
+      "spoken_text": "¡A ver, a ver! Nori movió su colita naranja: ¡Cada murmullo del jardín guarda un secreto si miramos con atención!",
+      "file": "audio/es-ES/page-09.mp3",
+      "duration": 8.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "es-ES",
+      "text": "Con paciencia, Nori descubrió granos de polen brillante que giraban hacia una caña de bambú hueca entre las rocas.",
+      "spoken_text": "Con paciencia, Nori descubrió granos de polen brillante que giraban hacia una caña de bambú hueca entre las rocas.",
+      "file": "audio/es-ES/page-10.mp3",
+      "duration": 8.142857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "es-ES",
+      "text": "Era la Flauta Mágica del Viento – el instrumento de apertura de la fiesta, tapada por una hojita de arce seca.",
+      "spoken_text": "Era la Flauta Mágica del Viento – el instrumento de apertura de la fiesta, tapada por una hojita de arce seca.",
+      "file": "audio/es-ES/page-11.mp3",
+      "duration": 7.857142857142857,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 12,
+      "language": "es-ES",
+      "text": "Con su patita suave, Nori quitó la hoja. El viento sopló por el bambú en una melodía cristalina. ¡La curiosidad abrió las puertas del asombro!",
+      "spoken_text": "Con su patita suave, Nori quitó la hoja. El viento sopló por el bambú en una melodía cristalina. ¡La curiosidad abrió las puertas del asombro!",
+      "file": "audio/es-ES/page-12.mp3",
+      "duration": 10.142857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 13,
+      "language": "es-ES",
+      "text": "Los amigos cruzaron la Puerta de las Hojas hacia el Bosque Antiguo. En una zanja profunda con espinas, alguien susurraba con angustia.",
+      "spoken_text": "Los amigos cruzaron la Puerta de las Hojas hacia el Bosque Antiguo. En una zanja profunda con espinas, alguien susurraba con angustia.",
+      "file": "audio/es-ES/page-13.mp3",
+      "duration": 9.571428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 14,
+      "language": "es-ES",
+      "text": "Una familia de hormigas estaba atrapada por un derrumbe en su caminito. No podían cruzar las espinas con su bolsa de Semillas Brillantes.",
+      "spoken_text": "Una familia de hormigas estaba atrapada por un derrumbe en su caminito. No podían cruzar las espinas con su bolsa de Semillas Brillantes.",
+      "file": "audio/es-ES/page-14.mp3",
+      "duration": 9.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 15,
+      "language": "es-ES",
+      "text": "¡Aquí estoy para ayudar! Perrito Bobo se acercó con ternura y su pañuelo verde: ¡Su problema también es el nuestro!",
+      "spoken_text": "¡Aquí estoy para ayudar! Perrito Bobo se acercó con ternura y su pañuelo verde: ¡Su problema también es el nuestro!",
+      "file": "audio/es-ES/page-15.mp3",
+      "duration": 8.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 16,
+      "language": "es-ES",
+      "text": "Bobo se recostó con suavidad para servir de apoyo seguro. Pip y Mimi colocaron ramitas y paja dorada formando un puente firme.",
+      "spoken_text": "Bobo se recostó con suavidad para servir de apoyo seguro. Pip y Mimi colocaron ramitas y paja dorada formando un puente firme.",
+      "file": "audio/es-ES/page-16.mp3",
+      "duration": 9,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 17,
+      "language": "es-ES",
+      "text": "Las hormiguitas cruzaron el puente en fila llena de alegría. ¡Todas las semillas brillantes llegaron intactas!",
+      "spoken_text": "Las hormiguitas cruzaron el puente en fila llena de alegría. ¡Todas las semillas brillantes llegaron intactas!",
+      "file": "audio/es-ES/page-17.mp3",
+      "duration": 7.857142857142857,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 18,
+      "language": "es-ES",
+      "text": "Las hormiguitas regalaron a Bobo una Campanita de Plata. ¡La bondad sincera llenó de calidez todo el bosque!",
+      "spoken_text": "Las hormiguitas regalaron a Bobo una Campanita de Plata. ¡La bondad sincera llenó de calidez todo el bosque!",
+      "file": "audio/es-ES/page-18.mp3",
+      "duration": 7.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 19,
+      "language": "es-ES",
+      "text": "Los amigos llegaron al Estanque de Lotos. Salía la luna, pero campanitas, linternas y bolsas pesaban demasiado para subirlas a pie.",
+      "spoken_text": "Los amigos llegaron al Estanque de Lotos. Salía la luna, pero campanitas, linternas y bolsas pesaban demasiado para subirlas a pie.",
+      "file": "audio/es-ES/page-19.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 20,
+      "language": "es-ES",
+      "text": "Patita Lulu nadaba contenta, inclinando su piquito amarillo para examinar cáscaras de coco secas, cañas y plantas flotantes.",
+      "spoken_text": "Patita Lulu nadaba contenta, inclinando su piquito amarillo para examinar cáscaras de coco secas, cañas y plantas flotantes.",
+      "file": "audio/es-ES/page-20.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 21,
+      "language": "es-ES",
+      "text": "¡Tengo una idea genial! Lulu batió las alitas con alegría: ¡Estas hojas y cañas caídas son tesoros para construir un carruaje flotante!",
+      "spoken_text": "¡Tengo una idea genial! Lulu batió las alitas con alegría: ¡Estas hojas y cañas caídas son tesoros para construir un carruaje flotante!",
+      "file": "audio/es-ES/page-21.mp3",
+      "duration": 9.642857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 22,
+      "language": "es-ES",
+      "text": "Con gran ingenio, Lulu trenzó tallos de loto como cuerdas y unió cáscaras de coco en un carruaje liviano y flotante.",
+      "spoken_text": "Con gran ingenio, Lulu trenzó tallos de loto como cuerdas y unió cáscaras de coco en un carruaje liviano y flotante.",
+      "file": "audio/es-ES/page-22.mp3",
+      "duration": 8.285714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 23,
+      "language": "es-ES",
+      "text": "¡El Barco-Carruaje de Loto estaba listo! Todos los instrumentos y linternas se cargaron con suavidad, deslizándose como nubes en el agua.",
+      "spoken_text": "¡El Barco-Carruaje de Loto estaba listo! Todos los instrumentos y linternas se cargaron con suavidad, deslizándose como nubes en el agua.",
+      "file": "audio/es-ES/page-23.mp3",
+      "duration": 9.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 24,
+      "language": "es-ES",
+      "text": "Todos aplaudieron a Lulu con admiración. ¡La creatividad convierte las cosas sencillas de la naturaleza en soluciones mágicas!",
+      "spoken_text": "Todos aplaudieron a Lulu con admiración. ¡La creatividad convierte las cosas sencillas de la naturaleza en soluciones mágicas!",
+      "file": "audio/es-ES/page-24.mp3",
+      "duration": 9,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 25,
+      "language": "es-ES",
+      "text": "Los amigos llegaron al pie del Gran Roble de las Luciérnagas. Raíces gigantes con musgo subían en cientos de peldaños hacia el cielo nocturno.",
+      "spoken_text": "Los amigos llegaron al pie del Gran Roble de las Luciérnagas. Raíces gigantes con musgo subían en cientos de peldaños hacia el cielo nocturno.",
+      "file": "audio/es-ES/page-25.mp3",
+      "duration": 10.142857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 26,
+      "language": "es-ES",
+      "text": "La brisa nocturna refrescó y las patitas se sintieron cansadas tras el largo día. Pip suspiró mirando la copa tan alta en el cielo.",
+      "spoken_text": "La brisa nocturna refrescó y las patitas se sintieron cansadas tras el largo día. Pip suspiró mirando la copa tan alta en el cielo.",
+      "file": "audio/es-ES/page-26.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 27,
+      "language": "es-ES",
+      "text": "¡Paso a paso! Tortuga Tilo sonrió con serenidad y su fuerte caparazón: ¡La constancia es nuestra mayor fuerza! No hace falta correr, solo no rendirse.",
+      "spoken_text": "¡Paso a paso! Tortuga Tilo sonrió con serenidad y su fuerte caparazón: ¡La constancia es nuestra mayor fuerza! No hace falta correr, solo no rendirse.",
+      "file": "audio/es-ES/page-27.mp3",
+      "duration": 10.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 28,
+      "language": "es-ES",
+      "text": "Tilo llevó a Pip sobre su caparazón seguro. Mimi, Nori, Bobo y Lulu se tomaron de las manos, siguiendo ese ritmo firme y tranquilo.",
+      "spoken_text": "Tilo llevó a Pip sobre su caparazón seguro. Mimi, Nori, Bobo y Lulu se tomaron de las manos, siguiendo ese ritmo firme y tranquilo.",
+      "file": "audio/es-ES/page-28.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 29,
+      "language": "es-ES",
+      "text": "¡Paso a paso, los cinco amigos coronaron la Gran Cima! Juntos alzaron bien alto la radiante Linterna Estrella y la campanita de plata.",
+      "spoken_text": "¡Paso a paso, los cinco amigos coronaron la Gran Cima! Juntos alzaron bien alto la radiante Linterna Estrella y la campanita de plata.",
+      "file": "audio/es-ES/page-29.mp3",
+      "duration": 9.571428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 30,
+      "language": "es-ES",
+      "text": "¡Todo el jardín brilló en oro y estrellas! Miles de luciérnagas iluminaron la noche. La flauta de Nori, la campana de Bobo, el ingenio de Lulu, el salto de Mimi y la paciencia de Tilo se unieron en la Gran Sinfonía de las Luciérnagas!",
+      "spoken_text": "¡Todo el jardín brilló en oro y estrellas! Miles de luciérnagas iluminaron la noche. La flauta de Nori, la campana de Bobo, el ingenio de Lulu, el salto de Mimi y la paciencia de Tilo se unieron en la Gran Sinfonía de las Luciérnagas!",
+      "file": "audio/es-ES/page-30.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "vi",
+      "text": "Ở Bãi Hoa lung linh ánh hoàng hôn, Sóc Pip và Thỏ Mimi tìm thấy Chiếc Đèn Lồng Sao Băng chuẩn bị cho Lễ hội Đom Đóm hằng năm.",
+      "spoken_text": "Ở Bãi Hoa lung linh ánh hoàng hôn, Sóc Pip và Thỏ Mimi tìm thấy Chiếc Đèn Lồng Sao Băng chuẩn bị cho Lễ hội Đom Đóm hằng năm.",
+      "file": "audio/vi/page-01.mp3",
+      "duration": 8.928571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "vi",
+      "text": "Ôi không, tấm bản đồ bị gió cuốn bay rồi! Một cơn gió mạnh thổi bay tấm bản đồ hội sang phiến đá trơn bên kia Cầu Suối róc rách. Dòng nước chảy xiết khiến Pip lo lắng.",
+      "spoken_text": "Ôi không, tấm bản đồ bị gió cuốn bay rồi! Một cơn gió mạnh thổi bay tấm bản đồ hội sang phiến đá trơn bên kia Cầu Suối róc rách. Dòng nước chảy xiết khiến Pip lo lắng.",
+      "file": "audio/vi/page-02.mp3",
+      "duration": 11.928571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "vi",
+      "text": "Mình thử nhé! Thỏ Mimi nghiêng đôi tai dài, hít một hơi thật sâu rồi mỉm cười. Mimi biết dũng cảm là dám bước tới dù tim hơi đập thình thịch.",
+      "spoken_text": "Mình thử nhé! Thỏ Mimi nghiêng đôi tai dài, hít một hơi thật sâu rồi mỉm cười. Mimi biết dũng cảm là dám bước tới dù tim hơi đập thình thịch.",
+      "file": "audio/vi/page-03.mp3",
+      "duration": 10.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "vi",
+      "text": "Thỏ Mimi nhún chân lấy đà. Bằng một cú bật nhảy nhẹ tênh và chuẩn xác, Mimi vượt qua mép nước và đáp êm xuống phiến đá rêu.",
+      "spoken_text": "Thỏ Mimi nhún chân lấy đà. Bằng một cú bật nhảy nhẹ tênh và chuẩn xác, Mimi vượt qua mép nước và đáp êm xuống phiến đá rêu.",
+      "file": "audio/vi/page-04.mp3",
+      "duration": 8.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "vi",
+      "text": "Tớ lấy được bản đồ rồi nè Pip ơi! Mimi cẩn thận cuộn tấm bản đồ lại an toàn. Pip reo lên vỗ tay tán thưởng cú nhảy dũng cảm của người bạn thỏ trắng.",
+      "spoken_text": "Tớ lấy được bản đồ rồi nè Pip ơi! Mimi cẩn thận cuộn tấm bản đồ lại an toàn. Pip reo lên vỗ tay tán thưởng cú nhảy dũng cảm của người bạn thỏ trắng.",
+      "file": "audio/vi/page-05.mp3",
+      "duration": 10.571428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "vi",
+      "text": "Hai bạn cùng mỉm cười rạng rỡ. Lòng dũng cảm của Mimi đã thắp lên ngọn lửa tự tin đầu tiên cho hành trình lớn của khu vườn.",
+      "spoken_text": "Hai bạn cùng mỉm cười rạng rỡ. Lòng dũng cảm của Mimi đã thắp lên ngọn lửa tự tin đầu tiên cho hành trình lớn của khu vườn.",
+      "file": "audio/vi/page-06.mp3",
+      "duration": 8.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "vi",
+      "text": "Mimi và Pip tiến lên Đồi Gió. Những ngọn cỏ lau dập dờn như sóng, mang theo một âm thanh vi vu ngắt quãng như tiếng sáo trúc vỡ.",
+      "spoken_text": "Mimi và Pip tiến lên Đồi Gió. Những ngọn cỏ lau dập dờn như sóng, mang theo một âm thanh vi vu ngắt quãng như tiếng sáo trúc vỡ.",
+      "file": "audio/vi/page-07.mp3",
+      "duration": 9.142857142857142,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "vi",
+      "text": "Mèo Nori xuất hiện cùng chiếc kính lúp lá cây xinh xắn. Đôi mắt vàng tinh anh của Nori chăm chú nhìn từng gợn cỏ nghiêng và dấu vết nhỏ.",
+      "spoken_text": "Mèo Nori xuất hiện cùng chiếc kính lúp lá cây xinh xắn. Đôi mắt vàng tinh anh của Nori chăm chú nhìn từng gợn cỏ nghiêng và dấu vết nhỏ.",
+      "file": "audio/vi/page-08.mp3",
+      "duration": 9.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "vi",
+      "text": "Để mình xem nào! Nori vẫy chiếc đuôi cam mềm mại: Mỗi tiếng động trong vườn đều kể một câu chuyện bí mật nếu ta quan sát kỹ!",
+      "spoken_text": "Để mình xem nào! Nori vẫy chiếc đuôi cam mềm mại: Mỗi tiếng động trong vườn đều kể một câu chuyện bí mật nếu ta quan sát kỹ!",
+      "file": "audio/vi/page-09.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "vi",
+      "text": "Nhờ quan sát tinh tế, Nori nhận ra những hạt phấn hoa phát quang bị cuốn vào một ống trúc rỗng kẹt giữa hốc đá hình xoắn ốc.",
+      "spoken_text": "Nhờ quan sát tinh tế, Nori nhận ra những hạt phấn hoa phát quang bị cuốn vào một ống trúc rỗng kẹt giữa hốc đá hình xoắn ốc.",
+      "file": "audio/vi/page-10.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "vi",
+      "text": "Đó chính là Kèn Gió Thần Kỳ – nhạc cụ tạo nên khúc nhạc mở màn đêm hội, nhưng đang bị nghẽn bởi một chiếc lá phong khô.",
+      "spoken_text": "Đó chính là Kèn Gió Thần Kỳ – nhạc cụ tạo nên khúc nhạc mở màn đêm hội, nhưng đang bị nghẽn bởi một chiếc lá phong khô.",
+      "file": "audio/vi/page-11.mp3",
+      "duration": 8.5,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 12,
+      "language": "vi",
+      "text": "Nori khéo léo dùng vuốt nhỏ gỡ chiếc lá ra. Gió lùa qua ống trúc, âm vang trong trẻo ngân nga khắp đồi. Sự tò mò đã tìm ra điều kỳ diệu!",
+      "spoken_text": "Nori khéo léo dùng vuốt nhỏ gỡ chiếc lá ra. Gió lùa qua ống trúc, âm vang trong trẻo ngân nga khắp đồi. Sự tò mò đã tìm ra điều kỳ diệu!",
+      "file": "audio/vi/page-12.mp3",
+      "duration": 9.714285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 13,
+      "language": "vi",
+      "text": "Nhóm bạn tiến qua Cổng Lá vào Rừng Già. Dưới mép một con hào sâu ngập cành gai, có tiếng sột soạt gấp gáp của ai đó đang lo âu.",
+      "spoken_text": "Nhóm bạn tiến qua Cổng Lá vào Rừng Già. Dưới mép một con hào sâu ngập cành gai, có tiếng sột soạt gấp gáp của ai đó đang lo âu.",
+      "file": "audio/vi/page-13.mp3",
+      "duration": 9.071428571428571,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 14,
+      "language": "vi",
+      "text": "Gia đình Kiến nhỏ đang loay hoay vì mưa làm sạt lối đi. Họ không thể mang túi Hạt Mầm Phát Sáng của đêm hội vượt qua hào gai.",
+      "spoken_text": "Gia đình Kiến nhỏ đang loay hoay vì mưa làm sạt lối đi. Họ không thể mang túi Hạt Mầm Phát Sáng của đêm hội vượt qua hào gai.",
+      "file": "audio/vi/page-14.mp3",
+      "duration": 8.928571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 15,
+      "language": "vi",
+      "text": "Có mình giúp đây! Chó Bobo bước tới với ánh mắt dịu dàng và chiếc khăn tim xanh: Việc của các bạn cũng là việc của tụi mình!",
+      "spoken_text": "Có mình giúp đây! Chó Bobo bước tới với ánh mắt dịu dàng và chiếc khăn tim xanh: Việc của các bạn cũng là việc của tụi mình!",
+      "file": "audio/vi/page-15.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 16,
+      "language": "vi",
+      "text": "Bobo nhẹ nhàng nằm dài làm điểm tựa êm ái. Pip và Mimi nhanh nhẹn sắp xếp những cọng rơm vàng và thanh vỏ cây tạo thành chiếc cầu vững chắc.",
+      "spoken_text": "Bobo nhẹ nhàng nằm dài làm điểm tựa êm ái. Pip và Mimi nhanh nhẹn sắp xếp những cọng rơm vàng và thanh vỏ cây tạo thành chiếc cầu vững chắc.",
+      "file": "audio/vi/page-16.mp3",
+      "duration": 10,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 17,
+      "language": "vi",
+      "text": "Đàn kiến cùng các bạn nhỏ nối đuôi nhau băng qua hố gai an toàn trong tiếng cười rộn rã. Toàn bộ hạt mầm phát sáng đều nguyên vẹn!",
+      "spoken_text": "Đàn kiến cùng các bạn nhỏ nối đuôi nhau băng qua hố gai an toàn trong tiếng cười rộn rã. Toàn bộ hạt mầm phát sáng đều nguyên vẹn!",
+      "file": "audio/vi/page-17.mp3",
+      "duration": 9.285714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 18,
+      "language": "vi",
+      "text": "Đàn kiến trao tặng Bobo chiếc Chuông Bạc Cảm Ơn. Lòng tốt không đòi hỏi đáp đền lại mang đến niềm vui ấm áp nhất cho cả khu rừng.",
+      "spoken_text": "Đàn kiến trao tặng Bobo chiếc Chuông Bạc Cảm Ơn. Lòng tốt không đòi hỏi đáp đền lại mang đến niềm vui ấm áp nhất cho cả khu rừng.",
+      "file": "audio/vi/page-18.mp3",
+      "duration": 9.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 19,
+      "language": "vi",
+      "text": "Nhóm bạn đến Đầm Sen Thơ Mộng. Trăng đã bắt đầu lên, nhưng chuông gió hoa, lồng đèn và túi hạt mầm quá nặng để mang lên Cây Cổ Thụ.",
+      "spoken_text": "Nhóm bạn đến Đầm Sen Thơ Mộng. Trăng đã bắt đầu lên, nhưng chuông gió hoa, lồng đèn và túi hạt mầm quá nặng để mang lên Cây Cổ Thụ.",
+      "file": "audio/vi/page-19.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 20,
+      "language": "vi",
+      "text": "Vịt Lulu bơi lượn sóng tung tăng, nghiêng chiếc mỏ xinh ngắm nghía những vỏ quả dừa khô, cọng sậy và dây bèo nổi bồng bềnh trên mặt nước.",
+      "spoken_text": "Vịt Lulu bơi lượn sóng tung tăng, nghiêng chiếc mỏ xinh ngắm nghía những vỏ quả dừa khô, cọng sậy và dây bèo nổi bồng bềnh trên mặt nước.",
+      "file": "audio/vi/page-20.mp3",
+      "duration": 9.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 21,
+      "language": "vi",
+      "text": "Tớ có ý này hay lắm! Lulu vỗ cánh reo vang: Những cành lá rụng của đầm nước chính là kho báu để tụi mình đóng một cỗ xe trôi nổi!",
+      "spoken_text": "Tớ có ý này hay lắm! Lulu vỗ cánh reo vang: Những cành lá rụng của đầm nước chính là kho báu để tụi mình đóng một cỗ xe trôi nổi!",
+      "file": "audio/vi/page-21.mp3",
+      "duration": 9.214285714285714,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 22,
+      "language": "vi",
+      "text": "Bằng sự sáng tạo tuyệt vời, Lulu tết cuống sen thành dây kéo, ghép vỏ dừa khô thành khoang thuyền nổi bồng bềnh và nhẹ tênh.",
+      "spoken_text": "Bằng sự sáng tạo tuyệt vời, Lulu tết cuống sen thành dây kéo, ghép vỏ dừa khô thành khoang thuyền nổi bồng bềnh và nhẹ tênh.",
+      "file": "audio/vi/page-22.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 23,
+      "language": "vi",
+      "text": "Chiếc Xe Thuyền Hoa Sen ra đời! Toàn bộ nhạc cụ, lồng đèn và chuông hội được chất gọn gàng, lướt êm ru trên dòng nước như mây trôi.",
+      "spoken_text": "Chiếc Xe Thuyền Hoa Sen ra đời! Toàn bộ nhạc cụ, lồng đèn và chuông hội được chất gọn gàng, lướt êm ru trên dòng nước như mây trôi.",
+      "file": "audio/vi/page-23.mp3",
+      "duration": 9.357142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 24,
+      "language": "vi",
+      "text": "Cả nhóm reo hò thán phục Lulu. Sáng tạo là khả năng biến những điều giản dị quanh ta thành những giải pháp hữu ích và diệu kỳ!",
+      "spoken_text": "Cả nhóm reo hò thán phục Lulu. Sáng tạo là khả năng biến những điều giản dị quanh ta thành những giải pháp hữu ích và diệu kỳ!",
+      "file": "audio/vi/page-24.mp3",
+      "duration": 9,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 25,
+      "language": "vi",
+      "text": "Nhóm bạn đã đến chân Cây Cổ Thụ Đom Đóm. Bậc thang rễ cây rêu phong uốn lượn hàng trăm tầng dẫn lên đài ngắm sao giữa trời đêm thăm thẳm.",
+      "spoken_text": "Nhóm bạn đã đến chân Cây Cổ Thụ Đom Đóm. Bậc thang rễ cây rêu phong uốn lượn hàng trăm tầng dẫn lên đài ngắm sao giữa trời đêm thăm thẳm.",
+      "file": "audio/vi/page-25.mp3",
+      "duration": 9.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 26,
+      "language": "vi",
+      "text": "Gió đêm se lạnh, đôi chân các bạn nhỏ bắt đầu thấm mệt sau một ngày dài di chuyển. Sóc Pip thở dốc nhìn lên tán cây cao vút.",
+      "spoken_text": "Gió đêm se lạnh, đôi chân các bạn nhỏ bắt đầu thấm mệt sau một ngày dài di chuyển. Sóc Pip thở dốc nhìn lên tán cây cao vút.",
+      "file": "audio/vi/page-26.mp3",
+      "duration": 8.857142857142858,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 27,
+      "language": "vi",
+      "text": "Từng bước, từng bước một! Rùa Tilo mỉm cười điềm đạm với chiếc mai nâu vững chãi: Kiên trì chính là sức mạnh lớn nhất, không cần vội vã, chỉ cần không dừng lại!",
+      "spoken_text": "Từng bước, từng bước một! Rùa Tilo mỉm cười điềm đạm với chiếc mai nâu vững chãi: Kiên trì chính là sức mạnh lớn nhất, không cần vội vã, chỉ cần không dừng lại!",
+      "file": "audio/vi/page-27.mp3",
+      "duration": 11.428571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 28,
+      "language": "vi",
+      "text": "Tilo cõng Pip trên lưng, chậm rãi nhưng vững như bàn thạch. Mimi, Nori, Bobo và Lulu nắm tay nhau, bước theo nhịp thở đều đặn và kiên định.",
+      "spoken_text": "Tilo cõng Pip trên lưng, chậm rãi nhưng vững như bàn thạch. Mimi, Nori, Bobo và Lulu nắm tay nhau, bước theo nhịp thở đều đặn và kiên định.",
+      "file": "audio/vi/page-28.mp3",
+      "duration": 9.928571428571429,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 29,
+      "language": "vi",
+      "text": "Từng bước một, cả năm người bạn đã chạm tới Đỉnh Cây Vĩ Đại! Cùng nhau, họ nâng cao Chiếc Đèn Lồng Sao Băng và chiếc chuông bạc lấp lánh.",
+      "spoken_text": "Từng bước một, cả năm người bạn đã chạm tới Đỉnh Cây Vĩ Đại! Cùng nhau, họ nâng cao Chiếc Đèn Lồng Sao Băng và chiếc chuông bạc lấp lánh.",
+      "file": "audio/vi/page-29.mp3",
+      "duration": 9.785714285714286,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 30,
+      "language": "vi",
+      "text": "Khu vườn bừng sáng! Hàng vạn chú đom đóm rực rỡ thắp sáng trời đêm. Tiếng kèn của Nori, chiếc chuông của Bobo, cỗ xe của Lulu, bước nhảy của Mimi và sự kiên trì của Tilo hòa thành Bản Giao Hưởng Đom Đóm tuyệt mỹ!",
+      "spoken_text": "Khu vườn bừng sáng! Hàng vạn chú đom đóm rực rỡ thắp sáng trời đêm. Tiếng kèn của Nori, chiếc chuông của Bobo, cỗ xe của Lulu, bước nhảy của Mimi và sự kiên trì của Tilo hòa thành Bản Giao Hưởng Đom Đóm tuyệt mỹ!",
+      "file": "audio/vi/page-30.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    }
+  ]
+}

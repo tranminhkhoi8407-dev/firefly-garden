@@ -1,0 +1,8 @@
+{
+  "name": "Firefly Garden",
+  "description": "Interactive fairy-tale picture-book storytelling for ages 5–7. One little photo opens a living woodland adventure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

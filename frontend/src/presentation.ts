@@ -7,12 +7,20 @@ const registrations = [
     id: "authored-ribbon-r2",
     matches: (book: Book) => {
       const story = book.stories.en;
+      if (
+        !book.id.startsWith("sample-") ||
+        book.result.mode !== "demo" ||
+        book.result.scan.species !== "dog" ||
+        book.result.scan.color !== "brown" ||
+        story?.main_id !== "bobo" ||
+        story.supporting_id !== "pip"
+      ) {
+        return false;
+      }
+      if (story.pages.length === 11 && book.id.includes("dog-brown")) {
+        return true;
+      }
       return (
-        book.result.mode === "demo" &&
-        book.result.scan.species === "dog" &&
-        book.result.scan.color === "brown" &&
-        story?.main_id === "bobo" &&
-        story.supporting_id === "pip" &&
         story.pages.length === 8 &&
         r2Story.en.pages.every((expected) => {
           const page = story.pages.find((p) => p.number === expected.number);
@@ -37,5 +45,6 @@ export function presentationFor(book: Book) {
   );
 }
 export const sprite = (name: string) => `/art/r3/${name}.webp`;
+export const sceneBackdrop = (name: string) => `/art/scenes/${name}.webp`;
 export const friendSprite = (id: string, greet = false) =>
   sprite(`${id}-${greet ? 2 : 1}`);

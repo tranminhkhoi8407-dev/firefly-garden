@@ -1,0 +1,36 @@
+{
+  "round": 0,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "meaning",
+        "page": 1,
+        "detail": "Add the bookish setting name for the gate; the source says “Leaf Gate,” but the translation only says “la puerta acogedora.” Small fix: use “Puerta de las Hojas” in the move reason too.",
+        "group": "faithful"
+      },
+      {
+        "code": "meaning",
+        "page": 1,
+        "detail": "The source says he heard “a tiny clink deep in Firefly Garden,” but the translation has “en lo profundo del Jardín de las Luciérnagas” without the same clear event of the sound coming from there; keep the sound location explicit and direct.",
+        "group": "faithful"
+      },
+      {
+        "code": "meaning",
+        "page": 4,
+        "detail": "“un colgador muy bonito” changes the action/result: the source says Pip made “a neat holder for the lantern,” not mainly a pretty hanger. Small fix: replace it with “un colgador bien hecho” or similar.",
+        "group": "faithful"
+      },
+      {
+        "code": "meaning",
+        "page": 7,
+        "detail": "“resplandeció a su lado” changes the actor’s behavior: the source says Pip “beamed beside him,” meaning smiled happily, not that Pip glowed. Small fix: use “sonrió ampliamente a su lado.”",
+        "group": "faithful"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

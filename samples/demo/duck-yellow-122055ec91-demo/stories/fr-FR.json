@@ -1,5 +1,5 @@
 {
-  "title": "L’aventure du petit ruban",
+  "title": "Cane Lulu et le Bateau de Feuilles",
   "language": "fr-FR",
   "main_id": "lulu",
   "supporting_id": "pip",
@@ -10,16 +10,23 @@
       "number": 1,
       "part": "beginning",
       "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "move_reason": "Collecting fallen leaves in Flower Meadow",
+      "skill_used_by": [
+        "lulu"
+      ],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "À Prairie des Fleurs, Cane Lulu admirait un joli ruban. Sa couleur était jaune. Écureuil Pip apportait une toute petite clochette."
+          "text": "Dans la Prairie des Fleurs, Cane Lulu ramassait joyeusement de grandes feuilles tombées pour son petit sac."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "lulu",
+          "text": "Coin-coin, essayons autrement ! Regarde, Pip, ces feuilles sont de vrais trésors pour bricoler !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 1, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at flower_meadow, page 1, pose greeting, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "greeting",
       "expression": "curious"
     },
@@ -27,132 +34,229 @@
       "number": 2,
       "part": "beginning",
       "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "move_reason": "Spotting little woodland gifts meant for Lotus Pond",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p2s1",
-          "speaker": "lulu",
-          "text": "Essayons autrement !"
+          "speaker": "pip",
+          "text": "Uma nous a confié ces pommes de pin et graines de fleurs pour nos amis de l'autre rive de l'étang !"
         },
         {
           "id": "p2s2",
           "speaker": "narrator",
-          "text": "Cane Lulu et Écureuil Pip voulaient accrocher la clochette au ruban."
+          "text": "Les deux amis prirent le sentier parfumé en direction de l'Étang des Lotus."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 2, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at flower_meadow, page 2, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "smiling",
-      "expression": "hopeful"
+      "expression": "happy"
     },
     {
       "number": 3,
-      "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Follow the ribbon to retrieve it",
-      "skill_used_by": [],
+      "part": "beginning",
+      "area_id": "lotus_pond",
+      "move_reason": "Arriving beside the calm waters of Lotus Pond",
+      "skill_used_by": [
+        "lulu"
+      ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Hou ! Une brise emporta le ruban vers Pont du Ruisseau. Les deux amis le suivirent pour le rapporter."
+          "text": "À l'Étang des Lotus, l'eau calme reflétait les nuages roses et les fleurs épanouies."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "lulu",
+          "text": "Oh non, le fond de notre vieux panier s'est déchiré ! Tout va se mouiller sur l'eau !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 3, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 3, pose walking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "walking",
-      "expression": "surprised"
+      "expression": "curious"
     },
     {
       "number": 4,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "lotus_pond",
+      "move_reason": "Thinking past a broken basket",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p4s1",
+          "speaker": "pip",
+          "text": "Le grand tour par la rive est si long, et le soir arrive… Que faire, Lulu ?"
+        },
+        {
+          "id": "p4s2",
           "speaker": "narrator",
-          "text": "À Pont du Ruisseau, le ruban était hors de portée. Écureuil Pip trouva une liane tombée. Ensemble, les deux amis cherchèrent une solution toute douce."
+          "text": "Lulu ne se découragea pas. Elle observa les grandes feuilles de son sac et les coques légères au bord de l'eau."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 4, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 4, pose looking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "looking",
       "expression": "thoughtful"
     },
     {
       "number": 5,
-      "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "part": "problem",
+      "area_id": "lotus_pond",
+      "move_reason": "Testing floating natural materials",
       "skill_used_by": [
         "lulu"
       ],
       "segments": [
         {
           "id": "p5s1",
+          "speaker": "lulu",
+          "text": "Attends ! Quand un panier casse, inventons un joli bateau en feuilles imperméables !"
+        },
+        {
+          "id": "p5s2",
           "speaker": "narrator",
-          "text": "Cane Lulu a assemblé deux feuilles pour soulever le ruban. Les deux amis pouvaient maintenant rapporter leur ruban."
+          "text": "Lulu superposa deux larges feuilles cirées et ajouta des coques sèches pour garder l'équilibre."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 5, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 5, pose using skill, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "using skill",
       "expression": "focused"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "area_id": "lotus_pond",
+      "move_reason": "Pip knots reed straps while Lulu shapes the leaf sail",
       "skill_used_by": [
+        "lulu",
         "pip"
       ],
       "segments": [
         {
           "id": "p6s1",
-          "speaker": "pip",
-          "text": "Un petit nœud nous aide !"
+          "speaker": "narrator",
+          "text": "Lulu replia les bords en petites parois solides pendant que Pip nouait les tiges de roseau."
         },
         {
           "id": "p6s2",
-          "speaker": "narrator",
-          "text": "Écureuil Pip fit une boucle solide avec la liane autour du ruban et de la clochette. Plus rien ne pouvait glisser."
+          "speaker": "lulu",
+          "text": "Une petite voile en feuille par-dessus et voilà—notre Bateau de Lotus est prêt !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 6, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 6, pose helping, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "helping",
-      "expression": "pleased"
+      "expression": "focused"
     },
     {
       "number": 7,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "Return to hang the repaired bell",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "lotus_pond",
+      "move_reason": "Gliding smoothly across the moonlit pond",
+      "skill_used_by": [
+        "lulu"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Les deux amis revinrent à Prairie des Fleurs pour accrocher leur clochette. Cane Lulu tenait le ruban pendant que Écureuil Pip attachait la boucle."
+          "text": "Le bateau vert glissa doucement entre les nénuphars roses sous le croissant de lune."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "pip",
+          "text": "Toutes les graines sont restées bien sèches, et on dirait une vraie œuvre d'art, Lulu !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 7, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "walking home",
-      "expression": "relieved"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 7, pose helping, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "helping",
+      "expression": "pleased"
     },
     {
       "number": 8,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Docking beside Brook Bridge with the dry seeds",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Ding, ding ! La clochette chantait dans la brise. Cane Lulu et Écureuil Pip souriaient. Leurs talents différents avaient créé une jolie chose, ensemble."
+          "text": "Le bateau accosta doucement près du Pont du Ruisseau sous les applaudissements des amis."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "lulu",
+          "text": "Et ensuite, on pourra même réutiliser ce bateau-feuille comme joli pot de fleurs !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 8, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at brook_bridge, page 8, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "happy"
+    },
+    {
+      "number": 9,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Hanging up tiny leaf lanterns at Lantern Tree",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "narrator",
+          "text": "Le soir venu près de l'Arbre aux Lanternes, Lulu plia d'autres feuilles dorées en jolis abat-jour lumineux."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lantern_tree, page 9, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 10,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Friends admire creative nature crafts",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "pip",
+          "text": "Avec Lulu, chaque petite feuille oubliée devient une invention pleine de magie !"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lantern_tree, page 10, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "happy"
+    },
+    {
+      "number": 11,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Bedtime thought on creativity",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Lulu sourit sous les lucioles : en aimant la nature et en inventant autrement, les choses simples font naître la magie."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lantern_tree, page 11, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "celebrating",
       "expression": "happy"
     }

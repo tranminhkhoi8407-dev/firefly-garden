@@ -1,26 +1,28 @@
 # Implementation and evidence status
 
-Updated 2026-12-11 (Asia/Bangkok). The [real scan run](evidence/scan/README.md) measured 8/8 known species, 8/8 colors and 2/2 unknown rejections. See [RESULTS.md](RESULTS.md) for reproducible runs and the state of the submission evidence.
+Historical 2026-12-09 record below. The restored Node/Python flow, current checks and authorized live pilot are recorded in [FLOW-REBUILD.md](FLOW-REBUILD.md); earlier missing-key and zero-paid statements below describe their original date only.
 
-**Working now:** Local garden with five prepared books, 160 eSpeak recordings, four-language reading, measured highlighting, auto-turn, flower bookshelf, adult upload and diagnostics, ZIP and standalone viewer.
+Updated 2026-12-09 (Asia/Bangkok). No OpenAI key was supplied during development. No paid user API calls have been made.
+
+**Working now:** Windows local app, five original characters, licensed source photos, intro/contextual guide, automatic fixture jobs, four-language reader, 96 recorded eSpeak page clips, measured highlighting, auto-turn, flower bookshelf, adult uploads/diagnostics, ZIP and standalone viewer. Python and browser checks are recorded in [RESULTS.md](RESULTS.md).
 
 | Requirement / bonus | Code or artifact | Verification state |
 |---|---|---|
-| Recognition, colors, unknown | `content.py`, `evaluation.py`, sourced manifest | Live evaluation of all ten labeled images completed |
-| Runtime image generation | `ImageProvider`, character prompt/metadata/check | Five main species reached a real image checkpoint. Three are in the full live batch. |
-| Four-frame animation | Sprite prompt, crop/GIF code, `IdentityCheck` | All three live GIFs decoded with four frames. |
-| Character consistency | Reference edit and visual comparison | Saved reference/sprite pairs and identity reports for all three live books. |
-| Contextual poses | Four selected story contexts per sprite | The saved visual reports passed the defined checks. |
-| Story verify/repair | `checked_story` and retained versions | The three English stories passed. Mimi and Bobo have live before/after versions. |
-| Every-page illustrations | Identity-aware prompt per page | Eight prompts in each live result. The rubric accepts the prompt option. |
-| Translation review/repair | Four quality groups and a bounded repair loop | Six of nine passed semantic review. Three outstanding reports are retained with the books. |
-| Back-translation differences | Separate per-target comparison | All nine live reports contain eight pages and an explicit set of meaning differences. |
-| EN/VI and FR/ES speech | OpenAI Realtime and page manifests | 96 live recordings decoded. Native-speaker pronunciation review remains open. |
-| Supporting character voice | Speaker IDs and fixed alternate voice | All live books route toy/main to `marin` and supporting dialogue to `cedar`. |
-| Measured word timing | Whisper and reader highlighting | 3,489 of 3,490 lexical words have measured intervals. One Spanish article remains unmatched. |
-| Resume | Dependency hashes and artifact checksums | Final one-command batch reused completed stages for three photos. Recovery and corruption tests pass. |
-| Tool/model swap | `config/alternate-text.json` | A real scan ran with `gpt-5.4-nano` via config alone. |
-| Story viewer | React and standalone result HTML | Desktop/mobile demo checks and offline playback of a real result passed. |
-| Clean setup and evidence | Lockfiles, setup, architecture, results and logs | Fresh-source setup without a key and Python suite of 43 tests passed. |
+| Recognition, colors, unknown | `content.py`, `evaluation.py`, sourced manifest | Schema/unknown/rejection tests pass; real scan accuracy pending key |
+| Runtime image generation | `ImageProvider`, character prompt/metadata/check | Adapter implemented; real output and correct color pending key |
+| Four-frame animation | Sprite prompt, crop/GIF code, `IdentityCheck` | Implemented; real frame count/identity/poses pending key |
+| Character consistency | Reference edit + visual comparison gate | Implemented; semantic review needs human spot check on real assets |
+| Contextual poses | Story pose/expression → four selected sprite contexts | Implemented; live visuals pending |
+| Story verify/repair | `checked_story`, retained versions/reviews | Bounded repair tested with injected critic findings; live narrative quality pending |
+| Every-page illustrations | Eight identity-aware prompts in every output | Present in all three samples; prompts satisfy image-or-prompt bonus path |
+| Translation review/repair | Structural rules + four semantic quality groups | Structural fixtures and repair contract tested; real FR/ES/VI fidelity pending |
+| Back-translation differences | `BackTranslation` + per-target reports | Implemented; live evidence pending |
+| EN/VI and FR/ES speech | Realtime and Azure adapters; four-language manifest | PCM/event/error contract tested; fixture files decoded; live voice quality pending |
+| Supporting character voice | Speaker IDs, fixed alternate voice config | Fixture pitch differs; live distinct voice listening check pending |
+| Measured word timing | Whisper mapping + UI highlights | eSpeak events and browser highlighting pass; real Whisper fixture diagnostic EN 89.47%, VI 36% (below gate). Commercial voice alignment remains pending |
+| Resume | Dependency hashes + artifact checksums | Interrupted stage reuse and corruption recovery tests pass |
+| Tool/model swap | Responses-compatible, Azure and ComfyUI adapters | Genuine adapters exist; external provider/GPU services not exercised |
+| Story viewer | React + standalone result HTML | Desktop/mobile playback, switching, auto-turn and inspector pass |
+| Clean setup and evidence | Lockfile, setup command, architecture/results/demo docs | Fresh-source setup and browser checks passed; latest Python suite has 26 passing tests |
 
-Use the recorded page-level findings and full run logs to judge the live submission. Review sprite identity and story poses manually, and listen to pronunciation and the two voices in each language.
+Before final submission: run real scan evaluation, one-photo quality/pronunciation pilot, then the three-photo full live batch; inspect sprite consistency and all four languages, listen to names and the two voices, export real artifacts/logs and update the results. Do not substitute fixture outputs for these missing live deliverables. No score or hidden-test accuracy is promised.

@@ -1,0 +1,24 @@
+{
+  "extends": "default.json",
+  "scan": {
+    "provider": "yolo",
+    "model": "outputs/.cache/models/yolov8s-oiv7.pt",
+    "confidence": 0.28
+  },
+  "reference_photo": true,
+  "area_ids": ["leaf_gate", "flower_meadow", "brook_bridge", "windy_hill", "lantern_tree"],
+  "image": {
+    "model": "gpt-image-2.6-sunburst",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  "alignment": { "provider": "none", "required": false },
+  "bonuses": {
+    "animation": false,
+    "all_language_audio": false,
+    "word_timing": false,
+    "character_voices": true
+  },
+  "audio_languages": ["en", "vi"],
+  "companion_narration": false
+}

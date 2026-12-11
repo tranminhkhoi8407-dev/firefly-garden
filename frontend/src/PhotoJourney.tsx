@@ -1,0 +1,810 @@
+import { useEffect, useRef, useState } from "react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  Camera,
+  Check,
+  Globe2,
+  Leaf,
+  LoaderCircle,
+  RefreshCw,
+  Sparkles,
+  Upload,
+  X,
+} from "lucide-react";
+import { journeyCopy } from "./journeyCopy";
+import { LANGUAGES, Modal, save, stored } from "./shared";
+import type { ChildProfile, Photo } from "./types";
+import "./entry.css";
+
+type Journey = {
+  id: string;
+  status: string;
+  step: string;
+  mode: string;
+  character_name: string;
+  child: { name: string; age: number };
+  photo_url: string;
+  character_url: string | null;
+  book_id: string | null;
+  error?: string;
+  scan?: { species: string; color: string };
+};
+type Capability = { ok: boolean; mode: string; errors: string[] };
+type Props = {
+  opening?: boolean;
+  openError?: string;
+  onRetryOpen?: () => void;
+  onClearOpenError?: () => void;
+  locale: string;
+  onLocale: (locale: string) => void;
+  profile: ChildProfile;
+  onProfile: (profile: ChildProfile) => void;
+  photos: Photo[];
+  onOpenBook: (id: string) => Promise<void>;
+  onDemo: () => void;
+};
+class RequestFailure extends Error {
+  constructor(public status: number) {
+    super("Journey request failed");
+  }
+}
+const savedJourneyKey = "firefly-journey-v1";
+
+export default function PhotoJourney(p: Props) {
+  const c = journeyCopy(p.locale);
+  const [name, setName] = useState(p.profile.name);
+  const [age, setAge] = useState<5 | 6 | 7>(p.profile.age);
+  const [selectedFile, setSelectedFile] = useState<File | null>(null);
+  const [selectedSample, setSelectedSample] = useState<Photo | null>(null);
+  const [preview, setPreview] = useState("");
+  const [journey, setJourney] = useState<Journey | null>(null);
+  const [animalName, setAnimalName] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [networkError, setNetworkError] = useState(false);
+  const [adult, setAdult] = useState(false);
+  const [capability, setCapability] = useState<Capability | null>(null);
+  const [token, setToken] = useState("");
+  const [resumeId, setResumeId] = useState(() =>
+    stored<string>(savedJourneyKey, ""),
+  );
+  const [lastBook] = useState(() => stored<string>("firefly-last-book-v1", ""));
+  const [cameraOpen, setCameraOpen] = useState(false);
+  const video = useRef<HTMLVideoElement>(null);
+  const stream = useRef<MediaStream | null>(null);
+  const fileInput = useRef<HTMLInputElement>(null);
+  const form = useRef<HTMLFormElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const creating = useRef(false);
+  const requestId = useRef("");
+
+  useEffect(() => {
+    requestId.current = "";
+  }, [name, age, selectedFile, selectedSample]);
+
+  async function request<T>(
+    route: string,
+    body?: unknown,
+    signal?: AbortSignal,
+  ): Promise<T> {
+    const response = await fetch(route, {
+      ...(body !== undefined
+        ? {
+            method: "POST",
+            body: JSON.stringify(body),
+            headers: {
+              "Content-Type": "application/json",
+              ...(token ? { "X-Admin-Token": token } : {}),
+            },
+          }
+        : {}),
+      signal,
+    });
+    if (!response.ok) throw new RequestFailure(response.status);
+    return response.json() as Promise<T>;
+  }
+
+  useEffect(() => {
+    if (!selectedFile) return;
+    const url = URL.createObjectURL(selectedFile);
+    setPreview(url);
+    return () => URL.revokeObjectURL(url);
+  }, [selectedFile]);
+
+  useEffect(() => {
+    const id = journey?.id;
+    if (!id || !["queued", "running"].includes(journey.status)) return;
+    const controller = new AbortController();
+    let timer: ReturnType<typeof setTimeout>;
+    async function poll() {
+      try {
+        const current = await request<Journey>(
+          `/api/journeys/${id}`,
+          undefined,
+          controller.signal,
+        );
+        if (controller.signal.aborted) return;
+        setJourney(current);
+        setNetworkError(false);
+        if (["queued", "running"].includes(current.status))
+          timer = setTimeout(poll, 1500);
+      } catch {
+        if (!controller.signal.aborted) {
+          setNetworkError(true);
+          timer = setTimeout(poll, 4000);
+        }
+      }
+    }
+    timer = setTimeout(poll, 800);
+    return () => {
+      controller.abort();
+      clearTimeout(timer);
+    };
+    // A job is a server-owned resource; profile and input changes must not restart polling.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [journey?.id, journey?.status]);
+
+  useEffect(() => {
+    if (journey) heading.current?.focus({ preventScroll: true });
+  }, [journey?.status]);
+
+  useEffect(() => {
+    if (cameraOpen && video.current && stream.current) {
+      video.current.srcObject = stream.current;
+      void video.current.play().catch(() => setError(c.cameraError));
+    }
+  }, [cameraOpen, c.cameraError]);
+  useEffect(
+    () => () => stream.current?.getTracks().forEach((track) => track.stop()),
+    [],
+  );
+
+  useEffect(() => {
+    if (!adult) return;
+    const controller = new AbortController();
+    void request<Capability>(
+      "/api/journeys/capabilities",
+      undefined,
+      controller.signal,
+    )
+      .then(setCapability)
+      .catch(() => {
+        if (!controller.signal.aborted)
+          setCapability({ ok: false, mode: "live", errors: [c.requestFailed] });
+      });
+    return () => controller.abort();
+  }, [adult, c.requestFailed]);
+
+  function chooseFile(file?: File) {
+    if (!file) return;
+    if (
+      file.size > 10 * 1024 * 1024 ||
+      !["image/jpeg", "image/png", "image/webp"].includes(file.type)
+    ) {
+      setError(c.imageError);
+      return;
+    }
+    setSelectedSample(null);
+    setSelectedFile(file);
+    setError("");
+  }
+  function stopCamera() {
+    stream.current?.getTracks().forEach((track) => track.stop());
+    stream.current = null;
+    setCameraOpen(false);
+  }
+  async function openCamera() {
+    setError("");
+    try {
+      if (!navigator.mediaDevices?.getUserMedia) throw new Error();
+      stream.current = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: "environment" },
+        audio: false,
+      });
+      setCameraOpen(true);
+    } catch {
+      setError(c.cameraError);
+    }
+  }
+  function capture() {
+    const element = video.current;
+    if (!element?.videoWidth || !element.videoHeight) return;
+    const canvas = document.createElement("canvas");
+    const scale = Math.min(
+      1,
+      1600 / Math.max(element.videoWidth, element.videoHeight),
+    );
+    canvas.width = Math.round(element.videoWidth * scale);
+    canvas.height = Math.round(element.videoHeight * scale);
+    canvas
+      .getContext("2d")
+      ?.drawImage(element, 0, 0, canvas.width, canvas.height);
+    canvas.toBlob(
+      (blob) => {
+        if (blob)
+          chooseFile(new File([blob], "camera.jpg", { type: "image/jpeg" }));
+        stopCamera();
+      },
+      "image/jpeg",
+      0.9,
+    );
+  }
+
+  async function create() {
+    if (creating.current) return;
+    if (!name.trim() || (!selectedFile && !selectedSample)) {
+      setError(c.invalid);
+      form.current?.reportValidity();
+      return;
+    }
+    creating.current = true;
+    setBusy(true);
+    setError("");
+    const profile: ChildProfile = {
+      name: name.trim(),
+      age,
+      completedWelcome: true,
+    };
+    p.onProfile(profile);
+    try {
+      let photoId = selectedSample?.id;
+      if (selectedFile) {
+        const body = new FormData();
+        body.append("file", selectedFile);
+        const response = await fetch("/api/uploads", {
+          method: "POST",
+          body,
+          headers: token ? { "X-Admin-Token": token } : {},
+        });
+        if (!response.ok) throw new RequestFailure(response.status);
+        photoId = ((await response.json()) as Photo).id;
+      }
+      const current = await request<Journey>("/api/journeys", {
+        request_id:
+          requestId.current ||
+          (requestId.current = Array.from(
+            crypto.getRandomValues(new Uint8Array(12)),
+            (byte) => byte.toString(16).padStart(2, "0"),
+          ).join("")),
+        photo_id: photoId,
+        child: profile,
+      });
+      setJourney(current);
+      setResumeId(current.id);
+      save(savedJourneyKey, current.id);
+      setAnimalName("");
+      window.scrollTo({ top: 0, behavior: "instant" });
+    } catch (failure) {
+      setError(
+        failure instanceof RequestFailure && failure.status === 503
+          ? c.setup
+          : c.requestFailed,
+      );
+    } finally {
+      creating.current = false;
+      setBusy(false);
+    }
+  }
+
+  async function continueStory() {
+    if (!journey || creating.current) return;
+    if (
+      journey.status === "awaiting_name" &&
+      !/^[\p{L}][\p{L}\p{M} '\-’]{0,27}$/u.test(animalName.trim())
+    ) {
+      setError(c.nameError);
+      return;
+    }
+    creating.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      setJourney(
+        await request<Journey>(`/api/journeys/${journey.id}/continue`, {
+          character_name: animalName.trim() || journey.character_name,
+        }),
+      );
+    } catch (failure) {
+      setError(
+        failure instanceof RequestFailure && failure.status === 422
+          ? c.nameError
+          : c.requestFailed,
+      );
+    } finally {
+      creating.current = false;
+      setBusy(false);
+    }
+  }
+  async function resume() {
+    setBusy(true);
+    setError("");
+    try {
+      const current = await request<Journey>(`/api/journeys/${resumeId}`);
+      setJourney(current);
+      setAnimalName(current.character_name || "");
+    } catch {
+      setError(c.requestFailed);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  const isNaming = journey?.status === "awaiting_name";
+  const isReady = journey?.status === "complete";
+  const isUnknown = journey?.status === "skipped_unknown";
+  const isFailed =
+    journey && ["failed", "interrupted"].includes(journey.status);
+  const phases = [c.scan, c.drawing, c.naming, c.story, c.translation, c.audio];
+  const phase = !journey
+    ? 0
+    : journey.step === "scan" || journey.step === "appearance"
+      ? 0
+      : journey.step === "character"
+        ? 1
+        : isNaming
+          ? 2
+          : journey.step === "story"
+            ? 3
+            : journey.step.startsWith("translate")
+              ? 4
+              : isReady
+                ? 6
+                : 5;
+  const illustration = (
+    <picture>
+      <source
+        srcSet="/art/entry/garden-480.webp 480w, /art/entry/garden-960.webp 960w, /art/entry/garden-1280.webp 1086w"
+        sizes="(max-width: 800px) 100vw, 50vw"
+      />
+      <img
+        className="entry-garden"
+        src="/art/entry/garden-960.webp"
+        alt=""
+        fetchPriority="high"
+      />
+    </picture>
+  );
+
+  return (
+    <main
+      className={`entry-page ${journey ? "entry-active" : ""}`}
+      lang={p.locale}
+    >
+      <a href="#entry-task" className="skip-link">
+        {c.create}
+      </a>
+      <div className="entry-brand">
+        <Sparkles size={25} aria-hidden="true" />
+        <span>{c.brand}</span>
+      </div>
+      <div className="entry-locale">
+        <Globe2 size={18} aria-hidden="true" />
+        <select
+          aria-label="Language"
+          value={p.locale}
+          onChange={(e) => p.onLocale(e.target.value)}
+        >
+          {LANGUAGES.map(([value, label]) => (
+            <option value={value} key={value}>
+              {label}
+            </option>
+          ))}
+        </select>
+      </div>
+      <aside className="entry-illustration" aria-label={c.art}>
+        {illustration}
+        <p>{c.art}</p>
+      </aside>
+      <section className="entry-task" id="entry-task">
+        {journey ? (
+          <>
+            <button
+              className="entry-back"
+              onClick={() => {
+                setJourney(null);
+                setError("");
+                setNetworkError(false);
+              }}
+            >
+              <ArrowLeft size={18} />
+              {c.back}
+            </button>
+            {journey.mode === "demo" && (
+              <p className="entry-demo-note">{c.demoMode}</p>
+            )}
+            <h1 tabIndex={-1} ref={heading}>
+              {isNaming
+                ? c.nameTitle
+                : isReady
+                  ? c.readyTitle
+                  : isUnknown
+                    ? c.unknown
+                    : isFailed
+                      ? c.problem
+                      : phase >= 3
+                        ? c.creatingStory
+                        : c.waiting}
+            </h1>
+            <p className="entry-lead">
+              {isNaming
+                ? c.nameLead
+                : isReady
+                  ? c.readyLead
+                  : isUnknown
+                    ? c.unknownLead
+                    : isFailed
+                      ? c.problemLead
+                      : journey.status === "queued"
+                        ? c.queued
+                        : phases[Math.min(phase, 5)]}
+            </p>
+            {!isUnknown && (
+              <div
+                className={`entry-transformation ${journey.character_url ? "has-character" : ""}`}
+              >
+                <figure>
+                  <img src={journey.photo_url} alt={c.original} />
+                  <figcaption>{c.original}</figcaption>
+                </figure>
+                <ArrowRight
+                  className="entry-transform-arrow"
+                  size={24}
+                  aria-hidden="true"
+                />
+                <figure className="entry-character">
+                  {journey.character_url ? (
+                    <img src={journey.character_url} alt={c.character} />
+                  ) : (
+                    <div className="entry-drawing-placeholder">
+                      <Leaf size={48} aria-hidden="true" />
+                    </div>
+                  )}
+                  <figcaption>
+                    {journey.character_name || c.character}
+                  </figcaption>
+                </figure>
+              </div>
+            )}
+            {isNaming ? (
+              <form
+                className="entry-naming"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  void continueStory();
+                }}
+              >
+                <label htmlFor="animal-name">{c.animalName}</label>
+                <input
+                  id="animal-name"
+                  maxLength={28}
+                  required
+                  value={animalName}
+                  onChange={(e) => setAnimalName(e.target.value)}
+                  placeholder={c.animalHint}
+                  autoComplete="off"
+                />
+                <button className="entry-primary" disabled={busy} type="submit">
+                  {busy ? (
+                    <LoaderCircle className="entry-spin" size={20} />
+                  ) : (
+                    <BookOpen size={20} />
+                  )}
+                  {c.continue}
+                  <ArrowRight size={20} />
+                </button>
+              </form>
+            ) : isReady ? (
+              <>
+                <button
+                  className="entry-primary"
+                  disabled={p.opening}
+                  aria-busy={p.opening}
+                  onClick={() => {
+                    if (journey.book_id) void p.onOpenBook(journey.book_id);
+                  }}
+                >
+                  <BookOpen size={21} />
+                  {c.open}
+                  <ArrowRight size={20} />
+                </button>
+                <p className="entry-read-note">{c.readNote}</p>
+              </>
+            ) : isUnknown ? (
+              <button
+                className="entry-primary"
+                onClick={() => {
+                  setJourney(null);
+                  setSelectedFile(null);
+                  setSelectedSample(null);
+                  setPreview("");
+                }}
+              >
+                <Upload size={20} />
+                {c.change}
+              </button>
+            ) : isFailed ? (
+              <button
+                className="entry-primary"
+                disabled={busy}
+                onClick={() => void continueStory()}
+              >
+                <RefreshCw size={20} />
+                {c.retry}
+              </button>
+            ) : (
+              <>
+                <ol className="entry-progress" aria-label={c.loading}>
+                  {phases.map((label, index) => (
+                    <li
+                      key={label}
+                      aria-current={index === phase ? "step" : undefined}
+                      className={
+                        index < phase
+                          ? "done"
+                          : index === phase
+                            ? "current"
+                            : ""
+                      }
+                    >
+                      {index < phase ? (
+                        <Check size={17} />
+                      ) : index === phase ? (
+                        <LoaderCircle className="entry-spin" size={17} />
+                      ) : (
+                        <span className="entry-step-dot" />
+                      )}
+                      <span>{label}</span>
+                    </li>
+                  ))}
+                </ol>
+                <p className="entry-finish-hint">{c.finishHint}</p>
+              </>
+            )}
+            {networkError && (
+              <p role="status" className="entry-error">
+                {c.network}
+              </p>
+            )}
+          </>
+        ) : (
+          <>
+            <h1>
+              {c.title}
+              <br />
+              <span>{c.titleEnd}</span>
+            </h1>
+            <p className="entry-lead">{c.lead}</p>
+            <form
+              ref={form}
+              className="entry-form"
+              onSubmit={(e) => {
+                e.preventDefault();
+                void create();
+              }}
+            >
+              <label htmlFor="child-name">{c.childName}</label>
+              <input
+                id="child-name"
+                required
+                maxLength={28}
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                placeholder={c.nameHint}
+                autoComplete="given-name"
+              />
+              <fieldset className="entry-age">
+                <legend>{c.age}</legend>
+                <div>
+                  {([5, 6, 7] as const).map((value) => (
+                    <button
+                      type="button"
+                      key={value}
+                      aria-pressed={age === value}
+                      onClick={() => setAge(value)}
+                    >
+                      {value} {c.ageUnit}
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+              <div
+                className={`entry-upload ${preview || selectedSample ? "selected" : ""}`}
+                onDragOver={(e) => e.preventDefault()}
+                onDrop={(e) => {
+                  e.preventDefault();
+                  chooseFile(e.dataTransfer.files[0]);
+                }}
+              >
+                <button
+                  type="button"
+                  className="entry-photo-button"
+                  onClick={() => fileInput.current?.click()}
+                >
+                  {preview || selectedSample ? (
+                    <img
+                      src={selectedSample?.url || preview}
+                      alt={c.original}
+                    />
+                  ) : (
+                    <Camera size={35} aria-hidden="true" />
+                  )}
+                  <strong>
+                    {preview || selectedSample ? c.change : c.choose}
+                  </strong>
+                  <span>{c.species}</span>
+                </button>
+                <button
+                  type="button"
+                  className="entry-camera-link"
+                  onClick={() => void openCamera()}
+                >
+                  <Camera size={16} />
+                  {c.camera}
+                </button>
+              </div>
+              <input
+                ref={fileInput}
+                className="entry-file-input"
+                type="file"
+                accept="image/jpeg,image/png,image/webp"
+                aria-label={c.choose}
+                onChange={(e) => {
+                  chooseFile(e.target.files?.[0]);
+                  e.target.value = "";
+                }}
+              />
+              <button className="entry-primary" disabled={busy} type="submit">
+                {busy ? (
+                  <LoaderCircle className="entry-spin" size={21} />
+                ) : null}
+                {busy ? c.loading : c.create}
+                <ArrowRight size={21} />
+              </button>
+            </form>
+            <div className="entry-secondary">
+              <button onClick={p.onDemo} disabled={p.opening}>
+                {c.demo}
+              </button>
+              {lastBook && (
+                <button
+                  onClick={() => void p.onOpenBook(lastBook)}
+                  disabled={p.opening}
+                  aria-busy={p.opening}
+                >
+                  {c.readAgain}
+                </button>
+              )}
+            </div>
+            {resumeId && (
+              <button
+                className="entry-resume"
+                disabled={busy}
+                onClick={() => void resume()}
+              >
+                <BookOpen size={17} />
+                {c.resume}
+              </button>
+            )}
+            <details className="entry-samples">
+              <summary>{c.samples}</summary>
+              <p>{c.sampleNote}</p>
+              <div>
+                {p.photos
+                  .filter((photo) =>
+                    [
+                      "rabbit-white",
+                      "cat-orange",
+                      "dog-brown",
+                      "duck-yellow",
+                      "turtle-brown",
+                      "unknown-horse",
+                    ].includes(photo.id),
+                  )
+                  .map((photo) => (
+                    <button
+                      type="button"
+                      key={photo.id}
+                      aria-pressed={selectedSample?.id === photo.id}
+                      aria-label={photo.id}
+                      onClick={() => {
+                        setSelectedFile(null);
+                        setPreview("");
+                        setSelectedSample(photo);
+                        setError("");
+                      }}
+                    >
+                      <img src={photo.url} alt={photo.id} loading="lazy" />
+                    </button>
+                  ))}
+              </div>
+            </details>
+          </>
+        )}
+        {p.opening && (
+          <p role="status" className="entry-finish-hint">
+            {c.loading}
+          </p>
+        )}
+        {(error || p.openError) && (
+          <div className="entry-error" role="alert">
+            <span>{error || p.openError}</span>
+            <button
+              type="button"
+              onClick={() => {
+                setError("");
+                p.onClearOpenError?.();
+              }}
+              aria-label={c.close}
+            >
+              <X size={18} />
+            </button>
+            {error === c.setup && (
+              <button type="button" onClick={() => setAdult(true)}>
+                {c.adult}
+              </button>
+            )}
+            {p.openError && p.onRetryOpen && (
+              <button type="button" onClick={p.onRetryOpen}>
+                {c.open}
+              </button>
+            )}
+          </div>
+        )}
+        <footer className="entry-footer">
+          <button aria-expanded={adult} onClick={() => setAdult(!adult)}>
+            {c.adult}
+          </button>
+        </footer>
+        {adult && (
+          <section className="entry-adult" aria-label={c.adultTitle}>
+            <h2>{c.adultTitle}</h2>
+            <p>{c.adultLead}</p>
+            <p>{c.setupCommand}</p>
+            <code>python scripts/setup_worker.py</code>
+            {capability ? (
+              capability.ok ? (
+                <p>{capability.mode === "demo" ? c.demoMode : c.adultReady}</p>
+              ) : (
+                <ul>
+                  {capability.errors.map((issue) => (
+                    <li key={issue}>{issue}</li>
+                  ))}
+                </ul>
+              )
+            ) : (
+              <p>{c.loading}</p>
+            )}
+            <label htmlFor="entry-token">{c.token}</label>
+            <input
+              id="entry-token"
+              type="password"
+              autoComplete="off"
+              value={token}
+              onChange={(e) => setToken(e.target.value)}
+            />
+            <a href="/voice-studio.html">{c.studio}</a>
+            {journey?.error && (
+              <details>
+                <summary>{c.diagnostics}</summary>
+                <p>{journey.error}</p>
+              </details>
+            )}
+          </section>
+        )}
+      </section>
+      {cameraOpen && (
+        <Modal title={c.camera} closeLabel={c.close} onClose={stopCamera}>
+          <div className="entry-camera">
+            <video ref={video} autoPlay muted playsInline />
+            <button className="entry-primary" onClick={capture}>
+              <Camera size={20} />
+              {c.capture}
+            </button>
+          </div>
+        </Modal>
+      )}
+    </main>
+  );
+}

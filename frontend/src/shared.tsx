@@ -5,17 +5,19 @@ import {
   Footprints,
   Heart,
   Lightbulb,
-  Sparkles,
   Sun,
   X,
 } from "lucide-react";
+import { FRIEND_META, getUi } from "./i18n";
+import type { LocaleCode } from "./types";
 
 export const LANGUAGES = [
   ["vi", "Tiếng Việt"],
   ["en", "English"],
   ["fr-FR", "Français"],
   ["es-ES", "Español"],
-];
+] as const;
+
 export const FRIENDS = [
   {
     id: "mimi",
@@ -63,6 +65,18 @@ export const FRIENDS = [
     tone: "blue",
   },
 ];
+
+export function friendMeta(id: string, locale: string) {
+  const safeLocale = (locale in FRIEND_META.mimi ? locale : "vi") as LocaleCode;
+  return FRIEND_META[id]?.[safeLocale] || FRIEND_META[id]?.vi || {
+    name: id,
+    species: "",
+    value: "",
+    slogan: "",
+    skill: "",
+  };
+}
+
 export function stored<T>(key: string, fallback: T): T {
   try {
     const value = localStorage.getItem(key);
@@ -71,6 +85,7 @@ export function stored<T>(key: string, fallback: T): T {
     return fallback;
   }
 }
+
 export function save(key: string, value: unknown) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
@@ -78,70 +93,108 @@ export function save(key: string, value: unknown) {
     /* Reading remains available in private/restricted storage mode. */
   }
 }
-export async function api<T>(url: string, init?: RequestInit): Promise<T> {
+
+export async function api<T>(
+  url: string,
+  init?: RequestInit,
+  locale = "vi",
+): Promise<T> {
+  const ui = getUi(locale);
   let response: Response;
   try {
     response = await fetch(url, init);
   } catch (error) {
     if ((error as Error).name === "AbortError") throw error;
-    throw new Error(
-      "Chưa kết nối được với khu vườn. Kiểm tra ứng dụng đang chạy rồi thử lại nhé.",
-    );
+    throw new Error(ui.errors.network);
   }
+  const rawText = await response.text();
+  const trimmed = rawText.trimStart();
   if (!response.ok) {
     let detail = "";
     try {
-      const data = await response.json();
+      const data = JSON.parse(rawText) as { detail?: unknown };
       if (typeof data.detail === "string") detail = data.detail;
     } catch {
-      /* no response body */
+      /* response body is not JSON (e.g. proxy HTML error page) */
     }
     const messages: Record<number, string> = {
-      401: "Cần mã truy cập người lớn. Nhập mã trong mục Dành cho người lớn rồi thử lại.",
-      403: "Yêu cầu chưa được cho phép. Hãy mở ứng dụng từ địa chỉ cục bộ và thử lại.",
-      404: "Nội dung này không còn sẵn. Tải lại tủ sách để chọn một cuốn khác nhé.",
+      401: ui.errors.unauthorized,
+      403: ui.errors.forbidden,
+      404: ui.errors.notFound,
       413: detail.includes("megapixels")
-        ? "Ảnh quá lớn. Chọn ảnh không quá 24 megapixel nhé."
-        : "Ảnh quá lớn. Chọn ảnh không quá 10 MB nhé.",
-      429: "Khu vườn đang có nhiều yêu cầu. Đợi một chút rồi thử lại nhé.",
-      503: "Chức năng tạo truyện chưa sẵn sàng. Người lớn có thể kiểm tra cấu hình hoặc mở một sách mẫu.",
+        ? ui.errors.tooLargePixels
+        : ui.errors.tooLargeBytes,
+      429: ui.errors.rateLimited,
+      503: ui.errors.unavailable,
     };
     throw new Error(
       detail.includes("readable JPEG")
-        ? "Chưa đọc được ảnh này. Hãy chọn một ảnh JPEG, PNG hoặc WebP hợp lệ."
+        ? ui.errors.badImage
         : detail.includes("Unknown photo")
-          ? "Ảnh này chưa có sẵn. Tải lại danh sách rồi chọn ảnh khác nhé."
-          : messages[response.status] ||
-            "Chưa hoàn tất yêu cầu. Dữ liệu đã lưu vẫn được giữ; hãy thử lại nhé.",
+          ? ui.errors.unknownPhoto
+          : messages[response.status] || ui.errors.generic,
     );
   }
-  return response.json() as Promise<T>;
+  if (!trimmed || trimmed.startsWith("<")) {
+    throw new Error(ui.errors.network);
+  }
+  try {
+    return JSON.parse(rawText) as T;
+  } catch {
+    throw new Error(ui.errors.generic);
+  }
 }
-export function Brand({ small = false }: { small?: boolean }) {
+
+export function getSparks(): string[] {
+  return stored<string[]>("firefly-sparks-v1", []);
+}
+
+export function awardSpark(sparkId: string): { next: string[]; added: boolean } {
+  const cur = getSparks();
+  if (cur.includes(sparkId)) return { next: cur, added: false };
+  const next = [...cur, sparkId];
+  save("firefly-sparks-v1", next);
+  return { next, added: true };
+}
+
+export function Brand({
+  small = false,
+  locale = "vi",
+}: {
+  small?: boolean;
+  locale?: string;
+}) {
+  const ui = getUi(locale);
   return (
     <span className={"brand " + (small ? "small" : "")}>
-      <span className="brand-mark">
-        <Sparkles size={small ? 23 : 27} />
+      <span className="brand-gameloft-wrap">
+        <img
+          src="/art/gameloft-logo.png"
+          alt="Gameloft"
+          className="brand-gameloft-logo"
+          draggable="false"
+        />
       </span>
-      <span>
-        <strong>
-          đom đóm<span>.</span>
-        </strong>
-        {!small && <small>KHU VƯỜN KỂ CHUYỆN</small>}
+      <span className="brand-wordmark">
+        <strong>{ui.brandTitle}</strong>
+        {!small && <small>{ui.brandSubtitle}</small>}
       </span>
     </span>
   );
 }
+
 export function Modal({
   children,
   title,
   onClose,
   wide = false,
+  closeLabel = "Close",
 }: {
   children: ReactNode;
   title: string;
   onClose: () => void;
   wide?: boolean;
+  closeLabel?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const close = useRef(onClose);
@@ -215,7 +268,7 @@ export function Modal({
       >
         <button
           className="icon-button modal-close"
-          aria-label="Đóng"
+          aria-label={closeLabel}
           onClick={onClose}
         >
           <X size={21} />

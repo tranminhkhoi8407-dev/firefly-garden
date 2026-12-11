@@ -1,0 +1,117 @@
+{
+  "checked_on": "2026-12-12 Asia/Bangkok",
+  "scope": "One authorized live dog-photo pilot, with repairs/resumes. Not a scored submission or a held-out evaluation.",
+  "book_id": "book-3381776cf4366c41db942537",
+  "source_photo": "data/photos/dog-brown.jpg",
+  "source_sha256": "746a342ce5d95168ba353cc0ad0fc19eb6de130216fe5cbf39dc27c6c08750c5",
+  "animal_name": "Bắp",
+  "reader_age": 6,
+  "models": {
+    "text": "gpt-5.4-mini",
+    "image": "gpt-image-2.6-sunburst",
+    "voice": "gpt-realtime-2.1-mini"
+  },
+  "english_words_per_page": [
+    39,
+    30,
+    36,
+    31,
+    30,
+    28,
+    30,
+    40
+  ],
+  "stories": {
+    "en": {
+      "pages": 8,
+      "deterministic_issues": [],
+      "semantic_review": {
+        "passed": true,
+        "repairs": 0,
+        "version": "normalized-0.json",
+        "raw_version": "version-0.json",
+        "review": "review-0.json"
+      }
+    },
+    "fr-FR": {
+      "pages": 8,
+      "deterministic_issues": [],
+      "semantic_review": {
+        "passed": true,
+        "repairs": 1,
+        "version": "normalized-1.json",
+        "raw_version": "version-1.json",
+        "review": "review-1.json"
+      }
+    },
+    "es-ES": {
+      "pages": 8,
+      "deterministic_issues": [],
+      "semantic_review": {
+        "passed": true,
+        "repairs": 2,
+        "version": "normalized-2.json",
+        "raw_version": "version-2.json",
+        "review": "review-2.json"
+      }
+    },
+    "vi": {
+      "pages": 8,
+      "deterministic_issues": [],
+      "semantic_review": {
+        "passed": true,
+        "repairs": 2,
+        "version": "normalized-2.json",
+        "raw_version": "version-2.json",
+        "review": "review-2.json"
+      }
+    }
+  },
+  "audio": {
+    "files": 16,
+    "languages": [
+      "en",
+      "vi"
+    ],
+    "validated_pcm_durations": true,
+    "word_timing": "unavailable; no fabricated intervals",
+    "fixed_main_narrator_voice": "marin",
+    "fixed_supporting_voice": "cedar",
+    "copied_samples": [
+      "audio/en/page-01.wav",
+      "audio/vi/page-01.wav"
+    ]
+  },
+  "budget": {
+    "limit_usd": 4,
+    "estimated_committed_usd": 0.54687865,
+    "calls": 78,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "budget_scope": "Cumulative shared application estimate, including failed drafts/retries. Provider dashboard is authoritative.",
+  "browser": {
+    "result": "pass",
+    "book_id": "book-3381776cf4366c41db942537",
+    "checks": [
+      "read-only requests",
+      "own reference character",
+      "four story locales",
+      "EN/VI actual recorded playback",
+      "desktop/mobile overflow",
+      "no runtime errors"
+    ],
+    "screenshots": [
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-live-ui\\reader-desktop.png",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-live-ui\\reader-mobile.png"
+    ],
+    "console_errors": []
+  },
+  "limits": [
+    "No live three-photo batch was authorized or run.",
+    "No sprite animation, FR/ES provider audio or measured word alignment was requested in this budget-oriented profile.",
+    "Reference fidelity was spot checked on one tan/brown dog with black/cream facial features; a red-nose example was not tested.",
+    "Back-translation reports are fallible diagnostic signals; Spanish includes omission claims about its own back translation despite source/target slogan segments being present.",
+    "Pronunciation and voice appeal need human listening review; playback and PCM validation do not prove pronunciation quality.",
+    "All failed attempts/checkpoints and the full audio cache remain in ignored local outputs."
+  ]
+}

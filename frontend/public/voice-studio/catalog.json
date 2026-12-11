@@ -37,13 +37,6 @@
           "model": "eleven_v4",
           "voice": null,
           "label": "ElevenLabs · thiết kế gốc (đề xuất)"
-        },
-        {
-          "id": "espeak-control",
-          "provider": "espeak_fixture",
-          "model": "eSpeak NG",
-          "voice": "role-based toy/support",
-          "label": "eSpeak · trang truyện đối chiếu"
         }
       ],
       "spoken_script": {
@@ -66,6 +59,13 @@
         "en": "I am Cat Nori. What is behind that leaf? Oh, I see a tiny clue! Will you take a careful look with me?"
       },
       "candidates": [
+        {
+          "id": "openai-sage",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "sage",
+          "label": "OpenAI · sage"
+        },
         {
           "id": "openai-shimmer",
           "provider": "openai_realtime",
@@ -109,6 +109,13 @@
       },
       "candidates": [
         {
+          "id": "openai-sage",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "sage",
+          "label": "OpenAI · sage"
+        },
+        {
           "id": "openai-coral",
           "provider": "openai_realtime",
           "model": "gpt-realtime-2.1-mini",
@@ -150,6 +157,13 @@
         "en": "I am Duck Lulu. What could we make with this leaf? Ah, a tiny boat! Would you like to try this little idea with me?"
       },
       "candidates": [
+        {
+          "id": "openai-sage",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "sage",
+          "label": "OpenAI · sage"
+        },
         {
           "id": "openai-verse",
           "provider": "openai_realtime",
@@ -235,6 +249,13 @@
       },
       "candidates": [
         {
+          "id": "openai-sage",
+          "provider": "openai_realtime",
+          "model": "gpt-realtime-2.1-mini",
+          "voice": "sage",
+          "label": "OpenAI · sage"
+        },
+        {
           "id": "openai-cedar",
           "provider": "openai_realtime",
           "model": "gpt-realtime-2.1-mini",
@@ -254,13 +275,6 @@
           "model": "eleven_v4",
           "voice": null,
           "label": "ElevenLabs · thiết kế gốc (đề xuất)"
-        },
-        {
-          "id": "espeak-control",
-          "provider": "espeak_fixture",
-          "model": "eSpeak NG",
-          "voice": "role-based toy/support",
-          "label": "eSpeak · trang truyện đối chiếu"
         }
       ],
       "spoken_script": {
@@ -517,613 +531,9 @@
         "peak_dbfs": -6.89,
         "rms_dbfs": -23.44,
         "full_scale_sample_fraction": 0.0,
-        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+        "note": "Saved narrator voice reference."
       },
       "timing_source": "unavailable"
-    },
-    {
-      "id": "offline-vi-2",
-      "owner": "bobo",
-      "language": "vi",
-      "provider": "espeak_fixture",
-      "model": "eSpeak NG fixture",
-      "voice": "espeak-vi-toy + espeak-vi-toy",
-      "file": "/voice-studio/bobo-p2-vi.mp3",
-      "text": "Có mình giúp đây! Chó Bobo và Sóc Pip muốn treo chuông lên dải ruy băng.",
-      "transcript": null,
-      "transcript_matches_text": null,
-      "emotion": "reference",
-      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
-      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
-      "sha256": "33e1e992599761044862c3274bed1cd25cd208cfe5e30114001be000a66e6855",
-      "metrics": {
-        "duration": 5.136041666666666,
-        "sample_rate": 24000,
-        "channels": 1,
-        "peak_dbfs": -0.34,
-        "rms_dbfs": -18.18,
-        "full_scale_sample_fraction": 0.0,
-        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
-      },
-      "timing_source": "espeak_measured_word_events",
-      "words": [
-        {
-          "word": "Có",
-          "start": 0.0,
-          "end": 0.317,
-          "index": 0
-        },
-        {
-          "word": "mình",
-          "start": 0.317,
-          "end": 0.544,
-          "index": 1
-        },
-        {
-          "word": "giúp",
-          "start": 0.544,
-          "end": 0.788,
-          "index": 2
-        },
-        {
-          "word": "đây!",
-          "start": 0.788,
-          "end": 1.0682539682539682,
-          "index": 3
-        },
-        {
-          "word": "Chó",
-          "start": 1.0682539682539682,
-          "end": 1.4252539682539682,
-          "index": 4
-        },
-        {
-          "word": "Bobo",
-          "start": 1.4252539682539682,
-          "end": 2.068253968253968,
-          "index": 5
-        },
-        {
-          "word": "và",
-          "start": 2.068253968253968,
-          "end": 2.3512539682539684,
-          "index": 6
-        },
-        {
-          "word": "Sóc",
-          "start": 2.3512539682539684,
-          "end": 2.6812539682539684,
-          "index": 7
-        },
-        {
-          "word": "Pip",
-          "start": 2.6812539682539684,
-          "end": 2.9232539682539684,
-          "index": 8
-        },
-        {
-          "word": "muốn",
-          "start": 2.9232539682539684,
-          "end": 3.169253968253968,
-          "index": 9
-        },
-        {
-          "word": "treo",
-          "start": 3.169253968253968,
-          "end": 3.4792539682539685,
-          "index": 10
-        },
-        {
-          "word": "chuông",
-          "start": 3.4792539682539685,
-          "end": 3.8432539682539684,
-          "index": 11
-        },
-        {
-          "word": "lên",
-          "start": 3.8432539682539684,
-          "end": 4.086253968253968,
-          "index": 12
-        },
-        {
-          "word": "dải",
-          "start": 4.086253968253968,
-          "end": 4.388253968253968,
-          "index": 13
-        },
-        {
-          "word": "ruy",
-          "start": 4.388253968253968,
-          "end": 4.788253968253969,
-          "index": 14
-        },
-        {
-          "word": "băng.",
-          "start": 4.788253968253969,
-          "end": 5.136009070294785,
-          "index": 15
-        }
-      ]
-    },
-    {
-      "id": "offline-vi-6",
-      "owner": "pip",
-      "language": "vi",
-      "provider": "espeak_fixture",
-      "model": "eSpeak NG fixture",
-      "voice": "espeak-vi-support + espeak-vi-toy",
-      "file": "/voice-studio/bobo-p6-vi.mp3",
-      "text": "Thắt nút nhỏ, giúp việc to! Sóc Pip dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa.",
-      "transcript": null,
-      "transcript_matches_text": null,
-      "emotion": "reference",
-      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
-      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
-      "sha256": "4803599d410b13be090cc9c94cf5695a6557a06c045d6880de4d33735aa85c7d",
-      "metrics": {
-        "duration": 9.159291666666666,
-        "sample_rate": 24000,
-        "channels": 1,
-        "peak_dbfs": -0.53,
-        "rms_dbfs": -19.41,
-        "full_scale_sample_fraction": 0.0,
-        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
-      },
-      "timing_source": "espeak_measured_word_events",
-      "words": [
-        {
-          "word": "Thắt",
-          "start": 0.0,
-          "end": 0.238,
-          "index": 0
-        },
-        {
-          "word": "nút",
-          "start": 0.238,
-          "end": 0.45,
-          "index": 1
-        },
-        {
-          "word": "nhỏ,",
-          "start": 0.45,
-          "end": 1.186,
-          "index": 2
-        },
-        {
-          "word": "giúp",
-          "start": 1.186,
-          "end": 1.423,
-          "index": 3
-        },
-        {
-          "word": "việc",
-          "start": 1.423,
-          "end": 1.723,
-          "index": 4
-        },
-        {
-          "word": "to!",
-          "start": 1.723,
-          "end": 2.143219954648526,
-          "index": 5
-        },
-        {
-          "word": "Sóc",
-          "start": 2.143219954648526,
-          "end": 2.474219954648526,
-          "index": 6
-        },
-        {
-          "word": "Pip",
-          "start": 2.474219954648526,
-          "end": 2.7152199546485263,
-          "index": 7
-        },
-        {
-          "word": "dùng",
-          "start": 2.7152199546485263,
-          "end": 2.987219954648526,
-          "index": 8
-        },
-        {
-          "word": "dây",
-          "start": 2.987219954648526,
-          "end": 3.2622199546485264,
-          "index": 9
-        },
-        {
-          "word": "leo",
-          "start": 3.2622199546485264,
-          "end": 3.514219954648526,
-          "index": 10
-        },
-        {
-          "word": "thắt",
-          "start": 3.514219954648526,
-          "end": 3.753219954648526,
-          "index": 11
-        },
-        {
-          "word": "một",
-          "start": 3.753219954648526,
-          "end": 3.984219954648526,
-          "index": 12
-        },
-        {
-          "word": "vòng",
-          "start": 3.984219954648526,
-          "end": 4.276219954648527,
-          "index": 13
-        },
-        {
-          "word": "chắc",
-          "start": 4.276219954648527,
-          "end": 4.557219954648526,
-          "index": 14
-        },
-        {
-          "word": "chắn",
-          "start": 4.557219954648526,
-          "end": 4.813219954648526,
-          "index": 15
-        },
-        {
-          "word": "quanh",
-          "start": 4.813219954648526,
-          "end": 5.160219954648526,
-          "index": 16
-        },
-        {
-          "word": "dải",
-          "start": 5.160219954648526,
-          "end": 5.462219954648527,
-          "index": 17
-        },
-        {
-          "word": "ruy",
-          "start": 5.462219954648527,
-          "end": 5.863219954648526,
-          "index": 18
-        },
-        {
-          "word": "băng",
-          "start": 5.863219954648526,
-          "end": 6.134219954648526,
-          "index": 19
-        },
-        {
-          "word": "và",
-          "start": 6.134219954648526,
-          "end": 6.4162199546485255,
-          "index": 20
-        },
-        {
-          "word": "chiếc",
-          "start": 6.4162199546485255,
-          "end": 6.740219954648527,
-          "index": 21
-        },
-        {
-          "word": "chuông.",
-          "start": 6.740219954648527,
-          "end": 7.639219954648526,
-          "index": 22
-        },
-        {
-          "word": "Chúng",
-          "start": 7.639219954648526,
-          "end": 7.937219954648526,
-          "index": 23
-        },
-        {
-          "word": "sẽ",
-          "start": 7.937219954648526,
-          "end": 8.236219954648526,
-          "index": 24
-        },
-        {
-          "word": "không",
-          "start": 8.236219954648526,
-          "end": 8.537219954648526,
-          "index": 25
-        },
-        {
-          "word": "tuột",
-          "start": 8.537219954648526,
-          "end": 8.774219954648526,
-          "index": 26
-        },
-        {
-          "word": "nữa.",
-          "start": 8.774219954648526,
-          "end": 9.159274376417233,
-          "index": 27
-        }
-      ]
-    },
-    {
-      "id": "offline-en-2",
-      "owner": "bobo",
-      "language": "en",
-      "provider": "espeak_fixture",
-      "model": "eSpeak NG fixture",
-      "voice": "espeak-en-toy + espeak-en-toy",
-      "file": "/voice-studio/bobo-p2-en.mp3",
-      "text": "I am here to help! Dog Bobo and Squirrel Pip wanted to hang the bell from the ribbon.",
-      "transcript": null,
-      "transcript_matches_text": null,
-      "emotion": "reference",
-      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
-      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
-      "sha256": "c26b7b09795160a00ef6e4f9cd80f54473cde9c0acc0da74290f7afab8665c47",
-      "metrics": {
-        "duration": 6.07,
-        "sample_rate": 24000,
-        "channels": 1,
-        "peak_dbfs": -3.31,
-        "rms_dbfs": -20.76,
-        "full_scale_sample_fraction": 0.0,
-        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
-      },
-      "timing_source": "espeak_measured_word_events",
-      "words": [
-        {
-          "word": "I",
-          "start": 0.0,
-          "end": 0.253,
-          "index": 0
-        },
-        {
-          "word": "here",
-          "start": 0.253,
-          "end": 0.562,
-          "index": 2
-        },
-        {
-          "word": "to",
-          "start": 0.562,
-          "end": 0.73,
-          "index": 3
-        },
-        {
-          "word": "help!",
-          "start": 0.73,
-          "end": 1.3285714285714285,
-          "index": 4
-        },
-        {
-          "word": "Dog",
-          "start": 1.3285714285714285,
-          "end": 1.6545714285714286,
-          "index": 5
-        },
-        {
-          "word": "and",
-          "start": 2.4815714285714288,
-          "end": 2.7315714285714288,
-          "index": 7
-        },
-        {
-          "word": "Squirrel",
-          "start": 2.7315714285714288,
-          "end": 3.224571428571428,
-          "index": 8
-        },
-        {
-          "word": "Pip",
-          "start": 3.224571428571428,
-          "end": 3.6105714285714283,
-          "index": 9
-        },
-        {
-          "word": "wanted",
-          "start": 3.6105714285714283,
-          "end": 4.1375714285714285,
-          "index": 10
-        },
-        {
-          "word": "to",
-          "start": 4.1375714285714285,
-          "end": 4.293571428571428,
-          "index": 11
-        },
-        {
-          "word": "hang",
-          "start": 4.293571428571428,
-          "end": 4.6935714285714285,
-          "index": 12
-        },
-        {
-          "word": "the",
-          "start": 4.6935714285714285,
-          "end": 4.836571428571428,
-          "index": 13
-        },
-        {
-          "word": "bell",
-          "start": 4.836571428571428,
-          "end": 5.183571428571429,
-          "index": 14
-        },
-        {
-          "word": "from",
-          "start": 5.183571428571429,
-          "end": 5.577571428571428,
-          "index": 15
-        },
-        {
-          "word": "ribbon.",
-          "start": 5.577571428571428,
-          "end": 6.069977324263038,
-          "index": 17
-        }
-      ]
-    },
-    {
-      "id": "offline-en-6",
-      "owner": "pip",
-      "language": "en",
-      "provider": "espeak_fixture",
-      "model": "eSpeak NG fixture",
-      "voice": "espeak-en-support + espeak-en-toy",
-      "file": "/voice-studio/bobo-p6-en.mp3",
-      "text": "A little knot helps a lot! Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now.",
-      "transcript": null,
-      "transcript_matches_text": null,
-      "emotion": "reference",
-      "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
-      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
-      "sha256": "481b36a280f9285f025d955bf3697b28e7769717069881956e8ba36dc36ca4e9",
-      "metrics": {
-        "duration": 8.912708333333333,
-        "sample_rate": 24000,
-        "channels": 1,
-        "peak_dbfs": -3.04,
-        "rms_dbfs": -20.23,
-        "full_scale_sample_fraction": 0.0,
-        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
-      },
-      "timing_source": "espeak_measured_word_events",
-      "words": [
-        {
-          "word": "A",
-          "start": 0.0,
-          "end": 0.085,
-          "index": 0
-        },
-        {
-          "word": "little",
-          "start": 0.085,
-          "end": 0.433,
-          "index": 1
-        },
-        {
-          "word": "knot",
-          "start": 0.433,
-          "end": 0.804,
-          "index": 2
-        },
-        {
-          "word": "helps",
-          "start": 0.804,
-          "end": 1.367,
-          "index": 3
-        },
-        {
-          "word": "a",
-          "start": 1.367,
-          "end": 1.455,
-          "index": 4
-        },
-        {
-          "word": "lot!",
-          "start": 1.455,
-          "end": 1.9132426303854875,
-          "index": 5
-        },
-        {
-          "word": "Squirrel",
-          "start": 1.9132426303854875,
-          "end": 2.4052426303854872,
-          "index": 6
-        },
-        {
-          "word": "Pip",
-          "start": 2.4052426303854872,
-          "end": 2.7882426303854873,
-          "index": 7
-        },
-        {
-          "word": "tied",
-          "start": 2.7882426303854873,
-          "end": 3.1662426303854874,
-          "index": 8
-        },
-        {
-          "word": "a",
-          "start": 3.1662426303854874,
-          "end": 3.2432426303854873,
-          "index": 9
-        },
-        {
-          "word": "secure",
-          "start": 3.2432426303854873,
-          "end": 3.8502426303854875,
-          "index": 10
-        },
-        {
-          "word": "vine",
-          "start": 3.8502426303854875,
-          "end": 4.263242630385488,
-          "index": 11
-        },
-        {
-          "word": "loop",
-          "start": 4.263242630385488,
-          "end": 4.558242630385488,
-          "index": 12
-        },
-        {
-          "word": "around",
-          "start": 4.558242630385488,
-          "end": 5.047242630385488,
-          "index": 13
-        },
-        {
-          "word": "the",
-          "start": 5.047242630385488,
-          "end": 5.195242630385487,
-          "index": 14
-        },
-        {
-          "word": "ribbon",
-          "start": 5.195242630385487,
-          "end": 5.7702426303854875,
-          "index": 15
-        },
-        {
-          "word": "and",
-          "start": 5.7702426303854875,
-          "end": 6.001242630385487,
-          "index": 16
-        },
-        {
-          "word": "bell.",
-          "start": 6.001242630385487,
-          "end": 6.929242630385487,
-          "index": 17
-        },
-        {
-          "word": "Nothing",
-          "start": 6.929242630385487,
-          "end": 7.420242630385487,
-          "index": 18
-        },
-        {
-          "word": "could",
-          "start": 7.420242630385487,
-          "end": 7.684242630385487,
-          "index": 19
-        },
-        {
-          "word": "slip",
-          "start": 7.684242630385487,
-          "end": 8.054242630385488,
-          "index": 20
-        },
-        {
-          "word": "away",
-          "start": 8.054242630385488,
-          "end": 8.388242630385488,
-          "index": 21
-        },
-        {
-          "word": "now.",
-          "start": 8.388242630385488,
-          "end": 8.912698412698413,
-          "index": 22
-        }
-      ]
     }
   ],
   "context": {

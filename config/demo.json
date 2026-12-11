@@ -9,7 +9,7 @@
     "dialogue_pause_ms": 180,
     "voices": {
       "en": "marin",
-      "vi": "marin",
+      "vi": "sage",
       "fr-FR": "marin",
       "es-ES": "marin"
     },

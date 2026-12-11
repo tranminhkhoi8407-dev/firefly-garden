@@ -18,6 +18,13 @@ class Scan(StrictModel):
     bbox: list[float] = Field(description="Normalized [left, top, right, bottom], or [] for unknown")
 
 
+class Appearance(StrictModel):
+    species: Literal["rabbit", "cat", "dog", "duck", "turtle", "unknown"]
+    dominant_color: Literal["white", "black", "brown", "orange", "yellow"] | None
+    features: list[str] = Field(description="Only visible distinguishing details, e.g. red nose, folded ears")
+    uncertainty: str = Field(description="Occluded or ambiguous details; never invent unseen anatomy")
+
+
 class Segment(StrictModel):
     id: str
     speaker: str = Field(description="narrator or one of the two canonical character IDs")
@@ -30,7 +37,7 @@ class Page(StrictModel):
     area_id: str
     move_reason: str
     skill_used_by: list[str]
-    segments: list[Segment]
+    segments: list[Segment] = Field(min_length=1, max_length=2)
     illustration_prompt: str
     pose: str
     expression: str
@@ -47,7 +54,7 @@ class Story(StrictModel):
     supporting_id: str
     species: str
     color: str
-    pages: list[Page]
+    pages: list[Page] = Field(min_length=8, max_length=8)
 
 
 class OutlinePage(StrictModel):
@@ -61,7 +68,7 @@ class OutlinePage(StrictModel):
 
 class Outline(StrictModel):
     title: str
-    pages: list[OutlinePage]
+    pages: list[OutlinePage] = Field(min_length=8, max_length=8)
 
 
 class Issue(StrictModel):
@@ -79,7 +86,7 @@ class Review(StrictModel):
 
 class BackTranslation(StrictModel):
     language: str
-    pages: list[str]
+    pages: list[str] = Field(min_length=8, max_length=8)
     differences: list[Issue]
 
 

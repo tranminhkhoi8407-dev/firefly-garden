@@ -1,6 +1,6 @@
 ---
 name: "Firefly Garden / Đom Đóm"
-description: "The approved matte-clay story world adopted by the integrated R3 application."
+description: "The approved matte-clay story world, retained reader system and photo-to-book entry extension."
 colors:
   paper: "#faf8f2"
   leaf: "#315746"
@@ -15,6 +15,18 @@ colors:
   light-fill: "#fbf5e6"
   field-fill: "#fffdf7"
   field-line: "#d8dfcc"
+  entry-paper: "#fcf8ef"
+  entry-ink: "#183c2a"
+  entry-soft: "#53614e"
+  entry-leaf: "#315d38"
+  entry-field-line: "#99ad8e"
+  entry-upload-line: "#8fa382"
+  entry-gold-light: "#ffdb70"
+  entry-gold: "#f5b534"
+  entry-gold-edge: "#c18416"
+  entry-action-ink: "#193623"
+  entry-error-ink: "#7c3929"
+  entry-error-fill: "#f9e9df"
 typography:
   display:
     fontFamily: "Lora, serif"
@@ -49,11 +61,40 @@ typography:
     fontFamily: "Nunito, sans-serif"
     fontSize: "14px"
     lineHeight: 1.6
+  entry-display:
+    fontFamily: "Lora, serif"
+    fontSize: "clamp(31px, 3.05vw, 49px)"
+    fontWeight: 500
+    lineHeight: 1.22
+    letterSpacing: "-0.028em"
+  entry-headline:
+    fontFamily: "Lora, serif"
+    fontSize: "clamp(29px, 2.5vw, 40px)"
+    fontWeight: 500
+    lineHeight: 1.22
+    letterSpacing: "-0.028em"
+  entry-body:
+    fontFamily: "Nunito, sans-serif"
+    fontSize: "17px"
+    lineHeight: 1.6
+  entry-label:
+    fontFamily: "Nunito, sans-serif"
+    fontSize: "17px"
+    fontWeight: 800
+    lineHeight: 1.5
+  entry-control:
+    fontFamily: "Nunito, sans-serif"
+    fontSize: "19px"
+    fontWeight: 900
+    lineHeight: 1.35
 rounded:
   control: "8px"
   field: "9px"
   surface: "12px"
   modal: "16px"
+  entry-action: "14px"
+  entry-field: "12px"
+  entry-error: "10px"
 spacing:
   compact: "8px"
   related: "12px"
@@ -61,6 +102,7 @@ spacing:
   comfortable: "20px"
   section: "24px"
   open: "30px"
+  entry-group: "22px"
 components:
   button-primary:
     backgroundColor: "{colors.leaf}"
@@ -102,6 +144,34 @@ components:
   page-choice:
     textColor: "{colors.leaf}"
     size: "44px"
+  entry-primary:
+    textColor: "{colors.entry-action-ink}"
+    typography: "{typography.entry-control}"
+    rounded: "{rounded.entry-action}"
+    padding: "14px 20px"
+    width: "100%"
+  entry-field:
+    backgroundColor: "transparent"
+    textColor: "{colors.entry-ink}"
+    rounded: "{rounded.entry-field}"
+    padding: "12px 16px"
+    width: "100%"
+  entry-age:
+    backgroundColor: "transparent"
+    textColor: "{colors.entry-ink}"
+    rounded: "{rounded.entry-field}"
+  entry-age-selected:
+    backgroundColor: "{colors.entry-leaf}"
+    textColor: "{colors.primary-on}"
+  entry-photo:
+    backgroundColor: "transparent"
+    textColor: "{colors.entry-ink}"
+    rounded: "{rounded.entry-action}"
+  entry-error:
+    backgroundColor: "{colors.entry-error-fill}"
+    textColor: "{colors.entry-error-ink}"
+    rounded: "{rounded.entry-error}"
+    padding: "13px 15px"
 ---
 
 # Design System: Firefly Garden / Đom Đóm
@@ -110,29 +180,40 @@ components:
 
 **Creative North Star: "A small living story stage"**
 
-Original matte-clay animal friends inhabit a warm, layered picture-book world. Soft sculpted volumes, expressive faces and tactile accessories carry the magic; quiet paper surfaces, leaf-colored actions and generous reading text make the experience approachable for children aged 5–7. This is the approved R2 visual direction adopted by the integrated R3 application on 11 December 2026, not a new world or an R4 expansion.
+Original matte-clay animal friends inhabit a warm, layered picture-book world. Soft sculpted volumes, expressive faces and tactile accessories carry the magic; quiet paper surfaces, woodland ink and generous reading text make the experience approachable for children aged 5–7. The approved R2 direction became the integrated R3 foundation on 11 December 2026. The subsequent authorized photo-to-book entry extends that world with a golden main action; it preserves the garden and reader rather than replacing their established tokens.
 
-The garden and reader let the artwork lead. Family preferences, photo uploads and technical evidence use the same materials with calmer task-oriented structure. Their existing controls remain recognizable and semantic. The product's confirmed rejection of generic SaaS presentation, excessive cards, glassmorphism and meaningless motion applies here; legitimate book covers and adult form containers still have a purpose.
+The garden and reader let the artwork lead. The independent entry uses the same original materials around native profile and photo controls, with a static illustrated garden and actual job artifacts in processing states. Family preferences and technical evidence use calmer task-oriented structure. Controls remain recognizable and semantic. The product's confirmed rejection of generic SaaS presentation, excessive cards, glassmorphism and meaningless motion applies here; legitimate book covers and adult form containers still have a purpose.
 
-Authority: [PRODUCT.md](PRODUCT.md), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual R3 styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. This adoption does not claim finished production art for every page: the registered Bobo/Pip story has full layered scenes on pages 4 and 6; its other six pages have labeled contextual portraits. No child usability study, lip-sync certification or live AI quality result follows from this visual record.
+Authority: [PRODUCT.md](PRODUCT.md), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual [entry styles](frontend/src/entry.css) and R3 styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. This record does not claim finished production art for every page: the registered Bobo/Pip story has full layered scenes on pages 4 and 6; its other six pages have labeled contextual portraits. The entry plate is generated static presentation art with [provenance](frontend/public/art/entry/provenance.json), separate from a child's generated character. No child usability study, lip-sync certification or live AI quality result follows from this visual record.
 
 **Key Characteristics:**
 
 - Original matte-clay characters, shared warm light and recognizable accessories.
 - Independent environment, actor and prop layers with readable story action.
 - Warm paper, woodland ink and restrained controls.
+- A scoped golden entry action with clear profile and photo controls.
 - Large semantic actions, visible focus and reachable playback.
 - Brief purposeful performances with a calm still alternative.
 - Honest distinction between authored artwork and runtime book artifacts.
 
 ## Colors
 
-The interface feels like warm paper and subdued woodland ink; the artwork supplies richer character and prop colors. Frontmatter is the normative palette, extracted from the effective R3 cascade rather than obsolete base styles.
+The interface feels like warm paper and subdued woodland ink; the artwork supplies richer character and prop colors. Frontmatter is the normative palette, extracted from the effective R3 cascade and the scoped entry stylesheet rather than obsolete base styles. Unprefixed tokens retain their reader/garden meanings; `entry-` tokens apply to the photo-to-book entry.
 
 ### Primary
 
 - **Deep Leaf** (`leaf`): primary actions, links, selected adult tabs and dialogue emphasis.
 - **Shaded Leaf** (`primary-hover`): the primary action's hover feedback.
+
+### Entry Extension
+
+- **Entry Paper**, **Entry Forest Ink** and **Entry Quiet Ink** (`entry-paper`, `entry-ink`, `entry-soft`): the independent entry's task surface, text and supporting guidance.
+- **Entry Leaf** (`entry-leaf`): the selected age and completed processing steps.
+- **Entry Field Edge** and **Entry Upload Edge** (`entry-field-line`, `entry-upload-line`): solid native-field borders and the dashed photo target.
+- **Firefly Gold Light**, **Firefly Gold** and **Firefly Gold Edge** (`entry-gold-light`, `entry-gold`, `entry-gold-edge`): the entry action's top-to-bottom gradient and fine boundary. Its text uses **Entry Action Ink** (`entry-action-ink`). The sidecar carries the actual gradient, because `backgroundColor` tokens cannot express one.
+- **Entry Recovery Ink** and **Entry Recovery Paper** (`entry-error-ink`, `entry-error-fill`): readable error and connection-recovery messages.
+
+This restrained cream/forest palette with a single golden action is an approved extension of the existing clay world. It is a deliberate continuity choice, not a reason to recolor the incumbent reader or add accent colors to every control.
 
 ### Neutral
 
@@ -147,7 +228,7 @@ The interface feels like warm paper and subdued woodland ink; the artwork suppli
 - **Field Paper** (`field-fill`) and **Field Edge** (`field-line`): native select and access-code field.
 - **Clay Focus** (`focus`): the shell's visible keyboard outline; it is an accessibility cue rather than another call-to-action accent.
 
-**The Identity Color Rule.** Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal.
+**The Identity Color Rule.** Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal. In reference-photo generation, observed coat markings, ears, eyes and visible accessories take precedence over stock visual accessories; canonical species, values, skills and stable IDs remain product contracts.
 
 Synthesized sidecar tonal ramps are inspection aids, not additional shipped colors.
 
@@ -156,7 +237,7 @@ Synthesized sidecar tonal ramps are inspection aids, not additional shipped colo
 **Display Font:** Lora (with serif fallback).
 **Body Font:** Nunito (with sans-serif fallback).
 
-**Character:** restrained literary headings meet rounded, legible reading and control text. Preserve Vietnamese diacritics and French/Spanish punctuation. Fonts are bundled locally; the sidecar uses the same stacks without external imports.
+**Character:** restrained literary headings meet rounded, legible reading and control text. Preserve Vietnamese diacritics and French/Spanish punctuation. Fonts are bundled locally; the sidecar uses the same stacks without external imports. Lora and Nunito remain on the new entry because this is an approved system extension: continuity with the already accepted clay reader and the existing localized font assets takes priority over choosing a new landing-page typeface.
 
 ### Hierarchy
 
@@ -167,12 +248,17 @@ Synthesized sidecar tonal ramps are inspection aids, not additional shipped colo
 - **Story:** the source story remains DOM text using the story role; intermediate stacked widths increase it slightly (23px). The stacked text region caps at 75ch.
 - **Control:** primary actions use the bold control role. Navigation and text actions use a lighter emphasis (700); ordinary native fields retain normal-weight text.
 - **Note:** captions, demo disclosures and technical supporting text use the note role. Context is visible without becoming a competing headline.
+- **Entry display:** the entry's larger display role keeps the invitation short and balanced. At 801–1100px it is 35px; at 800px and below it uses `clamp(29px, 5.5vw, 38px)`. The active processing/name/ready headline uses the quieter entry-headline role.
+- **Entry body and label:** the lead uses the entry-body role and a 46ch maximum measure; labels use the entry-label role. Mobile lead text becomes 15px, while initial form labels become 16px. Entry text fields use 18px text. The brand uses Lora at 31px/1.25, reducing to 26px on intermediate widths, 25px on mobile and 22px on narrow phones.
+- **Entry control:** the main action uses the entry-control role, reducing to 17px on mobile. Age choices use 18px/800 (17px on mobile); recovery messages use 15px/1.5, and quiet processing/photo captions use 13px.
 
 **The Quiet Metadata Rule.** Keep story-part and page context in ordinary sentence-case text. Do not reintroduce decorative eyebrow labels above headings or spread uppercase lettering through the child journey.
 
 ## Layout
 
 The reusable spatial principle is a readable stage with a clear next action, not a universal page composition. The garden shows its five semantic friend targets in a continuous environment; it does not wrap each sprite in a generic card. A shelf is a collection of books and appropriately uses book-cover cards. Adult work uses clearly named family and technical tabs, native fields and disclosures.
+
+The photo entry is a separate, header-free task surface. Its desktop grid uses equal columns; intermediate widths (801–1100px) use 43% illustration and 57% task. The task caps at 830px and uses 106px top padding, responsive 32–70px horizontal padding and 26px bottom padding. The image is sticky, viewport-height with a 760px minimum, and may fade into the adjoining paper. At 800px and below, the task comes first, caps at 610px and uses 89px top / 24px horizontal / 18px bottom padding; the decorative plate follows at 430px high. Active mobile processing states hide that decorative plate and retain the real photo/character comparison. At 380px and below horizontal task padding becomes 18px. The entry's 22px form-group distance supplements the shared spacing scale; other exact compositions remain in its surface brief.
 
 The garden caps its width (1800px), uses viewport-aware height and keeps compact navigation around the scene. The reader caps its width (1600px); desktop art/prose columns divide space (2fr / 1fr) with a minimum prose column (280px) and open gap (30px). At 1050px and below the reader stacks and caps its width (1000px). The shelf caps its width (1300px), with three columns becoming one on mobile. The frontmatter spacing entries record reused distances, not a rigid universal grid.
 
@@ -191,12 +277,15 @@ Depth belongs primarily to the matte-clay artwork and its shared light. Separate
 - **Opening status** (`0 10px 40px #263f3240`): temporary book-readiness message.
 - **Modal separation** (`0 25px 90px #1e2b3250`): the inherited soft dialog elevation.
 - **Ground contact:** blurred translucent brown ellipses ground actors/props; their dimensions and placement belong to individual scenes.
+- **Entry action rest** (`0 5px 15px #86611c1a`): diffuse depth under the golden entry action. Entry fields and age choices remain flat; the illustration's physical depth comes from its authored pixels.
 
 **The Soft Depth Rule.** Keep button depth diffuse. The inherited zero-blur block shadows were a reviewed defect and are overridden in R3; they are not part of the adopted system.
 
 ## Shapes
 
 Controls use modest rounded corners; broad artwork and book surfaces use the surface radius. Native fields have their own slightly tighter radius. Adult dialogs use the modal radius, reducing on mobile (14px). Page choices remain circular. Fine borders separate controls and fields without boxing every passage or character.
+
+The scoped entry uses its field radius for name inputs and age choices, its action radius for the main button, photo target and comparison images, and its error radius for recovery messages. Fields use solid 1.5px edges; the photo target uses a dashed 1.5px edge. These larger child-facing forms do not change the existing adult field or reader button geometry.
 
 Organic character silhouettes are real matte-clay assets, not CSS blobs, flat substitute icons or furry reinterpretations. Bobo's floppy ears and blue heart scarf and Pip's sculpted curled tail and woven belt are identifying details of the approved story presentation. Their neutral crown relationship is approximately 65%; crouching action is allowed to change apparent height. This reference relationship does not constrain every future cast member.
 
@@ -211,6 +300,16 @@ Core child actions retain minimum height (48px); page choices are explicit circu
 ### Navigation
 
 Compact semantic navigation keeps garden, shelf and adult entry reachable. Text navigation uses leaf/quiet ink with the existing selected underline; mobile wraps it into a second row. Family and technical tabs use `aria-pressed` selection and remain separate named tasks, not account navigation or a new authentication system.
+
+### Photo-to-Book Entry
+
+An open invitation, not a marketing or app-header shell. A small brand and native four-locale selector frame one primary task. The child supplies a name, chooses age 5, 6 or 7 through `aria-pressed` buttons, and uploads or captures a photo. The source image and actual generated character remain distinct figures; naming, real processing progress, readiness, unsupported-photo recovery and resumable failure reuse this visual grammar. Return visits keep the landing and remembered local profile, with explicit resume and read-again actions when saved resources exist. The garden remains available through the labeled demo path.
+
+The full-width golden action has a 61px minimum height (57px on mobile), 1px gold edge, diffuse shadow and 160ms brightness hover feedback. It has no invented raised or moving active state. Fields and age choices have a 55px minimum height (initial form controls reduce to 51px on mobile); the selected age uses Entry Leaf with cream text. The photo target has a 160px minimum height (145px on mobile), a real file input, a preview and a separate 44px camera action. Supporting back, resume, read-again and adult actions retain 44px minimum heights and visible focus. The sample-photo disclosure and its thumbnails are secondary examples, not generation evidence.
+
+The shared Clay Focus outline (3px with 4px offset) applies throughout the entry. Disabled entry actions use 0.65 opacity and a waiting cursor. Errors are contextual readable messages with a named dismiss action; raw job errors, worker availability and access-token controls are confined to the adult disclosure. Camera capture uses the existing focus-managed modal and releases camera tracks on close or leaving the surface.
+
+Only the character arrival uses a brief 450ms clipped reveal; processing indicators may spin over 1.5s while work is pending. The entire entry removes animations and transitions under reduced motion. This processing feedback does not authorize decorative loops in the reader.
 
 ### Book Covers and Memory Garden
 
@@ -242,20 +341,23 @@ Brief scene arrival (220ms opacity) and flower reveal (650ms clipping) provide c
 
 ### Do:
 
-- **Do** use the approved matte-clay world as the R3 application foundation and preserve its source provenance.
+- **Do** use the approved matte-clay world as the application foundation and preserve its source provenance.
 - **Do** keep story text, playback and semantic actions readable around the artwork.
 - **Do** preserve runtime species, color and book imagery outside exact authored presentation matches.
 - **Do** adapt real layers and local staging to keep narrative action visible on portrait screens.
 - **Do** retain large core controls, visible focus, reduced-motion stills and manual reading/navigation.
 - **Do** label authored demos, contextual portraits and development artwork honestly.
+- **Do** scope Entry Paper, Entry Forest Ink and Firefly Gold to the photo-to-book entry while retaining the reader/garden tokens.
+- **Do** show the actual source photo and job character during transformation, and preserve observed photo identity in personalized books.
 
 ### Don't:
 
-- **Don't** turn garden friends into generic sprite cards or add marketing sections before selection.
+- **Don't** turn garden friends into generic sprite cards or add marketing sections before the entry's profile/photo task.
 - **Don't** reintroduce decorative eyebrow labels, glass panels or hard zero-blur button shelves.
 - **Don't** replace a live or unmatched book's imagery with a default clay friend.
 - **Don't** promote benchmark coordinates, one page's composition or R4 assets into universal rules.
 - **Don't** run decorative loops or parallax beside reading text.
 - **Don't** claim eight full production scenes, lip-sync, child-study validation or live AI accuracy from this adoption.
+- **Don't** bypass the explicit animal-naming step, automatically reopen a saved job, or present the static entry plate as a generated result for the child's photo.
 
 The R3 finish review requested two material fixes: shelf identity routing and hard action shadows. Its follow-up ship verdict cleared those two fixes without a visible introduced regression; it was not a new whole-product certification. The remaining six portrait pages and absent child study are declared limits, not adopted defects or a request to expand beyond R3.

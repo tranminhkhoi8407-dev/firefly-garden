@@ -1,0 +1,7 @@
+SUBJECT: one original child-friendly brown dog, named Bobo.
+IDENTITY: short tan/brown coat; black facial mask; white/cream muzzle blaze; black nose; upright ears; curled tail. The brown body/coat/plumage/shell must remain clearly dominant; accessories are small and muted. Anatomy and silhouette must make the species unmistakable.
+PHOTO REFERENCE: {"species": "dog", "dominant_color": "brown", "features": ["short tan/brown coat", "black facial mask", "white/cream muzzle blaze", "black nose", "upright ears", "curled tail"], "uncertainty": "Species appears to be a dog, but breed is unclear; color is based on the visible coat, with black and white/cream facial markings."}. Preserve the source animal's visible identity, especially nose color, markings, ear shape and face. The attached photo is the primary visual reference. Garden styling must not overwrite those features. Do not write a name on the image.
+STYLE: original 2D children's picture-book gouache, rounded forms, gentle ink outline, subtle paper grain, warm soft light. Same Firefly Garden art direction, ages 5–7.
+BACKGROUND: plain warm cream, no scenery, no typography.
+POSE: friendly full-body greeting, centered with generous margins.
+AVOID / NEGATIVE INSTRUCTIONS: extra animals, extra limbs, humans, photorealism, 3D, glossy plastic, scary faces, weapons, text, logos, watermarks, large accessories that hide species or body color. Do not imitate copyrighted characters.

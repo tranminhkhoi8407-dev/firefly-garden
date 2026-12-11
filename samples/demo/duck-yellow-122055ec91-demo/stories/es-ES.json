@@ -1,5 +1,5 @@
 {
-  "title": "La aventura de la cinta",
+  "title": "Patita Lulu y el Barquito de Hojas",
   "language": "es-ES",
   "main_id": "lulu",
   "supporting_id": "pip",
@@ -10,16 +10,23 @@
       "number": 1,
       "part": "beginning",
       "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "move_reason": "Collecting fallen leaves in Flower Meadow",
+      "skill_used_by": [
+        "lulu"
+      ],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "En Prado de las Flores, Patita Lulu miraba una bonita cinta. Su color era amarillo. Ardilla Pip traía una campanita."
+          "text": "En el Prado de las Flores, Patita Lulu recogía feliz hojas caídas y tallos suaves en su bolsita."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "lulu",
+          "text": "¡Cuac, probemos otra idea! ¡Mira, Pip, estas hojas caídas pueden convertirse en algo mágico!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 1, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at flower_meadow, page 1, pose greeting, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "greeting",
       "expression": "curious"
     },
@@ -27,132 +34,229 @@
       "number": 2,
       "part": "beginning",
       "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "move_reason": "Spotting little woodland gifts meant for Lotus Pond",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p2s1",
-          "speaker": "lulu",
-          "text": "¡Probemos otra idea!"
+          "speaker": "pip",
+          "text": "¡Uma nos pidió llevar estas piñas y semillas hasta nuestros amigos al otro lado del estanque!"
         },
         {
           "id": "p2s2",
           "speaker": "narrator",
-          "text": "Patita Lulu y Ardilla Pip querían colgar la campanita de la cinta."
+          "text": "Con el paquetito perfumado, ambos amigos caminaron alegres hacia el Estanque de Lotos."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 2, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at flower_meadow, page 2, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "smiling",
-      "expression": "hopeful"
+      "expression": "happy"
     },
     {
       "number": 3,
-      "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Follow the ribbon to retrieve it",
-      "skill_used_by": [],
+      "part": "beginning",
+      "area_id": "lotus_pond",
+      "move_reason": "Arriving beside the calm waters of Lotus Pond",
+      "skill_used_by": [
+        "lulu"
+      ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta."
+          "text": "En el Estanque de Lotos, el agua tranquila reflejaba las nubes rosadas y las flores abiertas."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "lulu",
+          "text": "¡Oh no, la cesta vieja se rompió por debajo! ¡Si cruza el agua, todo se mojará!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 3, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 3, pose walking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "walking",
-      "expression": "surprised"
+      "expression": "curious"
     },
     {
       "number": 4,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "lotus_pond",
+      "move_reason": "Thinking past a broken basket",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p4s1",
+          "speaker": "pip",
+          "text": "Dar toda la vuelta toma mucho tiempo y ya oscurece… ¿Qué podemos hacer, Lulu?"
+        },
+        {
+          "id": "p4s2",
           "speaker": "narrator",
-          "text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila."
+          "text": "Lulu no se rindió. Inclinó su piquito mirando las hojas grandes de su bolsa y las cáscaras secas de la orilla."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 4, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 4, pose looking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "looking",
       "expression": "thoughtful"
     },
     {
       "number": 5,
-      "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "part": "problem",
+      "area_id": "lotus_pond",
+      "move_reason": "Testing floating natural materials",
       "skill_used_by": [
         "lulu"
       ],
       "segments": [
         {
           "id": "p5s1",
+          "speaker": "lulu",
+          "text": "¡Espera! Si la cesta se rompe, ¡inventemos un barquito flotante con hojas que no dejan pasar el agua!"
+        },
+        {
+          "id": "p5s2",
           "speaker": "narrator",
-          "text": "Patita Lulu unió dos hojas caídas y levantó la cinta con ellas. Ahora los amigos podían llevar su cinta a casa."
+          "text": "Lulu unió dos hojas anchas como casco y colocó cáscaras secas para que flotara estable."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 5, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 5, pose using skill, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "using skill",
       "expression": "focused"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "area_id": "lotus_pond",
+      "move_reason": "Pip knots reed straps while Lulu shapes the leaf sail",
       "skill_used_by": [
+        "lulu",
         "pip"
       ],
       "segments": [
         {
           "id": "p6s1",
-          "speaker": "pip",
-          "text": "¡Un nudito nos ayuda!"
+          "speaker": "narrator",
+          "text": "Lulu dobló los bordes formando paredes firmes mientras Pip ataba nudos seguros con tallos suaves."
         },
         {
           "id": "p6s2",
-          "speaker": "narrator",
-          "text": "Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse."
+          "speaker": "lulu",
+          "text": "Una velita de hoja arriba y—¡listo! ¡Nuestro Barquito de Loto ya puede navegar!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 6, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 6, pose helping, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "helping",
-      "expression": "pleased"
+      "expression": "focused"
     },
     {
       "number": 7,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "Return to hang the repaired bell",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "lotus_pond",
+      "move_reason": "Gliding smoothly across the moonlit pond",
+      "skill_used_by": [
+        "lulu"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Volvieron a Prado de las Flores para colgar la campanita. Patita Lulu sujetó la cinta mientras Ardilla Pip ataba el lazo."
+          "text": "El barquito verde navegó suavemente entre las flores de loto bajo la luna creciente."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "pip",
+          "text": "¡Todas las semillas llegaron secas y parece una verdadera obra de arte flotante, Lulu!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 7, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "walking home",
-      "expression": "relieved"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lotus_pond, page 7, pose helping, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "helping",
+      "expression": "pleased"
     },
     {
       "number": 8,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Docking beside Brook Bridge with the dry seeds",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "¡Tilín, tilín! La campanita sonó con la brisa. Patita Lulu y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos."
+          "text": "El barquito llegó suavemente junto al Puente del Arroyo donde todos aplaudieron."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "lulu",
+          "text": "¡Y después podremos reutilizar este barquito de hojas como maceta para sembrar!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 8, yellow duck Lulu (round beak, small leaf pouch) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at brook_bridge, page 8, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "happy"
+    },
+    {
+      "number": 9,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Hanging up tiny leaf lanterns at Lantern Tree",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "narrator",
+          "text": "Al caer la noche junto al Árbol de los Farolillos, Lulu dobló hojitas doradas en pantallas luminosas."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lantern_tree, page 9, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 10,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Friends admire creative nature crafts",
+      "skill_used_by": [
+        "lulu",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "pip",
+          "text": "¡Con Lulu, cada hojita caída se transforma en un invento maravilloso!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lantern_tree, page 10, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "happy"
+    },
+    {
+      "number": 11,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Bedtime thought on creativity",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Lulu sonrió bajo las luciérnagas: cuando cuidamos la naturaleza e inventamos nuevas ideas, lo sencillo se vuelve magia."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of lulu and Pip at lantern_tree, page 11, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "celebrating",
       "expression": "happy"
     }

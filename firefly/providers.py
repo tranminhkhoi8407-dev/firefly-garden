@@ -5,6 +5,7 @@ import io
 import json
 import os
 import random
+import re
 import time
 import uuid
 from pathlib import Path
@@ -29,6 +30,9 @@ def prompt(template_name: str, **variables) -> str:
     for key, value in variables.items():
         encoded = value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
         text = text.replace("{" + key + "}", encoded)
+    missing = re.findall(r"\{([a-z_]+)\}", text)
+    if missing:
+        raise ValueError(f"Unfilled prompt variables in {template_name}: {', '.join(sorted(set(missing)))}")
     return text
 
 
@@ -164,6 +168,10 @@ class ImageProvider(HTTPProvider):
     def generate(self, instruction: str, destination: Path, reference: Path | None = None) -> dict:
         cfg = self.config["image"]
         if cfg["provider"] == "comfyui":
+            if reference:
+                raise ProviderError(
+                    "The configured ComfyUI adapter is text-only; use a reference-capable adapter for photo identity and sprites."
+                )
             return self._comfy(instruction, destination)
         if cfg["provider"] != "openai":
             raise ProviderError(f"Unknown image provider: {cfg['provider']}")
@@ -191,7 +199,13 @@ class ImageProvider(HTTPProvider):
                     reserve=reserve,
                     headers=headers,
                     data={k: str(v) for k, v in params.items()},
-                    files={"image[]": (reference.name, f, "image/png")},
+                    files={
+                        "image[]": (
+                            reference.name,
+                            f,
+                            "image/jpeg" if reference.suffix.lower() in {".jpg", ".jpeg"} else "image/png",
+                        )
+                    },
                 )
         else:
             response, receipt = self.request(

@@ -3,10 +3,8 @@ import json
 
 import pytest
 
-from firefly.audio import VoiceProvider, build_audio, wav_duration, write_wav
-from firefly.config import load_config, world
-from firefly.demo import fixture_story
-from firefly.models import Segment
+from firefly.audio import VoiceProvider, wav_duration
+from firefly.config import load_config
 from firefly.storage import Budget, EventLog
 
 
@@ -77,36 +75,40 @@ def test_fixture_voices_have_real_events_in_four_locales():
         assert 0 <= events[0]["start"] < events[-1]["end"] <= len(raw) / (rate * 2) + 0.1
 
 
-def test_page_context_recovers_measured_words_in_short_dialogue(tmp_path):
-    config = load_config()
-    config["audio_languages"] = ["en"]
-    config["alignment"]["required"] = False
+def test_core_main_and_narrator_keep_fixed_voice_companion_is_explicit(tmp_path):
+    from firefly.audio import Aligner, build_audio, write_wav
+    from firefly.config import world
+    from firefly.demo import fixture_story
+
+    cfg = load_config()
+    cfg["audio_languages"] = ["en"]
+    cfg["bonuses"]["word_timing"] = False
     data = world()
-    story = fixture_story("mimi", "white", "en", data)
-    story.pages = story.pages[:1]
-    story.pages[0].segments = [
-        Segment(id="p1s1", speaker="narrator", text="Hello."),
-        Segment(id="p1s2", speaker="mimi", text="Goodbye."),
-    ]
+    story = fixture_story("bobo", "brown", "en", data)
+    calls = []
 
-    class Voice:
-        log = EventLog(tmp_path / "events.jsonl", "test")
+    class Stub:
+        config = cfg
+        log = EventLog(tmp_path / "events.jsonl", "TEST ONLY")
 
-        def synthesize(self, text, language, voice, path):
-            write_wav(path, b"\x00\x01" * 24000)
-            return {}
+        def synthesize(self, text, language, voice, destination):
+            calls.append(voice)
+            write_wav(destination, b"\x00\x01" * int(max(1, len(text.split()) * 0.2) * 24000))
+            return {"provider": "TEST ONLY"}
 
-    class Alignment:
-        def measure(self, path, language, text):
-            if text == "Hello. Goodbye.":
-                return [{"word": "Goodbye.", "start": 1.2, "end": 1.7}]
-            if text == "Hello.":
-                return [{"word": "Hello.", "start": 0.1, "end": 0.4}]
-            return []
-
-    page = build_audio({"en": story}, data, config, Voice(), tmp_path, tmp_path / "cache", Alignment()).pages[
-        0
-    ]
-    assert page.alignment_coverage == 1
-    assert page.timing_source == "whisper_segment_and_page"
-    assert [(word.index, word.start, word.end) for word in page.words] == [(0, 0.1, 0.4), (1, 1.2, 1.7)]
+    build_audio(
+        {"en": story}, data, cfg, Stub(), tmp_path / "book", tmp_path / "cache", Aligner(cfg["alignment"])
+    )
+    assert set(calls) == {cfg["voice"]["voices"]["en"], cfg["voice"]["supporting_voices"]["en"]}
+    calls.clear()
+    build_audio(
+        {"en": story},
+        data,
+        cfg,
+        Stub(),
+        tmp_path / "book",
+        tmp_path / "cache",
+        Aligner(cfg["alignment"]),
+        companion=True,
+    )
+    assert "ash" in calls  # Optional character narration remains available separately.

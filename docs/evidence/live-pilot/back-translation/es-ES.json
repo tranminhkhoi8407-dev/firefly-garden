@@ -1,0 +1,93 @@
+{
+  "language": "es-ES",
+  "pages": [
+    "At Leaf Gate, the brown dog Bắp stood beneath broad leaves with his black mask, cream muzzle, upright ears, and curled tail. He listened closely and heard a tiny chime far inside Firefly Garden.",
+    "Dog Bắp trotted to Flower Meadow because the chime sounded soft and safe. He sniffed beside the stepping stones and found a lantern ring hanging too low by the path.",
+    "They went to Brook Bridge because the lantern ring seemed to have gone there, and the sturdy bridge gave them a safe, firm way beside the brook. Squirrel Pip looked at the loose ring.",
+    "Squirrel Pip tied a secure loop with a fallen vine and made a well-made support for the lantern. Dog Bắp heard the soft chime and nodded when it sounded just right.",
+    "They walked to Breezy Hill because the open grass and gentle wind could safely test the loop. Dog Bắp listened again and heard the lantern softly tapping over the grass.",
+    "Squirrel Pip used the vine again and lifted the loop a little higher and firmer. At last, the lantern stayed in its place, bright and still beneath the leaves.",
+    "At Lantern Tree, the warm light filled the reading nook. Dog Bắp smiled at the glow, and Squirrel Pip stayed beside him in the cozy silence.",
+    "Back at Leaf Gate, Squirrel Pip smiled and said that the little knot had helped a lot. Dog Bắp wagged his curled tail, and the garden felt peaceful with the lantern shining safely behind them."
+  ],
+  "differences": [
+    {
+      "code": "MISSING_SPEAKER_QUOTE",
+      "page": 1,
+      "detail": "The dog’s spoken line from the original is omitted from the back translation.",
+      "group": "omission"
+    },
+    {
+      "code": "MISSING_SPEAKER_QUOTE",
+      "page": 7,
+      "detail": "The dog’s spoken line from the original is omitted from the back translation.",
+      "group": "omission"
+    },
+    {
+      "code": "ACTION_SHIFT",
+      "page": 1,
+      "detail": "“He listened hard” becomes “He listened closely,” a mild wording change with no major meaning shift.",
+      "group": "harmless"
+    },
+    {
+      "code": "ACTION_SHIFT",
+      "page": 1,
+      "detail": "“heard a tiny clink deep in Firefly Garden” becomes “heard a tiny chime far inside Firefly Garden.” The sound word and location intensity are slightly changed.",
+      "group": "change"
+    },
+    {
+      "code": "ACTION_SHIFT",
+      "page": 2,
+      "detail": "“trotted to” is preserved, but “along the clear stepping stones” is simplified to “beside the stepping stones.”",
+      "group": "harmless"
+    },
+    {
+      "code": "ACTION_SHIFT",
+      "page": 3,
+      "detail": "“drifted that way” becomes “gone there,” slightly weakening the motion image.",
+      "group": "harmless"
+    },
+    {
+      "code": "ACTION_SHIFT",
+      "page": 4,
+      "detail": "“made a neat holder for the lantern” becomes “made a well-made support for the lantern,” a harmless paraphrase.",
+      "group": "harmless"
+    },
+    {
+      "code": "SOUND_CHANGE",
+      "page": 4,
+      "detail": "“soft jingle” becomes “soft chime,” changing the sound description but not the event.",
+      "group": "harmless"
+    },
+    {
+      "code": "LOCATION_SHIFT",
+      "page": 5,
+      "detail": "“the lantern tap lightly from above the grass” becomes “the lantern softly tapping over the grass,” a small wording shift.",
+      "group": "harmless"
+    },
+    {
+      "code": "ACTION_SHIFT",
+      "page": 6,
+      "detail": "“rested in place” becomes “stayed in its place,” a mild paraphrase.",
+      "group": "harmless"
+    },
+    {
+      "code": "GENDER_SHIFT",
+      "page": 7,
+      "detail": "“beside him” is added, which slightly specifies Bắp as male; this is consistent with the original but not explicit in every place.",
+      "group": "harmless"
+    },
+    {
+      "code": "ACTION_SHIFT",
+      "page": 8,
+      "detail": "“the garden felt peaceful” becomes “the garden felt peaceful,” matching closely; no meaningful change beyond paraphrase.",
+      "group": "harmless"
+    },
+    {
+      "code": "LEXICAL_SHIFT",
+      "page": 8,
+      "detail": "“shining safely behind them” becomes “shining safely behind them,” same meaning; no issue.",
+      "group": "harmless"
+    }
+  ]
+}

@@ -5,4583 +5,661 @@
     {
       "page": 1,
       "language": "en",
-      "text": "At Flower Meadow, Dog Bobo admired a bright ribbon. Dog Bobo was brown. Squirrel Pip brought a tiny bell.",
-      "spoken_text": "At Flower Meadow, Dog Boh-boh admired a bright ribbon. Dog Boh-boh was brown. Squirrel Pip brought a tiny bell.",
+      "text": "At sunlit Flower Meadow, Dog Bobo straightened his muted green heart kerchief and greeted Squirrel Pip with a warm wag. Morning, Pip! That tiny golden bell looks lovely—shall we hang it together by Lantern Tree?",
+      "spoken_text": "At sunlit Flower Meadow, Dog Bobo straightened his muted green heart kerchief and greeted Squirrel Pip with a warm wag. Morning, Pip! That tiny golden bell looks lovely—shall we hang it together by Lantern Tree?",
       "file": "audio/en/page-01.mp3",
-      "duration": 8.658321995464853,
+      "duration": 12,
       "voices": [
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "At",
-          "start": 0.0,
-          "end": 0.22,
-          "index": 0
-        },
-        {
-          "word": "Flower",
-          "start": 0.22,
-          "end": 0.68,
-          "index": 1
-        },
-        {
-          "word": "Meadow,",
-          "start": 0.68,
-          "end": 1.432,
-          "index": 2
-        },
-        {
-          "word": "Dog",
-          "start": 1.432,
-          "end": 1.759,
-          "index": 3
-        },
-        {
-          "word": "admired",
-          "start": 2.301,
-          "end": 2.864,
-          "index": 5
-        },
-        {
-          "word": "a",
-          "start": 2.864,
-          "end": 2.945,
-          "index": 6
-        },
-        {
-          "word": "bright",
-          "start": 2.945,
-          "end": 3.334,
-          "index": 7
-        },
-        {
-          "word": "ribbon.",
-          "start": 3.334,
-          "end": 4.268,
-          "index": 8
-        },
-        {
-          "word": "Dog",
-          "start": 4.268,
-          "end": 4.595,
-          "index": 9
-        },
-        {
-          "word": "was",
-          "start": 5.166,
-          "end": 5.415,
-          "index": 11
-        },
-        {
-          "word": "brown.",
-          "start": 5.415,
-          "end": 6.419,
-          "index": 12
-        },
-        {
-          "word": "Squirrel",
-          "start": 6.419,
-          "end": 6.911,
-          "index": 13
-        },
-        {
-          "word": "Pip",
-          "start": 6.911,
-          "end": 7.294,
-          "index": 14
-        },
-        {
-          "word": "brought",
-          "start": 7.294,
-          "end": 7.655,
-          "index": 15
-        },
-        {
-          "word": "a",
-          "start": 7.655,
-          "end": 7.727,
-          "index": 16
-        },
-        {
-          "word": "tiny",
-          "start": 7.727,
-          "end": 8.137,
-          "index": 17
-        },
-        {
-          "word": "bell.",
-          "start": 8.137,
-          "end": 8.658321995464853,
-          "index": 18
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.8947368421052632,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 2,
       "language": "en",
-      "text": "I am here to help! Dog Bobo and Squirrel Pip wanted to hang the bell from the ribbon.",
-      "spoken_text": "I am here to help! Dog Boh-boh and Squirrel Pip wanted to hang the bell from the ribbon.",
+      "text": "Yes, Bobo! Oh look—a playful breeze just carried my coral ribbon toward Brook Bridge! Both friends hurried gently after the breeze while Bobo tilted his floppy ears to listen for where it landed.",
+      "spoken_text": "Yes, Bobo! Oh look—a playful breeze just carried my coral ribbon toward Brook Bridge! Both friends hurried gently after the breeze while Bobo tilted his floppy ears to listen for where it landed.",
       "file": "audio/en/page-02.mp3",
-      "duration": 6.069977324263038,
+      "duration": 12,
       "voices": [
-        "espeak-en-toy",
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "I",
-          "start": 0.0,
-          "end": 0.253,
-          "index": 0
-        },
-        {
-          "word": "here",
-          "start": 0.253,
-          "end": 0.562,
-          "index": 2
-        },
-        {
-          "word": "to",
-          "start": 0.562,
-          "end": 0.73,
-          "index": 3
-        },
-        {
-          "word": "help!",
-          "start": 0.73,
-          "end": 1.3285714285714285,
-          "index": 4
-        },
-        {
-          "word": "Dog",
-          "start": 1.3285714285714285,
-          "end": 1.6545714285714286,
-          "index": 5
-        },
-        {
-          "word": "and",
-          "start": 2.4815714285714288,
-          "end": 2.7315714285714288,
-          "index": 7
-        },
-        {
-          "word": "Squirrel",
-          "start": 2.7315714285714288,
-          "end": 3.224571428571428,
-          "index": 8
-        },
-        {
-          "word": "Pip",
-          "start": 3.224571428571428,
-          "end": 3.6105714285714283,
-          "index": 9
-        },
-        {
-          "word": "wanted",
-          "start": 3.6105714285714283,
-          "end": 4.1375714285714285,
-          "index": 10
-        },
-        {
-          "word": "to",
-          "start": 4.1375714285714285,
-          "end": 4.293571428571428,
-          "index": 11
-        },
-        {
-          "word": "hang",
-          "start": 4.293571428571428,
-          "end": 4.6935714285714285,
-          "index": 12
-        },
-        {
-          "word": "the",
-          "start": 4.6935714285714285,
-          "end": 4.836571428571428,
-          "index": 13
-        },
-        {
-          "word": "bell",
-          "start": 4.836571428571428,
-          "end": 5.183571428571429,
-          "index": 14
-        },
-        {
-          "word": "from",
-          "start": 5.183571428571429,
-          "end": 5.577571428571428,
-          "index": 15
-        },
-        {
-          "word": "ribbon.",
-          "start": 5.577571428571428,
-          "end": 6.069977324263038,
-          "index": 17
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.8333333333333334,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 3,
       "language": "en",
-      "text": "Whoosh! A breeze carried the ribbon toward Brook Bridge. The two friends followed it to bring their ribbon back.",
-      "spoken_text": "Whoosh! A breeze carried the ribbon toward Brook Bridge. The two friends followed it to bring their ribbon back.",
+      "text": "At Brook Bridge, cool clear water sparkled gently over smooth woodland pebbles. Listen closely, Pip! I hear a soft flutter right over on that stone across the shallow stream!",
+      "spoken_text": "At Brook Bridge, cool clear water sparkled gently over smooth woodland pebbles. Listen closely, Pip! I hear a soft flutter right over on that stone across the shallow stream!",
       "file": "audio/en/page-03.mp3",
-      "duration": 7.516961451247165,
+      "duration": 12,
       "voices": [
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Whoosh!",
-          "start": 0.0,
-          "end": 0.984,
-          "index": 0
-        },
-        {
-          "word": "A",
-          "start": 0.984,
-          "end": 1.071,
-          "index": 1
-        },
-        {
-          "word": "breeze",
-          "start": 1.071,
-          "end": 1.434,
-          "index": 2
-        },
-        {
-          "word": "carried",
-          "start": 1.434,
-          "end": 1.925,
-          "index": 3
-        },
-        {
-          "word": "the",
-          "start": 1.925,
-          "end": 2.057,
-          "index": 4
-        },
-        {
-          "word": "ribbon",
-          "start": 2.057,
-          "end": 2.449,
-          "index": 5
-        },
-        {
-          "word": "toward",
-          "start": 2.449,
-          "end": 2.994,
-          "index": 6
-        },
-        {
-          "word": "Brook",
-          "start": 2.994,
-          "end": 3.313,
-          "index": 7
-        },
-        {
-          "word": "Bridge.",
-          "start": 3.313,
-          "end": 4.255,
-          "index": 8
-        },
-        {
-          "word": "The",
-          "start": 4.255,
-          "end": 4.39,
-          "index": 9
-        },
-        {
-          "word": "two",
-          "start": 4.39,
-          "end": 4.668,
-          "index": 10
-        },
-        {
-          "word": "friends",
-          "start": 4.668,
-          "end": 5.209,
-          "index": 11
-        },
-        {
-          "word": "followed",
-          "start": 5.209,
-          "end": 5.705,
-          "index": 12
-        },
-        {
-          "word": "it",
-          "start": 5.705,
-          "end": 5.881,
-          "index": 13
-        },
-        {
-          "word": "to",
-          "start": 5.881,
-          "end": 6.053,
-          "index": 14
-        },
-        {
-          "word": "bring",
-          "start": 6.053,
-          "end": 6.408,
-          "index": 15
-        },
-        {
-          "word": "their",
-          "start": 6.408,
-          "end": 6.628,
-          "index": 16
-        },
-        {
-          "word": "ribbon",
-          "start": 6.628,
-          "end": 7.043,
-          "index": 17
-        },
-        {
-          "word": "back.",
-          "start": 7.043,
-          "end": 7.516961451247165,
-          "index": 18
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 4,
       "language": "en",
-      "text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan.",
-      "spoken_text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan.",
+      "text": "The coral ribbon rested across a smooth stone on the far bank—just a little too far to reach without splashing. Oh dear, my paws can't reach that far, and I must keep the golden bell dry!",
+      "spoken_text": "The coral ribbon rested across a smooth stone on the far bank—just a little too far to reach without splashing. Oh dear, my paws can't reach that far, and I must keep the golden bell dry!",
       "file": "audio/en/page-04.mp3",
-      "duration": 9.343537414965986,
+      "duration": 12,
       "voices": [
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "At",
-          "start": 0.0,
-          "end": 0.22,
-          "index": 0
-        },
-        {
-          "word": "Brook",
-          "start": 0.22,
-          "end": 0.535,
-          "index": 1
-        },
-        {
-          "word": "Bridge,",
-          "start": 0.535,
-          "end": 1.248,
-          "index": 2
-        },
-        {
-          "word": "the",
-          "start": 1.248,
-          "end": 1.394,
-          "index": 3
-        },
-        {
-          "word": "ribbon",
-          "start": 1.394,
-          "end": 1.78,
-          "index": 4
-        },
-        {
-          "word": "lay",
-          "start": 1.78,
-          "end": 2.027,
-          "index": 5
-        },
-        {
-          "word": "just",
-          "start": 2.027,
-          "end": 2.409,
-          "index": 6
-        },
-        {
-          "word": "out",
-          "start": 2.409,
-          "end": 2.743,
-          "index": 7
-        },
-        {
-          "word": "reach.",
-          "start": 2.743,
-          "end": 3.621,
-          "index": 9
-        },
-        {
-          "word": "Squirrel",
-          "start": 3.621,
-          "end": 4.113,
-          "index": 10
-        },
-        {
-          "word": "Pip",
-          "start": 4.113,
-          "end": 4.496,
-          "index": 11
-        },
-        {
-          "word": "found",
-          "start": 4.496,
-          "end": 4.953,
-          "index": 12
-        },
-        {
-          "word": "a",
-          "start": 4.953,
-          "end": 5.038,
-          "index": 13
-        },
-        {
-          "word": "fallen",
-          "start": 5.038,
-          "end": 5.513,
-          "index": 14
-        },
-        {
-          "word": "vine.",
-          "start": 5.513,
-          "end": 6.57,
-          "index": 15
-        },
-        {
-          "word": "Together,",
-          "start": 6.57,
-          "end": 7.503,
-          "index": 16
-        },
-        {
-          "word": "they",
-          "start": 7.503,
-          "end": 7.691,
-          "index": 17
-        },
-        {
-          "word": "thought",
-          "start": 7.691,
-          "end": 8.088,
-          "index": 18
-        },
-        {
-          "word": "of",
-          "start": 8.088,
-          "end": 8.28,
-          "index": 19
-        },
-        {
-          "word": "gentle",
-          "start": 8.28,
-          "end": 8.729,
-          "index": 21
-        },
-        {
-          "word": "plan.",
-          "start": 8.729,
-          "end": 9.343537414965986,
-          "index": 22
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9130434782608695,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 5,
       "language": "en",
-      "text": "Dog Bobo listened carefully and followed the ribbon's soft rustle. Now the friends could bring their ribbon home.",
-      "spoken_text": "Dog Boh-boh listened carefully and followed the ribbon's soft rustle. Now the friends could bring their ribbon home.",
+      "text": "I am here to help! Don't worry, Pip—keep the bell safe while we try a gentle plan. Bobo spotted a soft fallen vine near the wooden rail—just long enough to coax the ribbon back cleanly.",
+      "spoken_text": "I am here to help! Don't worry, Pip—keep the bell safe while we try a gentle plan. Bobo spotted a soft fallen vine near the wooden rail—just long enough to coax the ribbon back cleanly.",
       "file": "audio/en/page-05.mp3",
-      "duration": 7.747120181405895,
+      "duration": 12,
       "voices": [
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Dog",
-          "start": 0.0,
-          "end": 0.326,
-          "index": 0
-        },
-        {
-          "word": "listened",
-          "start": 0.907,
-          "end": 1.375,
-          "index": 2
-        },
-        {
-          "word": "carefully",
-          "start": 1.375,
-          "end": 2.172,
-          "index": 3
-        },
-        {
-          "word": "and",
-          "start": 2.172,
-          "end": 2.422,
-          "index": 4
-        },
-        {
-          "word": "followed",
-          "start": 2.422,
-          "end": 2.965,
-          "index": 5
-        },
-        {
-          "word": "the",
-          "start": 2.965,
-          "end": 3.098,
-          "index": 6
-        },
-        {
-          "word": "ribbon's",
-          "start": 3.098,
-          "end": 3.591,
-          "index": 7
-        },
-        {
-          "word": "soft",
-          "start": 3.591,
-          "end": 4.057,
-          "index": 8
-        },
-        {
-          "word": "rustle.",
-          "start": 4.057,
-          "end": 4.98,
-          "index": 9
-        },
-        {
-          "word": "Now",
-          "start": 4.98,
-          "end": 5.274,
-          "index": 10
-        },
-        {
-          "word": "the",
-          "start": 5.274,
-          "end": 5.409,
-          "index": 11
-        },
-        {
-          "word": "friends",
-          "start": 5.409,
-          "end": 5.952,
-          "index": 12
-        },
-        {
-          "word": "could",
-          "start": 5.952,
-          "end": 6.212,
-          "index": 13
-        },
-        {
-          "word": "bring",
-          "start": 6.212,
-          "end": 6.574,
-          "index": 14
-        },
-        {
-          "word": "their",
-          "start": 6.574,
-          "end": 6.794,
-          "index": 15
-        },
-        {
-          "word": "ribbon",
-          "start": 6.794,
-          "end": 7.186,
-          "index": 16
-        },
-        {
-          "word": "home.",
-          "start": 7.186,
-          "end": 7.747120181405895,
-          "index": 17
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9444444444444444,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 6,
       "language": "en",
-      "text": "A little knot helps a lot! Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now.",
-      "spoken_text": "A little knot helps a lot! Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now.",
+      "text": "Dog Bobo anchored one end firmly while Squirrel Pip tied a secure, nimble loop with the fallen vine. A little knot helps a lot! Pull gently together now, Bobo!",
+      "spoken_text": "Dog Bobo anchored one end firmly while Squirrel Pip tied a secure, nimble loop with the fallen vine. A little knot helps a lot! Pull gently together now, Bobo!",
       "file": "audio/en/page-06.mp3",
-      "duration": 8.912698412698413,
+      "duration": 11.777777777777779,
       "voices": [
-        "espeak-en-support",
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "A",
-          "start": 0.0,
-          "end": 0.085,
-          "index": 0
-        },
-        {
-          "word": "little",
-          "start": 0.085,
-          "end": 0.433,
-          "index": 1
-        },
-        {
-          "word": "knot",
-          "start": 0.433,
-          "end": 0.804,
-          "index": 2
-        },
-        {
-          "word": "helps",
-          "start": 0.804,
-          "end": 1.367,
-          "index": 3
-        },
-        {
-          "word": "a",
-          "start": 1.367,
-          "end": 1.455,
-          "index": 4
-        },
-        {
-          "word": "lot!",
-          "start": 1.455,
-          "end": 1.9132426303854875,
-          "index": 5
-        },
-        {
-          "word": "Squirrel",
-          "start": 1.9132426303854875,
-          "end": 2.4052426303854872,
-          "index": 6
-        },
-        {
-          "word": "Pip",
-          "start": 2.4052426303854872,
-          "end": 2.7882426303854873,
-          "index": 7
-        },
-        {
-          "word": "tied",
-          "start": 2.7882426303854873,
-          "end": 3.1662426303854874,
-          "index": 8
-        },
-        {
-          "word": "a",
-          "start": 3.1662426303854874,
-          "end": 3.2432426303854873,
-          "index": 9
-        },
-        {
-          "word": "secure",
-          "start": 3.2432426303854873,
-          "end": 3.8502426303854875,
-          "index": 10
-        },
-        {
-          "word": "vine",
-          "start": 3.8502426303854875,
-          "end": 4.263242630385488,
-          "index": 11
-        },
-        {
-          "word": "loop",
-          "start": 4.263242630385488,
-          "end": 4.558242630385488,
-          "index": 12
-        },
-        {
-          "word": "around",
-          "start": 4.558242630385488,
-          "end": 5.047242630385488,
-          "index": 13
-        },
-        {
-          "word": "the",
-          "start": 5.047242630385488,
-          "end": 5.195242630385487,
-          "index": 14
-        },
-        {
-          "word": "ribbon",
-          "start": 5.195242630385487,
-          "end": 5.7702426303854875,
-          "index": 15
-        },
-        {
-          "word": "and",
-          "start": 5.7702426303854875,
-          "end": 6.001242630385487,
-          "index": 16
-        },
-        {
-          "word": "bell.",
-          "start": 6.001242630385487,
-          "end": 6.929242630385487,
-          "index": 17
-        },
-        {
-          "word": "Nothing",
-          "start": 6.929242630385487,
-          "end": 7.420242630385487,
-          "index": 18
-        },
-        {
-          "word": "could",
-          "start": 7.420242630385487,
-          "end": 7.684242630385487,
-          "index": 19
-        },
-        {
-          "word": "slip",
-          "start": 7.684242630385487,
-          "end": 8.054242630385488,
-          "index": 20
-        },
-        {
-          "word": "away",
-          "start": 8.054242630385488,
-          "end": 8.388242630385488,
-          "index": 21
-        },
-        {
-          "word": "now.",
-          "start": 8.388242630385488,
-          "end": 8.912698412698413,
-          "index": 22
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 7,
       "language": "en",
-      "text": "They returned to Flower Meadow to hang their little bell. Dog Bobo held the ribbon while Squirrel Pip fastened the loop.",
-      "spoken_text": "They returned to Flower Meadow to hang their little bell. Dog Boh-boh held the ribbon while Squirrel Pip fastened the loop.",
+      "text": "The coral ribbon glided smoothly across the stones back into their paws, completely dry and clean! Now let's thread the golden bell onto the ribbon. Ding-ding—what a gentle silver chime!",
+      "spoken_text": "The coral ribbon glided smoothly across the stones back into their paws, completely dry and clean! Now let's thread the golden bell onto the ribbon. Ding-ding—what a gentle silver chime!",
       "file": "audio/en/page-07.mp3",
-      "duration": 8.14734693877551,
+      "duration": 12,
       "voices": [
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "They",
-          "start": 0.0,
-          "end": 0.179,
-          "index": 0
-        },
-        {
-          "word": "returned",
-          "start": 0.179,
-          "end": 0.72,
-          "index": 1
-        },
-        {
-          "word": "to",
-          "start": 0.72,
-          "end": 0.892,
-          "index": 2
-        },
-        {
-          "word": "Flower",
-          "start": 0.892,
-          "end": 1.348,
-          "index": 3
-        },
-        {
-          "word": "Meadow",
-          "start": 1.348,
-          "end": 1.739,
-          "index": 4
-        },
-        {
-          "word": "to",
-          "start": 1.739,
-          "end": 1.896,
-          "index": 5
-        },
-        {
-          "word": "hang",
-          "start": 1.896,
-          "end": 2.304,
-          "index": 6
-        },
-        {
-          "word": "their",
-          "start": 2.304,
-          "end": 2.525,
-          "index": 7
-        },
-        {
-          "word": "little",
-          "start": 2.525,
-          "end": 2.865,
-          "index": 8
-        },
-        {
-          "word": "bell.",
-          "start": 2.865,
-          "end": 3.823,
-          "index": 9
-        },
-        {
-          "word": "Dog",
-          "start": 3.823,
-          "end": 4.15,
-          "index": 10
-        },
-        {
-          "word": "held",
-          "start": 4.702,
-          "end": 5.164,
-          "index": 12
-        },
-        {
-          "word": "the",
-          "start": 5.164,
-          "end": 5.308,
-          "index": 13
-        },
-        {
-          "word": "ribbon",
-          "start": 5.308,
-          "end": 5.749,
-          "index": 14
-        },
-        {
-          "word": "while",
-          "start": 5.749,
-          "end": 6.067,
-          "index": 15
-        },
-        {
-          "word": "Squirrel",
-          "start": 6.067,
-          "end": 6.559,
-          "index": 16
-        },
-        {
-          "word": "Pip",
-          "start": 6.559,
-          "end": 6.949,
-          "index": 17
-        },
-        {
-          "word": "fastened",
-          "start": 6.949,
-          "end": 7.539,
-          "index": 18
-        },
-        {
-          "word": "the",
-          "start": 7.539,
-          "end": 7.671,
-          "index": 19
-        },
-        {
-          "word": "loop.",
-          "start": 7.671,
-          "end": 8.14734693877551,
-          "index": 20
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9523809523809523,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 8,
       "language": "en",
-      "text": "Ting, ting! The little bell sang in the breeze. Dog Bobo and Squirrel Pip smiled. Their different talents had made one lovely thing together.",
-      "spoken_text": "Ting, ting! The little bell sang in the breeze. Dog Boh-boh and Squirrel Pip smiled. Their different talents had made one lovely thing together.",
+      "text": "Passing under Leaf Gate, Bobo paused when his keen ears heard a tiny beetle blocked by a fallen maple leaf. Let me gently lift this big leaf aside so your path is clear. Happy travels, little neighbor!",
+      "spoken_text": "Passing under Leaf Gate, Bobo paused when his keen ears heard a tiny beetle blocked by a fallen maple leaf. Let me gently lift this big leaf aside so your path is clear. Happy travels, little neighbor!",
       "file": "audio/en/page-08.mp3",
-      "duration": 11.461043083900227,
+      "duration": 12,
       "voices": [
-        "espeak-en-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Ting,",
-          "start": 0.0,
-          "end": 0.762,
-          "index": 0
-        },
-        {
-          "word": "ting!",
-          "start": 0.762,
-          "end": 1.809,
-          "index": 1
-        },
-        {
-          "word": "The",
-          "start": 1.809,
-          "end": 1.955,
-          "index": 2
-        },
-        {
-          "word": "little",
-          "start": 1.955,
-          "end": 2.295,
-          "index": 3
-        },
-        {
-          "word": "bell",
-          "start": 2.295,
-          "end": 2.644,
-          "index": 4
-        },
-        {
-          "word": "sang",
-          "start": 2.644,
-          "end": 2.941,
-          "index": 5
-        },
-        {
-          "word": "in",
-          "start": 2.941,
-          "end": 3.246,
-          "index": 6
-        },
-        {
-          "word": "breeze.",
-          "start": 3.246,
-          "end": 4.233,
-          "index": 8
-        },
-        {
-          "word": "Dog",
-          "start": 4.233,
-          "end": 4.559,
-          "index": 9
-        },
-        {
-          "word": "and",
-          "start": 5.386,
-          "end": 5.636,
-          "index": 11
-        },
-        {
-          "word": "Squirrel",
-          "start": 5.636,
-          "end": 6.129,
-          "index": 12
-        },
-        {
-          "word": "Pip",
-          "start": 6.129,
-          "end": 6.515,
-          "index": 13
-        },
-        {
-          "word": "smiled.",
-          "start": 6.515,
-          "end": 7.682,
-          "index": 14
-        },
-        {
-          "word": "Their",
-          "start": 7.682,
-          "end": 7.909,
-          "index": 15
-        },
-        {
-          "word": "different",
-          "start": 7.909,
-          "end": 8.455,
-          "index": 16
-        },
-        {
-          "word": "talents",
-          "start": 8.455,
-          "end": 9.078,
-          "index": 17
-        },
-        {
-          "word": "had",
-          "start": 9.078,
-          "end": 9.346,
-          "index": 18
-        },
-        {
-          "word": "made",
-          "start": 9.346,
-          "end": 9.624,
-          "index": 19
-        },
-        {
-          "word": "one",
-          "start": 9.624,
-          "end": 9.941,
-          "index": 20
-        },
-        {
-          "word": "lovely",
-          "start": 9.941,
-          "end": 10.366,
-          "index": 21
-        },
-        {
-          "word": "thing",
-          "start": 10.366,
-          "end": 10.747,
-          "index": 22
-        },
-        {
-          "word": "together.",
-          "start": 10.747,
-          "end": 11.461043083900227,
-          "index": 23
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9166666666666666,
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "en",
+      "text": "At golden dusk beside Lantern Tree, Bobo and Pip hung the coral ribbon and golden bell above the cozy reading nook. Whenever this kindness bell rings softly, everyone knows a friend is ready to lend a paw!",
+      "spoken_text": "At golden dusk beside Lantern Tree, Bobo and Pip hung the coral ribbon and golden bell above the cozy reading nook. Whenever this kindness bell rings softly, everyone knows a friend is ready to lend a paw!",
+      "file": "audio/en/page-09.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "en",
+      "text": "A gentle twilight breeze rang one soft silver note from the bell while warm fireflies circled Bobo's green heart kerchief.",
+      "spoken_text": "A gentle twilight breeze rang one soft silver note from the bell while warm fireflies circled Bobo's green heart kerchief.",
+      "file": "audio/en/page-10.mp3",
+      "duration": 9.037037037037036,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "en",
+      "text": "Bobo smiled warmly into the evening glow: true kindness begins whenever we pause to listen and offer a gentle helping paw.",
+      "spoken_text": "Bobo smiled warmly into the evening glow: true kindness begins whenever we pause to listen and offer a gentle helping paw.",
+      "file": "audio/en/page-11.mp3",
+      "duration": 9.037037037037036,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 1,
       "language": "vi",
-      "text": "Ở Bãi Hoa, Chó Bobo ngắm dải ruy băng xinh xắn. Chó Bobo có màu nâu. Sóc Pip mang đến một chiếc chuông bé xíu.",
-      "spoken_text": "Ở Bãi Hoa, Chó Bô Bô ngắm dải ruy băng xinh xắn. Chó Bô Bô có màu nâu. Sóc Píp mang đến một chiếc chuông bé xíu.",
+      "text": "Tại Bãi Hoa rực nắng sớm, Chó Bobo thắt ngay ngắn chiếc khăn cổ hình trái tim xanh rồi vẫy đuôi chào Sóc Pip. Chào buổi sáng Pip! Trên tay bạn có chiếc chuông nhỏ xinh thế—tụi mình mang treo ở Cây Đèn nha!",
+      "spoken_text": "Tại Bãi Hoa rực nắng sớm, Chó Bobo thắt ngay ngắn chiếc khăn cổ hình trái tim xanh rồi vẫy đuôi chào Sóc Pip. Chào buổi sáng Pip! Trên tay bạn có chiếc chuông nhỏ xinh thế—tụi mình mang treo ở Cây Đèn nha!",
       "file": "audio/vi/page-01.mp3",
-      "duration": 9.36625850340136,
+      "duration": 12,
       "voices": [
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Ở",
-          "start": 0.0,
-          "end": 0.241,
-          "index": 0
-        },
-        {
-          "word": "Bãi",
-          "start": 0.241,
-          "end": 0.529,
-          "index": 1
-        },
-        {
-          "word": "Hoa,",
-          "start": 0.529,
-          "end": 1.227,
-          "index": 2
-        },
-        {
-          "word": "Chó",
-          "start": 1.227,
-          "end": 1.585,
-          "index": 3
-        },
-        {
-          "word": "Bobo",
-          "start": 1.585,
-          "end": 2.228,
-          "index": 4
-        },
-        {
-          "word": "ngắm",
-          "start": 2.228,
-          "end": 2.398,
-          "index": 5
-        },
-        {
-          "word": "dải",
-          "start": 2.398,
-          "end": 2.7,
-          "index": 6
-        },
-        {
-          "word": "ruy",
-          "start": 2.7,
-          "end": 3.101,
-          "index": 7
-        },
-        {
-          "word": "băng",
-          "start": 3.101,
-          "end": 3.372,
-          "index": 8
-        },
-        {
-          "word": "xinh",
-          "start": 3.372,
-          "end": 3.629,
-          "index": 9
-        },
-        {
-          "word": "xắn.",
-          "start": 3.629,
-          "end": 4.372,
-          "index": 10
-        },
-        {
-          "word": "Chó",
-          "start": 4.372,
-          "end": 4.73,
-          "index": 11
-        },
-        {
-          "word": "Bobo",
-          "start": 4.73,
-          "end": 5.373,
-          "index": 12
-        },
-        {
-          "word": "có",
-          "start": 5.373,
-          "end": 5.691,
-          "index": 13
-        },
-        {
-          "word": "màu",
-          "start": 5.691,
-          "end": 5.899,
-          "index": 14
-        },
-        {
-          "word": "nâu.",
-          "start": 5.899,
-          "end": 6.67,
-          "index": 15
-        },
-        {
-          "word": "Sóc",
-          "start": 6.67,
-          "end": 7.001,
-          "index": 16
-        },
-        {
-          "word": "Pip",
-          "start": 7.001,
-          "end": 7.243,
-          "index": 17
-        },
-        {
-          "word": "mang",
-          "start": 7.243,
-          "end": 7.586,
-          "index": 18
-        },
-        {
-          "word": "đến",
-          "start": 7.586,
-          "end": 7.778,
-          "index": 19
-        },
-        {
-          "word": "một",
-          "start": 7.778,
-          "end": 8.008,
-          "index": 20
-        },
-        {
-          "word": "chiếc",
-          "start": 8.008,
-          "end": 8.332,
-          "index": 21
-        },
-        {
-          "word": "chuông",
-          "start": 8.332,
-          "end": 8.696,
-          "index": 22
-        },
-        {
-          "word": "bé",
-          "start": 8.696,
-          "end": 8.998,
-          "index": 23
-        },
-        {
-          "word": "xíu.",
-          "start": 8.998,
-          "end": 9.36625850340136,
-          "index": 24
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 2,
       "language": "vi",
-      "text": "Có mình giúp đây! Chó Bobo và Sóc Pip muốn treo chuông lên dải ruy băng.",
-      "spoken_text": "Có mình giúp đây! Chó Bô Bô và Sóc Píp muốn treo chuông lên dải ruy băng.",
+      "text": "Tuyệt quá Bobo ơi! Nhưng gió nhẹ vừa thổi dải ruy băng san hô bay về phía Cầu Suối rồi kìa! Hai người bạn rảo bước theo làn gió dịu, đôi tai dài của Bobo khẽ lắng nghe tiếng ruy băng phấp phới.",
+      "spoken_text": "Tuyệt quá Bobo ơi! Nhưng gió nhẹ vừa thổi dải ruy băng san hô bay về phía Cầu Suối rồi kìa! Hai người bạn rảo bước theo làn gió dịu, đôi tai dài của Bobo khẽ lắng nghe tiếng ruy băng phấp phới.",
       "file": "audio/vi/page-02.mp3",
-      "duration": 5.136009070294785,
+      "duration": 12,
       "voices": [
-        "espeak-vi-toy",
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Có",
-          "start": 0.0,
-          "end": 0.317,
-          "index": 0
-        },
-        {
-          "word": "mình",
-          "start": 0.317,
-          "end": 0.544,
-          "index": 1
-        },
-        {
-          "word": "giúp",
-          "start": 0.544,
-          "end": 0.788,
-          "index": 2
-        },
-        {
-          "word": "đây!",
-          "start": 0.788,
-          "end": 1.0682539682539682,
-          "index": 3
-        },
-        {
-          "word": "Chó",
-          "start": 1.0682539682539682,
-          "end": 1.4252539682539682,
-          "index": 4
-        },
-        {
-          "word": "Bobo",
-          "start": 1.4252539682539682,
-          "end": 2.068253968253968,
-          "index": 5
-        },
-        {
-          "word": "và",
-          "start": 2.068253968253968,
-          "end": 2.3512539682539684,
-          "index": 6
-        },
-        {
-          "word": "Sóc",
-          "start": 2.3512539682539684,
-          "end": 2.6812539682539684,
-          "index": 7
-        },
-        {
-          "word": "Pip",
-          "start": 2.6812539682539684,
-          "end": 2.9232539682539684,
-          "index": 8
-        },
-        {
-          "word": "muốn",
-          "start": 2.9232539682539684,
-          "end": 3.169253968253968,
-          "index": 9
-        },
-        {
-          "word": "treo",
-          "start": 3.169253968253968,
-          "end": 3.4792539682539685,
-          "index": 10
-        },
-        {
-          "word": "chuông",
-          "start": 3.4792539682539685,
-          "end": 3.8432539682539684,
-          "index": 11
-        },
-        {
-          "word": "lên",
-          "start": 3.8432539682539684,
-          "end": 4.086253968253968,
-          "index": 12
-        },
-        {
-          "word": "dải",
-          "start": 4.086253968253968,
-          "end": 4.388253968253968,
-          "index": 13
-        },
-        {
-          "word": "ruy",
-          "start": 4.388253968253968,
-          "end": 4.788253968253969,
-          "index": 14
-        },
-        {
-          "word": "băng.",
-          "start": 4.788253968253969,
-          "end": 5.136009070294785,
-          "index": 15
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 3,
       "language": "vi",
-      "text": "Vù! Một cơn gió cuốn dải ruy băng về phía Cầu Suối. Hai bạn đi theo để mang dải ruy băng về.",
-      "spoken_text": "Vù! Một cơn gió cuốn dải ruy băng về phía Cầu Suối. Hai bạn đi theo để mang dải ruy băng về.",
+      "text": "Đến Cầu Suối, dòng nước trong veo chảy róc rách quanh những hòn cuội mát lành. Lắng nghe kìa Pip! Tiếng sột soạt khe khẽ phát ra ngay từ phiến đá bên kia bờ nước nông!",
+      "spoken_text": "Đến Cầu Suối, dòng nước trong veo chảy róc rách quanh những hòn cuội mát lành. Lắng nghe kìa Pip! Tiếng sột soạt khe khẽ phát ra ngay từ phiến đá bên kia bờ nước nông!",
       "file": "audio/vi/page-03.mp3",
-      "duration": 8.007437641723357,
+      "duration": 12,
       "voices": [
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Vù!",
-          "start": 0.0,
-          "end": 0.997,
-          "index": 0
-        },
-        {
-          "word": "Một",
-          "start": 0.997,
-          "end": 1.228,
-          "index": 1
-        },
-        {
-          "word": "cơn",
-          "start": 1.228,
-          "end": 1.506,
-          "index": 2
-        },
-        {
-          "word": "gió",
-          "start": 1.506,
-          "end": 1.822,
-          "index": 3
-        },
-        {
-          "word": "cuốn",
-          "start": 1.822,
-          "end": 2.098,
-          "index": 4
-        },
-        {
-          "word": "dải",
-          "start": 2.098,
-          "end": 2.4,
-          "index": 5
-        },
-        {
-          "word": "ruy",
-          "start": 2.4,
-          "end": 2.801,
-          "index": 6
-        },
-        {
-          "word": "băng",
-          "start": 2.801,
-          "end": 3.072,
-          "index": 7
-        },
-        {
-          "word": "về",
-          "start": 3.072,
-          "end": 3.395,
-          "index": 8
-        },
-        {
-          "word": "phía",
-          "start": 3.395,
-          "end": 3.688,
-          "index": 9
-        },
-        {
-          "word": "Cầu",
-          "start": 3.688,
-          "end": 3.966,
-          "index": 10
-        },
-        {
-          "word": "Suối.",
-          "start": 3.966,
-          "end": 4.879,
-          "index": 11
-        },
-        {
-          "word": "Hai",
-          "start": 4.879,
-          "end": 5.186,
-          "index": 12
-        },
-        {
-          "word": "bạn",
-          "start": 5.186,
-          "end": 5.462,
-          "index": 13
-        },
-        {
-          "word": "đi",
-          "start": 5.462,
-          "end": 5.71,
-          "index": 14
-        },
-        {
-          "word": "theo",
-          "start": 5.71,
-          "end": 5.998,
-          "index": 15
-        },
-        {
-          "word": "để",
-          "start": 5.998,
-          "end": 6.211,
-          "index": 16
-        },
-        {
-          "word": "mang",
-          "start": 6.211,
-          "end": 6.545,
-          "index": 17
-        },
-        {
-          "word": "dải",
-          "start": 6.545,
-          "end": 6.848,
-          "index": 18
-        },
-        {
-          "word": "ruy",
-          "start": 6.848,
-          "end": 7.248,
-          "index": 19
-        },
-        {
-          "word": "băng",
-          "start": 7.248,
-          "end": 7.52,
-          "index": 20
-        },
-        {
-          "word": "về.",
-          "start": 7.52,
-          "end": 8.007437641723357,
-          "index": 21
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 4,
       "language": "vi",
-      "text": "Ở Cầu Suối, dải ruy băng nằm ngoài tầm với. Sóc Pip tìm được một sợi dây leo đã rụng. Hai bạn cùng nghĩ cách lấy lại dải ruy băng.",
-      "spoken_text": "Ở Cầu Suối, dải ruy băng nằm ngoài tầm với. Sóc Píp tìm được một sợi dây leo đã rụng. Hai bạn cùng nghĩ cách lấy lại dải ruy băng.",
+      "text": "Dải ruy băng màu san hô vắt ngang phiến đá bên kia dòng suối, hơi xa tầm với của đôi tay nhỏ. Ôi không, dòng nước lạnh quá mà mình thì cần giữ chiếc chuông vàng khô ráo!",
+      "spoken_text": "Dải ruy băng màu san hô vắt ngang phiến đá bên kia dòng suối, hơi xa tầm với của đôi tay nhỏ. Ôi không, dòng nước lạnh quá mà mình thì cần giữ chiếc chuông vàng khô ráo!",
       "file": "audio/vi/page-04.mp3",
-      "duration": 9.780997732426304,
+      "duration": 12,
       "voices": [
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Ở",
-          "start": 0.0,
-          "end": 0.23,
-          "index": 0
-        },
-        {
-          "word": "Cầu",
-          "start": 0.23,
-          "end": 0.508,
-          "index": 1
-        },
-        {
-          "word": "Suối,",
-          "start": 0.508,
-          "end": 1.194,
-          "index": 2
-        },
-        {
-          "word": "dải",
-          "start": 1.194,
-          "end": 1.497,
-          "index": 3
-        },
-        {
-          "word": "ruy",
-          "start": 1.497,
-          "end": 1.897,
-          "index": 4
-        },
-        {
-          "word": "băng",
-          "start": 1.897,
-          "end": 2.168,
-          "index": 5
-        },
-        {
-          "word": "nằm",
-          "start": 2.168,
-          "end": 2.376,
-          "index": 6
-        },
-        {
-          "word": "ngoài",
-          "start": 2.376,
-          "end": 2.654,
-          "index": 7
-        },
-        {
-          "word": "tầm",
-          "start": 2.654,
-          "end": 2.936,
-          "index": 8
-        },
-        {
-          "word": "với.",
-          "start": 2.936,
-          "end": 3.689,
-          "index": 9
-        },
-        {
-          "word": "Sóc",
-          "start": 3.689,
-          "end": 4.021,
-          "index": 10
-        },
-        {
-          "word": "Pip",
-          "start": 4.021,
-          "end": 4.262,
-          "index": 11
-        },
-        {
-          "word": "tìm",
-          "start": 4.262,
-          "end": 4.492,
-          "index": 12
-        },
-        {
-          "word": "được",
-          "start": 4.492,
-          "end": 4.699,
-          "index": 13
-        },
-        {
-          "word": "một",
-          "start": 4.699,
-          "end": 4.929,
-          "index": 14
-        },
-        {
-          "word": "sợi",
-          "start": 4.929,
-          "end": 5.248,
-          "index": 15
-        },
-        {
-          "word": "dây",
-          "start": 5.248,
-          "end": 5.522,
-          "index": 16
-        },
-        {
-          "word": "leo",
-          "start": 5.522,
-          "end": 5.774,
-          "index": 17
-        },
-        {
-          "word": "đã",
-          "start": 5.774,
-          "end": 5.987,
-          "index": 18
-        },
-        {
-          "word": "rụng.",
-          "start": 5.987,
-          "end": 6.783,
-          "index": 19
-        },
-        {
-          "word": "Hai",
-          "start": 6.783,
-          "end": 7.09,
-          "index": 20
-        },
-        {
-          "word": "bạn",
-          "start": 7.09,
-          "end": 7.366,
-          "index": 21
-        },
-        {
-          "word": "cùng",
-          "start": 7.366,
-          "end": 7.645,
-          "index": 22
-        },
-        {
-          "word": "nghĩ",
-          "start": 7.645,
-          "end": 7.905,
-          "index": 23
-        },
-        {
-          "word": "cách",
-          "start": 7.905,
-          "end": 8.215,
-          "index": 24
-        },
-        {
-          "word": "lấy",
-          "start": 8.215,
-          "end": 8.454,
-          "index": 25
-        },
-        {
-          "word": "lại",
-          "start": 8.454,
-          "end": 8.731,
-          "index": 26
-        },
-        {
-          "word": "dải",
-          "start": 8.731,
-          "end": 9.033,
-          "index": 27
-        },
-        {
-          "word": "ruy",
-          "start": 9.033,
-          "end": 9.434,
-          "index": 28
-        },
-        {
-          "word": "băng.",
-          "start": 9.434,
-          "end": 9.780997732426304,
-          "index": 29
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 5,
       "language": "vi",
-      "text": "Chó Bobo lắng nghe tiếng sột soạt và tìm được dải ruy băng. Giờ hai bạn đã có thể mang dải ruy băng về nhà.",
-      "spoken_text": "Chó Bô Bô lắng nghe tiếng sột soạt và tìm được dải ruy băng. Giờ hai bạn đã có thể mang dải ruy băng về nhà.",
+      "text": "Có mình giúp đây! Đừng lo nhé Pip, bạn cứ giữ chắc chuông vàng, để mình nghĩ cách thật nhẹ nhàng. Bobo nhận ra một sợi dây leo mềm rủ gần thành cầu gỗ—vừa đủ để kéo dải ruy băng về mà chẳng ai bị ướt.",
+      "spoken_text": "Có mình giúp đây! Đừng lo nhé Pip, bạn cứ giữ chắc chuông vàng, để mình nghĩ cách thật nhẹ nhàng. Bobo nhận ra một sợi dây leo mềm rủ gần thành cầu gỗ—vừa đủ để kéo dải ruy băng về mà chẳng ai bị ướt.",
       "file": "audio/vi/page-05.mp3",
-      "duration": 8.495374149659863,
+      "duration": 12,
       "voices": [
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Chó",
-          "start": 0.0,
-          "end": 0.357,
-          "index": 0
-        },
-        {
-          "word": "Bobo",
-          "start": 0.357,
-          "end": 1.0,
-          "index": 1
-        },
-        {
-          "word": "lắng",
-          "start": 1.0,
-          "end": 1.262,
-          "index": 2
-        },
-        {
-          "word": "nghe",
-          "start": 1.262,
-          "end": 1.52,
-          "index": 3
-        },
-        {
-          "word": "tiếng",
-          "start": 1.52,
-          "end": 1.792,
-          "index": 4
-        },
-        {
-          "word": "sột",
-          "start": 1.792,
-          "end": 2.054,
-          "index": 5
-        },
-        {
-          "word": "soạt",
-          "start": 2.054,
-          "end": 2.36,
-          "index": 6
-        },
-        {
-          "word": "và",
-          "start": 2.36,
-          "end": 2.642,
-          "index": 7
-        },
-        {
-          "word": "tìm",
-          "start": 2.642,
-          "end": 2.873,
-          "index": 8
-        },
-        {
-          "word": "được",
-          "start": 2.873,
-          "end": 3.079,
-          "index": 9
-        },
-        {
-          "word": "dải",
-          "start": 3.079,
-          "end": 3.382,
-          "index": 10
-        },
-        {
-          "word": "ruy",
-          "start": 3.382,
-          "end": 3.782,
-          "index": 11
-        },
-        {
-          "word": "băng.",
-          "start": 3.782,
-          "end": 4.572,
-          "index": 12
-        },
-        {
-          "word": "Giờ",
-          "start": 4.572,
-          "end": 4.896,
-          "index": 13
-        },
-        {
-          "word": "hai",
-          "start": 4.896,
-          "end": 5.202,
-          "index": 14
-        },
-        {
-          "word": "bạn",
-          "start": 5.202,
-          "end": 5.478,
-          "index": 15
-        },
-        {
-          "word": "đã",
-          "start": 5.478,
-          "end": 5.691,
-          "index": 16
-        },
-        {
-          "word": "có",
-          "start": 5.691,
-          "end": 6.009,
-          "index": 17
-        },
-        {
-          "word": "thể",
-          "start": 6.009,
-          "end": 6.327,
-          "index": 18
-        },
-        {
-          "word": "mang",
-          "start": 6.327,
-          "end": 6.67,
-          "index": 19
-        },
-        {
-          "word": "dải",
-          "start": 6.67,
-          "end": 6.972,
-          "index": 20
-        },
-        {
-          "word": "ruy",
-          "start": 6.972,
-          "end": 7.373,
-          "index": 21
-        },
-        {
-          "word": "băng",
-          "start": 7.373,
-          "end": 7.644,
-          "index": 22
-        },
-        {
-          "word": "về",
-          "start": 7.644,
-          "end": 7.967,
-          "index": 23
-        },
-        {
-          "word": "nhà.",
-          "start": 7.967,
-          "end": 8.495374149659863,
-          "index": 24
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 6,
       "language": "vi",
-      "text": "Thắt nút nhỏ, giúp việc to! Sóc Pip dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa.",
-      "spoken_text": "Thắt nút nhỏ, giúp việc to! Sóc Píp dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa.",
+      "text": "Chó Bobo giữ vững đầu dây với nụ cười hiền, còn Sóc Pip khéo léo thắt một vòng dây leo tròn chắc chắn. Một nút thắt nhỏ giúp việc to! Kéo nhẹ nhàng cùng nhau nào Bobo ơi!",
+      "spoken_text": "Chó Bobo giữ vững đầu dây với nụ cười hiền, còn Sóc Pip khéo léo thắt một vòng dây leo tròn chắc chắn. Một nút thắt nhỏ giúp việc to! Kéo nhẹ nhàng cùng nhau nào Bobo ơi!",
       "file": "audio/vi/page-06.mp3",
-      "duration": 9.159274376417233,
+      "duration": 12,
       "voices": [
-        "espeak-vi-support",
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Thắt",
-          "start": 0.0,
-          "end": 0.238,
-          "index": 0
-        },
-        {
-          "word": "nút",
-          "start": 0.238,
-          "end": 0.45,
-          "index": 1
-        },
-        {
-          "word": "nhỏ,",
-          "start": 0.45,
-          "end": 1.186,
-          "index": 2
-        },
-        {
-          "word": "giúp",
-          "start": 1.186,
-          "end": 1.423,
-          "index": 3
-        },
-        {
-          "word": "việc",
-          "start": 1.423,
-          "end": 1.723,
-          "index": 4
-        },
-        {
-          "word": "to!",
-          "start": 1.723,
-          "end": 2.143219954648526,
-          "index": 5
-        },
-        {
-          "word": "Sóc",
-          "start": 2.143219954648526,
-          "end": 2.474219954648526,
-          "index": 6
-        },
-        {
-          "word": "Pip",
-          "start": 2.474219954648526,
-          "end": 2.7152199546485263,
-          "index": 7
-        },
-        {
-          "word": "dùng",
-          "start": 2.7152199546485263,
-          "end": 2.987219954648526,
-          "index": 8
-        },
-        {
-          "word": "dây",
-          "start": 2.987219954648526,
-          "end": 3.2622199546485264,
-          "index": 9
-        },
-        {
-          "word": "leo",
-          "start": 3.2622199546485264,
-          "end": 3.514219954648526,
-          "index": 10
-        },
-        {
-          "word": "thắt",
-          "start": 3.514219954648526,
-          "end": 3.753219954648526,
-          "index": 11
-        },
-        {
-          "word": "một",
-          "start": 3.753219954648526,
-          "end": 3.984219954648526,
-          "index": 12
-        },
-        {
-          "word": "vòng",
-          "start": 3.984219954648526,
-          "end": 4.276219954648527,
-          "index": 13
-        },
-        {
-          "word": "chắc",
-          "start": 4.276219954648527,
-          "end": 4.557219954648526,
-          "index": 14
-        },
-        {
-          "word": "chắn",
-          "start": 4.557219954648526,
-          "end": 4.813219954648526,
-          "index": 15
-        },
-        {
-          "word": "quanh",
-          "start": 4.813219954648526,
-          "end": 5.160219954648526,
-          "index": 16
-        },
-        {
-          "word": "dải",
-          "start": 5.160219954648526,
-          "end": 5.462219954648527,
-          "index": 17
-        },
-        {
-          "word": "ruy",
-          "start": 5.462219954648527,
-          "end": 5.863219954648526,
-          "index": 18
-        },
-        {
-          "word": "băng",
-          "start": 5.863219954648526,
-          "end": 6.134219954648526,
-          "index": 19
-        },
-        {
-          "word": "và",
-          "start": 6.134219954648526,
-          "end": 6.4162199546485255,
-          "index": 20
-        },
-        {
-          "word": "chiếc",
-          "start": 6.4162199546485255,
-          "end": 6.740219954648527,
-          "index": 21
-        },
-        {
-          "word": "chuông.",
-          "start": 6.740219954648527,
-          "end": 7.639219954648526,
-          "index": 22
-        },
-        {
-          "word": "Chúng",
-          "start": 7.639219954648526,
-          "end": 7.937219954648526,
-          "index": 23
-        },
-        {
-          "word": "sẽ",
-          "start": 7.937219954648526,
-          "end": 8.236219954648526,
-          "index": 24
-        },
-        {
-          "word": "không",
-          "start": 8.236219954648526,
-          "end": 8.537219954648526,
-          "index": 25
-        },
-        {
-          "word": "tuột",
-          "start": 8.537219954648526,
-          "end": 8.774219954648526,
-          "index": 26
-        },
-        {
-          "word": "nữa.",
-          "start": 8.774219954648526,
-          "end": 9.159274376417233,
-          "index": 27
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 7,
       "language": "vi",
-      "text": "Hai bạn trở về Bãi Hoa để treo chiếc chuông nhỏ. Chó Bobo giữ dải ruy băng còn Sóc Pip buộc vòng dây.",
-      "spoken_text": "Hai bạn trở về Bãi Hoa để treo chiếc chuông nhỏ. Chó Bô Bô giữ dải ruy băng còn Sóc Píp buộc vòng dây.",
+      "text": "Dải ruy băng san hô trượt êm qua phiến đá về tay hai bạn, khô ráo và sạch bong! Giờ mình lồng chiếc chuông vàng vào giữa ruy băng cho chắc nhé. Ting ting—nghe êm tai quá!",
+      "spoken_text": "Dải ruy băng san hô trượt êm qua phiến đá về tay hai bạn, khô ráo và sạch bong! Giờ mình lồng chiếc chuông vàng vào giữa ruy băng cho chắc nhé. Ting ting—nghe êm tai quá!",
       "file": "audio/vi/page-07.mp3",
-      "duration": 8.15138321995465,
+      "duration": 12,
       "voices": [
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Hai",
-          "start": 0.0,
-          "end": 0.307,
-          "index": 0
-        },
-        {
-          "word": "bạn",
-          "start": 0.307,
-          "end": 0.583,
-          "index": 1
-        },
-        {
-          "word": "trở",
-          "start": 0.583,
-          "end": 0.925,
-          "index": 2
-        },
-        {
-          "word": "về",
-          "start": 0.925,
-          "end": 1.268,
-          "index": 3
-        },
-        {
-          "word": "Bãi",
-          "start": 1.268,
-          "end": 1.556,
-          "index": 4
-        },
-        {
-          "word": "Hoa",
-          "start": 1.556,
-          "end": 1.893,
-          "index": 5
-        },
-        {
-          "word": "để",
-          "start": 1.893,
-          "end": 2.106,
-          "index": 6
-        },
-        {
-          "word": "treo",
-          "start": 2.106,
-          "end": 2.416,
-          "index": 7
-        },
-        {
-          "word": "chiếc",
-          "start": 2.416,
-          "end": 2.74,
-          "index": 8
-        },
-        {
-          "word": "chuông",
-          "start": 2.74,
-          "end": 3.095,
-          "index": 9
-        },
-        {
-          "word": "nhỏ.",
-          "start": 3.095,
-          "end": 4.064,
-          "index": 10
-        },
-        {
-          "word": "Chó",
-          "start": 4.064,
-          "end": 4.422,
-          "index": 11
-        },
-        {
-          "word": "Bobo",
-          "start": 4.422,
-          "end": 5.065,
-          "index": 12
-        },
-        {
-          "word": "giữ",
-          "start": 5.065,
-          "end": 5.381,
-          "index": 13
-        },
-        {
-          "word": "dải",
-          "start": 5.381,
-          "end": 5.683,
-          "index": 14
-        },
-        {
-          "word": "ruy",
-          "start": 5.683,
-          "end": 6.084,
-          "index": 15
-        },
-        {
-          "word": "băng",
-          "start": 6.084,
-          "end": 6.355,
-          "index": 16
-        },
-        {
-          "word": "còn",
-          "start": 6.355,
-          "end": 6.613,
-          "index": 17
-        },
-        {
-          "word": "Sóc",
-          "start": 6.613,
-          "end": 6.945,
-          "index": 18
-        },
-        {
-          "word": "Pip",
-          "start": 6.945,
-          "end": 7.186,
-          "index": 19
-        },
-        {
-          "word": "buộc",
-          "start": 7.186,
-          "end": 7.474,
-          "index": 20
-        },
-        {
-          "word": "vòng",
-          "start": 7.474,
-          "end": 7.767,
-          "index": 21
-        },
-        {
-          "word": "dây.",
-          "start": 7.767,
-          "end": 8.15138321995465,
-          "index": 22
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 8,
       "language": "vi",
-      "text": "Leng keng! Chiếc chuông nhỏ ngân trong gió. Chó Bobo và Sóc Pip mỉm cười. Mỗi bạn góp một tài năng, cùng làm nên điều thật đẹp.",
-      "spoken_text": "Leng keng! Chiếc chuông nhỏ ngân trong gió. Chó Bô Bô và Sóc Píp mỉm cười. Mỗi bạn góp một tài năng, cùng làm nên điều thật đẹp.",
+      "text": "Trên đường qua Cổng Lá, Bobo lắng tai nghe thấy tiếng kêu nhỏ của một chú bọ cánh cứng bị chiếc lá khô che khuất lối đi. Để mình gạt nhẹ chiếc lá sang bên cho bạn đi qua nhé. Chúc bạn một buổi chiều vui!",
+      "spoken_text": "Trên đường qua Cổng Lá, Bobo lắng tai nghe thấy tiếng kêu nhỏ của một chú bọ cánh cứng bị chiếc lá khô che khuất lối đi. Để mình gạt nhẹ chiếc lá sang bên cho bạn đi qua nhé. Chúc bạn một buổi chiều vui!",
       "file": "audio/vi/page-08.mp3",
-      "duration": 9.966485260770975,
+      "duration": 12,
       "voices": [
-        "espeak-vi-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Leng",
-          "start": 0.0,
-          "end": 0.324,
-          "index": 0
-        },
-        {
-          "word": "keng!",
-          "start": 0.324,
-          "end": 1.283,
-          "index": 1
-        },
-        {
-          "word": "Chiếc",
-          "start": 1.283,
-          "end": 1.607,
-          "index": 2
-        },
-        {
-          "word": "chuông",
-          "start": 1.607,
-          "end": 1.962,
-          "index": 3
-        },
-        {
-          "word": "nhỏ",
-          "start": 1.962,
-          "end": 2.305,
-          "index": 4
-        },
-        {
-          "word": "ngân",
-          "start": 2.305,
-          "end": 2.519,
-          "index": 5
-        },
-        {
-          "word": "trong",
-          "start": 2.519,
-          "end": 2.838,
-          "index": 6
-        },
-        {
-          "word": "gió.",
-          "start": 2.838,
-          "end": 3.757,
-          "index": 7
-        },
-        {
-          "word": "Chó",
-          "start": 3.757,
-          "end": 4.115,
-          "index": 8
-        },
-        {
-          "word": "Bobo",
-          "start": 4.115,
-          "end": 4.758,
-          "index": 9
-        },
-        {
-          "word": "và",
-          "start": 4.758,
-          "end": 5.04,
-          "index": 10
-        },
-        {
-          "word": "Sóc",
-          "start": 5.04,
-          "end": 5.371,
-          "index": 11
-        },
-        {
-          "word": "Pip",
-          "start": 5.371,
-          "end": 5.613,
-          "index": 12
-        },
-        {
-          "word": "mỉm",
-          "start": 5.613,
-          "end": 5.842,
-          "index": 13
-        },
-        {
-          "word": "cười.",
-          "start": 5.842,
-          "end": 6.697,
-          "index": 14
-        },
-        {
-          "word": "Mỗi",
-          "start": 6.697,
-          "end": 6.951,
-          "index": 15
-        },
-        {
-          "word": "bạn",
-          "start": 6.951,
-          "end": 7.227,
-          "index": 16
-        },
-        {
-          "word": "góp",
-          "start": 7.227,
-          "end": 7.486,
-          "index": 17
-        },
-        {
-          "word": "một",
-          "start": 7.486,
-          "end": 7.717,
-          "index": 18
-        },
-        {
-          "word": "tài",
-          "start": 7.717,
-          "end": 7.988,
-          "index": 19
-        },
-        {
-          "word": "năng,",
-          "start": 7.988,
-          "end": 8.548,
-          "index": 20
-        },
-        {
-          "word": "cùng",
-          "start": 8.548,
-          "end": 8.827,
-          "index": 21
-        },
-        {
-          "word": "làm",
-          "start": 8.827,
-          "end": 9.075,
-          "index": 22
-        },
-        {
-          "word": "nên",
-          "start": 9.075,
-          "end": 9.3,
-          "index": 23
-        },
-        {
-          "word": "điều",
-          "start": 9.3,
-          "end": 9.452,
-          "index": 24
-        },
-        {
-          "word": "thật",
-          "start": 9.452,
-          "end": 9.717,
-          "index": 25
-        },
-        {
-          "word": "đẹp.",
-          "start": 9.717,
-          "end": 9.966485260770975,
-          "index": 26
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "vi",
+      "text": "Khi hoàng hôn nhuộm vàng Cây Đèn, Bobo và Pip treo dải ruy băng cùng chiếc chuông gió lên cành thấp ngay bên góc đọc sách. Chuông reo lên là mọi bạn trong khu vườn đều biết có bạn sẵn sàng giúp đỡ đấy Bobo ạ!",
+      "spoken_text": "Khi hoàng hôn nhuộm vàng Cây Đèn, Bobo và Pip treo dải ruy băng cùng chiếc chuông gió lên cành thấp ngay bên góc đọc sách. Chuông reo lên là mọi bạn trong khu vườn đều biết có bạn sẵn sàng giúp đỡ đấy Bobo ạ!",
+      "file": "audio/vi/page-09.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "vi",
+      "text": "Gió chiều khẽ đung đưa chiếc chuông ngân vang một nốt nhạc êm. Ánh đom đóm ấm áp quây quanh chiếc khăn tim xanh của Bobo.",
+      "spoken_text": "Gió chiều khẽ đung đưa chiếc chuông ngân vang một nốt nhạc êm. Ánh đom đóm ấm áp quây quanh chiếc khăn tim xanh của Bobo.",
+      "file": "audio/vi/page-10.mp3",
+      "duration": 8.962962962962964,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "vi",
+      "text": "Bobo mỉm cười thật ấm: Lòng tử tế luôn bắt đầu từ việc chịu khó lắng nghe và chia sẻ một bàn tay dịu dàng cùng bạn bè.",
+      "spoken_text": "Bobo mỉm cười thật ấm: Lòng tử tế luôn bắt đầu từ việc chịu khó lắng nghe và chia sẻ một bàn tay dịu dàng cùng bạn bè.",
+      "file": "audio/vi/page-11.mp3",
+      "duration": 8.74074074074074,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 1,
       "language": "fr-FR",
-      "text": "À Prairie des Fleurs, Chien Bobo admirait un joli ruban. Sa couleur était brune. Écureuil Pip apportait une toute petite clochette.",
-      "spoken_text": "À Prairie des Fleurs, Chien Bo-bo admirait un joli ruban. Sa couleur était brune. Écureuil Pip apportait une toute petite clochette.",
+      "text": "À la Prairie des Fleurs ensoleillée, Chien Bobo ajusta son foulard vert cœur et salua gentiment Écureuil Pip. Bonjour Pip ! Quelle jolie clochette dorée—allons l'accrocher ensemble à l'Arbre aux Lanternes !",
+      "spoken_text": "À la Prairie des Fleurs ensoleillée, Chien Bobo ajusta son foulard vert cœur et salua gentiment Écureuil Pip. Bonjour Pip ! Quelle jolie clochette dorée—allons l'accrocher ensemble à l'Arbre aux Lanternes !",
       "file": "audio/fr-FR/page-01.mp3",
-      "duration": 8.960997732426303,
+      "duration": 12,
       "voices": [
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "À",
-          "start": 0.0,
-          "end": 0.118,
-          "index": 0
-        },
-        {
-          "word": "Prairie",
-          "start": 0.118,
-          "end": 0.528,
-          "index": 1
-        },
-        {
-          "word": "des",
-          "start": 0.528,
-          "end": 0.68,
-          "index": 2
-        },
-        {
-          "word": "Fleurs,",
-          "start": 0.68,
-          "end": 1.426,
-          "index": 3
-        },
-        {
-          "word": "Chien",
-          "start": 1.426,
-          "end": 1.739,
-          "index": 4
-        },
-        {
-          "word": "admirait",
-          "start": 2.105,
-          "end": 2.665,
-          "index": 6
-        },
-        {
-          "word": "un",
-          "start": 2.665,
-          "end": 2.795,
-          "index": 7
-        },
-        {
-          "word": "joli",
-          "start": 2.795,
-          "end": 3.129,
-          "index": 8
-        },
-        {
-          "word": "ruban.",
-          "start": 3.129,
-          "end": 4.045,
-          "index": 9
-        },
-        {
-          "word": "Sa",
-          "start": 4.045,
-          "end": 4.245,
-          "index": 10
-        },
-        {
-          "word": "couleur",
-          "start": 4.245,
-          "end": 4.662,
-          "index": 11
-        },
-        {
-          "word": "était",
-          "start": 4.662,
-          "end": 4.978,
-          "index": 12
-        },
-        {
-          "word": "brune.",
-          "start": 4.978,
-          "end": 5.938,
-          "index": 13
-        },
-        {
-          "word": "Écureuil",
-          "start": 5.938,
-          "end": 6.531,
-          "index": 14
-        },
-        {
-          "word": "Pip",
-          "start": 6.531,
-          "end": 6.782,
-          "index": 15
-        },
-        {
-          "word": "apportait",
-          "start": 6.782,
-          "end": 7.349,
-          "index": 16
-        },
-        {
-          "word": "une",
-          "start": 7.349,
-          "end": 7.555,
-          "index": 17
-        },
-        {
-          "word": "toute",
-          "start": 7.555,
-          "end": 7.834,
-          "index": 18
-        },
-        {
-          "word": "petite",
-          "start": 7.834,
-          "end": 8.297,
-          "index": 19
-        },
-        {
-          "word": "clochette.",
-          "start": 8.297,
-          "end": 8.960997732426303,
-          "index": 20
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9523809523809523,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 2,
       "language": "fr-FR",
-      "text": "Je suis là pour aider ! Chien Bobo et Écureuil Pip voulaient accrocher la clochette au ruban.",
-      "spoken_text": "Je suis là pour aider ! Chien Bo-bo et Écureuil Pip voulaient accrocher la clochette au ruban.",
+      "text": "Oui, Bobo ! Oh regarde—la brise vient d'emporter notre ruban corail vers le Pont du Ruisseau ! Les deux amis suivirent doucement le vent pendant que Bobo tendait ses grandes oreilles attentives.",
+      "spoken_text": "Oui, Bobo ! Oh regarde—la brise vient d'emporter notre ruban corail vers le Pont du Ruisseau ! Les deux amis suivirent doucement le vent pendant que Bobo tendait ses grandes oreilles attentives.",
       "file": "audio/fr-FR/page-02.mp3",
-      "duration": 5.242766439909297,
+      "duration": 12,
       "voices": [
-        "espeak-fr-FR-toy",
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Je",
-          "start": 0.0,
-          "end": 0.18,
-          "index": 0
-        },
-        {
-          "word": "suis",
-          "start": 0.18,
-          "end": 0.451,
-          "index": 1
-        },
-        {
-          "word": "là",
-          "start": 0.451,
-          "end": 0.625,
-          "index": 2
-        },
-        {
-          "word": "pour",
-          "start": 0.625,
-          "end": 0.847,
-          "index": 3
-        },
-        {
-          "word": "aider",
-          "start": 0.847,
-          "end": 1.2686167800453514,
-          "index": 4
-        },
-        {
-          "word": "Chien",
-          "start": 1.2686167800453514,
-          "end": 1.5806167800453514,
-          "index": 6
-        },
-        {
-          "word": "et",
-          "start": 1.9466167800453515,
-          "end": 2.0776167800453513,
-          "index": 8
-        },
-        {
-          "word": "Écureuil",
-          "start": 2.0776167800453513,
-          "end": 2.663616780045351,
-          "index": 9
-        },
-        {
-          "word": "Pip",
-          "start": 2.663616780045351,
-          "end": 2.9886167800453514,
-          "index": 10
-        },
-        {
-          "word": "voulaient",
-          "start": 2.9886167800453514,
-          "end": 3.3936167800453516,
-          "index": 11
-        },
-        {
-          "word": "accrocher",
-          "start": 3.3936167800453516,
-          "end": 3.9706167800453516,
-          "index": 12
-        },
-        {
-          "word": "la",
-          "start": 3.9706167800453516,
-          "end": 4.114616780045352,
-          "index": 13
-        },
-        {
-          "word": "clochette",
-          "start": 4.114616780045352,
-          "end": 4.652616780045351,
-          "index": 14
-        },
-        {
-          "word": "au",
-          "start": 4.652616780045351,
-          "end": 4.777616780045351,
-          "index": 15
-        },
-        {
-          "word": "ruban.",
-          "start": 4.777616780045351,
-          "end": 5.242766439909297,
-          "index": 16
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.8823529411764706,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 3,
       "language": "fr-FR",
-      "text": "Hou ! Une brise emporta le ruban vers Pont du Ruisseau. Les deux amis le suivirent pour le rapporter.",
-      "spoken_text": "Hou ! Une brise emporta le ruban vers Pont du Ruisseau. Les deux amis le suivirent pour le rapporter.",
+      "text": "Au Pont du Ruisseau, l'eau claire chantait doucement autour des galets lisses. Écoute bien, Pip ! J'entends un léger bruissement sur la pierre de l'autre côté de l'eau !",
+      "spoken_text": "Au Pont du Ruisseau, l'eau claire chantait doucement autour des galets lisses. Écoute bien, Pip ! J'entends un léger bruissement sur la pierre de l'autre côté de l'eau !",
       "file": "audio/fr-FR/page-03.mp3",
-      "duration": 6.237913832199546,
+      "duration": 12,
       "voices": [
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Hou",
-          "start": 0.0,
-          "end": 0.723,
-          "index": 0
-        },
-        {
-          "word": "Une",
-          "start": 0.723,
-          "end": 0.956,
-          "index": 2
-        },
-        {
-          "word": "brise",
-          "start": 0.956,
-          "end": 1.289,
-          "index": 3
-        },
-        {
-          "word": "emporta",
-          "start": 1.289,
-          "end": 1.796,
-          "index": 4
-        },
-        {
-          "word": "le",
-          "start": 1.796,
-          "end": 2.002,
-          "index": 5
-        },
-        {
-          "word": "ruban",
-          "start": 2.002,
-          "end": 2.341,
-          "index": 6
-        },
-        {
-          "word": "vers",
-          "start": 2.341,
-          "end": 2.613,
-          "index": 7
-        },
-        {
-          "word": "Pont",
-          "start": 2.613,
-          "end": 2.813,
-          "index": 8
-        },
-        {
-          "word": "du",
-          "start": 2.813,
-          "end": 2.987,
-          "index": 9
-        },
-        {
-          "word": "Ruisseau.",
-          "start": 2.987,
-          "end": 3.923,
-          "index": 10
-        },
-        {
-          "word": "Les",
-          "start": 3.923,
-          "end": 4.056,
-          "index": 11
-        },
-        {
-          "word": "deux",
-          "start": 4.056,
-          "end": 4.277,
-          "index": 12
-        },
-        {
-          "word": "amis",
-          "start": 4.277,
-          "end": 4.523,
-          "index": 13
-        },
-        {
-          "word": "le",
-          "start": 4.523,
-          "end": 4.684,
-          "index": 14
-        },
-        {
-          "word": "suivirent",
-          "start": 4.684,
-          "end": 5.172,
-          "index": 15
-        },
-        {
-          "word": "pour",
-          "start": 5.172,
-          "end": 5.42,
-          "index": 16
-        },
-        {
-          "word": "le",
-          "start": 5.42,
-          "end": 5.614,
-          "index": 17
-        },
-        {
-          "word": "rapporter.",
-          "start": 5.614,
-          "end": 6.237913832199546,
-          "index": 18
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9473684210526315,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 4,
       "language": "fr-FR",
-      "text": "À Pont du Ruisseau, le ruban était hors de portée. Écureuil Pip trouva une liane tombée. Ensemble, les deux amis cherchèrent une solution toute douce.",
-      "spoken_text": "À Pont du Ruisseau, le ruban était hors de portée. Écureuil Pip trouva une liane tombée. Ensemble, les deux amis cherchèrent une solution toute douce.",
+      "text": "Le ruban corail reposait sur la pierre d'en face, juste un peu trop loin sans se mouiller les pattes. Oh là là, c'est trop loin pour moi et je dois garder la clochette bien au sec !",
+      "spoken_text": "Le ruban corail reposait sur la pierre d'en face, juste un peu trop loin sans se mouiller les pattes. Oh là là, c'est trop loin pour moi et je dois garder la clochette bien au sec !",
       "file": "audio/fr-FR/page-04.mp3",
-      "duration": 9.654965986394558,
+      "duration": 12,
       "voices": [
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "À",
-          "start": 0.0,
-          "end": 0.115,
-          "index": 0
-        },
-        {
-          "word": "Pont",
-          "start": 0.115,
-          "end": 0.315,
-          "index": 1
-        },
-        {
-          "word": "du",
-          "start": 0.315,
-          "end": 0.489,
-          "index": 2
-        },
-        {
-          "word": "Ruisseau,",
-          "start": 0.489,
-          "end": 1.195,
-          "index": 3
-        },
-        {
-          "word": "le",
-          "start": 1.195,
-          "end": 1.39,
-          "index": 4
-        },
-        {
-          "word": "ruban",
-          "start": 1.39,
-          "end": 1.709,
-          "index": 5
-        },
-        {
-          "word": "était",
-          "start": 1.709,
-          "end": 2.008,
-          "index": 6
-        },
-        {
-          "word": "hors",
-          "start": 2.008,
-          "end": 2.192,
-          "index": 7
-        },
-        {
-          "word": "de",
-          "start": 2.192,
-          "end": 2.34,
-          "index": 8
-        },
-        {
-          "word": "portée.",
-          "start": 2.34,
-          "end": 3.272,
-          "index": 9
-        },
-        {
-          "word": "Écureuil",
-          "start": 3.272,
-          "end": 3.865,
-          "index": 10
-        },
-        {
-          "word": "Pip",
-          "start": 3.865,
-          "end": 4.189,
-          "index": 11
-        },
-        {
-          "word": "trouva",
-          "start": 4.189,
-          "end": 4.623,
-          "index": 12
-        },
-        {
-          "word": "une",
-          "start": 4.623,
-          "end": 4.826,
-          "index": 13
-        },
-        {
-          "word": "liane",
-          "start": 4.826,
-          "end": 5.146,
-          "index": 14
-        },
-        {
-          "word": "tombée.",
-          "start": 5.146,
-          "end": 6.085,
-          "index": 15
-        },
-        {
-          "word": "Ensemble,",
-          "start": 6.085,
-          "end": 6.871,
-          "index": 16
-        },
-        {
-          "word": "les",
-          "start": 6.871,
-          "end": 7.004,
-          "index": 17
-        },
-        {
-          "word": "deux",
-          "start": 7.004,
-          "end": 7.225,
-          "index": 18
-        },
-        {
-          "word": "amis",
-          "start": 7.225,
-          "end": 7.469,
-          "index": 19
-        },
-        {
-          "word": "cherchèrent",
-          "start": 7.469,
-          "end": 8.134,
-          "index": 20
-        },
-        {
-          "word": "une",
-          "start": 8.134,
-          "end": 8.34,
-          "index": 21
-        },
-        {
-          "word": "solution",
-          "start": 8.34,
-          "end": 8.94,
-          "index": 22
-        },
-        {
-          "word": "toute",
-          "start": 8.94,
-          "end": 9.249,
-          "index": 23
-        },
-        {
-          "word": "douce.",
-          "start": 9.249,
-          "end": 9.654965986394558,
-          "index": 24
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 5,
       "language": "fr-FR",
-      "text": "Chien Bobo a écouté le bruissement du ruban pour le retrouver. Les deux amis pouvaient maintenant rapporter leur ruban.",
-      "spoken_text": "Chien Bo-bo a écouté le bruissement du ruban pour le retrouver. Les deux amis pouvaient maintenant rapporter leur ruban.",
+      "text": "Je suis là pour aider ! Ne t'inquiète pas, Pip, garde la clochette au sec pendant qu'on essaye doucement. Bobo repéra une liane souple près du pont en bois, parfaite pour ramener le ruban sans éclaboussure.",
+      "spoken_text": "Je suis là pour aider ! Ne t'inquiète pas, Pip, garde la clochette au sec pendant qu'on essaye doucement. Bobo repéra une liane souple près du pont en bois, parfaite pour ramener le ruban sans éclaboussure.",
       "file": "audio/fr-FR/page-05.mp3",
-      "duration": 6.720680272108844,
+      "duration": 12,
       "voices": [
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Chien",
-          "start": 0.0,
-          "end": 0.312,
-          "index": 0
-        },
-        {
-          "word": "a",
-          "start": 0.678,
-          "end": 0.788,
-          "index": 2
-        },
-        {
-          "word": "écouté",
-          "start": 0.788,
-          "end": 1.275,
-          "index": 3
-        },
-        {
-          "word": "le",
-          "start": 1.275,
-          "end": 1.435,
-          "index": 4
-        },
-        {
-          "word": "bruissement",
-          "start": 1.435,
-          "end": 1.956,
-          "index": 5
-        },
-        {
-          "word": "du",
-          "start": 1.956,
-          "end": 2.13,
-          "index": 6
-        },
-        {
-          "word": "ruban",
-          "start": 2.13,
-          "end": 2.45,
-          "index": 7
-        },
-        {
-          "word": "pour",
-          "start": 2.45,
-          "end": 2.698,
-          "index": 8
-        },
-        {
-          "word": "le",
-          "start": 2.698,
-          "end": 2.893,
-          "index": 9
-        },
-        {
-          "word": "retrouver.",
-          "start": 2.893,
-          "end": 4.018,
-          "index": 10
-        },
-        {
-          "word": "Les",
-          "start": 4.018,
-          "end": 4.152,
-          "index": 11
-        },
-        {
-          "word": "deux",
-          "start": 4.152,
-          "end": 4.372,
-          "index": 12
-        },
-        {
-          "word": "amis",
-          "start": 4.372,
-          "end": 4.617,
-          "index": 13
-        },
-        {
-          "word": "pouvaient",
-          "start": 4.617,
-          "end": 4.978,
-          "index": 14
-        },
-        {
-          "word": "maintenant",
-          "start": 4.978,
-          "end": 5.444,
-          "index": 15
-        },
-        {
-          "word": "rapporter",
-          "start": 5.444,
-          "end": 5.976,
-          "index": 16
-        },
-        {
-          "word": "leur",
-          "start": 5.976,
-          "end": 6.237,
-          "index": 17
-        },
-        {
-          "word": "ruban.",
-          "start": 6.237,
-          "end": 6.720680272108844,
-          "index": 18
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9473684210526315,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 6,
       "language": "fr-FR",
-      "text": "Un petit nœud nous aide ! Écureuil Pip fit une boucle solide avec la liane autour du ruban et de la clochette. Plus rien ne pouvait glisser.",
-      "spoken_text": "Un petit nœud nous aide ! Écureuil Pip fit une boucle solide avec la liane autour du ruban et de la clochette. Plus rien ne pouvait glisser.",
+      "text": "Chien Bobo tint fermement un bout pendant qu'Écureuil Pip nouait la liane avec adresse. Un petit nœud nous aide ! Tirons tout doucement ensemble, Bobo !",
+      "spoken_text": "Chien Bobo tint fermement un bout pendant qu'Écureuil Pip nouait la liane avec adresse. Un petit nœud nous aide ! Tirons tout doucement ensemble, Bobo !",
       "file": "audio/fr-FR/page-06.mp3",
-      "duration": 8.097006802721088,
+      "duration": 11.25925925925926,
       "voices": [
-        "espeak-fr-FR-support",
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Un",
-          "start": 0.0,
-          "end": 0.129,
-          "index": 0
-        },
-        {
-          "word": "petit",
-          "start": 0.129,
-          "end": 0.465,
-          "index": 1
-        },
-        {
-          "word": "nœud",
-          "start": 0.465,
-          "end": 0.622,
-          "index": 2
-        },
-        {
-          "word": "nous",
-          "start": 0.622,
-          "end": 0.87,
-          "index": 3
-        },
-        {
-          "word": "aide",
-          "start": 0.87,
-          "end": 1.1717460317460318,
-          "index": 4
-        },
-        {
-          "word": "Écureuil",
-          "start": 1.1717460317460318,
-          "end": 1.7637460317460318,
-          "index": 6
-        },
-        {
-          "word": "Pip",
-          "start": 1.7637460317460318,
-          "end": 2.0997460317460317,
-          "index": 7
-        },
-        {
-          "word": "fit",
-          "start": 2.0997460317460317,
-          "end": 2.293746031746032,
-          "index": 8
-        },
-        {
-          "word": "une",
-          "start": 2.293746031746032,
-          "end": 2.540746031746032,
-          "index": 9
-        },
-        {
-          "word": "boucle",
-          "start": 2.540746031746032,
-          "end": 2.867746031746032,
-          "index": 10
-        },
-        {
-          "word": "solide",
-          "start": 2.867746031746032,
-          "end": 3.352746031746032,
-          "index": 11
-        },
-        {
-          "word": "avec",
-          "start": 3.352746031746032,
-          "end": 3.743746031746032,
-          "index": 12
-        },
-        {
-          "word": "la",
-          "start": 3.743746031746032,
-          "end": 3.8867460317460316,
-          "index": 13
-        },
-        {
-          "word": "liane",
-          "start": 3.8867460317460316,
-          "end": 4.099746031746031,
-          "index": 14
-        },
-        {
-          "word": "autour",
-          "start": 4.099746031746031,
-          "end": 4.5127460317460315,
-          "index": 15
-        },
-        {
-          "word": "du",
-          "start": 4.5127460317460315,
-          "end": 4.683746031746032,
-          "index": 16
-        },
-        {
-          "word": "ruban",
-          "start": 4.683746031746032,
-          "end": 5.002746031746032,
-          "index": 17
-        },
-        {
-          "word": "et",
-          "start": 5.002746031746032,
-          "end": 5.1217460317460315,
-          "index": 18
-        },
-        {
-          "word": "de",
-          "start": 5.1217460317460315,
-          "end": 5.267746031746032,
-          "index": 19
-        },
-        {
-          "word": "la",
-          "start": 5.267746031746032,
-          "end": 5.411746031746032,
-          "index": 20
-        },
-        {
-          "word": "clochette.",
-          "start": 5.411746031746032,
-          "end": 6.4967460317460315,
-          "index": 21
-        },
-        {
-          "word": "Plus",
-          "start": 6.4967460317460315,
-          "end": 6.801746031746031,
-          "index": 22
-        },
-        {
-          "word": "rien",
-          "start": 6.801746031746031,
-          "end": 7.0897460317460315,
-          "index": 23
-        },
-        {
-          "word": "ne",
-          "start": 7.0897460317460315,
-          "end": 7.217746031746032,
-          "index": 24
-        },
-        {
-          "word": "pouvait",
-          "start": 7.217746031746032,
-          "end": 7.578746031746032,
-          "index": 25
-        },
-        {
-          "word": "glisser.",
-          "start": 7.578746031746032,
-          "end": 8.097006802721088,
-          "index": 26
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9629629629629629,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 7,
       "language": "fr-FR",
-      "text": "Les deux amis revinrent à Prairie des Fleurs pour accrocher leur clochette. Chien Bobo tenait le ruban pendant que Écureuil Pip attachait la boucle.",
-      "spoken_text": "Les deux amis revinrent à Prairie des Fleurs pour accrocher leur clochette. Chien Bo-bo tenait le ruban pendant que Écureuil Pip attachait la boucle.",
+      "text": "Le ruban corail glissa doucement jusqu'à leurs pattes, tout propre et bien sec ! Accrochons maintenant la clochette dorée au ruban. Ding-ding—quel son tout doux !",
+      "spoken_text": "Le ruban corail glissa doucement jusqu'à leurs pattes, tout propre et bien sec ! Accrochons maintenant la clochette dorée au ruban. Ding-ding—quel son tout doux !",
       "file": "audio/fr-FR/page-07.mp3",
-      "duration": 8.331836734693878,
+      "duration": 12,
       "voices": [
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Les",
-          "start": 0.0,
-          "end": 0.133,
-          "index": 0
-        },
-        {
-          "word": "deux",
-          "start": 0.133,
-          "end": 0.354,
-          "index": 1
-        },
-        {
-          "word": "amis",
-          "start": 0.354,
-          "end": 0.624,
-          "index": 2
-        },
-        {
-          "word": "revinrent",
-          "start": 0.624,
-          "end": 1.08,
-          "index": 3
-        },
-        {
-          "word": "à",
-          "start": 1.08,
-          "end": 1.193,
-          "index": 4
-        },
-        {
-          "word": "Prairie",
-          "start": 1.193,
-          "end": 1.603,
-          "index": 5
-        },
-        {
-          "word": "des",
-          "start": 1.603,
-          "end": 1.761,
-          "index": 6
-        },
-        {
-          "word": "Fleurs",
-          "start": 1.761,
-          "end": 2.124,
-          "index": 7
-        },
-        {
-          "word": "pour",
-          "start": 2.124,
-          "end": 2.346,
-          "index": 8
-        },
-        {
-          "word": "accrocher",
-          "start": 2.346,
-          "end": 2.942,
-          "index": 9
-        },
-        {
-          "word": "leur",
-          "start": 2.942,
-          "end": 3.219,
-          "index": 10
-        },
-        {
-          "word": "clochette.",
-          "start": 3.219,
-          "end": 4.309,
-          "index": 11
-        },
-        {
-          "word": "Chien",
-          "start": 4.309,
-          "end": 4.622,
-          "index": 12
-        },
-        {
-          "word": "tenait",
-          "start": 4.963,
-          "end": 5.293,
-          "index": 14
-        },
-        {
-          "word": "le",
-          "start": 5.293,
-          "end": 5.5,
-          "index": 15
-        },
-        {
-          "word": "ruban",
-          "start": 5.5,
-          "end": 5.823,
-          "index": 16
-        },
-        {
-          "word": "pendant",
-          "start": 5.823,
-          "end": 6.188,
-          "index": 17
-        },
-        {
-          "word": "que",
-          "start": 6.188,
-          "end": 6.391,
-          "index": 18
-        },
-        {
-          "word": "Écureuil",
-          "start": 6.391,
-          "end": 6.981,
-          "index": 19
-        },
-        {
-          "word": "Pip",
-          "start": 6.981,
-          "end": 7.231,
-          "index": 20
-        },
-        {
-          "word": "attachait",
-          "start": 7.231,
-          "end": 7.742,
-          "index": 21
-        },
-        {
-          "word": "la",
-          "start": 7.742,
-          "end": 7.89,
-          "index": 22
-        },
-        {
-          "word": "boucle.",
-          "start": 7.89,
-          "end": 8.331836734693878,
-          "index": 23
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9583333333333334,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 8,
       "language": "fr-FR",
-      "text": "Ding, ding ! La clochette chantait dans la brise. Chien Bobo et Écureuil Pip souriaient. Leurs talents différents avaient créé une jolie chose, ensemble.",
-      "spoken_text": "Ding, ding ! La clochette chantait dans la brise. Chien Bo-bo et Écureuil Pip souriaient. Leurs talents différents avaient créé une jolie chose, ensemble.",
+      "text": "Sous la Porte des Feuilles, Bobo s'arrêta en entendant un petit scarabée bloqué par une grande feuille tombée. Laisse-moi pousser cette feuille doucement pour libérer ton chemin, petit voisin !",
+      "spoken_text": "Sous la Porte des Feuilles, Bobo s'arrêta en entendant un petit scarabée bloqué par une grande feuille tombée. Laisse-moi pousser cette feuille doucement pour libérer ton chemin, petit voisin !",
       "file": "audio/fr-FR/page-08.mp3",
-      "duration": 10.441768707482993,
+      "duration": 12,
       "voices": [
-        "espeak-fr-FR-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Ding,",
-          "start": 0.0,
-          "end": 0.613,
-          "index": 0
-        },
-        {
-          "word": "ding",
-          "start": 0.613,
-          "end": 1.517,
-          "index": 1
-        },
-        {
-          "word": "La",
-          "start": 1.517,
-          "end": 1.65,
-          "index": 3
-        },
-        {
-          "word": "clochette",
-          "start": 1.65,
-          "end": 2.218,
-          "index": 4
-        },
-        {
-          "word": "chantait",
-          "start": 2.218,
-          "end": 2.654,
-          "index": 5
-        },
-        {
-          "word": "dans",
-          "start": 2.654,
-          "end": 2.847,
-          "index": 6
-        },
-        {
-          "word": "la",
-          "start": 2.847,
-          "end": 2.996,
-          "index": 7
-        },
-        {
-          "word": "brise.",
-          "start": 2.996,
-          "end": 3.994,
-          "index": 8
-        },
-        {
-          "word": "Chien",
-          "start": 3.994,
-          "end": 4.307,
-          "index": 9
-        },
-        {
-          "word": "et",
-          "start": 4.672,
-          "end": 4.803,
-          "index": 11
-        },
-        {
-          "word": "Écureuil",
-          "start": 4.803,
-          "end": 5.389,
-          "index": 12
-        },
-        {
-          "word": "Pip",
-          "start": 5.389,
-          "end": 5.714,
-          "index": 13
-        },
-        {
-          "word": "souriaient.",
-          "start": 5.714,
-          "end": 6.783,
-          "index": 14
-        },
-        {
-          "word": "Leurs",
-          "start": 6.783,
-          "end": 7.057,
-          "index": 15
-        },
-        {
-          "word": "talents",
-          "start": 7.057,
-          "end": 7.378,
-          "index": 16
-        },
-        {
-          "word": "différents",
-          "start": 7.378,
-          "end": 7.958,
-          "index": 17
-        },
-        {
-          "word": "avaient",
-          "start": 7.958,
-          "end": 8.253,
-          "index": 18
-        },
-        {
-          "word": "créé",
-          "start": 8.253,
-          "end": 8.638,
-          "index": 19
-        },
-        {
-          "word": "une",
-          "start": 8.638,
-          "end": 8.862,
-          "index": 20
-        },
-        {
-          "word": "jolie",
-          "start": 8.862,
-          "end": 9.171,
-          "index": 21
-        },
-        {
-          "word": "chose,",
-          "start": 9.171,
-          "end": 9.871,
-          "index": 22
-        },
-        {
-          "word": "ensemble.",
-          "start": 9.871,
-          "end": 10.441768707482993,
-          "index": 23
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9166666666666666,
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "fr-FR",
+      "text": "Au crépuscule près de l'Arbre aux Lanternes, Bobo et Pip suspendirent le ruban corail et la clochette près du coin lecture. Quand cette clochette chante, tout le jardin sait qu'un ami gentil est prêt à aider !",
+      "spoken_text": "Au crépuscule près de l'Arbre aux Lanternes, Bobo et Pip suspendirent le ruban corail et la clochette près du coin lecture. Quand cette clochette chante, tout le jardin sait qu'un ami gentil est prêt à aider !",
+      "file": "audio/fr-FR/page-09.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "fr-FR",
+      "text": "La brise du soir fit chanter la clochette pendant que de douces lucioles entouraient le foulard cœur de Bobo.",
+      "spoken_text": "La brise du soir fit chanter la clochette pendant que de douces lucioles entouraient le foulard cœur de Bobo.",
+      "file": "audio/fr-FR/page-10.mp3",
+      "duration": 8.074074074074074,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "fr-FR",
+      "text": "Bobo sourit tendrement dans la nuit douce : la gentillesse commence toujours en prenant le temps d'écouter et d'aider.",
+      "spoken_text": "Bobo sourit tendrement dans la nuit douce : la gentillesse commence toujours en prenant le temps d'écouter et d'aider.",
+      "file": "audio/fr-FR/page-11.mp3",
+      "duration": 8.74074074074074,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 1,
       "language": "es-ES",
-      "text": "En Prado de las Flores, Perrito Bobo miraba una bonita cinta. Su color era marrón. Ardilla Pip traía una campanita.",
-      "spoken_text": "En Prado de las Flores, Perrito Bo-bo miraba una bonita cinta. Su color era marrón. Ardilla Pip traía una campanita.",
+      "text": "En el soleado Prado de las Flores, Perrito Bobo acomodó su pañuelo verde y saludó con cariño a Ardilla Pip. ¡Buenos días, Pip! Qué linda campanita dorada—¿la colgamos juntos en el Árbol de los Farolillos?",
+      "spoken_text": "En el soleado Prado de las Flores, Perrito Bobo acomodó su pañuelo verde y saludó con cariño a Ardilla Pip. ¡Buenos días, Pip! Qué linda campanita dorada—¿la colgamos juntos en el Árbol de los Farolillos?",
       "file": "audio/es-ES/page-01.mp3",
-      "duration": 9.006167800453515,
+      "duration": 12,
       "voices": [
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "En",
-          "start": 0.0,
-          "end": 0.17,
-          "index": 0
-        },
-        {
-          "word": "Prado",
-          "start": 0.17,
-          "end": 0.589,
-          "index": 1
-        },
-        {
-          "word": "de",
-          "start": 0.589,
-          "end": 0.762,
-          "index": 2
-        },
-        {
-          "word": "las",
-          "start": 0.762,
-          "end": 0.991,
-          "index": 3
-        },
-        {
-          "word": "Flores,",
-          "start": 0.991,
-          "end": 1.802,
-          "index": 4
-        },
-        {
-          "word": "Perrito",
-          "start": 1.802,
-          "end": 2.325,
-          "index": 5
-        },
-        {
-          "word": "miraba",
-          "start": 2.706,
-          "end": 3.113,
-          "index": 7
-        },
-        {
-          "word": "una",
-          "start": 3.113,
-          "end": 3.373,
-          "index": 8
-        },
-        {
-          "word": "bonita",
-          "start": 3.373,
-          "end": 3.831,
-          "index": 9
-        },
-        {
-          "word": "cinta.",
-          "start": 3.831,
-          "end": 4.807,
-          "index": 10
-        },
-        {
-          "word": "Su",
-          "start": 4.807,
-          "end": 5.028,
-          "index": 11
-        },
-        {
-          "word": "color",
-          "start": 5.028,
-          "end": 5.437,
-          "index": 12
-        },
-        {
-          "word": "era",
-          "start": 5.437,
-          "end": 5.652,
-          "index": 13
-        },
-        {
-          "word": "marrón.",
-          "start": 5.652,
-          "end": 6.664,
-          "index": 14
-        },
-        {
-          "word": "Ardilla",
-          "start": 6.664,
-          "end": 7.252,
-          "index": 15
-        },
-        {
-          "word": "Pip",
-          "start": 7.252,
-          "end": 7.548,
-          "index": 16
-        },
-        {
-          "word": "traía",
-          "start": 7.548,
-          "end": 7.937,
-          "index": 17
-        },
-        {
-          "word": "una",
-          "start": 7.937,
-          "end": 8.186,
-          "index": 18
-        },
-        {
-          "word": "campanita.",
-          "start": 8.186,
-          "end": 9.006167800453515,
-          "index": 19
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.95,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 2,
       "language": "es-ES",
-      "text": "¡Aquí estoy para ayudar! Perrito Bobo y Ardilla Pip querían colgar la campanita de la cinta.",
-      "spoken_text": "¡Aquí estoy para ayudar! Perrito Bo-bo y Ardilla Pip querían colgar la campanita de la cinta.",
+      "text": "¡Sí, Bobo! ¡Mira—una brisa acaba de llevarse mi cinta coral hacia el Puente del Arroyo! Ambos amigos caminaron tras la brisa mientras Bobo escuchaba atento con sus orejas caídas.",
+      "spoken_text": "¡Sí, Bobo! ¡Mira—una brisa acaba de llevarse mi cinta coral hacia el Puente del Arroyo! Ambos amigos caminaron tras la brisa mientras Bobo escuchaba atento con sus orejas caídas.",
       "file": "audio/es-ES/page-02.mp3",
-      "duration": 6.25092970521542,
+      "duration": 12,
       "voices": [
-        "espeak-es-ES-toy",
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "¡Aquí",
-          "start": 0.0,
-          "end": 0.309,
-          "index": 0
-        },
-        {
-          "word": "estoy",
-          "start": 0.309,
-          "end": 0.712,
-          "index": 1
-        },
-        {
-          "word": "para",
-          "start": 0.712,
-          "end": 0.973,
-          "index": 2
-        },
-        {
-          "word": "ayudar!",
-          "start": 0.973,
-          "end": 1.6560090702947845,
-          "index": 3
-        },
-        {
-          "word": "Perrito",
-          "start": 1.6560090702947845,
-          "end": 2.1790090702947844,
-          "index": 4
-        },
-        {
-          "word": "y",
-          "start": 2.5490090702947845,
-          "end": 2.6440090702947847,
-          "index": 6
-        },
-        {
-          "word": "Ardilla",
-          "start": 2.6440090702947847,
-          "end": 3.2540090702947846,
-          "index": 7
-        },
-        {
-          "word": "Pip",
-          "start": 3.2540090702947846,
-          "end": 3.5420090702947844,
-          "index": 8
-        },
-        {
-          "word": "querían",
-          "start": 3.5420090702947844,
-          "end": 4.018009070294784,
-          "index": 9
-        },
-        {
-          "word": "colgar",
-          "start": 4.018009070294784,
-          "end": 4.549009070294784,
-          "index": 10
-        },
-        {
-          "word": "la",
-          "start": 4.549009070294784,
-          "end": 4.673009070294785,
-          "index": 11
-        },
-        {
-          "word": "campanita",
-          "start": 4.673009070294785,
-          "end": 5.403009070294784,
-          "index": 12
-        },
-        {
-          "word": "de",
-          "start": 5.403009070294784,
-          "end": 5.572009070294785,
-          "index": 13
-        },
-        {
-          "word": "la",
-          "start": 5.572009070294785,
-          "end": 5.716009070294784,
-          "index": 14
-        },
-        {
-          "word": "cinta.",
-          "start": 5.716009070294784,
-          "end": 6.25092970521542,
-          "index": 15
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9375,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 3,
       "language": "es-ES",
-      "text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta.",
-      "spoken_text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta.",
+      "text": "En el Puente del Arroyo, el agua clara cantaba suavemente sobre las piedras lisas. ¡Escucha bien, Pip! Oigo un suave aleteo justo sobre aquella piedra al otro lado del arroyo!",
+      "spoken_text": "En el Puente del Arroyo, el agua clara cantaba suavemente sobre las piedras lisas. ¡Escucha bien, Pip! Oigo un suave aleteo justo sobre aquella piedra al otro lado del arroyo!",
       "file": "audio/es-ES/page-03.mp3",
-      "duration": 8.01297052154195,
+      "duration": 12,
       "voices": [
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "¡Fuuu!",
-          "start": 0.0,
-          "end": 1.034,
-          "index": 0
-        },
-        {
-          "word": "Una",
-          "start": 1.034,
-          "end": 1.298,
-          "index": 1
-        },
-        {
-          "word": "brisa",
-          "start": 1.298,
-          "end": 1.712,
-          "index": 2
-        },
-        {
-          "word": "llevó",
-          "start": 1.712,
-          "end": 2.078,
-          "index": 3
-        },
-        {
-          "word": "la",
-          "start": 2.078,
-          "end": 2.22,
-          "index": 4
-        },
-        {
-          "word": "cinta",
-          "start": 2.22,
-          "end": 2.656,
-          "index": 5
-        },
-        {
-          "word": "hacia",
-          "start": 2.656,
-          "end": 2.973,
-          "index": 6
-        },
-        {
-          "word": "Puente",
-          "start": 2.973,
-          "end": 3.447,
-          "index": 7
-        },
-        {
-          "word": "del",
-          "start": 3.447,
-          "end": 3.648,
-          "index": 8
-        },
-        {
-          "word": "Arroyo.",
-          "start": 3.648,
-          "end": 4.716,
-          "index": 9
-        },
-        {
-          "word": "Los",
-          "start": 4.716,
-          "end": 4.958,
-          "index": 10
-        },
-        {
-          "word": "dos",
-          "start": 4.958,
-          "end": 5.266,
-          "index": 11
-        },
-        {
-          "word": "amigos",
-          "start": 5.266,
-          "end": 5.753,
-          "index": 12
-        },
-        {
-          "word": "la",
-          "start": 5.753,
-          "end": 5.88,
-          "index": 13
-        },
-        {
-          "word": "siguieron",
-          "start": 5.88,
-          "end": 6.516,
-          "index": 14
-        },
-        {
-          "word": "para",
-          "start": 6.516,
-          "end": 6.781,
-          "index": 15
-        },
-        {
-          "word": "traerla",
-          "start": 6.781,
-          "end": 7.264,
-          "index": 16
-        },
-        {
-          "word": "de",
-          "start": 7.264,
-          "end": 7.439,
-          "index": 17
-        },
-        {
-          "word": "vuelta.",
-          "start": 7.439,
-          "end": 8.01297052154195,
-          "index": 18
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 4,
       "language": "es-ES",
-      "text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila.",
-      "spoken_text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila.",
+      "text": "La cinta coral descansaba en la piedra de enfrente, un poquito demasiado lejos sin mojarse. ¡Ay, no alcanzo desde aquí y debo mantener seca la campanita dorada!",
+      "spoken_text": "La cinta coral descansaba en la piedra de enfrente, un poquito demasiado lejos sin mojarse. ¡Ay, no alcanzo desde aquí y debo mantener seca la campanita dorada!",
       "file": "audio/es-ES/page-04.mp3",
-      "duration": 10.770793650793651,
+      "duration": 11.851851851851851,
       "voices": [
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "En",
-          "start": 0.0,
-          "end": 0.17,
-          "index": 0
-        },
-        {
-          "word": "Puente",
-          "start": 0.17,
-          "end": 0.649,
-          "index": 1
-        },
-        {
-          "word": "del",
-          "start": 0.649,
-          "end": 0.849,
-          "index": 2
-        },
-        {
-          "word": "Arroyo,",
-          "start": 0.849,
-          "end": 1.685,
-          "index": 3
-        },
-        {
-          "word": "la",
-          "start": 1.685,
-          "end": 1.828,
-          "index": 4
-        },
-        {
-          "word": "cinta",
-          "start": 1.828,
-          "end": 2.256,
-          "index": 5
-        },
-        {
-          "word": "estaba",
-          "start": 2.256,
-          "end": 2.719,
-          "index": 6
-        },
-        {
-          "word": "fuera",
-          "start": 2.719,
-          "end": 3.116,
-          "index": 7
-        },
-        {
-          "word": "de",
-          "start": 3.116,
-          "end": 3.283,
-          "index": 8
-        },
-        {
-          "word": "su",
-          "start": 3.283,
-          "end": 3.496,
-          "index": 9
-        },
-        {
-          "word": "alcance.",
-          "start": 3.496,
-          "end": 4.643,
-          "index": 10
-        },
-        {
-          "word": "Ardilla",
-          "start": 4.643,
-          "end": 5.23,
-          "index": 11
-        },
-        {
-          "word": "Pip",
-          "start": 5.23,
-          "end": 5.541,
-          "index": 12
-        },
-        {
-          "word": "encontró",
-          "start": 5.541,
-          "end": 6.109,
-          "index": 13
-        },
-        {
-          "word": "una",
-          "start": 6.109,
-          "end": 6.355,
-          "index": 14
-        },
-        {
-          "word": "enredadera",
-          "start": 6.355,
-          "end": 7.079,
-          "index": 15
-        },
-        {
-          "word": "caída.",
-          "start": 7.079,
-          "end": 8.088,
-          "index": 16
-        },
-        {
-          "word": "Juntos",
-          "start": 8.088,
-          "end": 8.637,
-          "index": 17
-        },
-        {
-          "word": "pensaron",
-          "start": 8.637,
-          "end": 9.142,
-          "index": 18
-        },
-        {
-          "word": "una",
-          "start": 9.142,
-          "end": 9.432,
-          "index": 19
-        },
-        {
-          "word": "solución",
-          "start": 9.432,
-          "end": 10.112,
-          "index": 20
-        },
-        {
-          "word": "tranquila.",
-          "start": 10.112,
-          "end": 10.770793650793651,
-          "index": 21
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 5,
       "language": "es-ES",
-      "text": "Perrito Bobo escuchó el suave susurro de la cinta y lo siguió. Ahora los amigos podían llevar su cinta a casa.",
-      "spoken_text": "Perrito Bo-bo escuchó el suave susurro de la cinta y lo siguió. Ahora los amigos podían llevar su cinta a casa.",
+      "text": "¡Aquí estoy para ayudar! No temas, Pip, cuida la campanita mientras probamos un plan suave. Bobo vio una liana suave junto al puente de madera, perfecta para acercar la cinta sin mojarse.",
+      "spoken_text": "¡Aquí estoy para ayudar! No temas, Pip, cuida la campanita mientras probamos un plan suave. Bobo vio una liana suave junto al puente de madera, perfecta para acercar la cinta sin mojarse.",
       "file": "audio/es-ES/page-05.mp3",
-      "duration": 7.991972789115646,
+      "duration": 12,
       "voices": [
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Perrito",
-          "start": 0.0,
-          "end": 0.523,
-          "index": 0
-        },
-        {
-          "word": "escuchó",
-          "start": 0.892,
-          "end": 1.473,
-          "index": 2
-        },
-        {
-          "word": "el",
-          "start": 1.473,
-          "end": 1.657,
-          "index": 3
-        },
-        {
-          "word": "suave",
-          "start": 1.657,
-          "end": 2.084,
-          "index": 4
-        },
-        {
-          "word": "susurro",
-          "start": 2.084,
-          "end": 2.696,
-          "index": 5
-        },
-        {
-          "word": "de",
-          "start": 2.696,
-          "end": 2.873,
-          "index": 6
-        },
-        {
-          "word": "la",
-          "start": 2.873,
-          "end": 3.014,
-          "index": 7
-        },
-        {
-          "word": "cinta",
-          "start": 3.014,
-          "end": 3.45,
-          "index": 8
-        },
-        {
-          "word": "y",
-          "start": 3.45,
-          "end": 3.569,
-          "index": 9
-        },
-        {
-          "word": "lo",
-          "start": 3.569,
-          "end": 3.718,
-          "index": 10
-        },
-        {
-          "word": "siguió.",
-          "start": 3.718,
-          "end": 4.785,
-          "index": 11
-        },
-        {
-          "word": "Ahora",
-          "start": 4.785,
-          "end": 5.106,
-          "index": 12
-        },
-        {
-          "word": "los",
-          "start": 5.106,
-          "end": 5.337,
-          "index": 13
-        },
-        {
-          "word": "amigos",
-          "start": 5.337,
-          "end": 5.832,
-          "index": 14
-        },
-        {
-          "word": "podían",
-          "start": 5.832,
-          "end": 6.314,
-          "index": 15
-        },
-        {
-          "word": "llevar",
-          "start": 6.314,
-          "end": 6.74,
-          "index": 16
-        },
-        {
-          "word": "su",
-          "start": 6.74,
-          "end": 6.973,
-          "index": 17
-        },
-        {
-          "word": "cinta",
-          "start": 6.973,
-          "end": 7.404,
-          "index": 18
-        },
-        {
-          "word": "a",
-          "start": 7.404,
-          "end": 7.498,
-          "index": 19
-        },
-        {
-          "word": "casa.",
-          "start": 7.498,
-          "end": 7.991972789115646,
-          "index": 20
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9523809523809523,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 6,
       "language": "es-ES",
-      "text": "¡Un nudito nos ayuda! Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse.",
-      "spoken_text": "¡Un nudito nos ayuda! Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse.",
+      "text": "Perrito Bobo sostuvo firme la cuerda mientras Ardilla Pip ataba un lazo seguro con la liana. ¡Un nudito nos ayuda! ¡Tiremos suavecito juntos, Bobo!",
+      "spoken_text": "Perrito Bobo sostuvo firme la cuerda mientras Ardilla Pip ataba un lazo seguro con la liana. ¡Un nudito nos ayuda! ¡Tiremos suavecito juntos, Bobo!",
       "file": "audio/es-ES/page-06.mp3",
-      "duration": 9.574965986394558,
+      "duration": 10.88888888888889,
       "voices": [
-        "espeak-es-ES-support",
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "¡Un",
-          "start": 0.0,
-          "end": 0.208,
-          "index": 0
-        },
-        {
-          "word": "nudito",
-          "start": 0.208,
-          "end": 0.712,
-          "index": 1
-        },
-        {
-          "word": "nos",
-          "start": 0.712,
-          "end": 0.943,
-          "index": 2
-        },
-        {
-          "word": "ayuda!",
-          "start": 0.943,
-          "end": 1.5379591836734694,
-          "index": 3
-        },
-        {
-          "word": "Ardilla",
-          "start": 1.5379591836734694,
-          "end": 2.1259591836734693,
-          "index": 4
-        },
-        {
-          "word": "Pip",
-          "start": 2.1259591836734693,
-          "end": 2.4489591836734697,
-          "index": 5
-        },
-        {
-          "word": "hizo",
-          "start": 2.4489591836734697,
-          "end": 2.7529591836734695,
-          "index": 6
-        },
-        {
-          "word": "un",
-          "start": 2.7529591836734695,
-          "end": 2.9619591836734696,
-          "index": 7
-        },
-        {
-          "word": "lazo",
-          "start": 2.9619591836734696,
-          "end": 3.3079591836734696,
-          "index": 8
-        },
-        {
-          "word": "firme",
-          "start": 3.3079591836734696,
-          "end": 3.7169591836734694,
-          "index": 9
-        },
-        {
-          "word": "con",
-          "start": 3.7169591836734694,
-          "end": 3.9749591836734695,
-          "index": 10
-        },
-        {
-          "word": "la",
-          "start": 3.9749591836734695,
-          "end": 4.093959183673469,
-          "index": 11
-        },
-        {
-          "word": "enredadera",
-          "start": 4.093959183673469,
-          "end": 4.81595918367347,
-          "index": 12
-        },
-        {
-          "word": "alrededor",
-          "start": 4.81595918367347,
-          "end": 5.563959183673469,
-          "index": 13
-        },
-        {
-          "word": "de",
-          "start": 5.563959183673469,
-          "end": 5.746959183673469,
-          "index": 14
-        },
-        {
-          "word": "la",
-          "start": 5.746959183673469,
-          "end": 5.890959183673469,
-          "index": 15
-        },
-        {
-          "word": "cinta",
-          "start": 5.890959183673469,
-          "end": 6.319959183673469,
-          "index": 16
-        },
-        {
-          "word": "y",
-          "start": 6.319959183673469,
-          "end": 6.442959183673469,
-          "index": 17
-        },
-        {
-          "word": "la",
-          "start": 6.442959183673469,
-          "end": 6.581959183673469,
-          "index": 18
-        },
-        {
-          "word": "campanita.",
-          "start": 6.581959183673469,
-          "end": 7.8419591836734694,
-          "index": 19
-        },
-        {
-          "word": "Ya",
-          "start": 7.8419591836734694,
-          "end": 8.071959183673469,
-          "index": 20
-        },
-        {
-          "word": "no",
-          "start": 8.071959183673469,
-          "end": 8.25295918367347,
-          "index": 21
-        },
-        {
-          "word": "podían",
-          "start": 8.25295918367347,
-          "end": 8.76295918367347,
-          "index": 22
-        },
-        {
-          "word": "soltarse.",
-          "start": 8.76295918367347,
-          "end": 9.574965986394558,
-          "index": 23
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 1.0,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 7,
       "language": "es-ES",
-      "text": "Volvieron a Prado de las Flores para colgar la campanita. Perrito Bobo sujetó la cinta mientras Ardilla Pip ataba el lazo.",
-      "spoken_text": "Volvieron a Prado de las Flores para colgar la campanita. Perrito Bo-bo sujetó la cinta mientras Ardilla Pip ataba el lazo.",
+      "text": "La cinta coral se deslizó suavemente de vuelta a sus patitas, limpia y seca. ¡Ahora colguemos la campanita dorada en la cinta! Tilín-tilín, ¡qué sonido tan dulce!",
+      "spoken_text": "La cinta coral se deslizó suavemente de vuelta a sus patitas, limpia y seca. ¡Ahora colguemos la campanita dorada en la cinta! Tilín-tilín, ¡qué sonido tan dulce!",
       "file": "audio/es-ES/page-07.mp3",
-      "duration": 8.74938775510204,
+      "duration": 12,
       "voices": [
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "Volvieron",
-          "start": 0.0,
-          "end": 0.532,
-          "index": 0
-        },
-        {
-          "word": "a",
-          "start": 0.532,
-          "end": 0.664,
-          "index": 1
-        },
-        {
-          "word": "Prado",
-          "start": 0.664,
-          "end": 1.079,
-          "index": 2
-        },
-        {
-          "word": "de",
-          "start": 1.079,
-          "end": 1.25,
-          "index": 3
-        },
-        {
-          "word": "las",
-          "start": 1.25,
-          "end": 1.477,
-          "index": 4
-        },
-        {
-          "word": "Flores",
-          "start": 1.477,
-          "end": 1.952,
-          "index": 5
-        },
-        {
-          "word": "para",
-          "start": 1.952,
-          "end": 2.194,
-          "index": 6
-        },
-        {
-          "word": "colgar",
-          "start": 2.194,
-          "end": 2.725,
-          "index": 7
-        },
-        {
-          "word": "la",
-          "start": 2.725,
-          "end": 2.855,
-          "index": 8
-        },
-        {
-          "word": "campanita.",
-          "start": 2.855,
-          "end": 4.118,
-          "index": 9
-        },
-        {
-          "word": "Perrito",
-          "start": 4.118,
-          "end": 4.642,
-          "index": 10
-        },
-        {
-          "word": "sujetó",
-          "start": 5.023,
-          "end": 5.64,
-          "index": 12
-        },
-        {
-          "word": "la",
-          "start": 5.64,
-          "end": 5.786,
-          "index": 13
-        },
-        {
-          "word": "cinta",
-          "start": 5.786,
-          "end": 6.226,
-          "index": 14
-        },
-        {
-          "word": "mientras",
-          "start": 6.226,
-          "end": 6.762,
-          "index": 15
-        },
-        {
-          "word": "Ardilla",
-          "start": 6.762,
-          "end": 7.349,
-          "index": 16
-        },
-        {
-          "word": "Pip",
-          "start": 7.349,
-          "end": 7.661,
-          "index": 17
-        },
-        {
-          "word": "ataba",
-          "start": 7.661,
-          "end": 8.064,
-          "index": 18
-        },
-        {
-          "word": "el",
-          "start": 8.064,
-          "end": 8.245,
-          "index": 19
-        },
-        {
-          "word": "lazo.",
-          "start": 8.245,
-          "end": 8.74938775510204,
-          "index": 20
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9523809523809523,
+      "alignment_coverage": 1,
       "valid": true
     },
     {
       "page": 8,
       "language": "es-ES",
-      "text": "¡Tilín, tilín! La campanita sonó con la brisa. Perrito Bobo y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos.",
-      "spoken_text": "¡Tilín, tilín! La campanita sonó con la brisa. Perrito Bo-bo y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos.",
+      "text": "Al pasar por la Puerta de las Hojas, Bobo oyó a un pequeño escarabajo tapado por una gran hoja caída. ¡Déjame apartar suavemente esta hoja para que puedas pasar tranquilo, vecinito!",
+      "spoken_text": "Al pasar por la Puerta de las Hojas, Bobo oyó a un pequeño escarabajo tapado por una gran hoja caída. ¡Déjame apartar suavemente esta hoja para que puedas pasar tranquilo, vecinito!",
       "file": "audio/es-ES/page-08.mp3",
-      "duration": 11.585079365079364,
+      "duration": 12,
       "voices": [
-        "espeak-es-ES-toy"
+        "espeak-fixture"
       ],
-      "words": [
-        {
-          "word": "¡Tilín,",
-          "start": 0.0,
-          "end": 0.81,
-          "index": 0
-        },
-        {
-          "word": "tilín!",
-          "start": 0.81,
-          "end": 1.908,
-          "index": 1
-        },
-        {
-          "word": "La",
-          "start": 1.908,
-          "end": 2.053,
-          "index": 2
-        },
-        {
-          "word": "campanita",
-          "start": 2.053,
-          "end": 2.772,
-          "index": 3
-        },
-        {
-          "word": "sonó",
-          "start": 2.772,
-          "end": 3.137,
-          "index": 4
-        },
-        {
-          "word": "con",
-          "start": 3.137,
-          "end": 3.395,
-          "index": 5
-        },
-        {
-          "word": "la",
-          "start": 3.395,
-          "end": 3.532,
-          "index": 6
-        },
-        {
-          "word": "brisa.",
-          "start": 3.532,
-          "end": 4.435,
-          "index": 7
-        },
-        {
-          "word": "Perrito",
-          "start": 4.435,
-          "end": 4.959,
-          "index": 8
-        },
-        {
-          "word": "y",
-          "start": 5.328,
-          "end": 5.424,
-          "index": 10
-        },
-        {
-          "word": "Ardilla",
-          "start": 5.424,
-          "end": 6.034,
-          "index": 11
-        },
-        {
-          "word": "Pip",
-          "start": 6.034,
-          "end": 6.321,
-          "index": 12
-        },
-        {
-          "word": "sonrieron.",
-          "start": 6.321,
-          "end": 7.558,
-          "index": 13
-        },
-        {
-          "word": "Sus",
-          "start": 7.558,
-          "end": 7.88,
-          "index": 14
-        },
-        {
-          "word": "talentos",
-          "start": 7.88,
-          "end": 8.45,
-          "index": 15
-        },
-        {
-          "word": "diferentes",
-          "start": 8.45,
-          "end": 9.21,
-          "index": 16
-        },
-        {
-          "word": "habían",
-          "start": 9.21,
-          "end": 9.619,
-          "index": 17
-        },
-        {
-          "word": "creado",
-          "start": 9.619,
-          "end": 10.108,
-          "index": 18
-        },
-        {
-          "word": "algo",
-          "start": 10.108,
-          "end": 10.478,
-          "index": 19
-        },
-        {
-          "word": "bonito",
-          "start": 10.478,
-          "end": 10.936,
-          "index": 20
-        },
-        {
-          "word": "juntos.",
-          "start": 10.936,
-          "end": 11.585079365079364,
-          "index": 21
-        }
-      ],
+      "words": [],
       "timing_source": "espeak_measured_word_events",
-      "alignment_coverage": 0.9545454545454546,
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 9,
+      "language": "es-ES",
+      "text": "Al caer la tarde junto al Árbol de los Farolillos, Bobo y Pip colgaron la cinta y la campanita sobre el rincón de lectura. Cuando suene esta campanita, todo el jardín sabrá que siempre hay un amigo dispuesto a ayudar.",
+      "spoken_text": "Al caer la tarde junto al Árbol de los Farolillos, Bobo y Pip colgaron la cinta y la campanita sobre el rincón de lectura. Cuando suene esta campanita, todo el jardín sabrá que siempre hay un amigo dispuesto a ayudar.",
+      "file": "audio/es-ES/page-09.mp3",
+      "duration": 12,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 10,
+      "language": "es-ES",
+      "text": "La brisa de la tarde hizo sonar la campanita mientras cálidas luciérnagas rodeaban el pañuelo verde de Bobo.",
+      "spoken_text": "La brisa de la tarde hizo sonar la campanita mientras cálidas luciérnagas rodeaban el pañuelo verde de Bobo.",
+      "file": "audio/es-ES/page-10.mp3",
+      "duration": 8,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
+      "valid": true
+    },
+    {
+      "page": 11,
+      "language": "es-ES",
+      "text": "Bobo sonrió con dulzura en la noche tibia: la amabilidad siempre comienza al escuchar con cariño y tender la mano.",
+      "spoken_text": "Bobo sonrió con dulzura en la noche tibia: la amabilidad siempre comienza al escuchar con cariño y tender la mano.",
+      "file": "audio/es-ES/page-11.mp3",
+      "duration": 8.444444444444445,
+      "voices": [
+        "espeak-fixture"
+      ],
+      "words": [],
+      "timing_source": "espeak_measured_word_events",
+      "alignment_coverage": 1,
       "valid": true
     }
   ]

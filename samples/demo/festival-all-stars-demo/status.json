@@ -1,0 +1,10 @@
+{
+  "id": "festival-all-stars-demo",
+  "mode": "demo",
+  "input_name": "garden-all-stars.jpg",
+  "input_sha256": "e772c72e9dfa3840b37494f15d2a93c7d6e4b859e217a86f1e8e29bc570a2f1b",
+  "status": "complete",
+  "step": "complete",
+  "started_at": "2026-12-11T06:00:00.000000+00:00",
+  "finished_at": "2026-12-11T06:00:01.000000+00:00"
+}

@@ -1,0 +1,1556 @@
+# FIREFLY GARDEN — PREMIUM INTERACTIVE AI STORYBOOK
+
+## R4–R5: Product Excellence, Character Performance, Multilingual Audio and AI Engineering
+
+Act as a multidisciplinary senior product team consisting of:
+
+- A creative director specializing in premium children's games and interactive picture books.
+- A game UI/UX designer.
+- A children's book illustrator and character designer.
+- A 2.5D animation and interaction engineer.
+- A professional voice director and audio engineer.
+- A senior React/TypeScript frontend engineer.
+- A senior backend and AI pipeline engineer.
+- A multilingual localization specialist.
+- A QA, accessibility and security engineer.
+
+You are working on my existing project, **Firefly Garden / Đom Đóm**, an AI-powered interactive storytelling application for children aged 5–7.
+
+Repository:
+https://github.com/tranminhkhoi8407-dev/game
+
+The recruitment test document attached to this conversation is the authoritative specification for the AI engineering requirements.
+
+Your mission is to transform the existing application into an exceptionally polished, emotionally engaging, technically credible, portfolio-quality children's storytelling experience.
+
+I want the final experience to feel like entering a magical illustrated world where adorable animal friends come alive, speak with distinct personalities, explore a garden, solve small problems together and teach meaningful lessons.
+
+This is not a generic AI generator, landing page, chatbot or administration dashboard.
+
+**Do not merely describe the improvements. Implement them in the existing application and verify them in the live preview.**
+
+---
+
+# 0. CRITICAL: AUDIT AND PRESERVE THE EXISTING PROJECT
+
+Before modifying any code, inspect the complete existing project and the imported Google AI Studio version.
+
+Read the actual files wherever available:
+
+- `README.md`
+- `AGENTS.md`
+- `PRODUCT.md`
+- `DESIGN.md`
+- `VOICE-BIBLE.md`
+- `AI_TOOLS.md`
+- `docs/REQUIREMENTS.md`
+- `docs/RESULTS.md`
+- `docs/STATUS.md`
+- `docs/ARCHITECTURE.md`
+- `docs/r2/ART-BIBLE.md`
+- `docs/r2/VERIFICATION.md`
+- `docs/r3/REPORT.md`
+- `docs/r4a/SYSTEM-AUDIT.md`
+- `docs/r4a/ROADMAP.md`
+- `docs/r4a/ANIMATION-CONTRACT.md`
+- `config/world.json`
+- `config/submission.json`
+- `config/all-bonuses.json`
+- `config/voice-benchmark.json`
+- All relevant prompts, story JSON files, audio manifests, character assets, pipeline modules and tests.
+
+Inspect these frontend modules in particular:
+
+- `frontend/src/App.tsx`
+- `frontend/src/Home.tsx`
+- `frontend/src/Reader.tsx`
+- `frontend/src/StoryScene.tsx`
+- `frontend/src/VoiceStudio.tsx`
+- `frontend/src/presentation.ts`
+- `frontend/src/shared.tsx`
+- `frontend/src/types.ts`
+- Existing CSS files and art manifests.
+
+The original GitHub repository contains a Python FastAPI backend, CLI, provider adapters, validation, caching, checkpointing, budget management, tests and reproducible outputs.
+
+Google AI Studio has adapted the imported application to a Node.js/Express environment. This migration must not silently destroy the original submission requirements.
+
+Create a compatibility audit identifying:
+
+1. Files preserved during import.
+2. Files removed or rewritten.
+3. Missing backend functionality.
+4. API contract differences.
+5. Missing tests or verification tools.
+6. Features that are genuinely working versus prepared fixtures.
+
+Preserve the original Python pipeline, tests, configuration, prompts, documentation, and CLI in the submission repository. If these files are unavailable in the AI Studio runtime, document precisely what is missing and keep the preview-specific implementation isolated.
+
+Do not delete or replace the original backend merely because the preview runtime requires Node.js.
+
+Use a compatible Node.js adapter or a clearly separated preview server. Avoid maintaining two divergent production pipelines unless a documented and tested migration is actually required.
+
+Preserve these API contracts or provide backwards-compatible adapters:
+
+- `/api/health`
+- `/api/world`
+- `/api/photos`
+- `/api/demo/readiness`
+- `/api/library`
+- `/api/books/:id`
+- `/api/books/:id/files/*`
+- `/api/books/:id/download`
+- `/api/uploads`
+- `/api/jobs`
+- `/api/jobs/:id`
+- `/api/settings`
+
+Never fabricate a successful AI pipeline result.
+
+Never replace a real implementation with a mock while claiming the functionality remains complete.
+
+Do not automatically push destructive changes to GitHub or publish the application.
+
+---
+
+# 1. PRODUCT VISION
+
+Build an original, immersive, warm and delightful world for children.
+
+The child should not feel like they are using an AI tool.
+
+They should feel like they are visiting five little friends in a magical garden, choosing an adventure, listening to a story and discovering something wonderful.
+
+The experience should combine:
+
+- A premium interactive picture book.
+- A cozy miniature woodland world.
+- Expressive original animal characters.
+- Gentle environmental animations.
+- Emotional storytelling.
+- Accessible educational interactions.
+- Natural multilingual narration.
+
+Maintain three distinct audiences:
+
+**Child experience:** beautiful, playful, simple and immersive.
+
+**Parent experience:** safe controls, photo uploads, language preferences, audio settings and story management.
+
+**Technical reviewer experience:** transparent AI pipeline, reproducibility, evaluation, source artifacts, validation, logs and downloadable evidence.
+
+Never expose technical complexity unnecessarily to a child.
+
+---
+
+# 2. VISUAL ART DIRECTION
+
+Preserve the approved R2/R3 visual identity.
+
+Use the existing original character designs and optimized assets under `frontend/public/art/r2/` and `frontend/public/art/r3/`.
+
+The visual language should be:
+
+- Original stylized matte-clay characters.
+- Soft rounded silhouettes.
+- Handcrafted miniature diorama aesthetics.
+- Subtle fabric, clay, wood and paper textures.
+- Warm afternoon sunlight.
+- Natural soft shadows.
+- Layered 2.5D scenery.
+- Rich but restrained environmental detail.
+- Gentle depth of field in distant backgrounds.
+- Expressive faces and believable character poses.
+
+Avoid copying recognizable copyrighted characters, commercial game assets, movie characters or franchise artwork.
+
+Avoid:
+
+- Generic SaaS layouts.
+- Purple AI gradients.
+- Excessive glassmorphism.
+- Unnecessary dashboard cards.
+- Emoji as primary artwork.
+- Flat placeholder icons replacing characters.
+- Excessive neon effects.
+- Plastic-looking characters.
+- Constant bouncing or floating animations.
+- Busy interfaces that distract from reading.
+
+Use a coherent palette inspired by:
+
+- Warm ivory paper.
+- Moss and sage green.
+- Forest green.
+- Honey gold.
+- Terracotta and soft coral.
+- Muted sky blue.
+- Natural wooden brown.
+
+Retain the existing Nunito/Lora typography direction if it remains suitable. Ensure proper Vietnamese, French and Spanish glyph coverage.
+
+Create a consistent design system for typography, buttons, spacing, shadows, focus states, animation timing and responsive behavior.
+
+Every screen must belong to the same magical world.
+
+---
+
+# 3. REDESIGN AND ENRICH THE GARDEN HOME
+
+The current home already presents five animal friends in a garden near a wooden bridge.
+
+Retain this composition as the foundation, but elevate it substantially.
+
+Create an immersive illustrated garden with foreground, middle-ground and background layers.
+
+Add subtle environmental life:
+
+- Flowing stream with gentle water reflections.
+- Slowly moving leaves.
+- Occasional butterflies.
+- A few drifting pollen particles.
+- Delicate fireflies.
+- Soft sunlight filtering through trees.
+- Very subtle depth movement on supported devices.
+
+These effects must remain secondary to the characters and must not cause excessive CPU/GPU usage.
+
+The five animal friends should feel like residents of the garden rather than static image buttons.
+
+Give each character a personal position and natural interaction zone.
+
+On hover, keyboard focus or intentional touch:
+
+- Show a character-specific greeting pose.
+- Display a small illustrated nameplate.
+- Reveal a short friendly greeting.
+- Give a gentle visual response.
+- Optionally play an approved greeting clip following user interaction.
+
+Do not play overlapping voice clips when moving across characters.
+
+Provide two clear child-friendly actions:
+
+- Listen to this friend's greeting.
+- Open their story.
+
+Preserve fast direct access to the five prepared offline books.
+
+Do not require children to wait through fake AI generation for an already prepared story.
+
+Keep the header small and elegant, with:
+
+- Firefly Garden branding.
+- Language selector.
+- Sound control.
+- Bookshelf access.
+- Clearly separated grown-up entry.
+
+Improve the experience across desktop, tablet and mobile. On mobile, keep all five friends discoverable without making targets tiny or overlapping.
+
+The user should enter the garden immediately. Do not add a compulsory marketing landing page, login flow or long introduction.
+
+---
+
+# 4. CHARACTER DESIGN SYSTEM
+
+Build a reusable character identity system from the canonical world configuration and approved artwork.
+
+Main characters:
+
+## Bobo — Dog / Kindness
+
+- Brown floppy-eared original dog.
+- Warm, sincere eyes.
+- Preserve the approved blue scarf with its heart detail in the authored visual set.
+- Friendly, reassuring body language.
+- Listening, helping, thinking and happy poses.
+
+## Nori — Cat / Curiosity
+
+- Playful cat silhouette.
+- Curled tail.
+- Explorer satchel.
+- Alert ears.
+- Curious head tilts and investigative expressions.
+- Light, nimble movements.
+
+## Mimi — Rabbit / Courage
+
+- Soft original rabbit silhouette.
+- Preserve the folded-ear identity and badge details.
+- Gentle expressions.
+- Small courageous movements.
+- Hesitation transitioning into confidence.
+
+## Lulu — Duck / Creativity
+
+- Rounded beak and friendly eyes.
+- Preserve the existing leaf-pouch identity.
+- Cheerful movements.
+- Thinking and invention poses.
+- Playful but restrained wing gestures.
+
+## Tilo — Turtle / Perseverance
+
+- Rounded shell with consistent spiral details.
+- Preserve the approved collar and silhouette.
+- Calm facial expressions.
+- Patient, deliberate movements.
+- Small expressions of pride and happiness.
+
+## Pip — Squirrel / Resourcefulness
+
+- Fluffy tail.
+- Woven belt.
+- Maintain approved proportions, including the approximately 65% Bobo-height relationship in their shared authored scenes.
+- Agile, thoughtful movement.
+- Preserve the approved four-frame knot-tying performance.
+
+Also inspect and support all additional supporting characters in `config/world.json`.
+
+Do not invent conflicting character names, genders, slogans, skills or accessories.
+
+Resolve documented visual inconsistencies explicitly. For example, if a configuration description still specifies a green Bobo kerchief while the approved authored artwork uses blue, distinguish the approved presentation art from live generation configuration and document the intended canonical choice.
+
+For generated characters, always preserve the detected animal species and color.
+
+Never replace an uploaded black cat with the orange Nori fixture simply because both use the same story character identity.
+
+---
+
+# 5. IMMERSIVE INTERACTIVE STORY READER
+
+Transform the existing reader into a premium digital picture book.
+
+Desktop and tablet:
+
+- Large cinematic illustrated scene.
+- Beautiful readable paper-like story area.
+- Balanced illustrated book composition.
+- Prominent but restrained playback controls.
+- Spacious typography.
+- Clear page progress.
+- Distraction-free reading.
+
+Mobile:
+
+- Illustration above the story text.
+- Large readable text.
+- Comfortable scrolling.
+- Accessible playback and navigation controls.
+- Support for safe areas and different screen heights.
+
+Retain the exact source story text.
+
+Preserve all eight pages and four narrative stages.
+
+Create a visual progression for:
+
+- Beginning.
+- Problem.
+- Solution.
+- Happy ending.
+
+Use gentle scene transitions. A subtle book-page transition is welcome, but never allow elaborate page flips to obscure the content or block interaction.
+
+Add:
+
+- Play/pause.
+- Replay current page.
+- Previous and next page.
+- Progress bar with seeking.
+- Adjustable playback speed.
+- Auto-turn toggle.
+- Word highlighting toggle.
+- Character voice mode selection through parent settings.
+- Read-only mode.
+- Bedtime listening mode with gentle dimming.
+- Resume reading from the last saved page.
+
+Keep the current page when switching languages, but pause playback, invalidate stale callbacks and load the correct audio and timing data.
+
+Only continue playing when the user requests it or has explicitly enabled a compatible auto-play flow.
+
+Word highlighting must be driven by measured timing data, not equal-duration word estimates.
+
+If measured timing is unavailable, provide sentence-level highlighting only when valid boundaries exist, or disable highlighting honestly.
+
+Use visual emphasis that is easy to follow without causing distracting text movement.
+
+Remove hardcoded page-count assumptions where the data already contains the correct page count.
+
+Localize the entire reader interface, not just story text.
+
+---
+
+# 6. STORY SCENES AND ENVIRONMENT DESIGN
+
+The existing Bobo ribbon story has dedicated full scenes for page 4 and page 6.
+
+These are important approved visual benchmarks.
+
+Preserve:
+
+- The Stream Bridge environment.
+- The coral ribbon.
+- The fallen vine.
+- The bell.
+- Bobo and Pip's relative scale.
+- The actual narrative actions.
+- The approved material and lighting direction.
+
+Extend the scene architecture to support every story and every page.
+
+Each page should have a structured scene definition linked to actual story data:
+
+- Page ID.
+- Area ID.
+- Background layers.
+- Characters present.
+- Character identities and colors.
+- Character position.
+- Scale and ground anchor.
+- Pose.
+- Facial expression.
+- Relevant story props.
+- Foreground occlusion.
+- Optional animation cues.
+
+Read the actual source JSON before composing scenes.
+
+Do not add props, characters or events that contradict the story.
+
+Prioritize completing one genuinely excellent eight-page Bobo experience before expanding the system to the remaining characters.
+
+For other stories, generate or prepare context-specific artwork only where the necessary tools, source data and budget are available.
+
+If a page does not have a complete illustration, use the existing truthful character or portrait fallback.
+
+Never repeat the same generic background and pose across every page and claim that all pages have individually illustrated scenes.
+
+Separate:
+
+1. Development-time presentation artwork.
+2. Prepared demo assets.
+3. Runtime-generated character images.
+4. Runtime-generated story illustrations.
+
+Maintain provenance, prompts, asset hashes and model metadata.
+
+Use available image-generation tools where supported. If image-generation capability is unavailable, retain genuine assets and document the missing illustration work rather than creating fake artwork indicators.
+
+Optimize delivery through responsive WebP images, lazy loading and appropriate image variants.
+
+---
+
+# 7. MAJOR VOICE AND AUDIO UPGRADE
+
+This is one of the highest-priority improvements.
+
+The current eSpeak fixtures are useful for reproducible offline demos, but their robotic delivery is not the intended premium children's experience.
+
+I want voices that sound like lovable, believable cartoon animal personalities telling a bedtime adventure.
+
+Do not implement this merely by increasing pitch or changing playback speed.
+
+Use genuine expressive neural TTS wherever available.
+
+Inspect the existing OpenAI, Azure, eSpeak and voice-casting architecture.
+
+Add Gemini expressive speech generation as an optional configurable provider where supported by the actual runtime and documented API.
+
+Before choosing a model:
+
+- Inspect current official provider documentation.
+- Verify the model and voice IDs actually exist.
+- Verify support for English, Vietnamese, French and Spanish.
+- Verify available expressive controls.
+- Check actual pricing and quotas.
+- Do not assume a preview model or free tier is available.
+
+Keep existing providers functional.
+
+Use server-side provider adapters so changing the model or provider does not require rewriting the frontend.
+
+## Voice personality direction
+
+**Toy narrator**
+
+Warm, calm, intimate, reassuring, emotionally expressive and very clear. Like a professional children's audiobook storyteller reading to one child.
+
+**Bobo**
+
+Warm, rounded, friendly, medium-low register. Gentle enthusiasm and reassuring delivery.
+
+**Nori**
+
+Bright, nimble, curious, medium-light register. Playful questions and lively inflection. Express the personality of a curious cat without shrillness.
+
+**Mimi**
+
+Soft, clear, tender and hopeful. A gentle voice that becomes confidently encouraging.
+
+**Lulu**
+
+Cheerful, inventive and expressive, with playful rhythm and small humorous pauses.
+
+**Tilo**
+
+Calm, patient, slightly deeper and measured. Clear phrasing without sounding sleepy.
+
+**Pip**
+
+Lively, clever, precise and energetic, but never rushed.
+
+Define distinct personalities for the other canonical supporting characters as well.
+
+Do not imitate real actors, celebrities or recognizable copyrighted cartoon performances.
+
+Do not clone a real person's voice.
+
+Use original voice identities.
+
+## Emotional performance system
+
+Define reusable emotional directions for:
+
+- Greeting.
+- Curiosity.
+- Happiness.
+- Gentle surprise.
+- Concern.
+- Thinking.
+- Encouragement.
+- Focused action.
+- Relief.
+- Calm ending.
+
+Choose emotion from actual narrative context, not random variation.
+
+Maintain the same approved voice identity across pages and emotions.
+
+Generate speech from canonical `speaker` and segment IDs.
+
+Do not allow the TTS model to add greetings, ad-libs, laughter, filler words, sound effects or extra dialogue not present in the story.
+
+Any optional environmental sound effects must be separate from the actual spoken story.
+
+## Two audio modes
+
+Implement and clearly separate:
+
+### A. Toy / Submission Mode
+
+This is the reproducible recruitment-test mode.
+
+- One fixed toy voice per language.
+- The fixed toy voice reads narration and main-character dialogue according to the existing submission profile.
+- Supporting dialogue uses a different fixed voice.
+- One assembled audio file per page.
+- Complete source-to-audio manifests.
+- Pronunciation correction.
+- Slow and clear delivery.
+- Measured timing where available.
+
+### B. Character / Immersive Mode
+
+This is the optional premium experience.
+
+- Dedicated narrator.
+- A distinct voice for each character.
+- Scene-specific emotional delivery.
+- Separate audio manifest and provenance.
+- Explicit parent selection.
+
+Do not modify the standard submission audio or replace its manifest with the immersive version.
+
+If immersive narration is unavailable, use the verified standard audio and clearly disclose the active mode in adult settings.
+
+## Multilingual quality
+
+Support:
+
+- Vietnamese: vi / vi-VN as appropriate.
+- English: en / en-US as appropriate.
+- French: fr-FR.
+- Spanish: es-ES.
+
+Vietnamese is a major quality priority.
+
+The voice must preserve Vietnamese lexical tones, natural phrase grouping, clear pronunciation and age-appropriate wording.
+
+Do not apply English words-per-minute assumptions mechanically to Vietnamese.
+
+Use the existing pronunciation aliases in `config/world.json` and pronunciation pipeline.
+
+Ensure names such as Bobo, Nori, Mimi, Lulu, Tilo, Pip and Đom Đóm are pronounced consistently.
+
+Pronunciation-expanded TTS input must never change the text displayed to the reader.
+
+## Audio quality processing
+
+Where technically supported:
+
+- Validate decoded audio.
+- Detect empty, corrupt or truncated recordings.
+- Validate duration against spoken content.
+- Check clipping and abrupt edits.
+- Preserve natural pauses.
+- Normalize loudness consistently using a measured and documented target.
+- Avoid excessive compression.
+- Preserve raw recordings.
+- Store final playback copies separately.
+
+Use transcript and alignment diagnostics to detect omissions or extra words, while recognizing that ASR alone cannot prove correct pronunciation.
+
+---
+
+# 8. UPGRADE THE EXISTING VOICE STUDIO
+
+Preserve and enhance `/voice-studio.html`.
+
+Create a polished adult-facing voice audition experience with:
+
+- Character artwork.
+- Character personality descriptions.
+- Provider and model selection.
+- Actual available candidate voices.
+- Vietnamese and English audition scripts.
+- Emotion selection.
+- A/B comparison.
+- Original versus candidate recording.
+- Playback and replay controls.
+- Actual duration and waveform where available.
+- Pronunciation-expanded TTS input.
+- Exact source transcript.
+- Audio provenance.
+- Estimated generation cost.
+- Listening feedback and approval state.
+
+All prerecorded references must be labeled with their real origin.
+
+Do not show fake playable candidates or pretend an ungenerated voice has been recorded.
+
+Never invent listening scores.
+
+Start with Bobo and Pip as the first matched audition.
+
+Prepare a bounded pilot using comparable Vietnamese and English scripts, with no more than eight short generated takes after explicit cost approval.
+
+Evaluate:
+
+- Naturalness.
+- Emotional expression.
+- Character personality.
+- Intelligibility.
+- Child-friendly pacing.
+- Vietnamese pronunciation and lexical tones.
+- Consistency across emotions.
+- Audio artifacts.
+- Cross-language character identity.
+
+Let the user approve final casting.
+
+Do not generate the complete voice library automatically.
+
+After approval, prioritize a complete eight-page Bobo story in submission mode, then expand to the remaining stories and immersive mode.
+
+---
+
+# 9. AUDIO-SYNCHRONIZED CHARACTER PERFORMANCE
+
+Make characters feel alive while the story is being read.
+
+Follow the existing R4A animation contract.
+
+Implement an optional validated `performance-manifest.json` that binds:
+
+- Book and page identity.
+- Language.
+- Exact audio-file hash.
+- Story hash.
+- Canonical speaker IDs.
+- Segment IDs.
+- Emotion.
+- Action.
+- Timing source.
+- Verified segment boundaries.
+- Optional measured visemes.
+
+Drive performance state from `audio.currentTime`.
+
+Do not rely on independent timers that drift away from audio playback.
+
+When a character speaks, the character may:
+
+- Look attentive.
+- Make a small appropriate gesture.
+- Change expression.
+- Use an approved speaking pose.
+
+When another character speaks, the listening character may react gently.
+
+Use the existing sprites and approved four-frame action sequences.
+
+For example:
+
+- Bobo listens carefully.
+- Pip thinks and ties the vine.
+- Nori investigates a clue.
+- Mimi prepares to jump.
+- Lulu thinks of a new idea.
+- Tilo takes a careful step.
+
+Do not make characters move their mouths during narrator speech unless the active mode actually assigns that narration to the character.
+
+Use genuine measured viseme data only when available.
+
+If no mouth assets or phoneme timings exist, implement discrete expressive poses and label any approximate speech motion accurately.
+
+Never claim accurate lip synchronization without the required evidence.
+
+Ensure animation state responds correctly to:
+
+- Pause.
+- Seek.
+- Replay.
+- Playback speed.
+- Page changes.
+- Language changes.
+- Audio errors.
+- Parent overlays.
+- Background tabs.
+- Reduced-motion settings.
+
+---
+
+# 10. SOUND DESIGN AND BEDTIME EXPERIENCE
+
+Create an optional gentle soundscape appropriate for a woodland children's storybook.
+
+Potential audio layers:
+
+- Quiet flowing water.
+- Soft forest ambience.
+- Gentle birdsong.
+- Subtle page-turn sound.
+- A soft completion chime.
+- Optional original or properly licensed instrumental music.
+
+Do not use copyrighted music or unlicensed audio.
+
+Ambient audio must never compete with narration.
+
+Apply appropriate ducking while dialogue plays.
+
+Provide independent controls for:
+
+- Voice.
+- Background music.
+- Ambient sounds.
+- Interface sound effects.
+
+Do not surprise children with loud effects, sudden volume changes or auto-playing audio before interaction.
+
+Bedtime mode should offer:
+
+- Warm dimmed presentation.
+- Reduced visual animation.
+- Quiet optional ambience.
+- Uninterrupted page narration.
+- Optional automatic stopping after the current story.
+
+Keep the text readable and controls accessible in bedtime mode.
+
+---
+
+# 11. ADD MEANINGFUL CHILD-FRIENDLY INTERACTIONS
+
+Add optional educational features that enhance the story rather than interrupt it.
+
+## Story hotspots
+
+Create a few safe, clearly indicated interactive objects related to the actual page.
+
+Examples:
+
+- Find the ribbon.
+- Notice the little bell.
+- Discover a hidden leaf.
+- Observe a clue.
+
+Hotspots should produce a small visual response or a brief approved audio explanation.
+
+Do not turn the story into a demanding hidden-object game.
+
+## Think and discover
+
+At appropriate narrative moments, optionally ask a simple question using visual choices.
+
+Examples:
+
+- How could Bobo help his friend?
+- Which object did Nori notice?
+- What helped Pip solve the problem?
+
+Answers must be derived from the source story.
+
+Use supportive feedback.
+
+No penalties, countdown pressure, competitive ranking or frightening failure state.
+
+Always allow skipping.
+
+Do not alter the canonical story or add extra characters to satisfy the interaction.
+
+## Vocabulary garden
+
+Create an optional vocabulary experience for words actually present in the story.
+
+Include:
+
+- Illustrated word cards.
+- Current-language word.
+- Optional translation.
+- Approved pronunciation.
+- Simple examples suitable for ages 5–7.
+
+Keep vocabulary interactions separate from the canonical story audio and its timing.
+
+## Character discovery
+
+Allow children to explore each friend's profile:
+
+- Character name.
+- Personality.
+- Special skill.
+- Canonical slogan.
+- Friendly portrait.
+- Approved voice greeting.
+- Available adventures.
+
+Keep the information short and visual.
+
+Implement only meaningful features with real source data. Do not add decorative buttons or unfinished interactions.
+
+---
+
+# 12. MAGICAL BOOKSHELF AND MEMORY GARDEN
+
+Upgrade the existing bookshelf into a warm illustrated library.
+
+Display:
+
+- Beautiful story covers.
+- Character identity.
+- Reading progress.
+- Last-read page.
+- Available languages.
+- Audio availability.
+- Continue reading.
+- Read again.
+- Optional local favorites.
+
+Use actual book and character data.
+
+Extend identity-aware cover registration to all eligible prepared books only after verifying the matching story, species, color and available assets.
+
+Never use the authored cover for an unrelated generated story.
+
+Create a beautiful Memory Garden where completed adventures plant a small flower.
+
+Each flower should represent a real completed story.
+
+Allow children to revisit that memory by selecting its flower.
+
+Persist completion locally and avoid duplicate completion rewards.
+
+Use gentle celebration, not excessive confetti.
+
+No addictive reward mechanics, loot boxes, daily streak pressure or competitive leaderboards.
+
+Do not require an account simply to save local reading progress.
+
+---
+
+# 13. ANIMAL PHOTO TO STORY EXPERIENCE
+
+Preserve the full photo-to-story workflow as a separate grown-up assisted journey.
+
+Create a friendly upload experience with:
+
+- Drag and drop.
+- File picker.
+- Camera capture only when supported and explicitly requested.
+- Image preview.
+- Clear upload restrictions.
+- Safe error messages.
+- Existing sample photos.
+
+Validate uploads on the server:
+
+- Actual file type.
+- File size.
+- Decodable image content.
+- Pixel dimensions.
+- Safe filenames.
+- Path traversal protection.
+- Bounded processing resources.
+
+Do not store personal photos unnecessarily.
+
+Strip sensitive image metadata where feasible.
+
+The live workflow must automatically perform:
+
+Photo → Animal scan → Character generation → Story generation → Translation → Audio generation → Validation → Storybook
+
+Display progress from real backend events.
+
+The child-facing presentation can use friendly labels such as:
+
+- Meeting your animal friend.
+- Drawing your new friend.
+- Imagining an adventure.
+- Preparing the languages.
+- Warming up the storytelling voice.
+- Getting your book ready.
+
+Do not fabricate percentages or use timed fake progress bars.
+
+Use actual stage states, completion signals and errors.
+
+If an unsupported animal is detected, kindly explain that it is not yet one of the five supported animals.
+
+Never force an unknown animal into a known class.
+
+Allow safe retries and resume from the failed stage.
+
+---
+
+# 14. COMPLETE THE AI ENGINEERING REQUIREMENTS
+
+The recruitment-test rubric is a hard acceptance requirement, not optional background information.
+
+## Part A — Animal Scan
+
+Preserve the canonical supported species:
+
+- Rabbit.
+- Cat.
+- Dog.
+- Duck.
+- Turtle.
+
+Preserve the canonical colors:
+
+- White.
+- Black.
+- Brown.
+- Orange.
+- Yellow.
+
+Return `unknown` for unsupported animals.
+
+Use the existing color definition: dominant visible animal color, excluding the background and accessories.
+
+Preserve structured machine-readable scan output.
+
+Retain confidence, ambiguity and failure information where supported.
+
+Do not train on evaluation images.
+
+Measure real species accuracy, color accuracy, joint accuracy and unknown rejection using labeled evaluation data.
+
+Report actual denominators, failures and limitations.
+
+Never use fixture lookup as recognition accuracy.
+
+## Part B — Character Generation
+
+Use a real code-driven image generation adapter.
+
+Generate the detected species and color in the approved original children's book style.
+
+Retain structured prompts separating:
+
+- Species.
+- Color.
+- Identity.
+- Art direction.
+- Background.
+- Pose.
+- Expression.
+- Negative instructions.
+
+Record actual model and generation settings.
+
+Use seed values only when the provider genuinely supports them.
+
+Support bounded retries and identity checks.
+
+Preserve the bonus path for a GIF or sprite sheet containing at least four frames.
+
+Verify shape, color, accessories and identity consistency across frames.
+
+Ensure poses and expressions are derived from story context.
+
+## Part C — Story Generation
+
+Use a real LLM from code.
+
+Preserve a multi-stage generation architecture:
+
+Outline → Draft → Validate → Review → Repair → Revalidate
+
+Each story must:
+
+- Be appropriate for children aged 5–7.
+- Have exactly two story characters.
+- Use the detected animal as the main character.
+- Use one canonical supporting character.
+- Visit at least two configured areas.
+- Provide a narrative reason for each movement.
+- Include each character's slogan.
+- Use each character's actual skill to solve a problem.
+- Have beginning, problem, solution and happy ending.
+- Prefer exactly eight pages.
+- Use no more than 40 English words per page.
+- Preserve species and color identity.
+- Pass child-safety checks.
+- Store narration and character dialogue as structured segments.
+
+Preserve before-and-after versions, critique issues and bounded self-correction rounds.
+
+Produce an identity-aware illustration or illustration prompt for every page.
+
+## Part D — Translation
+
+Generate English first.
+
+Translate into French, Spanish and Vietnamese while retaining exact page structure and canonical meaning.
+
+Maintain:
+
+- Character names.
+- Area names.
+- Gender.
+- Pronouns.
+- Narration versus dialogue.
+- Speaker and segment identity.
+- Local punctuation rules.
+- Catchy localized slogans.
+- Child-friendly vocabulary.
+- Faithfulness and naturalness.
+
+Preserve the four evaluation dimensions from the recruitment test.
+
+Run structural validation and semantic translation review.
+
+Implement bounded correction loops and retain issue reports.
+
+Preserve back-translation reports that identify actual meaning differences.
+
+Do not generate independent unrelated stories in different languages.
+
+## Part E — Toy Voice
+
+Generate actual page audio through code.
+
+Required audio languages: English and Vietnamese.
+
+Target bonus coverage: French and Spanish as well.
+
+Preserve fixed toy voices, pronunciation aliases, distinct supporting dialogue, cache reuse, per-page audio manifests, decoded duration validation and measured word timing.
+
+Do not replace these requirements with browser speech synthesis alone.
+
+Browser speech synthesis may remain a clearly labeled accessibility fallback, not a generated audio artifact.
+
+## Part F — Automation Pipeline
+
+Preserve a genuine one-command execution from source photos to complete story outputs.
+
+The workflow must process at least three photos in a single batch.
+
+One failed input must not stop the other inputs.
+
+Log:
+
+- Input identity.
+- Stage name.
+- Start timestamp.
+- End timestamp.
+- Duration.
+- Provider.
+- Retry attempt.
+- Error.
+- Cache hit.
+- Checkpoint reuse.
+- Estimated and measured usage where available.
+
+Include individual TTS-call events.
+
+Preserve:
+
+- Hash-verified checkpoints.
+- Resume from failure.
+- Artifact validation.
+- Bounded retries.
+- Configurable provider and model selection.
+- Secure environment variables.
+- Separate output directories per photo.
+- README setup and execution instructions.
+
+Retain the original submission CLI and verify it independently from the web preview.
+
+If the Node.js adaptation becomes a separate pipeline, require equivalent CLI execution and contract tests before considering migration complete.
+
+## Part G — Report and Demo
+
+Preserve and update:
+
+- Architecture document of 1–2 pages.
+- Results report.
+- AI tools declaration.
+- Reproducible recognition evaluation.
+- Sample outputs.
+- Full-run logs.
+- Results page.
+- Demo instructions.
+
+Ensure all AI tools, including Google AI Studio and newly introduced providers, are disclosed.
+
+Never invent metrics, test passes, costs, latency, recognition results or provider capabilities.
+
+---
+
+# 15. PARENT AND TECHNICAL REVIEWER EXPERIENCE
+
+Create a polished grown-up area with clearly separated tabs.
+
+## Family settings
+
+Provide:
+
+- Preferred interface language.
+- Story language.
+- Narrator mode.
+- Voice speed.
+- Auto-turn.
+- Word highlighting.
+- Music and ambience.
+- Reduced motion.
+- Bedtime preferences.
+- Photo upload.
+- Local story management.
+- Clear saved-progress and privacy controls.
+
+## Technical inspector
+
+Build a genuinely useful engineering review interface.
+
+For each book display:
+
+- Original input photo.
+- Scan JSON.
+- Species and color.
+- Generated character.
+- Character provenance.
+- Actual prompts.
+- Story structure.
+- Four localized stories.
+- Validation results.
+- Story repair versions.
+- Translation review and back-translation.
+- Audio manifest.
+- Voice provider and mode.
+- Audio timing coverage.
+- Sprite frames and animation provenance.
+- Stage logs.
+- Runtime status.
+- Cache and resume information.
+- Cost and latency where actually recorded.
+
+Support raw JSON inspection and downloadable artifacts.
+
+Preserve standalone HTML viewer and ZIP export.
+
+## Pipeline visualization
+
+Create an elegant engineering flow:
+
+Photo → Scan → Character → Story → Translation → Voice → Validation → Storybook
+
+Connect it to genuine stage status.
+
+Use real data.
+
+Display explicit labels for:
+
+- Authored demo.
+- Fixture audio.
+- Live generated.
+- Cached.
+- Pending review.
+- Validation failed.
+- Not measured.
+- Provider unavailable.
+
+Do not show a fake all-green dashboard.
+
+The technical reviewer must immediately understand what was produced by actual AI providers, what was manually authored, what has been tested and what remains unverified.
+
+---
+
+# 16. SECURITY, SECRETS AND COST MANAGEMENT
+
+The project currently has a documented approximate $5 user API budget and a $4 estimated application ceiling.
+
+Preserve the existing budget ledger, cache and prior cost reservations.
+
+Do not reset accounting during migration.
+
+Do not treat the documented budget as a verified current account balance.
+
+Provider billing remains authoritative.
+
+Use Google AI Studio server-side Secrets for configured credentials.
+
+Never:
+
+- Hardcode API keys.
+- Expose secrets to browser JavaScript.
+- Use client-public environment variables for private credentials.
+- Commit `.env`.
+- Display secret values in logs.
+- Include credentials in ZIP exports.
+- Request credentials in the child-facing experience.
+
+Support optional providers only when configured.
+
+Missing optional Azure, OpenAI or other provider credentials must not prevent the prepared offline demo from opening.
+
+If Gemini credentials are already provided through the AI Studio runtime, use them server-side only.
+
+A missing provider should produce a clear availability status, not an endless loading screen.
+
+Introduce provider-aware cost estimates and bounded request limits before enabling paid execution.
+
+Azure, Gemini and any new provider must not bypass budget protections.
+
+Use cached responses when valid.
+
+Use finite timeouts, limited retries and exponential backoff for retryable errors.
+
+Do not automatically retry authentication failures or unsupported models.
+
+Do not perform paid generation, full-library audio regeneration, paid image generation or cloud deployment without explicit approval.
+
+Prepare the workflow and approval UI first.
+
+Protect adult upload and job creation endpoints in deployed environments.
+
+Apply appropriate access controls, upload validation, origin validation, rate limiting and safe artifact serving.
+
+Do not collect unnecessary child data.
+
+Do not add advertising, trackers, public social features or unsolicited microphone access.
+
+---
+
+# 17. FULL INTERFACE LOCALIZATION
+
+The entire experience should support:
+
+- Vietnamese.
+- English.
+- French.
+- Spanish.
+
+Currently, several UI labels are hardcoded in Vietnamese.
+
+Introduce or extend a centralized localization dictionary.
+
+Localize:
+
+- Home.
+- Character descriptions.
+- Buttons.
+- Reader controls.
+- Error messages.
+- Bookshelf.
+- Parent settings.
+- Technical inspector.
+- Audio modes.
+- Accessibility labels.
+- Completion messages.
+- Loading states.
+
+Use canonical world data for story-specific names and slogans.
+
+Do not translate story content dynamically inside the UI when validated localized JSON already exists.
+
+Keep correct locale-specific punctuation and fonts.
+
+---
+
+# 18. ACCESSIBILITY AND RESPONSIVE DESIGN
+
+Design primarily for ages 5–7.
+
+Provide:
+
+- Large touch targets, preferably around 48–56 CSS pixels for primary controls.
+- Short instructions.
+- Clear visual hierarchy.
+- Strong readable contrast.
+- Generous spacing.
+- Accessible semantic buttons.
+- Keyboard navigation.
+- Visible focus states.
+- Screen-reader labels.
+- Reduced-motion support.
+- Accessible dialog focus management.
+- Text equivalents for essential visual information.
+
+Test these viewport widths:
+
+- 320px.
+- 390px.
+- 768px.
+- 1024px.
+- 1440px.
+- Large desktop.
+
+Avoid horizontal overflow, clipped characters, overlapping labels and controls that become inaccessible in portrait mode.
+
+Test both portrait and landscape.
+
+Do not hide essential functionality on mobile.
+
+Follow WCAG 2.2 AA where applicable and verify actual implementation rather than merely claiming compliance.
+
+---
+
+# 19. PERFORMANCE AND CODE QUALITY
+
+Maintain the existing React and TypeScript architecture.
+
+Prefer lightweight DOM, CSS and sprite-based 2.5D rendering.
+
+Do not introduce a full 3D engine merely for decorative effects.
+
+Use:
+
+- Reusable typed components.
+- Centralized state where appropriate.
+- Clear separation of presentation and domain logic.
+- Lazy-loaded adult tools.
+- Responsive image variants.
+- Appropriate asset preloading.
+- Efficient animation.
+- Proper event cleanup.
+- Request cancellation.
+- Audio lifecycle management.
+- Validated API contracts.
+- Meaningful error boundaries.
+
+Ensure the application remains responsive on modest mobile hardware.
+
+Do not preload the entire audio and image library unnecessarily.
+
+Prevent duplicate concurrent narration, stale asynchronous events, multiple audio sources and memory leaks.
+
+Set practical performance budgets, measure actual results and report deviations honestly.
+
+---
+
+# 20. IMPLEMENTATION ORDER
+
+Do not attempt an uncontrolled full rewrite.
+
+Execute coherent milestones with verification after each.
+
+## P0 — Foundation and Preservation
+
+First:
+
+- Audit the imported repository.
+- Identify migration regressions.
+- Preserve original submission source and contracts.
+- Make the prepared demo work without optional API keys.
+- Fix build errors and console errors.
+- Verify all five prepared books.
+- Correct inconsistent data and documentation.
+- Preserve existing tests and evidence.
+
+## P1 — Premium Visual Experience
+
+Implement:
+
+- Garden home improvements.
+- Shared visual system.
+- Character interactions.
+- Reader improvements.
+- Bookshelf and Memory Garden.
+- Responsive layouts.
+- Full interface localization.
+
+Verify visual quality and accessibility at multiple screen sizes.
+
+## P2 — Voice and Sound Architecture
+
+Implement:
+
+- Configurable neural TTS provider integration.
+- Toy and immersive voice modes.
+- Voice Studio improvements.
+- Secure secrets handling.
+- Budget approval workflow.
+- Pronunciation preservation.
+- Audio error handling and manifest validation.
+
+Prepare the first Bobo/Pip audition without automatically incurring costs.
+
+## P3 — Character Performance and Story Scenes
+
+Implement:
+
+- Audio-time performance sidecar support.
+- Character-specific expressions and listening reactions.
+- Existing approved animation integration.
+- Complete Bobo presentation where assets permit.
+- Reusable scene architecture for the remaining stories.
+
+Validate exact identity and story correspondence.
+
+## P4 — Educational and Family Features
+
+Implement useful, source-grounded interactions:
+
+- Story hotspots.
+- Optional comprehension questions.
+- Vocabulary garden.
+- Character discovery.
+- Continue reading.
+- Bedtime experience.
+- Parent preferences.
+
+Keep features coherent and do not sacrifice core reliability.
+
+## P5 — Engineering Verification and Submission Readiness
+
+Verify:
+
+- One-command CLI.
+- Multi-photo batch processing.
+- Failure isolation.
+- Checkpoint resume.
+- Provider swapping.
+- Genuine pipeline output.
+- Security.
+- Cache.
+- Audio.
+- Accessibility.
+- Responsive rendering.
+- All recruitment-test deliverables.
+
+Run authorized live tests only after configuration and cost approval.
+
+Update documentation and evidence with actual results.
+
+---
+
+# 21. ACCEPTANCE TESTS
+
+Before declaring any milestone complete, verify the following wherever supported:
+
+- The application builds successfully.
+- There are no blocking browser console errors.
+- The garden opens without optional AI credentials.
+- All five prepared friends open the correct book.
+- All four languages are available in prepared books.
+- Existing audio files genuinely play.
+- Pause, replay, seek and page navigation work.
+- Changing languages does not produce overlapping audio.
+- Word highlighting uses valid timing evidence.
+- Auto-turn advances only once.
+- Reader progress persists.
+- Completion flowers do not duplicate.
+- Reduced motion works.
+- Mobile layouts have no horizontal overflow.
+- Parent and reviewer dialogs are accessible.
+- Unsupported inputs are handled honestly.
+- Missing providers do not crash the app.
+- Invalid uploads are rejected.
+- Live-generated identities are not replaced by mismatched demo art.
+- Unavailable audio and missing illustrations have truthful fallbacks.
+- Downloaded evidence contains no secrets.
+- Tests and original one-command execution are preserved.
+- Missing requirements are explicitly reported.
+
+Use actual browser testing, screenshots and automated checks where the environment supports them.
+
+If a capability cannot be tested in Google AI Studio, mark it as unverified and provide the exact local verification command.
+
+Never mark a feature complete simply because code was written.
+
+---
+
+# 22. FINAL DELIVERY FORMAT
+
+After each implemented milestone, provide a concise engineering report including:
+
+1. What was actually changed.
+2. Files added or modified.
+3. Existing behavior preserved.
+4. Before-and-after visual improvements.
+5. Tests executed and actual results.
+6. Screenshots where available.
+7. Remaining limitations.
+8. Provider dependencies.
+9. Actual API expenditure, if any.
+10. The next highest-priority implementation milestone.
+
+Maintain a requirements traceability document mapping each Gameloft core requirement and bonus to:
+
+- Implementation file.
+- Test or evidence artifact.
+- Verification status.
+- Remaining work.
+
+Separate completed features, implemented but unverified features, prepared fixtures and future proposals.
+
+Do not claim a recruitment-test score or guaranteed bonus points.
+
+---
+
+# FINAL CREATIVE AND ENGINEERING STANDARD
+
+I want Firefly Garden to be a memorable, premium, original children's storytelling experience that demonstrates both strong creative product design and serious AI engineering.
+
+Make it feel alive through excellent art composition, expressive character personalities, gentle animation, immersive sound, beautiful typography and meaningful interactions.
+
+The children should enjoy it.
+
+Parents should trust it.
+
+Technical reviewers should be able to reproduce and understand it.
+
+Quality is more important than adding numerous superficial features.
+
+Preserve all important work already completed.
+
+Avoid unnecessary rewrites.
+
+Do not fake functionality.
+
+Do not incur unapproved costs.
+
+Start by auditing the real imported project, then proceed immediately with the safe P0 and P1 implementation work.
+
+Do not stop after returning a conceptual design proposal.
+
+Make actual improvements to the application, inspect the live preview, test the interactions and report what really works.

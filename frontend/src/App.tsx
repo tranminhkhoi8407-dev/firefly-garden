@@ -1,29 +1,47 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Camera,
   Check,
   ChevronDown,
-  Download,
   Flower2,
   Globe2,
+  Heart,
   Leaf,
   LoaderCircle,
+  Moon,
   Settings,
   ShieldCheck,
   Sparkles,
+  Trees,
   Upload,
   Volume2,
   VolumeX,
   X,
 } from "lucide-react";
 import Home, { StoryCards } from "./Home";
+import { getUi } from "./i18n";
 import Reader from "./Reader";
-import { friendSprite, presentationFor } from "./presentation";
-import { api, Brand, FRIENDS, LANGUAGES, Modal, save, stored } from "./shared";
+import { friendSprite } from "./presentation";
+import {
+  api,
+  awardSpark,
+  Brand,
+  friendMeta,
+  FRIENDS,
+  getSparks,
+  LANGUAGES,
+  Modal,
+  save,
+  stored,
+} from "./shared";
+import { soundscape } from "./soundscape";
+import PhotoJourney from "./PhotoJourney";
 import type {
   Book,
+  ChildProfile,
   DemoReadiness,
   Health,
   Job,
@@ -32,59 +50,72 @@ import type {
   World,
 } from "./types";
 
-const INTRO = [
-  [
-    "Một khu vườn nhỏ…",
-    "Có một khu vườn, nơi mỗi người bạn đều có một điều tuyệt vời để sẻ chia.",
-  ],
-  [
-    "Năm người bạn, năm điều đẹp.",
-    "Dũng cảm, tò mò, tử tế, sáng tạo và kiên trì. Cùng nhau, những điều nhỏ làm nên phép màu.",
-  ],
-  [
-    "Câu chuyện đang chờ bạn.",
-    "Một bức ảnh nhỏ sẽ mở ra chuyến phiêu lưu mới. Mình cùng chọn một người bạn nhé!",
-  ],
+const INTRO_GUIDANCE_CLIPS = [
+  "Có một khu vườn, nơi mỗi người bạn đều có một điều tuyệt vời để sẻ chia.",
+  "Dũng cảm, tò mò, tử tế, sáng tạo và kiên trì. Cùng nhau, những điều nhỏ làm nên phép màu.",
+  "Một bức ảnh nhỏ sẽ mở ra chuyến phiêu lưu mới. Mình cùng chọn một người bạn nhé!",
 ];
-const STAGES: Record<string, string> = {
-  scan: "Đang làm quen với bạn nhỏ",
-  character: "Đang vẽ người bạn của bé",
-  story: "Đang viết một cuộc phiêu lưu",
-  animation: "Đang thêm những cử chỉ đáng yêu",
-  audio: "Đang chuẩn bị giọng kể",
-  complete: "Cuốn sách đã sẵn sàng",
-};
 
 export default function App() {
-  const [adultTab, setAdultTab] = useState<"family" | "technical">("family");
   const [chosenFriend, setChosenFriend] = useState("bobo");
   const [readinessCheck, setReadinessCheck] = useState(false);
   const [world, setWorld] = useState<World | null>(null),
     [health, setHealth] = useState<Health | null>(null),
     [photos, setPhotos] = useState<Photo[]>([]),
     [library, setLibrary] = useState<LibraryBook[]>([]);
-  const [view, setView] = useState<"home" | "shelf" | "reader">("home"),
+  const [childProfile, setChildProfile] = useState<ChildProfile>(() =>
+    stored<ChildProfile>("firefly-child-profile-v1", {
+      name: "",
+      age: 6,
+      completedWelcome: false,
+    }),
+  );
+  const [view, setView] = useState<
+      "welcome" | "scan" | "home" | "shelf" | "reader"
+    >("welcome"),
     [book, setBook] = useState<Book | null>(null),
-    [locale, setLocale] = useState(stored("firefly-locale", "vi"));
-  const [sound, setSound] = useState(stored("firefly-guidance-sound", true)),
+    [locale, setLocale] = useState<string>(() =>
+      stored("firefly-locale", "vi"),
+    );
+  const [sound, setSound] = useState<boolean>(() =>
+      stored("firefly-guidance-sound", true),
+    ),
     [guide, setGuide] = useState(false),
     [intro, setIntro] = useState<number | null>(null),
     [adult, setAdult] = useState(false),
-    [inspect, setInspect] = useState(false),
     [completed, setCompleted] = useState(false),
     [languages, setLanguages] = useState(false);
+  const [bedtime, setBedtime] = useState<boolean>(() =>
+    stored("firefly-bedtime", false),
+  );
+  const [ambienceOn, setAmbienceOn] = useState(false);
+  const [ambienceVolume, setAmbienceVolume] = useState<number>(() =>
+    stored("firefly-ambience-vol", 0.28),
+  );
+  const [sfxEnabled, setSfxEnabled] = useState<boolean>(() =>
+    stored("firefly-sfx", true),
+  );
+  const [shelfFriendFilter, setShelfFriendFilter] = useState<string>("all");
+  const [shelfFavOnly, setShelfFavOnly] = useState(false);
+
   const [job, setJob] = useState<Job | null>(null),
     [jobOpen, setJobOpen] = useState(false),
     [busy, setBusy] = useState(false),
     [error, setError] = useState(""),
     [token, setToken] = useState(""),
     [selected, setSelected] = useState<string[]>([]),
-    [uploading, setUploading] = useState(false),
-    [settings, setSettings] = useState<Record<string, unknown> | null>(null);
-  const [flowers, setFlowers] = useState<string[]>(
+    [uploading, setUploading] = useState(false);
+  const [flowers, setFlowers] = useState<string[]>(() =>
     stored("firefly-flowers", []),
   );
-  const [characterVoice, setCharacterVoice] = useState(
+  const [sparks, setSparks] = useState<string[]>(() => getSparks());
+  const [readingProgress, setReadingProgress] = useState<
+    Record<string, number>
+  >(() => stored("firefly-progress-v1", {}));
+  const [favorites, setFavorites] = useState<string[]>(() =>
+    stored("firefly-favorites-v1", []),
+  );
+  const [characterVoice, setCharacterVoice] = useState<boolean>(() =>
     stored("firefly-character-voice", true),
   );
   const [readiness, setReadiness] = useState<DemoReadiness | null>(null),
@@ -95,6 +126,7 @@ export default function App() {
       run: () => void;
     } | null>(null),
     [pollError, setPollError] = useState("");
+
   const starting = useRef(false),
     generation = useRef(0),
     opening = useRef<AbortController | null>(null),
@@ -107,22 +139,26 @@ export default function App() {
   const [guidanceClips, setGuidanceClips] = useState<
     Record<string, { file: string; duration: number }>
   >({});
+
+  const ui = getUi(locale);
+
   const headers = () => ({
     "Content-Type": "application/json",
     ...(token ? { "X-Admin-Token": token } : {}),
   });
+
   async function refresh(signal?: AbortSignal) {
     setRefreshing(true);
     try {
       const [w, h, p, l] = await Promise.all([
-        api<World>("/api/world", { signal }),
-        api<Health>("/api/health", { signal }),
-        api<Photo[]>("/api/photos", { signal }),
-        api<LibraryBook[]>("/api/library", { signal }),
+        api<World>("/api/world", { signal }, locale),
+        api<Health>("/api/health", { signal }, locale),
+        api<Photo[]>("/api/photos", { signal }, locale),
+        api<LibraryBook[]>("/api/library", { signal }, locale),
       ]);
       const ready =
         h.mode === "demo"
-          ? await api<DemoReadiness>("/api/demo/readiness", { signal })
+          ? await api<DemoReadiness>("/api/demo/readiness", { signal }, locale)
           : null;
       if (signal?.aborted) return;
       setWorld(w);
@@ -134,23 +170,27 @@ export default function App() {
       if (!signal?.aborted) setRefreshing(false);
     }
   }
+
   function refreshWithRecovery() {
     setError("");
     setRecovery(null);
     void refresh().catch((e) => {
-      setError(e.message);
-      setRecovery({ label: "Tải lại khu vườn", run: refreshWithRecovery });
+      setError((e as Error).message);
+      setRecovery({ label: ui.errors.reloadGarden, run: refreshWithRecovery });
     });
   }
+
   useEffect(() => {
     const controller = new AbortController();
     void refresh(controller.signal).catch((e) => {
       if (controller.signal.aborted) return;
-      setError(e.message);
-      setRecovery({ label: "Tải lại khu vườn", run: refreshWithRecovery });
+      setError((e as Error).message);
+      setRecovery({ label: ui.errors.reloadGarden, run: refreshWithRecovery });
     });
     void api<Record<string, { file: string; duration: number }>>(
       "/narration/guidance.json",
+      { signal: controller.signal },
+      locale,
     )
       .then(setGuidanceClips)
       .catch(() => {});
@@ -159,29 +199,110 @@ export default function App() {
       opening.current?.abort();
       submission.current?.abort();
       stopGuidance();
+      soundscape.stopAmbience();
     };
   }, []);
+
+  useEffect(() => {
+    if (view !== "reader") {
+      soundscape.stopAmbience();
+      setAmbienceOn(false);
+    }
+  }, [view]);
+
   useEffect(() => {
     save("firefly-locale", locale);
+    document.documentElement.lang = locale;
   }, [locale]);
+
   useEffect(() => {
     save("firefly-guidance-sound", sound);
     if (!sound) stopGuidance();
   }, [sound]);
+
+  useEffect(() => {
+    save("firefly-bedtime", bedtime);
+  }, [bedtime]);
+
+  useEffect(() => {
+    save("firefly-ambience-vol", ambienceVolume);
+    soundscape.setSettings({ volume: ambienceVolume });
+  }, [ambienceVolume]);
+
+  useEffect(() => {
+    save("firefly-sfx", sfxEnabled);
+    soundscape.setSettings({ sfxEnabled });
+  }, [sfxEnabled]);
+
+  useEffect(() => {
+    if (!languages) return;
+    const closeMenu = (e: MouseEvent) => {
+      if (!(e.target as HTMLElement)?.closest(".language-menu")) {
+        setLanguages(false);
+      }
+    };
+    window.addEventListener("mousedown", closeMenu);
+    return () => window.removeEventListener("mousedown", closeMenu);
+  }, [languages]);
+
+  function toggleAmbience() {
+    if (ambienceOn) {
+      soundscape.stopAmbience();
+      setAmbienceOn(false);
+    } else {
+      soundscape.setSettings({ volume: ambienceVolume, sfxEnabled });
+      soundscape.startAmbience();
+      setAmbienceOn(true);
+    }
+  }
+
+  function toggleBedtime() {
+    setBedtime((b) => !b);
+  }
+
+  function handlePageSaved(bookId: string, pageIndex: number) {
+    setReadingProgress((prev) => {
+      if (prev[bookId] === pageIndex) return prev;
+      const next = { ...prev, [bookId]: pageIndex };
+      save("firefly-progress-v1", next);
+      return next;
+    });
+  }
+
+  function handleAwardSpark(sparkId: string) {
+    const res = awardSpark(sparkId);
+    if (res.added) {
+      setSparks(res.next);
+      soundscape.playSparkChime();
+    }
+  }
+
+  function toggleFavorite(bookId: string) {
+    setFavorites((prev) => {
+      const next = prev.includes(bookId)
+        ? prev.filter((id) => id !== bookId)
+        : [...prev, bookId];
+      save("firefly-favorites-v1", next);
+      return next;
+    });
+  }
+
   function stopGuidance() {
     guidanceAudio.current?.pause();
     guidanceAudio.current = null;
   }
-  function say(text: string) {
+
+  function say(viKey: string) {
     stopGuidance();
-    if (currentView.current === "reader") return;
-    const clip = guidanceClips[text];
+    if (currentView.current === "reader" || locale !== "vi") return;
+    const clip = guidanceClips[viKey];
     if (sound && clip) {
       const audio = new Audio(clip.file);
       guidanceAudio.current = audio;
       void audio.play().catch(() => {});
     }
   }
+
   function friends() {
     setView("home");
     setGuide(true);
@@ -198,31 +319,38 @@ export default function App() {
     );
     setTimeout(() => say("Chạm vào một người bạn nhé."), 150);
   }
+
   function finishIntro() {
     setIntro(null);
+    save("firefly-intro-seen", true);
     stopGuidance();
     friends();
   }
+
+  function start() {
+    if (stored("firefly-intro-seen", false)) friends();
+    else setIntro(0);
+  }
+
   useEffect(() => {
     if (intro === null) return;
-    say(INTRO[intro][1]);
+    const clipKey = INTRO_GUIDANCE_CLIPS[intro];
+    if (clipKey) say(clipKey);
     const t = setTimeout(
       () => {
         if (intro < 2) setIntro(intro + 1);
         else finishIntro();
       },
-      sound
-        ? Math.max(
-            6500,
-            (guidanceClips[INTRO[intro][1]]?.duration || 0) * 1000 + 650,
-          )
+      sound && locale === "vi" && clipKey
+        ? Math.max(6500, (guidanceClips[clipKey]?.duration || 0) * 1000 + 650)
         : 6500,
     );
     return () => {
       clearTimeout(t);
       stopGuidance();
     };
-  }, [intro, sound]);
+  }, [intro, sound, locale]);
+
   async function openBook(id: string, allowed: () => boolean = () => true) {
     stopGuidance();
     opening.current?.abort();
@@ -232,26 +360,58 @@ export default function App() {
     setRecovery(null);
     setBusy(true);
     try {
-      const b = await api<Book>("/api/books/" + id, {
-        signal: controller.signal,
-      });
+      const b = await api<Book>(
+        "/api/books/" + id,
+        { signal: controller.signal },
+        locale,
+      );
       if (controller.signal.aborted || !allowed()) return;
       setBook(b);
+      const titles = Object.fromEntries(
+        Object.entries(b.stories).map(([language, story]) => [
+          language,
+          story.title,
+        ]),
+      );
+      const savedBook: LibraryBook = {
+        id: b.id,
+        main_id: b.result.main_id,
+        supporting_id: b.result.supporting_id,
+        mode: b.result.mode,
+        title: titles[locale] || titles.en || Object.values(titles)[0],
+        titles,
+        languages: Object.keys(b.stories),
+        image: b.files_url + b.result.character_file,
+        species: b.result.scan.species,
+        color: b.result.scan.color,
+        pages_count: (b.stories[locale] || b.stories.en).pages.length,
+        character_name: b.world?.characters.find(
+          (actor) => actor.id === b.result.main_id,
+        )?.given_name,
+      };
+      setLibrary((current) => [
+        savedBook,
+        ...current.filter((entry) => entry.id !== b.id),
+      ]);
+      save("firefly-last-book-v1", b.id);
       setView("reader");
       setJobOpen(false);
       setDemoChoice(null);
       setAdult(false);
-      setInspect(false);
       setCompleted(false);
       window.scrollTo({ top: 0 });
     } catch (e) {
       if (controller.signal.aborted) return;
       setError((e as Error).message);
-      setRecovery({ label: "Thử mở lại sách", run: () => void openBook(id) });
+      setRecovery({
+        label: ui.errors.reopenBook,
+        run: () => void openBook(id),
+      });
     } finally {
       if (opening.current === controller) setBusy(false);
     }
   }
+
   async function openDemo(ids: string[]) {
     if (starting.current) return;
     starting.current = true;
@@ -261,7 +421,11 @@ export default function App() {
     setError("");
     setRecovery(null);
     try {
-      const ready = await api<DemoReadiness>("/api/demo/readiness");
+      const ready = await api<DemoReadiness>(
+        "/api/demo/readiness",
+        undefined,
+        locale,
+      );
       setReadiness(ready);
       const match =
         ids.length === 1 &&
@@ -275,7 +439,7 @@ export default function App() {
     } catch (e) {
       setError((e as Error).message);
       setRecovery({
-        label: "Kiểm tra lại sách mẫu",
+        label: ui.errors.recheckDemo,
         run: () => void openDemo(ids),
       });
     } finally {
@@ -284,6 +448,7 @@ export default function App() {
       setBusy(false);
     }
   }
+
   async function makeBook(ids: string[]) {
     stopGuidance();
     if (starting.current || !ids.length) return;
@@ -310,24 +475,29 @@ export default function App() {
     setJobOpen(true);
     setBusy(true);
     try {
-      const j = await api<Job>("/api/jobs", {
-        method: "POST",
-        headers: headers(),
-        body: JSON.stringify({ photo_ids: ids }),
-        signal: controller.signal,
-      });
+      const j = await api<Job>(
+        "/api/jobs",
+        {
+          method: "POST",
+          headers: headers(),
+          body: JSON.stringify({ photo_ids: ids }),
+          signal: controller.signal,
+        },
+        locale,
+      );
       setJob(j);
       setAdult(false);
     } catch (e) {
       if (controller.signal.aborted) return;
       setError((e as Error).message);
-      setRecovery({ label: "Thử tạo lại", run: () => void makeBook(ids) });
+      setRecovery({ label: ui.errors.retryJob, run: () => void makeBook(ids) });
       setJobOpen(false);
     } finally {
       setBusy(false);
       starting.current = false;
     }
   }
+
   function chooseFriend(id: string) {
     setChosenFriend(id);
     if (!health) {
@@ -336,11 +506,9 @@ export default function App() {
     }
     const photo = photos.find((p) => p.main_id === id && p.show_in_picker);
     if (photo) void makeBook([photo.id]);
-    else
-      setError(
-        "Ảnh của bạn nhỏ đang được chuẩn bị. Bé thử một người bạn khác nhé.",
-      );
+    else setError(ui.photoPreparing);
   }
+
   useEffect(() => {
     if (!job || !["queued", "running"].includes(job.status) || pollError)
       return;
@@ -349,9 +517,11 @@ export default function App() {
     let timer: ReturnType<typeof setTimeout>;
     async function poll() {
       try {
-        const next = await api<Job>("/api/jobs/" + job!.id, {
-          signal: controller.signal,
-        });
+        const next = await api<Job>(
+          "/api/jobs/" + job!.id,
+          { signal: controller.signal },
+          locale,
+        );
         if (controller.signal.aborted || generation.current !== epoch) return;
         setJob(next);
         if (next.status === "complete") {
@@ -377,13 +547,16 @@ export default function App() {
       clearTimeout(timer);
     };
   }, [job?.id, job?.status, pollError]);
+
   function finishBook() {
     if (!book) return;
     const next = [...new Set([...flowers, book.id])];
     setFlowers(next);
     save("firefly-flowers", next);
+    handleAwardSpark(`finish:${book.id}`);
     setCompleted(true);
   }
+
   async function upload(files: FileList | null) {
     if (!files?.length) return;
     setUploading(true);
@@ -392,11 +565,15 @@ export default function App() {
       for (const file of Array.from(files).slice(0, 10)) {
         const body = new FormData();
         body.append("file", file);
-        const row = await api<Photo>("/api/uploads", {
-          method: "POST",
-          headers: token ? { "X-Admin-Token": token } : {},
-          body,
-        });
+        const row = await api<Photo>(
+          "/api/uploads",
+          {
+            method: "POST",
+            headers: token ? { "X-Admin-Token": token } : {},
+            body,
+          },
+          locale,
+        );
         ids.push(row.id);
       }
       await refresh();
@@ -407,15 +584,30 @@ export default function App() {
       setUploading(false);
     }
   }
-  function adultOpen(section: "family" | "technical" = "family") {
-    setAdultTab(section);
+
+  function adultOpen() {
     setAdult(true);
-    void api<Record<string, unknown>>("/api/settings")
-      .then(setSettings)
-      .catch((e) => setError(e.message));
   }
+
+  const filteredLibrary = useMemo(() => {
+    return library.filter((item) => {
+      if (
+        shelfFriendFilter !== "all" &&
+        item.main_id !== shelfFriendFilter &&
+        !item.id.includes("festival-all-stars")
+      ) {
+        return false;
+      }
+      if (shelfFavOnly && !favorites.includes(item.id)) {
+        return false;
+      }
+      return true;
+    });
+  }, [library, shelfFriendFilter, shelfFavOnly, favorites]);
+
   const activeFriend =
     FRIENDS.find((f) => f.id === book?.result.main_id) || FRIENDS[0];
+  const activeFriendDisplay = friendMeta(activeFriend.id, locale);
   const terminal = !!job && !["queued", "running"].includes(job.status);
   const readyResult = job?.summary?.photos.find((p) => p.status === "complete");
   const unknown = job?.summary?.photos.some(
@@ -424,26 +616,54 @@ export default function App() {
   const demoOptions = (readiness?.photos || []).filter(
     (p) => p.status === "ready" && p.book_id,
   );
-  const pendingBonuses = Object.keys(book?.result.bonus_failures ?? {});
+
+  if (view === "welcome" || view === "scan") {
+    return (
+      <PhotoJourney
+        locale={locale}
+        onLocale={setLocale}
+        profile={childProfile}
+        onProfile={(next) => {
+          setChildProfile(next);
+          save("firefly-child-profile-v1", next);
+        }}
+        photos={photos}
+        onOpenBook={openBook}
+        opening={busy}
+        openError={error}
+        onRetryOpen={recovery?.run}
+        onClearOpenError={() => {
+          setError("");
+          setRecovery(null);
+        }}
+        onDemo={() => setView("home")}
+      />
+    );
+  }
+
   return (
-    <div className={"firefly-shell view-" + view}>
+    <div
+      className={
+        "firefly-shell view-" + view + (bedtime ? " bedtime-shell" : "")
+      }
+    >
       <a className="skip-link" href="#main-content">
-        Đến nội dung
+        {ui.skipToContent}
       </a>
       <header className="site-header">
         <div className="nav-inner">
           <button
             className="brand-button"
-            aria-label="Về khu vườn"
+            aria-label={ui.navGarden}
             onClick={() => {
               setView("home");
               setBook(null);
               window.scrollTo({ top: 0 });
             }}
           >
-            <Brand />
+            <Brand locale={locale} />
           </button>
-          <nav aria-label="Điều hướng chính">
+          <nav aria-label={ui.navAria}>
             <button
               className={view === "home" ? "active" : ""}
               onClick={() => {
@@ -451,7 +671,18 @@ export default function App() {
                 setBook(null);
               }}
             >
-              Khu vườn
+              {ui.navGarden}
+            </button>
+            <button
+              className="new-story-entry"
+              onClick={() => {
+                setView("scan");
+                setBook(null);
+                window.scrollTo({ top: 0 });
+              }}
+            >
+              <Camera size={16} />
+              <span>{ui.navScan}</span>
             </button>
             <button
               className={view === "shelf" ? "active" : ""}
@@ -461,14 +692,14 @@ export default function App() {
                 window.scrollTo({ top: 0 });
               }}
             >
-              Tủ sách của bé
+              {ui.navShelf}
             </button>
           </nav>
           <div className="nav-tools">
             <div className="language-menu">
               <button
                 className="language-button"
-                aria-label="Chọn ngôn ngữ truyện"
+                aria-label={ui.languageAria}
                 aria-expanded={languages}
                 onClick={() => setLanguages(!languages)}
               >
@@ -496,51 +727,82 @@ export default function App() {
             </div>
             <button
               className="icon-button guidance-sound"
-              aria-label={sound ? "Tắt lời hướng dẫn" : "Bật lời hướng dẫn"}
-              title={sound ? "Tắt lời hướng dẫn" : "Bật lời hướng dẫn"}
+              aria-label={sound ? ui.soundOnAria : ui.soundOffAria}
+              title={sound ? ui.soundOnAria : ui.soundOffAria}
               aria-pressed={sound}
               onClick={() => setSound(!sound)}
             >
               {sound ? <Volume2 size={19} /> : <VolumeX size={19} />}
             </button>
+            <button
+              className={
+                "icon-button bedtime-toggle " + (bedtime ? "active" : "")
+              }
+              aria-label={bedtime ? ui.bedtimeOnAria : ui.bedtimeOffAria}
+              title={bedtime ? ui.bedtimeOnAria : ui.bedtimeOffAria}
+              aria-pressed={bedtime}
+              onClick={toggleBedtime}
+            >
+              <Moon size={18} />
+            </button>
             <span className="nav-divider" />
             <button
               className="adult-entry"
-              aria-label="Dành cho người lớn"
+              aria-label={ui.adultAria}
               onClick={() => adultOpen()}
             >
               <Settings size={19} />
-              <span>Người lớn</span>
+              <span>{ui.adultButton}</span>
             </button>
           </div>
         </div>
       </header>
+
       <div id="main-content" tabIndex={-1}>
         {view === "reader" && book ? (
           <Reader
             key={book.id}
             book={book}
-            world={world}
+            world={book.world || world}
             locale={locale}
             onExit={() => {
               setView("home");
               setBook(null);
             }}
             onComplete={finishBook}
-            onInspect={() => setInspect(true)}
             onError={setError}
             characterVoice={characterVoice}
-            suspended={adult || inspect || intro !== null || completed}
+            ambienceOn={ambienceOn}
+            bedtime={bedtime}
+            onToggleAmbience={toggleAmbience}
+            onToggleBedtime={toggleBedtime}
+            onPageSaved={handlePageSaved}
+            onAwardSpark={handleAwardSpark}
+            initialPage={readingProgress[book.id] || 0}
+            suspended={adult || intro !== null || completed}
           />
         ) : view === "home" ? (
           <Home
             library={library}
+            locale={locale}
             demo={health?.mode === "demo"}
             demoReady={demoOptions.map((p) => p.main_id || "")}
             guide={guide}
-            onStart={() => setIntro(0)}
+            bedtime={bedtime}
+            sparksCount={sparks.length}
+            childProfile={childProfile}
+            onAwardSpark={handleAwardSpark}
+            onStart={start}
             onFriend={chooseFriend}
             onOpen={(id) => void openBook(id)}
+            onOpenScan={() => {
+              setView("scan");
+              window.scrollTo({ top: 0 });
+            }}
+            onEditProfile={() => {
+              setView("welcome");
+              window.scrollTo({ top: 0 });
+            }}
             onShelf={() => {
               setView("shelf");
               window.scrollTo({ top: 0 });
@@ -552,80 +814,162 @@ export default function App() {
           <main className="section shelf-page">
             <button className="text-button" onClick={() => setView("home")}>
               <ArrowLeft size={17} />
-              Về khu vườn
+              {ui.shelfBack}
             </button>
             <div className="shelf-heading">
-              <h1>Tủ sách của bé</h1>
-              <p>Một cuộc phiêu lưu, một bông hoa nhỏ trong vườn.</p>
+              <div className="shelf-heading-row">
+                <h1>{ui.shelfTitle}</h1>
+                <div
+                  className="spark-counter"
+                  aria-label={ui.sparkLabel(sparks.length)}
+                >
+                  <Sparkles size={17} aria-hidden="true" />
+                  <span>{ui.sparkLabel(sparks.length)}</span>
+                </div>
+              </div>
+              <p>{ui.shelfSubtitle}</p>
             </div>
+
             <div className="memory-garden">
               <span>
                 <Leaf size={19} />
-                Khu vườn kỷ niệm
+                {ui.shelfMemoryGarden}
               </span>
+              {flowers.length > 0 && (
+                <p className="memory-garden-count">
+                  {ui.shelfMemoryHint(flowers.length)}
+                </p>
+              )}
               <div>
                 {flowers.length ? (
-                  flowers.map((id) => (
-                    <button
-                      className="memory-flower"
-                      key={id}
-                      aria-label="Mở lại câu chuyện đã nghe"
-                      onClick={() => void openBook(id)}
-                    >
-                      <Flower2 size={45} />
-                      <Leaf size={14} />
-                      <small>
-                        {library.find((b) => b.id === id)?.title ||
-                          "Một kỷ niệm đẹp"}
-                      </small>
-                    </button>
-                  ))
+                  flowers.map((id) => {
+                    const matched = library.find((b) => b.id === id);
+                    const flowerTitle =
+                      matched?.titles?.[locale] ||
+                      matched?.titles?.vi ||
+                      matched?.title ||
+                      ui.shelfCompletedBadge;
+                    return (
+                      <button
+                        className="memory-flower"
+                        key={id}
+                        aria-label={flowerTitle}
+                        onClick={() => void openBook(id)}
+                      >
+                        <Flower2 size={45} />
+                        <Leaf size={14} />
+                        <small>{flowerTitle}</small>
+                      </button>
+                    );
+                  })
                 ) : (
-                  <p>
-                    Nghe hết một cuốn sách, bé sẽ gieo được bông hoa đầu tiên.
-                  </p>
+                  <p>{ui.shelfMemoryEmpty}</p>
                 )}
               </div>
             </div>
-            {library.length ? (
-              <StoryCards books={library} onOpen={(id) => void openBook(id)} />
+
+            {library.length > 0 && (
+              <div className="shelf-filters" aria-label={ui.shelfFilterAll}>
+                <button
+                  type="button"
+                  className={
+                    "filter-chip " +
+                    (shelfFriendFilter === "all" && !shelfFavOnly
+                      ? "active"
+                      : "")
+                  }
+                  onClick={() => {
+                    setShelfFriendFilter("all");
+                    setShelfFavOnly(false);
+                  }}
+                >
+                  {ui.shelfFilterAll}
+                </button>
+                {FRIENDS.map((f) => {
+                  const fm = friendMeta(f.id, locale);
+                  return (
+                    <button
+                      type="button"
+                      key={f.id}
+                      className={
+                        "filter-chip " +
+                        (shelfFriendFilter === f.id ? "active" : "")
+                      }
+                      onClick={() =>
+                        setShelfFriendFilter((cur) =>
+                          cur === f.id ? "all" : f.id,
+                        )
+                      }
+                    >
+                      {fm.name}
+                    </button>
+                  );
+                })}
+                <button
+                  type="button"
+                  className={"filter-chip " + (shelfFavOnly ? "active" : "")}
+                  onClick={() => setShelfFavOnly((v) => !v)}
+                >
+                  <Heart size={15} />
+                  {ui.shelfFavoritesOnly}
+                </button>
+              </div>
+            )}
+
+            {filteredLibrary.length ? (
+              <StoryCards
+                books={filteredLibrary}
+                locale={locale}
+                progress={readingProgress}
+                favorites={favorites}
+                completedIds={flowers}
+                onToggleFavorite={toggleFavorite}
+                onOpen={(id) => void openBook(id)}
+              />
             ) : (
               <div className="empty-state">
                 <BookOpen size={40} />
-                <p>Mình cùng tạo cuốn sách đầu tiên nhé!</p>
-                <button className="button primary" onClick={friends}>
-                  Chọn một người bạn
+                <p>{ui.shelfEmptyTitle}</p>
+                <button
+                  className="button primary"
+                  onClick={() => {
+                    if (library.length) {
+                      setShelfFriendFilter("all");
+                      setShelfFavOnly(false);
+                    } else {
+                      start();
+                    }
+                  }}
+                >
+                  {library.length ? ui.shelfFilterAll : ui.shelfEmptyCta}
                 </button>
               </div>
             )}
           </main>
         )}
       </div>
+
       <footer className="site-footer">
-        <Brand small />
-        <span>Mỗi trang sách, một kỷ niệm nhỏ.</span>
-        <button onClick={() => adultOpen("technical")}>
-          <ShieldCheck size={16} />
-          Kiểm tra kỹ thuật
-        </button>
+        <Brand small locale={locale} />
+        <span>{ui.footerTagline}</span>
       </footer>
+
       {(busy || refreshing) && !jobOpen && (
         <div className="book-opening" role="status" aria-live="polite">
           {busy && <img src={friendSprite(chosenFriend)} alt="" />}
           <div>
             <strong>
               {refreshing
-                ? "Đang tải khu vườn…"
+                ? ui.loadingGarden
                 : readinessCheck
-                  ? "Đang kiểm tra sách mẫu…"
-                  : "Đang mở cuốn sách…"}
+                  ? ui.loadingCheckDemo
+                  : ui.loadingBook}
             </strong>
-            {busy && health?.mode === "demo" && (
-              <p>Truyện và giọng đọc đã được chuẩn bị trước.</p>
-            )}
+            {busy && <p>{ui.loadingSubDemo}</p>}
           </div>
         </div>
       )}
+
       {error && (
         <div className="toast" role="alert">
           <span>{error}</span>
@@ -644,7 +988,7 @@ export default function App() {
           )}
           <button
             className="icon-button"
-            aria-label="Đóng thông báo"
+            aria-label={ui.dismissToast}
             onClick={() => {
               setError("");
               setRecovery(null);
@@ -654,6 +998,7 @@ export default function App() {
           </button>
         </div>
       )}
+
       {job && !jobOpen && view !== "reader" && (
         <button
           className="job-return button secondary"
@@ -662,22 +1007,23 @@ export default function App() {
             setJobOpen(true);
           }}
         >
-          {terminal
-            ? "Xem kết quả cuốn sách"
-            : "Quay lại cuốn sách đang chuẩn bị"}
+          {terminal ? ui.jobReturnReady : ui.jobReturnBuilding}
         </button>
       )}
+
       {demoChoice && (
-        <Modal title="Sách mẫu có sẵn" onClose={() => setDemoChoice(null)}>
+        <Modal
+          title={ui.demoModalTitle}
+          closeLabel={ui.closeLabel}
+          onClose={() => setDemoChoice(null)}
+        >
           <div className="job-copy">
-            <h2>Chọn một cuốn sách đã sẵn sàng</h2>
-            <p>
-              Những cuốn sách này đã có truyện và giọng kể được chuẩn bị trước.
-            </p>
+            <h2>{ui.demoHeading}</h2>
+            <p>{ui.demoLead}</p>
             <p>
               {demoOptions.some((p) => demoChoice.includes(p.photo_id))
-                ? "Chọn sách mẫu bên dưới để nghe nhé."
-                : "Người bạn đã chọn chưa có đủ sách và giọng đọc offline. Mình có thể nghe cùng một người bạn khác nhé."}
+                ? ui.demoMatchFound
+                : ui.demoMatchMissing}
             </p>
             <div className="demo-options">
               {demoOptions.map((p) => (
@@ -688,16 +1034,14 @@ export default function App() {
                   onClick={() => void openBook(p.book_id!)}
                 >
                   <BookOpen size={19} />
-                  Mở sách mẫu{" "}
-                  {FRIENDS.find((f) => f.id === p.main_id)?.name || p.main_id}
+                  {ui.demoOpenBook(
+                    friendMeta(p.main_id || "bobo", locale).name ||
+                      p.main_id ||
+                      "",
+                  )}
                 </button>
               ))}
-              {!demoOptions.length && (
-                <p>
-                  Chưa tìm thấy sách nghe đầy đủ. Người lớn có thể kiểm tra tài
-                  nguyên mẫu.
-                </p>
-              )}
+              {!demoOptions.length && <p>{ui.demoNoneFound}</p>}
               <button
                 className="text-button"
                 onClick={() => {
@@ -705,42 +1049,52 @@ export default function App() {
                   refreshWithRecovery();
                 }}
               >
-                Kiểm tra lại sách mẫu
+                {ui.demoRecheck}
               </button>
             </div>
           </div>
         </Modal>
       )}
+
       {intro !== null && (
-        <Modal title="Chào mừng đến khu vườn" onClose={finishIntro} wide>
+        <Modal
+          title={ui.introModalTitle}
+          closeLabel={ui.closeLabel}
+          onClose={finishIntro}
+          wide
+        >
           <div className={"intro-scene scene-" + intro}>
             {intro === 0 ? (
               <img
                 className="intro-garden"
                 src="/art/garden.webp"
-                alt="Cổng vào khu vườn Đom Đóm"
+                alt={ui.introModalTitle}
               />
             ) : (
               <div className="intro-friends">
                 {FRIENDS.map((f) => (
-                  <img key={f.id} src={"/art/" + f.id + ".webp"} alt={f.name} />
+                  <img
+                    key={f.id}
+                    src={"/art/" + f.id + ".webp"}
+                    alt={friendMeta(f.id, locale).name}
+                  />
                 ))}
               </div>
             )}
             <span className="intro-spark">✦</span>
           </div>
           <div className="intro-copy">
-            <p className="eyebrow">CHÀO BÉ ĐẾN VỚI ĐOM ĐÓM</p>
-            <h2>{INTRO[intro][0]}</h2>
-            <p>{INTRO[intro][1]}</p>
+            <p className="eyebrow">{ui.introEyebrow}</p>
+            <h2>{ui.introSlides[intro]?.title}</h2>
+            <p>{ui.introSlides[intro]?.body}</p>
             <div className="intro-progress">
-              {INTRO.map((_, i) => (
+              {ui.introSlides.map((_, i) => (
                 <span key={i} className={i === intro ? "current" : ""} />
               ))}
             </div>
             <div className="intro-actions">
               <button className="text-button" onClick={finishIntro}>
-                Bỏ qua
+                {ui.introSkip}
               </button>
               <button
                 className="button primary"
@@ -748,16 +1102,18 @@ export default function App() {
                   intro < 2 ? setIntro(intro + 1) : finishIntro()
                 }
               >
-                {intro < 2 ? "Tiếp nào" : "Cùng vào khu vườn"}
+                {intro < 2 ? ui.introNext : ui.introEnter}
                 <ArrowRight size={18} />
               </button>
             </div>
           </div>
         </Modal>
       )}
+
       {jobOpen && (
         <Modal
-          title={terminal ? "Kết quả cuốn sách" : "Đang tạo cuốn sách"}
+          title={terminal ? ui.jobTitleDone : ui.jobTitleWorking}
+          closeLabel={ui.closeLabel}
           onClose={() => setJobOpen(false)}
         >
           <div className="job-picture">
@@ -768,33 +1124,23 @@ export default function App() {
                   "mimi") +
                 ".webp"
               }
-              alt="Người bạn đang chuẩn bị một cuốn sách"
+              alt={ui.jobTitleWorking}
             />
             <Sparkles size={26} />
           </div>
           <div className="job-copy">
             <h2>
               {pollError
-                ? "Chưa nhận được tiến trình"
+                ? ui.jobHeadingWaitError
                 : readyResult
-                  ? "Cuốn sách đã sẵn sàng"
+                  ? ui.jobHeadingReady
                   : terminal
                     ? unknown
-                      ? "Một người bạn mới lạ quá!"
-                      : "Cuốn sách chưa hoàn tất"
-                    : "Cuốn sách đang mở ra…"}
+                      ? ui.jobHeadingUnknown
+                      : ui.jobHeadingFailed
+                    : ui.jobHeadingBuilding}
             </h2>
-            <p>
-              {pollError
-                ? "Yêu cầu đã được gửi. Kiểm tra kết nối rồi xem lại tiến trình; không cần tạo yêu cầu mới."
-                : terminal && unknown && !readyResult
-                  ? "Khu vườn hiện kể chuyện cùng thỏ, mèo, chó, vịt và rùa. Mình thử một người bạn khác nhé."
-                  : terminal
-                    ? readyResult
-                      ? "Mình có thể mở sách ngay hoặc quay lại tủ sách."
-                      : "Các bước đã lưu vẫn được giữ. Người lớn có thể kiểm tra kết quả hoặc thử lại từ bước đã lưu."
-                    : "Bé ngồi thoải mái nhé. Khu vườn đang chuẩn bị câu chuyện của mình."}
-            </p>
+            <p>{ui.errors.generic}</p>
             <div className="job-status" role="status">
               {terminal || pollError ? (
                 <Leaf size={18} />
@@ -803,35 +1149,21 @@ export default function App() {
               )}
               <span>
                 {pollError
-                  ? "Đã tạm dừng kiểm tra kết nối"
+                  ? ui.jobHeadingWaitError
                   : terminal
                     ? readyResult
-                      ? "Đã chuẩn bị xong"
-                      : job?.status === "interrupted"
-                        ? "Đã gián đoạn"
-                        : "Chưa hoàn tất"
-                    : job?.photos[0]?.step?.startsWith("translate_")
-                      ? "Đang kể bằng bốn ngôn ngữ"
-                      : STAGES[job?.photos[0]?.step || ""] ||
-                        "Đang chuẩn bị những trang sách"}
+                      ? ui.jobHeadingReady
+                      : ui.jobHeadingFailed
+                    : ui.stages[job?.photos[0]?.step || ""] ||
+                      ui.jobHeadingBuilding}
               </span>
             </div>
-            {job?.summary &&
-              job.summary.photos.map((p) => (
-                <p className="job-result" key={p.id}>
-                  {p.status === "complete"
-                    ? "✓ Sẵn sàng"
-                    : p.status === "skipped_unknown"
-                      ? "Bạn nhỏ chưa có trong khu vườn"
-                      : "Chưa hoàn tất"}{" "}
-                </p>
-              ))}
             {job && ["failed", "interrupted"].includes(job.status) && (
               <button
                 className="button primary"
                 onClick={() => void makeBook(job.photo_ids)}
               >
-                Thử lại từ bước đã lưu
+                {ui.jobRetry}
                 <ArrowRight size={17} />
               </button>
             )}
@@ -840,7 +1172,7 @@ export default function App() {
                 className="button primary"
                 onClick={() => setPollError("")}
               >
-                Kiểm tra tiến trình lại
+                {ui.jobRecheckPoll}
               </button>
             )}
             {readyResult && (
@@ -848,42 +1180,33 @@ export default function App() {
                 className="button primary"
                 onClick={() => void openBook(readyResult.id)}
               >
-                Mở cuốn sách
+                {ui.jobOpenBook}
               </button>
             )}
             <button className="text-button" onClick={() => setJobOpen(false)}>
-              {terminal ? "Về khu vườn" : "Về khu vườn trong lúc chờ"}
+              {ui.jobBackGarden}
             </button>
           </div>
         </Modal>
       )}
+
       {adult && (
-        <Modal title="Dành cho người lớn" onClose={() => setAdult(false)} wide>
+        <Modal
+          title={ui.adultModalTitle}
+          closeLabel={ui.closeLabel}
+          onClose={() => setAdult(false)}
+          wide
+        >
           <div className="adult-header">
             <ShieldCheck size={28} />
-            <h2>Cùng bé mở một thế giới nhỏ</h2>
-            <p>
-              Ảnh riêng, ngôn ngữ mặc định và thông tin dành cho người chấm.
-            </p>
+            <h2>{ui.adultHeading}</h2>
+            <p>{ui.adultLead}</p>
           </div>
-          <div className="adult-tabs" aria-label="Khu vực người lớn">
-            <button
-              aria-pressed={adultTab === "family"}
-              onClick={() => setAdultTab("family")}
-            >
-              Gia đình
-            </button>
-            <button
-              aria-pressed={adultTab === "technical"}
-              onClick={() => setAdultTab("technical")}
-            >
-              Kiểm tra kỹ thuật
-            </button>
-          </div>
-          <div className="adult-grid" hidden={adultTab !== "family"}>
+
+          <div className="adult-grid">
             <div>
               <label className="field-label">
-                Ngôn ngữ của câu chuyện
+                {ui.adultLanguageLabel}
                 <select
                   value={locale}
                   onChange={(e) => setLocale(e.target.value)}
@@ -895,16 +1218,18 @@ export default function App() {
                   ))}
                 </select>
               </label>
-              <label className="toggle" style={{ marginBottom: 18 }}>
+
+              <label className="toggle" style={{ marginBottom: 14 }}>
                 <input
                   type="checkbox"
                   checked={sound}
                   onChange={(e) => setSound(e.target.checked)}
                 />
                 <span className="toggle-track" />
-                Bật lời hướng dẫn
+                {ui.adultGuideVoiceToggle}
               </label>
-              <label className="toggle" style={{ marginBottom: 18 }}>
+
+              <label className="toggle" style={{ marginBottom: 14 }}>
                 <input
                   type="checkbox"
                   checked={characterVoice}
@@ -914,34 +1239,79 @@ export default function App() {
                   }}
                 />
                 <span className="toggle-track" />
-                Nghe bằng giọng người bạn đồng hành
+                {ui.adultCharacterVoiceToggle}
               </label>
-              <p className="small-note">
-                <a href="/voices.html" target="_blank" rel="noreferrer">
-                  Nghe thử năm giọng nhân vật
-                </a>
+
+              <label className="toggle" style={{ marginBottom: 14 }}>
+                <input
+                  type="checkbox"
+                  checked={ambienceOn}
+                  onChange={toggleAmbience}
+                />
+                <span className="toggle-track" />
+                <Trees size={16} />
+                {ui.adultAmbienceToggle}
+              </label>
+
+              <label className="field-label" style={{ marginBottom: 14 }}>
+                {ui.adultAmbienceVolume} ({Math.round(ambienceVolume * 100)}%)
+                <input
+                  type="range"
+                  min={0.05}
+                  max={0.65}
+                  step={0.05}
+                  value={ambienceVolume}
+                  onChange={(e) => setAmbienceVolume(Number(e.target.value))}
+                />
+              </label>
+
+              <label className="toggle" style={{ marginBottom: 14 }}>
+                <input
+                  type="checkbox"
+                  checked={sfxEnabled}
+                  onChange={(e) => setSfxEnabled(e.target.checked)}
+                />
+                <span className="toggle-track" />
+                {ui.adultSfxToggle}
+              </label>
+
+              <label className="toggle" style={{ marginBottom: 18 }}>
+                <input
+                  type="checkbox"
+                  checked={bedtime}
+                  onChange={toggleBedtime}
+                />
+                <span className="toggle-track" />
+                <Moon size={16} />
+                {ui.adultBedtimeDefault}
+              </label>
+
+              <p className="small-note" style={{ display: "grid", gap: 6 }}>
+                <a href="/voice-studio.html">{ui.adultVoiceStudioLink}</a>
               </p>
+
               {health?.admin_token_required && (
                 <label className="field-label">
-                  Mã truy cập người lớn
+                  {ui.adultTokenLabel}
                   <input
                     type="password"
                     value={token}
                     autoComplete="off"
                     onChange={(e) => setToken(e.target.value)}
                   />
-                  <small>Mã chỉ giữ trong phiên đang mở.</small>
+                  <small>{ui.adultTokenHelp}</small>
                 </label>
               )}
+
               <label className="upload-box">
                 <Upload size={27} />
                 <strong>
-                  {uploading ? "Đang thêm ảnh…" : "Thêm ảnh của bé"}
+                  {uploading ? ui.adultUploadBusy : ui.adultUploadIdle}
                 </strong>
-                <span>JPEG, PNG hoặc WebP · tối đa 10 MB/ảnh</span>
+                <span>{ui.adultUploadSpec}</span>
                 <input
                   type="file"
-                  aria-label="Thêm ảnh của bé"
+                  aria-label={ui.adultUploadIdle}
                   accept="image/jpeg,image/png,image/webp"
                   multiple
                   disabled={uploading}
@@ -956,20 +1326,11 @@ export default function App() {
                   {error}
                 </p>
               )}
-              <p className="small-note">
-                Ảnh được lưu trên máy chạy ứng dụng và gửi đến nhà cung cấp AI
-                khi tạo truyện ở chế độ live. Nên dùng ảnh con vật, tránh ảnh
-                chứa thông tin cá nhân.
-              </p>
-              {health?.mode === "demo" && (
-                <p className="fixture-notice">
-                  Đang ở bản mẫu: ảnh tùy ý cần chế độ live. Không có cuộc gọi
-                  API trả phí trong bản mẫu.
-                </p>
-              )}
+              <p className="small-note">{ui.adultUploadPrivacy}</p>
             </div>
+
             <div>
-              <p className="field-label">Chọn ảnh để tạo tự động</p>
+              <p className="field-label">{ui.adultBatchLabel}</p>
               <div className="photo-picker">
                 {photos.map((p) => (
                   <label
@@ -998,243 +1359,53 @@ export default function App() {
                 onClick={() => void makeBook(selected)}
               >
                 {health?.mode === "demo"
-                  ? "Mở sách mẫu đã chuẩn bị"
-                  : `Tạo ${selected.length || ""} cuốn sách`}
+                  ? ui.adultBatchDemoCta
+                  : ui.adultBatchLiveCta(selected.length)}
                 <ArrowRight size={17} />
               </button>
-              <p className="small-note">
-                Mỗi ảnh chạy độc lập. Một ảnh lỗi không dừng cả nhóm.
-              </p>
+              <p className="small-note">{ui.adultBatchHint}</p>
             </div>
-          </div>
-          <div hidden={adultTab !== "technical"}>
-            {book && (
-              <button
-                className="button secondary"
-                onClick={() => {
-                  setAdult(false);
-                  setInspect(true);
-                }}
-              >
-                Xem bằng chứng cuốn sách đang mở
-              </button>
-            )}
-            <details className="technical-details" open>
-              <summary>Cấu hình và tình trạng hệ thống</summary>
-              <p>
-                Chế độ: <strong>{health?.mode}</strong> · OpenAI:{" "}
-                {health?.openai_configured
-                  ? "đã đặt biến môi trường"
-                  : "chưa đặt key trong .env"}
-              </p>
-              <p>
-                Key được đọc ở backend. Cấu hình hiện tại không chứng minh một
-                lần chạy AI thành công.
-              </p>
-              <pre>{JSON.stringify(settings, null, 2)}</pre>
-              {job && (
-                <>
-                  <p>Tiến trình gần nhất (thông tin kỹ thuật):</p>
-                  <pre>{JSON.stringify(job, null, 2)}</pre>
-                </>
-              )}
-            </details>
           </div>
         </Modal>
       )}
-      {inspect && book && (
-        <Modal
-          title="Thông tin cuốn sách"
-          onClose={() => setInspect(false)}
-          wide
-        >
-          <div className="adult-header">
-            <ShieldCheck size={27} />
-            <h2>{book.stories[locale]?.title}</h2>
-            <p>{book.result.provenance}</p>
-          </div>
-          {book.result.mode === "demo" && (
-            <p className="fixture-notice">
-              Đây là cốt truyện soạn sẵn và giọng đọc lưu trước. Nguồn giọng
-              đọc: {book.audio.provider}.
-              {book.character_audio
-                ? " Có bản đọc nhân vật riêng."
-                : " Cuốn này dùng bản đọc mẫu cố định."}
-              Đây không phải kết quả nhận diện ảnh hoặc sinh truyện AI mới.
-            </p>
-          )}
-          {presentationFor(book) && (
-            <p className="fixture-notice">
-              Mỹ thuật R2 do ImageGen tạo lúc phát triển: cảnh đầy đủ ở trang
-              4/6; các trang khác là chân dung biểu cảm. Hoạt cảnh Pip gồm bốn
-              frame siết vòng dây, không phải lip-sync hay bằng chứng sinh nhân
-              vật tự động từ ảnh.
-            </p>
-          )}
-          <div className="quality-grid">
-            <div>
-              <small>Nhận diện</small>
-              <strong>
-                {book.result.scan.species} · {book.result.scan.color}
-              </strong>
-              <span>
-                {book.result.mode === "demo"
-                  ? "Nhãn mẫu theo SHA, không phải dự đoán"
-                  : `Độ tin cậy tự báo cáo ${Math.round(book.result.scan.confidence * 100)}%`}
-              </span>
-            </div>
-            <div>
-              <small>Cấu trúc</small>
-              <strong>8 trang · 2 nhân vật</strong>
-              <span>
-                {new Set(book.stories.en.pages.map((p) => p.area_id)).size} khu
-                vực trong hành trình
-              </span>
-            </div>
-            <div>
-              <small>Ngôn ngữ & âm thanh</small>
-              <strong>
-                {Object.keys(book.stories).length} bản truyện ·{" "}
-                {
-                  new Set(
-                    book.audio.pages
-                      .filter((p) => p.file)
-                      .map((p) => p.language),
-                  ).size
-                }{" "}
-                bản đọc
-              </strong>
-              <span>{book.audio.provider}</span>
-            </div>
-          </div>
-          <details className="technical-details" open>
-            <summary>Kiểm tra, sửa lỗi và đối chiếu</summary>
-            {pendingBonuses.length ? (
-              <p>Cần kiểm tra thêm: {pendingBonuses.join(", ")}</p>
-            ) : null}
-            {Object.keys(book.quality).length ? (
-              Object.entries(book.quality).map(([lang, q]) => (
-                <p key={lang}>
-                  <strong>{lang}</strong> ·{" "}
-                  {q.passed ? "Đạt kiểm tra" : "Chưa đạt"} · {q.repairs} lần sửa
-                  ·{" "}
-                  <a
-                    href={book.files_url + `quality/${lang}/result.json`}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Xem báo cáo
-                  </a>
-                </p>
-              ))
-            ) : (
-              <p>Bản mẫu chưa chạy vòng đánh giá ngữ nghĩa bằng LLM.</p>
-            )}
-            {Object.entries(book.back_translations).map(([lang, b]) => (
-              <p key={lang}>
-                Dịch ngược {lang}: {b.differences.length} khác biệt được ghi
-                nhận ·{" "}
-                <a
-                  href={book.files_url + `back-translation/${lang}.json`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Xem đối chiếu
-                </a>
-              </p>
-            ))}
-            <p>
-              Timestamp:{" "}
-              {[...new Set(book.audio.pages.map((p) => p.timing_source))].join(
-                ", ",
-              )}
-              . Không chia đều thời lượng để giả lập karaoke.
-            </p>
-          </details>
-          <div className="artifact-links">
-            {book.result.timing_file ? (
-              <a
-                href={book.files_url + book.result.timing_file}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Báo cáo mốc từng từ
-              </a>
-            ) : null}
-            {book.result.animation_file && (
-              <a
-                href={book.files_url + book.result.animation_file}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Hoạt cảnh của pipeline
-              </a>
-            )}
-            <a
-              href={book.files_url + "scan.json"}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Scan JSON
-            </a>
-            <a
-              href={book.files_url + "illustration-prompts.json"}
-              target="_blank"
-              rel="noreferrer"
-            >
-              8 prompt minh họa
-            </a>
-            <a
-              href={book.files_url + "audio-manifest.json"}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Audio manifest
-            </a>
-            <a
-              href={book.files_url + "events.jsonl"}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Log các bước
-            </a>
-            <a
-              href={book.files_url + "viewer.html"}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Trình đọc độc lập
-            </a>
-            <a
-              className="button primary"
-              href={"/api/books/" + book.id + "/download"}
-            >
-              <Download size={17} />
-              Tải bộ kết quả ZIP
-            </a>
-          </div>
-        </Modal>
-      )}
+
       {completed && book && (
-        <Modal title="Một bông hoa vừa nở" onClose={() => setCompleted(false)}>
+        <Modal
+          title={ui.completionModalTitle}
+          closeLabel={ui.closeLabel}
+          onClose={() => setCompleted(false)}
+        >
           <div className="completion-art">
             <Flower2 size={93} />
             <img
-              src={
-                activeFriend.id === "bobo"
-                  ? "/art/r3/bobo-8.webp"
-                  : friendSprite(activeFriend.id, true)
+              className={
+                book.id.includes("festival-all-stars")
+                  ? "completion-ensemble"
+                  : undefined
               }
-              alt={activeFriend.name}
+              src={
+                book.id.includes("festival-all-stars") ||
+                !book.id.startsWith("sample-")
+                  ? `${book.files_url}${book.result.character_file || "character.png"}`
+                  : activeFriend.id === "bobo"
+                    ? "/art/r3/bobo-8.webp"
+                    : friendSprite(activeFriend.id, true)
+              }
+              alt={
+                !book.id.startsWith("sample-")
+                  ? book.world?.characters.find(
+                      (actor) => actor.id === book.result.main_id,
+                    )?.locales[locale]?.name || activeFriendDisplay.name
+                  : book.id.includes("festival-all-stars")
+                    ? ui.shelfAllStarsLine
+                    : activeFriendDisplay.name
+              }
             />
             <Sparkles size={26} />
           </div>
           <div className="completion-copy">
-            <h2>Một bông hoa vừa nở vì bé!</h2>
-            <p>
-              Câu chuyện của hai người bạn đã có một góc nhỏ trong khu vườn của
-              mình.
-            </p>
+            <h2>{ui.completionHeading}</h2>
+            <p>{ui.completionBody}</p>
             <button
               className="button primary"
               onClick={() => {
@@ -1244,7 +1415,7 @@ export default function App() {
                 window.scrollTo({ top: 0 });
               }}
             >
-              Ghé khu vườn kỷ niệm
+              {ui.completionGoShelf}
               <Flower2 size={18} />
             </button>
             <button
@@ -1255,7 +1426,7 @@ export default function App() {
                 setBook(null);
               }}
             >
-              Gặp thêm một người bạn
+              {ui.completionMeetAnother}
               <ArrowRight size={16} />
             </button>
           </div>

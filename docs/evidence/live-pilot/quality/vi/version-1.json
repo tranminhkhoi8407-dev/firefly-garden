@@ -1,0 +1,183 @@
+{
+  "title": "Lời chào dịu nhẹ của chiếc đèn lồng",
+  "language": "vi",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bắp bắt đầu ở cổng chào để cậu ấy có thể lắng nghe mọi âm thanh lạ trước khi cuộc đi dạo bắt đầu.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Ở Cổng Lá, Chó Bắp màu nâu với mặt nạ đen, mõm màu kem, tai dựng và đuôi cong đứng dưới những tán lá to. Cậu ấy lắng nghe thật kỹ và nghe thấy một tiếng leng keng rất nhỏ sâu trong Khu vườn Đom Đóm."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "Có mình giúp đây!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Leaf Gate, a welcoming wooden gate beneath broad leaves; the brown dog Bắp with black facial mask, white/cream muzzle blaze, upright ears, and curled tail stands alert and listening, expression curious and kind, pose upright with head tilted; no text.",
+      "pose": "standing alert with head tilted",
+      "expression": "curious and kind"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Bắp đi theo tiếng leng keng nhỏ dọc những viên đá bước chân đến Bãi Hoa vì âm thanh nghe dịu và an toàn để xem trước.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Chó Bắp chạy tới Bãi Hoa vì tiếng leng keng nghe rất nhẹ và an toàn. Cậu ấy đánh hơi gần những viên đá bước chân và thấy một quai đèn lồng thòng xuống quá thấp bên lối đi."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene in Flower Meadow with tiny flowers and smooth stepping stones; the brown dog Bắp with black mask, cream muzzle, upright ears, and curled tail sniffs near a hanging lantern loop that sits low, expression thoughtful, pose low and careful; no text.",
+      "pose": "sniffing near the stones",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Bắp và Píp đi tới Cầu Suối vì quai đèn lồng có vẻ đã trôi về hướng đó, và cây cầu vững vàng là đường đi an toàn bên con suối.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Họ đi tới Cầu Suối vì cái quai đã trôi về phía đó, và cây cầu vững chắc an toàn hơn con suối ướt bên dưới. Sóc Pip nhìn cái quai bị lỏng."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "pip",
+          "text": "Thắt nút nhỏ, giúp việc to!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge, a low wooden bridge over a shallow sparkling brook; the brown dog Bắp with black mask and curled tail watches beside Squirrel Pip, a small squirrel with a fluffy tail and little woven belt, as Pip peers at a loose lantern loop, expression focused; no text.",
+      "pose": "watching beside Pip",
+      "expression": "careful and focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Họ ở lại trên lối cầu vì đó là chỗ an toàn nhất để làm việc với dây leo mà không phải bước xuống suối.",
+      "skill_used_by": [
+        "pip",
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Sóc Pip buộc một vòng chắc bằng dây leo rụng, làm thành chỗ treo gọn cho chiếc đèn lồng. Chó Bắp lắng nghe tiếng leng keng nhẹ và gật đầu khi nó nghe vừa đúng."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge; Squirrel Pip ties a fallen vine into a secure loop while the brown dog Bắp with upright ears listens close to the lantern, both visible, expression calm and pleased, pose working together on the bridge rail; no text.",
+      "pose": "listening close while Pip ties",
+      "expression": "calm and pleased"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "Chiếc đèn lồng vẫn cần được nâng thêm một chút dịu dàng, nên họ đi lên Đồi Gió nơi lối đi thoáng và gió có thể giúp thử vòng treo thật an toàn.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Họ đi tới Đồi Gió vì bãi cỏ rộng và ngọn gió nhẹ có thể thử vòng treo an toàn. Chó Bắp lại lắng nghe và nghe chiếc đèn lồng chạm nhẹ phía trên cỏ."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill, a gentle grassy hill with fluttering leaves; the brown dog Bắp with black mask and curled tail stands listening toward a lantern above the grass, expression alert and helpful, pose guiding with one paw; no text.",
+      "pose": "guiding with one paw",
+      "expression": "alert and helpful"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "Họ ở lại trên ngọn đồi cỏ vì dây leo rụng ở đó dễ với tới, và sườn dốc nhẹ giúp công việc đơn giản và an toàn.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Sóc Pip lại dùng dây leo và nâng cái vòng cao hơn, chắc hơn một chút. Cuối cùng, chiếc đèn lồng nằm yên đúng chỗ, sáng và vững dưới những chiếc lá."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill; Squirrel Pip works on the vine while the brown dog Bắp watches, and the lantern now hangs higher and steady under the leaves, both visible, expression satisfied, pose finishing the repair; no text.",
+      "pose": "watching the finished repair",
+      "expression": "satisfied"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Họ đi tới Cây Đèn để tận hưởng chiếc đèn lồng đã được sửa, nơi ánh sáng ấm làm góc đọc sách thật ấm cúng và yên bình.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Ở Cây Đèn, ánh sáng ấm tràn đầy góc đọc sách. Chó Bắp mỉm cười với ánh sáng, và Sóc Pip nở nụ cười rạng rỡ bên cậu ấy trong sự yên tĩnh ấm áp."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "bobo",
+          "text": "Có mình giúp đây!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Lantern Tree, an old welcoming tree with warm lanterns and a reading nook; the brown dog Bắp with black mask, cream muzzle, upright ears, curled tail, and Squirrel Pip with fluffy tail stand together looking at the glowing lantern, expression joyful and cozy, pose smiling side by side; no text.",
+      "pose": "smiling side by side",
+      "expression": "joyful and cozy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "Họ quay về Cổng Lá theo chính con đường dễ đi trong vườn để kết thúc nơi cuộc phiêu lưu nhỏ đã bắt đầu.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Quay lại Cổng Lá, Sóc Pip cười tươi và nói cái nút nhỏ đã giúp rất nhiều. Chó Bắp vẫy đuôi cong, và khu vườn thật bình yên khi chiếc đèn lồng sáng an toàn phía sau họ."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "pip",
+          "text": "Thắt nút nhỏ, giúp việc to!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene back at Leaf Gate beneath broad leaves; the brown dog Bắp with black facial mask, cream muzzle, upright ears, and curled tail stands peacefully beside Squirrel Pip with fluffy tail and woven belt, both looking relaxed, expression happy and calm, pose resting after the walk; no text.",
+      "pose": "resting after the walk",
+      "expression": "happy and calm"
+    }
+  ]
+}

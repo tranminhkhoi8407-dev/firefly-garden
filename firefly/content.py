@@ -1,10 +1,12 @@
 from __future__ import annotations
 
 import re
+import shutil
+import uuid
 from pathlib import Path
 
 from .config import character
-from .models import BackTranslation, Issue, Outline, Review, Scan, Story
+from .models import BackTranslation, Issue, Outline, Page, Review, Scan, Story
 from .providers import TextProvider, prompt
 from .storage import write_json
 from .validation import validate_story
@@ -42,27 +44,6 @@ def story_characters(scan: Scan, world: dict, input_hash: str) -> tuple[dict, di
     return main, support
 
 
-def normalize_glossary(story: Story, cast: list[dict], locale: str, source: Story | None = None) -> Story:
-    normalized = story.model_copy(deep=True)
-    originals = {segment.id: segment for page in source.pages for segment in page.segments} if source else {}
-    for member in cast:
-        local = member["locales"][locale]
-        species = re.escape(local["species_noun"])
-        given = re.escape(member["given_name"])
-        name = re.compile(rf"(?<!\w)(?:{species}\s+)?{given}(?!\w)", re.IGNORECASE)
-        for page in normalized.pages:
-            for segment in page.segments:
-                segment.text = name.sub(lambda _: local["name"], segment.text)
-                original = originals.get(segment.id)
-                if (
-                    original
-                    and original.speaker == segment.speaker == member["id"]
-                    and original.text.strip() == member["locales"]["en"]["slogan"]
-                ):
-                    segment.text = local["slogan"]
-    return normalized
-
-
 def checked_story(
     story: Story,
     world: dict,
@@ -70,30 +51,55 @@ def checked_story(
     folder: Path,
     max_repairs: int,
     source: Story | None = None,
-    identity: tuple[str, str, str, str, str] | None = None,
 ) -> Story:
     folder.mkdir(parents=True, exist_ok=True)
+    previous = [file for file in folder.glob("*.json") if file.is_file()]
+    if previous:
+        archive = folder / "attempts" / uuid.uuid4().hex
+        archive.mkdir(parents=True)
+        for file in previous:
+            shutil.copy2(file, archive / file.name)
     # A translation may initially contain a wrong identity. Its repair target is
     # the English source, not the erroneous first translation.
     expected = source or story
-    identity = identity or (
-        story.language,
-        expected.main_id,
-        expected.supporting_id,
-        expected.species,
-        expected.color,
-    )
-    locale, main_id, supporting_id, species, color = identity
-    cast = [character(main_id, world), character(supporting_id, world)]
-    best_translation = None
+    identity = (story.language, expected.main_id, expected.supporting_id, expected.species, expected.color)
     for round_no in range(max_repairs + 1):
-        version = f"version-{round_no}.json"
-        write_json(folder / version, story.model_dump())
-        normalized = normalize_glossary(story, cast, locale, source)
-        if normalized != story:
-            story = normalized
-            version = f"normalized-{round_no}.json"
-            write_json(folder / version, story.model_dump())
+        write_json(folder / f"version-{round_no}.json", story.model_dump())
+
+        # Enforce only the exact configured name form, without deleting or inventing story events.
+        # Keep both the raw model version and normalized version for review.
+        def canonical_names(value):
+            for cid in [expected.main_id, expected.supporting_id]:
+                actor = character(cid, world)
+                noun = actor["locales"][story.language]["species_noun"]
+                full = actor["locales"][story.language]["name"]
+                pattern = re.compile(
+                    r"(?<!\w)(?:" + re.escape(noun) + r"\s+)?" + re.escape(actor["given_name"]) + r"(?!\w)",
+                    re.I,
+                )
+                value = pattern.sub(lambda match: full, value)
+            return value
+
+        story = story.model_copy(deep=True)
+        if source:
+            # Identity is code-owned translation metadata, never translated prose.
+            story.main_id, story.supporting_id = source.main_id, source.supporting_id
+            story.species, story.color = source.species, source.color
+        story.title = canonical_names(story.title)
+        for page in story.pages:
+            for segment in page.segments:
+                segment.text = canonical_names(segment.text)
+                if source:
+                    original = next((s for p in source.pages for s in p.segments if s.id == segment.id), None)
+                    if (
+                        original
+                        and original.speaker == segment.speaker
+                        and segment.speaker in {source.main_id, source.supporting_id}
+                    ):
+                        actor = character(segment.speaker, world)
+                        if original.text.strip() == actor["locales"][source.language]["slogan"]:
+                            segment.text = actor["locales"][story.language]["slogan"]
+        write_json(folder / f"normalized-{round_no}.json", story.model_dump())
         deterministic = validate_story(story, world, source)
         if (story.language, story.main_id, story.supporting_id, story.species, story.color) != identity:
             deterministic.append(
@@ -104,31 +110,32 @@ def checked_story(
                     group="accurate_consistent",
                 )
             )
-        review = None
-        if not deterministic:
-            instruction = (
-                prompt(
-                    "translation_review", world=world, source=source.model_dump(), story=story.model_dump()
-                )
-                if source
-                else prompt(
-                    "review",
-                    characters=cast,
-                    identity={"species": species, "color": color},
-                    areas=world["areas"],
-                    story=story.model_dump(),
-                )
+        instruction = (
+            prompt(
+                "translation_review",
+                characters=[character(expected.main_id, world), character(expected.supporting_id, world)],
+                rules=world["locale_rules"][story.language],
+                source=source.model_dump(),
+                story=story.model_dump(),
             )
-            review = provider.generate(instruction, Review, f"review_{locale}_{round_no}")
-        issues = deterministic + (review.issues if review else [])
+            if source
+            else prompt(
+                "review",
+                story=story.model_dump(),
+                characters=[character(expected.main_id, world), character(expected.supporting_id, world)],
+                identity={"species": expected.species, "color": expected.color},
+                areas=world["areas"],
+            )
+        )
+        review = provider.generate(instruction, Review, f"review_{story.language}_{round_no}")
+        issues = deterministic + review.issues
         # An internally contradictory critic never silently passes.
-        passed = not issues and review is not None and review.passed
+        passed = not issues and review.passed
         evidence = {
             "round": round_no,
-            "version": version,
             "passed": passed,
             "deterministic_issues": [i.model_dump() for i in deterministic],
-            "semantic_review": review.model_dump() if review else None,
+            "semantic_review": review.model_dump(),
             "kind": "live_review",
         }
         write_json(folder / f"review-{round_no}.json", evidence)
@@ -138,82 +145,90 @@ def checked_story(
                 {
                     "passed": True,
                     "repairs": round_no,
-                    "version": version,
+                    "version": f"normalized-{round_no}.json",
+                    "raw_version": f"version-{round_no}.json",
                     "review": f"review-{round_no}.json",
                 },
             )
             return story
-        if (
-            source
-            and review
-            and review.issues
-            and not any("safety" in f"{item.group} {item.code}".lower() for item in review.issues)
-            and (best_translation is None or len(review.issues) <= best_translation[0])
-        ):
-            best_translation = (len(review.issues), story, version, round_no, review.issues)
         if round_no == max_repairs:
-            if best_translation is not None:
-                _, readable, best_version, best_round, outstanding = best_translation
-                write_json(
-                    folder / "result.json",
-                    {
-                        "passed": False,
-                        "available_for_review": True,
-                        "repairs": round_no,
-                        "version": best_version,
-                        "review": f"review-{best_round}.json",
-                        "issues": [item.model_dump() for item in outstanding],
-                    },
-                )
-                return readable
             write_json(
                 folder / "result.json",
                 {
                     "passed": False,
                     "repairs": round_no,
                     "issues": [i.model_dump() for i in issues],
-                    "review_passed": review.passed if review else None,
+                    "review_passed": review.passed,
                 },
             )
             raise ValueError(
                 f"{story.language} quality checks failed after {max_repairs} repair rounds; see {folder.name}/result.json"
             )
         serialized = [i.model_dump() for i in issues] or [
-            {"code": "critic_rejected", "detail": review.notes if review else "", "page": 0}
+            {"code": "critic_rejected", "detail": review.notes, "page": 0}
         ]
+        if story.language == "en" and issues and all(i.code == "word_limit" for i in issues):
+            # Rewriting the full eight-page object often repeats an overlong page.
+            # Repair only the flagged page with a small context, then recheck the full story.
+            for number in sorted({i.page for i in issues}):
+                original = story.pages[number - 1]
+                replacement = provider.generate(
+                    prompt(
+                        "repair_page",
+                        page=original.model_dump(),
+                        characters=[
+                            character(expected.main_id, world),
+                            character(expected.supporting_id, world),
+                        ],
+                    ),
+                    Page,
+                    f"repair_en_{round_no + 1}_page_{number}",
+                )
+                # Keep the outline/illustration/speaker contract; accept only the revised prose.
+                if [(s.id, s.speaker) for s in replacement.segments] != [
+                    (s.id, s.speaker) for s in original.segments
+                ]:
+                    raise ValueError("Page repair changed segment IDs or speakers")
+                original.segments = replacement.segments
+            continue
         instruction = prompt("repair", issues=serialized, world=world, story=story.model_dump())
         if source:
             instruction += "\nPreserve the original English meaning. SOURCE:\n" + source.model_dump_json()
-        story = provider.generate(instruction, Story, f"repair_{locale}_{round_no + 1}")
+        story = provider.generate(instruction, Story, f"repair_{story.language}_{round_no + 1}")
     raise AssertionError("unreachable")
 
 
 def make_story(
     scan: Scan, main: dict, support: dict, world: dict, provider: TextProvider, folder: Path, config: dict
 ) -> Story:
-    common = dict(characters=[main, support], areas=world["areas"], species=scan.species, color=scan.color)
+    common = dict(
+        characters=[main, support],
+        areas=world["areas"],
+        species=scan.species,
+        color=scan.color,
+        reader_age=world.get("reader", {}).get("age", 6),
+        identity={
+            "main_id": main["id"],
+            "supporting_id": support["id"],
+            "language": "en",
+            "species": scan.species,
+            "color": scan.color,
+        },
+    )
     outline = provider.generate(
         prompt("outline", location=world["location"]["en"], **common), Outline, "outline_api"
     )
     write_json(folder / "outline.json", outline.model_dump())
-    identity = {
-        "language": "en",
-        "main_id": main["id"],
-        "supporting_id": support["id"],
-        "species": scan.species,
-        "color": scan.color,
-    }
-    story = provider.generate(
-        prompt("story", outline=outline.model_dump(), identity=identity, **common), Story, "story_api"
-    )
-    return checked_story(
-        story,
-        world,
-        provider,
-        folder / "quality/en",
-        config["max_repairs"],
-        identity=("en", main["id"], support["id"], scan.species, scan.color),
-    )
+    story = provider.generate(prompt("story", outline=outline.model_dump(), **common), Story, "story_api")
+    if (story.main_id, story.supporting_id, story.species, story.color, story.language) != (
+        main["id"],
+        support["id"],
+        scan.species,
+        scan.color,
+        "en",
+    ):
+        raise ValueError("Generated story changed the input identity or locale")
+    return checked_story(story, world, provider, folder / "quality/en", config["max_repairs"])
 
 
 def translate_story(
@@ -242,19 +257,13 @@ def translate_story(
         issues = validate_story(story, world, source)
         if issues:
             raise ValueError(f"Translation structural checks failed: {lang}")
+    if config["bonuses"]["back_translation"]:
+        back = provider.generate(
+            prompt("back_translate", language=lang, source=source.model_dump(), story=story.model_dump()),
+            BackTranslation,
+            f"back_translate_{lang}",
+        )
+        write_json(folder / f"back-translation/{lang}.json", back.model_dump())
+        if len(back.pages) != len(source.pages) or back.language != lang:
+            raise ValueError("Back-translation must preserve all pages and the target locale label")
     return story
-
-
-def back_translate_story(source: Story, story: Story, provider: TextProvider, destination: Path) -> None:
-    instruction = prompt("back_translate", source=source.model_dump(), story=story.model_dump())
-    for attempt in range(2):
-        back = provider.generate(instruction, BackTranslation, f"back_translate_{story.language}")
-        if len(back.pages) == len(source.pages) and all(page.strip() for page in back.pages):
-            back.language = story.language
-            write_json(destination, back.model_dump())
-            return
-        if attempt == 0:
-            instruction += (
-                f"\nReturn exactly {len(source.pages)} nonempty strings, one per source page in order."
-            )
-    raise ValueError("Back-translation page count mismatch")

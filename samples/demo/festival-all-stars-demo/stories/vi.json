@@ -1,0 +1,615 @@
+{
+  "title": "Đại Hội Đom Đóm & Bản Giao Hưởng Khu Vườn",
+  "language": "vi",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "all_friends",
+  "color": "golden",
+  "pages": [
+    {
+      "number": 1,
+      "part": "chapter_1",
+      "area_id": "flower_meadow",
+      "move_reason": "Journey milestone page 1",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Ở Bãi Hoa lung linh ánh hoàng hôn, Sóc Pip và Thỏ Mimi tìm thấy Chiếc Đèn Lồng Sao Băng chuẩn bị cho Lễ hội Đom Đóm hằng năm."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 1, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "chapter_1",
+      "area_id": "flower_meadow",
+      "move_reason": "Journey milestone page 2",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "pip",
+          "text": "Ôi không, tấm bản đồ bị gió cuốn bay rồi!"
+        },
+        {
+          "id": "p2s2",
+          "speaker": "narrator",
+          "text": "Một cơn gió mạnh thổi bay tấm bản đồ hội sang phiến đá trơn bên kia Cầu Suối róc rách. Dòng nước chảy xiết khiến Pip lo lắng."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 2, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "worried"
+    },
+    {
+      "number": 3,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 3",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "mimi",
+          "text": "Mình thử nhé!"
+        },
+        {
+          "id": "p3s2",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi nghiêng đôi tai dài, hít một hơi thật sâu rồi mỉm cười. Mimi biết dũng cảm là dám bước tới dù tim hơi đập thình thịch."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 3, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 4,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 4",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi nhún chân lấy đà. Bằng một cú bật nhảy nhẹ tênh và chuẩn xác, Mimi vượt qua mép nước và đáp êm xuống phiến đá rêu."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 4, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 5,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 5",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "mimi",
+          "text": "Tớ lấy được bản đồ rồi nè Pip ơi!"
+        },
+        {
+          "id": "p5s2",
+          "speaker": "narrator",
+          "text": "Mimi cẩn thận cuộn tấm bản đồ lại an toàn. Pip reo lên vỗ tay tán thưởng cú nhảy dũng cảm của người bạn thỏ trắng."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 5, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 6,
+      "part": "chapter_1",
+      "area_id": "brook_bridge",
+      "move_reason": "Journey milestone page 6",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Hai bạn cùng mỉm cười rạng rỡ. Lòng dũng cảm của Mimi đã thắp lên ngọn lửa tự tin đầu tiên cho hành trình lớn của khu vườn."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 6, mimi and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 7,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 7",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Mimi và Pip tiến lên Đồi Gió. Những ngọn cỏ lau dập dờn như sóng, mang theo một âm thanh vi vu ngắt quãng như tiếng sáo trúc vỡ."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 7, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "curious"
+    },
+    {
+      "number": 8,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 8",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Mèo Nori xuất hiện cùng chiếc kính lúp lá cây xinh xắn. Đôi mắt vàng tinh anh của Nori chăm chú nhìn từng gợn cỏ nghiêng và dấu vết nhỏ."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 8, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 9,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 9",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "nori",
+          "text": "Để mình xem nào!"
+        },
+        {
+          "id": "p9s2",
+          "speaker": "narrator",
+          "text": "Nori vẫy chiếc đuôi cam mềm mại: Mỗi tiếng động trong vườn đều kể một câu chuyện bí mật nếu ta quan sát kỹ!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 9, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "greeting",
+      "expression": "curious"
+    },
+    {
+      "number": 10,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 10",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "narrator",
+          "text": "Nhờ quan sát tinh tế, Nori nhận ra những hạt phấn hoa phát quang bị cuốn vào một ống trúc rỗng kẹt giữa hốc đá hình xoắn ốc."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 10, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 11,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 11",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Đó chính là Kèn Gió Thần Kỳ – nhạc cụ tạo nên khúc nhạc mở màn đêm hội, nhưng đang bị nghẽn bởi một chiếc lá phong khô."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 11, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "hopeful"
+    },
+    {
+      "number": 12,
+      "part": "chapter_2",
+      "area_id": "windy_hill",
+      "move_reason": "Journey milestone page 12",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p12s1",
+          "speaker": "narrator",
+          "text": "Nori khéo léo dùng vuốt nhỏ gỡ chiếc lá ra. Gió lùa qua ống trúc, âm vang trong trẻo ngân nga khắp đồi. Sự tò mò đã tìm ra điều kỳ diệu!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 12, nori and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 13,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 13",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p13s1",
+          "speaker": "narrator",
+          "text": "Nhóm bạn tiến qua Cổng Lá vào Rừng Già. Dưới mép một con hào sâu ngập cành gai, có tiếng sột soạt gấp gáp của ai đó đang lo âu."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 13, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "curious"
+    },
+    {
+      "number": 14,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 14",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p14s1",
+          "speaker": "narrator",
+          "text": "Gia đình Kiến nhỏ đang loay hoay vì mưa làm sạt lối đi. Họ không thể mang túi Hạt Mầm Phát Sáng của đêm hội vượt qua hào gai."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 14, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "worried"
+    },
+    {
+      "number": 15,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 15",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p15s1",
+          "speaker": "bobo",
+          "text": "Có mình giúp đây!"
+        },
+        {
+          "id": "p15s2",
+          "speaker": "narrator",
+          "text": "Chó Bobo bước tới với ánh mắt dịu dàng và chiếc khăn tim xanh: Việc của các bạn cũng là việc của tụi mình!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 15, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 16,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 16",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p16s1",
+          "speaker": "narrator",
+          "text": "Bobo nhẹ nhàng nằm dài làm điểm tựa êm ái. Pip và Mimi nhanh nhẹn sắp xếp những cọng rơm vàng và thanh vỏ cây tạo thành chiếc cầu vững chắc."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 16, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "focused"
+    },
+    {
+      "number": 17,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 17",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p17s1",
+          "speaker": "narrator",
+          "text": "Đàn kiến cùng các bạn nhỏ nối đuôi nhau băng qua hố gai an toàn trong tiếng cười rộn rã. Toàn bộ hạt mầm phát sáng đều nguyên vẹn!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 17, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking home",
+      "expression": "relieved"
+    },
+    {
+      "number": 18,
+      "part": "chapter_3",
+      "area_id": "leaf_gate",
+      "move_reason": "Journey milestone page 18",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p18s1",
+          "speaker": "narrator",
+          "text": "Đàn kiến trao tặng Bobo chiếc Chuông Bạc Cảm Ơn. Lòng tốt không đòi hỏi đáp đền lại mang đến niềm vui ấm áp nhất cho cả khu rừng."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 18, bobo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 19,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 19",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p19s1",
+          "speaker": "narrator",
+          "text": "Nhóm bạn đến Đầm Sen Thơ Mộng. Trăng đã bắt đầu lên, nhưng chuông gió hoa, lồng đèn và túi hạt mầm quá nặng để mang lên Cây Cổ Thụ."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 19, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 20,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 20",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p20s1",
+          "speaker": "narrator",
+          "text": "Vịt Lulu bơi lượn sóng tung tăng, nghiêng chiếc mỏ xinh ngắm nghía những vỏ quả dừa khô, cọng sậy và dây bèo nổi bồng bềnh trên mặt nước."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 20, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "curious"
+    },
+    {
+      "number": 21,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 21",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p21s1",
+          "speaker": "lulu",
+          "text": "Tớ có ý này hay lắm!"
+        },
+        {
+          "id": "p21s2",
+          "speaker": "narrator",
+          "text": "Lulu vỗ cánh reo vang: Những cành lá rụng của đầm nước chính là kho báu để tụi mình đóng một cỗ xe trôi nổi!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 21, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "greeting",
+      "expression": "hopeful"
+    },
+    {
+      "number": 22,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 22",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p22s1",
+          "speaker": "narrator",
+          "text": "Bằng sự sáng tạo tuyệt vời, Lulu tết cuống sen thành dây kéo, ghép vỏ dừa khô thành khoang thuyền nổi bồng bềnh và nhẹ tênh."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 22, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 23,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 23",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p23s1",
+          "speaker": "narrator",
+          "text": "Chiếc Xe Thuyền Hoa Sen ra đời! Toàn bộ nhạc cụ, lồng đèn và chuông hội được chất gọn gàng, lướt êm ru trên dòng nước như mây trôi."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 23, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 24,
+      "part": "chapter_4",
+      "area_id": "lotus_pond",
+      "move_reason": "Journey milestone page 24",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p24s1",
+          "speaker": "narrator",
+          "text": "Cả nhóm reo hò thán phục Lulu. Sáng tạo là khả năng biến những điều giản dị quanh ta thành những giải pháp hữu ích và diệu kỳ!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 24, lulu and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 25,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 25",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p25s1",
+          "speaker": "narrator",
+          "text": "Nhóm bạn đã đến chân Cây Cổ Thụ Đom Đóm. Bậc thang rễ cây rêu phong uốn lượn hàng trăm tầng dẫn lên đài ngắm sao giữa trời đêm thăm thẳm."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 25, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "looking",
+      "expression": "curious"
+    },
+    {
+      "number": 26,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 26",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p26s1",
+          "speaker": "narrator",
+          "text": "Gió đêm se lạnh, đôi chân các bạn nhỏ bắt đầu thấm mệt sau một ngày dài di chuyển. Sóc Pip thở dốc nhìn lên tán cây cao vút."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 26, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "walking",
+      "expression": "worried"
+    },
+    {
+      "number": 27,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 27",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p27s1",
+          "speaker": "tilo",
+          "text": "Từng bước, từng bước một!"
+        },
+        {
+          "id": "p27s2",
+          "speaker": "narrator",
+          "text": "Rùa Tilo mỉm cười điềm đạm với chiếc mai nâu vững chãi: Kiên trì chính là sức mạnh lớn nhất, không cần vội vã, chỉ cần không dừng lại!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 27, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
+    },
+    {
+      "number": 28,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 28",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p28s1",
+          "speaker": "narrator",
+          "text": "Tilo cõng Pip trên lưng, chậm rãi nhưng vững như bàn thạch. Mimi, Nori, Bobo và Lulu nắm tay nhau, bước theo nhịp thở đều đặn và kiên định."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 28, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 29,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 29",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p29s1",
+          "speaker": "narrator",
+          "text": "Từng bước một, cả năm người bạn đã chạm tới Đỉnh Cây Vĩ Đại! Cùng nhau, họ nâng cao Chiếc Đèn Lồng Sao Băng và chiếc chuông bạc lấp lánh."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 29, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 30,
+      "part": "chapter_5",
+      "area_id": "old_oak",
+      "move_reason": "Journey milestone page 30",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p30s1",
+          "speaker": "narrator",
+          "text": "Khu vườn bừng sáng! Hàng vạn chú đom đóm rực rỡ thắp sáng trời đêm. Tiếng kèn của Nori, chiếc chuông của Bobo, cỗ xe của Lulu, bước nhảy của Mimi và sự kiên trì của Tilo hòa thành Bản Giao Hưởng Đom Đóm tuyệt mỹ!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration, page 30, tilo and Pip, warm matte gouache textures, storybook garden, high resolution, child-friendly 5-7 aesthetic, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    }
+  ]
+}

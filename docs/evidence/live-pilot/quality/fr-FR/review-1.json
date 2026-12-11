@@ -1,0 +1,11 @@
+{
+  "round": 1,
+  "passed": true,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": true,
+    "issues": [],
+    "notes": "No concrete translation defects requiring repair were found."
+  },
+  "kind": "live_review"
+}

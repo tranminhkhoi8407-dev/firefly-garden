@@ -1,0 +1,254 @@
+{
+  "mode": "live",
+  "provider": "openai_realtime",
+  "pages": [
+    {
+      "page": 1,
+      "language": "en",
+      "text": "At Leaf Gate, the brown Dog Bắp with a black mask, cream muzzle, upright ears, and curled tail stood under broad leaves. He listened hard and heard a tiny clink deep in Firefly Garden. I am here to help!",
+      "spoken_text": "At Leaf Gate, the brown Dog Bắp with a black mask, cream muzzle, upright ears, and curled tail stood under broad leaves. He listened hard and heard a tiny clink deep in Firefly Garden. I am here to help!",
+      "file": "audio/en/page-01.wav",
+      "duration": 17.447416666666665,
+      "voices": [
+        "marin",
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "en",
+      "text": "Dog Bắp trotted to Flower Meadow because the clink sounded soft and safe. He sniffed near the stepping stones and found a lantern loop hanging too low by the path.",
+      "spoken_text": "Dog Bắp trotted to Flower Meadow because the clink sounded soft and safe. He sniffed near the stepping stones and found a lantern loop hanging too low by the path.",
+      "file": "audio/en/page-02.wav",
+      "duration": 11.282625,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "en",
+      "text": "They went to Brook Bridge because the loop had drifted that way, and the steady bridge was safer than the wet brook below. Squirrel Pip peeked at the loose loop. A little knot helps a lot!",
+      "spoken_text": "They went to Brook Bridge because the loop had drifted that way, and the steady bridge was safer than the wet brook below. Squirrel Pip peeked at the loose loop. A little knot helps a lot!",
+      "file": "audio/en/page-03.wav",
+      "duration": 14.0315,
+      "voices": [
+        "marin",
+        "cedar"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "en",
+      "text": "Squirrel Pip tied a secure loop with a fallen vine, making a neat holder for the lantern. Dog Bắp listened for the soft jingle and nodded when it sounded just right.",
+      "spoken_text": "Squirrel Pip tied a secure loop with a fallen vine, making a neat holder for the lantern. Dog Bắp listened for the soft jingle and nodded when it sounded just right.",
+      "file": "audio/en/page-04.wav",
+      "duration": 11.68775,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "en",
+      "text": "They walked to Breezy Hill because open grass and gentle wind could test the loop safely. Dog Bắp listened again and heard the lantern tap lightly from above the grass.",
+      "spoken_text": "They walked to Breezy Hill because open grass and gentle wind could test the loop safely. Dog Bắp listened again and heard the lantern tap lightly from above the grass.",
+      "file": "audio/en/page-05.wav",
+      "duration": 14.229,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "en",
+      "text": "Squirrel Pip used the vine again and lifted the loop a little higher and firmer. At last, the lantern rested in place, bright and steady under the leaves.",
+      "spoken_text": "Squirrel Pip used the vine again and lifted the loop a little higher and firmer. At last, the lantern rested in place, bright and steady under the leaves.",
+      "file": "audio/en/page-06.wav",
+      "duration": 12.693208333333333,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "en",
+      "text": "At Lantern Tree, warm light filled the reading nook. Dog Bắp smiled at the glow, and Squirrel Pip beamed beside him in the cozy quiet. I am here to help!",
+      "spoken_text": "At Lantern Tree, warm light filled the reading nook. Dog Bắp smiled at the glow, and Squirrel Pip beamed beside him in the cozy quiet. I am here to help!",
+      "file": "audio/en/page-07.wav",
+      "duration": 14.738541666666666,
+      "voices": [
+        "marin",
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "en",
+      "text": "Back at Leaf Gate, Squirrel Pip grinned and said the little knot had helped a lot. Dog Bắp wagged his curled tail, and the garden felt peaceful with the lantern shining safely behind them. A little knot helps a lot!",
+      "spoken_text": "Back at Leaf Gate, Squirrel Pip grinned and said the little knot had helped a lot. Dog Bắp wagged his curled tail, and the garden felt peaceful with the lantern shining safely behind them. A little knot helps a lot!",
+      "file": "audio/en/page-08.wav",
+      "duration": 16.912541666666666,
+      "voices": [
+        "marin",
+        "cedar"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "vi",
+      "text": "Ở Cổng Lá, Chó Bắp màu nâu với mặt nạ đen, mõm màu kem, tai dựng và đuôi cong đứng dưới những tán lá to. Cậu ấy lắng nghe thật kỹ và nghe thấy một tiếng leng keng rất nhỏ sâu trong Khu vườn Đom Đóm. Có mình giúp đây!",
+      "spoken_text": "Ở Cổng Lá, Chó Bắp màu nâu với mặt nạ đen, mõm màu kem, tai dựng và đuôi cong đứng dưới những tán lá to. Cậu ấy lắng nghe thật kỹ và nghe thấy một tiếng leng keng rất nhỏ sâu trong Khu vườn Đom Đóm. Có mình giúp đây!",
+      "file": "audio/vi/page-01.wav",
+      "duration": 18.923958333333335,
+      "voices": [
+        "marin",
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "vi",
+      "text": "Chó Bắp chạy tới Bãi Hoa vì tiếng leng keng nghe rất nhẹ và an toàn. Cậu ấy đánh hơi gần những viên đá bước chân và thấy một quai đèn lồng thòng xuống quá thấp bên lối đi.",
+      "spoken_text": "Chó Bắp chạy tới Bãi Hoa vì tiếng leng keng nghe rất nhẹ và an toàn. Cậu ấy đánh hơi gần những viên đá bước chân và thấy một quai đèn lồng thòng xuống quá thấp bên lối đi.",
+      "file": "audio/vi/page-02.wav",
+      "duration": 11.930958333333333,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "vi",
+      "text": "Họ đi tới Cầu Suối vì cái quai đã trôi về phía đó, và cây cầu vững chắc an toàn hơn con suối ướt bên dưới. Sóc Pip nhìn cái quai bị lỏng. Thắt nút nhỏ, giúp việc to!",
+      "spoken_text": "Họ đi tới Cầu Suối vì cái quai đã trôi về phía đó, và cây cầu vững chắc an toàn hơn con suối ướt bên dưới. Sóc Píp nhìn cái quai bị lỏng. Thắt nút nhỏ, giúp việc to!",
+      "file": "audio/vi/page-03.wav",
+      "duration": 14.613041666666666,
+      "voices": [
+        "marin",
+        "cedar"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "vi",
+      "text": "Sóc Pip buộc một vòng chắc bằng dây leo rụng, làm thành chỗ treo cho chiếc đèn lồng. Chó Bắp lắng nghe tiếng leng keng nhẹ và gật đầu khi nó nghe vừa đúng.",
+      "spoken_text": "Sóc Píp buộc một vòng chắc bằng dây leo rụng, làm thành chỗ treo cho chiếc đèn lồng. Chó Bắp lắng nghe tiếng leng keng nhẹ và gật đầu khi nó nghe vừa đúng.",
+      "file": "audio/vi/page-04.wav",
+      "duration": 10.742958333333334,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "vi",
+      "text": "Họ đi tới Đồi Gió vì bãi cỏ rộng và ngọn gió nhẹ có thể thử vòng treo an toàn. Chó Bắp lại lắng nghe và nghe chiếc đèn lồng chạm nhẹ phía trên cỏ.",
+      "spoken_text": "Họ đi tới Đồi Gió vì bãi cỏ rộng và ngọn gió nhẹ có thể thử vòng treo an toàn. Chó Bắp lại lắng nghe và nghe chiếc đèn lồng chạm nhẹ phía trên cỏ.",
+      "file": "audio/vi/page-05.wav",
+      "duration": 12.945083333333333,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "vi",
+      "text": "Sóc Pip lại dùng dây leo và nâng cái vòng cao hơn, chắc hơn một chút. Cuối cùng, chiếc đèn lồng nằm yên đúng chỗ, sáng và vững dưới những chiếc lá.",
+      "spoken_text": "Sóc Píp lại dùng dây leo và nâng cái vòng cao hơn, chắc hơn một chút. Cuối cùng, chiếc đèn lồng nằm yên đúng chỗ, sáng và vững dưới những chiếc lá.",
+      "file": "audio/vi/page-06.wav",
+      "duration": 12.689666666666668,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "vi",
+      "text": "Ở Cây Đèn, ánh sáng ấm tràn đầy góc đọc sách. Chó Bắp mỉm cười với ánh sáng, và Sóc Pip nở nụ cười rạng rỡ bên cậu ấy trong sự yên tĩnh ấm áp. Có mình giúp đây!",
+      "spoken_text": "Ở Cây Đèn, ánh sáng ấm tràn đầy góc đọc sách. Chó Bắp mỉm cười với ánh sáng, và Sóc Píp nở nụ cười rạng rỡ bên cậu ấy trong sự yên tĩnh ấm áp. Có mình giúp đây!",
+      "file": "audio/vi/page-07.wav",
+      "duration": 14.693708333333333,
+      "voices": [
+        "marin",
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "vi",
+      "text": "Quay lại Cổng Lá, Sóc Pip cười tươi và nói cái nút nhỏ đã giúp rất nhiều. Chó Bắp vẫy đuôi cong, và khu vườn thật bình yên khi chiếc đèn lồng sáng an toàn phía sau họ. Thắt nút nhỏ, giúp việc to!",
+      "spoken_text": "Quay lại Cổng Lá, Sóc Píp cười tươi và nói cái nút nhỏ đã giúp rất nhiều. Chó Bắp vẫy đuôi cong, và khu vườn thật bình yên khi chiếc đèn lồng sáng an toàn phía sau họ. Thắt nút nhỏ, giúp việc to!",
+      "file": "audio/vi/page-08.wav",
+      "duration": 16.441708333333334,
+      "voices": [
+        "marin",
+        "cedar"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    }
+  ]
+}

@@ -19,6 +19,9 @@ def main():
     doctor = sub.add_parser("doctor", help="Check local prerequisites without any paid API request")
     doctor.add_argument("--config", type=Path, default=ROOT / "config/default.json")
     doctor.add_argument(
+        "--prepare-scan", action="store_true", help="Download configured YOLO weights; no paid API request"
+    )
+    doctor.add_argument(
         "--prepare-alignment",
         action="store_true",
         help="Download/load local alignment weights before any paid run",
@@ -43,7 +46,15 @@ def main():
     if args.command == "doctor":
         from .preflight import preflight
 
-        result = preflight(load_config(args.config))
+        config = load_config(args.config)
+        if args.prepare_scan and config.get("scan", {}).get("provider") == "yolo":
+            from .scan import detector
+
+            target = Path(config["scan"]["model"])
+            target.parent.mkdir(parents=True, exist_ok=True)
+            # Ultralytics downloads recognized asset names into the requested path.
+            detector(str(target.resolve()))
+        result = preflight(config)
         if args.prepare_alignment:
             from .audio import Aligner
 

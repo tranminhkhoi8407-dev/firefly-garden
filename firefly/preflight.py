@@ -7,6 +7,15 @@ from .media import ffmpeg_executable
 def preflight(config: dict) -> dict:
     errors = []
     if config["mode"] == "live":
+        if config.get("scan", {}).get("provider") == "yolo":
+            from pathlib import Path
+
+            if not importlib.util.find_spec("ultralytics") or not importlib.util.find_spec("cv2"):
+                errors.append("Install scan dependencies: pip install -r requirements-scan.lock")
+            if not Path(config["scan"]["model"]).is_file():
+                errors.append(
+                    "Download YOLO weights: python -m firefly doctor --config config/web.json --prepare-scan"
+                )
         providers = [config["text"]["provider"], config["image"]["provider"], config["voice"]["provider"]]
         if any(p in {"openai", "openai_realtime"} for p in providers) and not os.getenv("OPENAI_API_KEY"):
             errors.append("Set OPENAI_API_KEY in .env")

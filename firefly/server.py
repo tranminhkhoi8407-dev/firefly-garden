@@ -87,11 +87,7 @@ def create_app(config: dict, output: Path) -> FastAPI:
 
     def books():
         found = {}
-        for prefix, root in [
-            ("", output),
-            ("sample-", ROOT / "samples/demo"),
-            ("sample-", ROOT / "samples/live"),
-        ]:
+        for prefix, root in [("", output), ("sample-", ROOT / "samples/demo")]:
             for file in root.glob("*/result.json"):
                 try:
                     result = read_json(file)
@@ -183,14 +179,13 @@ def create_app(config: dict, output: Path) -> FastAPI:
     @app.get("/api/books/{ident}")
     def get_book(ident: str):
         folder, result = book_path(ident)
-        companion = result.get("companion_audio_file", "audio-manifest-character.json")
         return {
             "id": ident,
             "result": result,
             "stories": {k: read_json(folder / v) for k, v in result["story_files"].items()},
             "audio": read_json(folder / "audio-manifest.json"),
-            "character_audio": read_json(folder / companion)
-            if companion and (folder / companion).exists()
+            "character_audio": read_json(folder / "audio-manifest-character.json")
+            if (folder / "audio-manifest-character.json").exists()
             else None,
             "quality": {p.parent.name: read_json(p) for p in (folder / "quality").glob("*/result.json")},
             "back_translations": {p.stem: read_json(p) for p in (folder / "back-translation").glob("*.json")},

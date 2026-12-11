@@ -1,1 +1,99 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nghe năm người bạn kể chuyện</title><style>body{background:#faf8f2;color:#315746;font:17px/1.6 system-ui;margin:0;padding:35px;max-width:1100px;margin:auto}h1{font:35px Georgia}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}article{padding:22px;border-radius:22px;background:#e8eddf}img{height:160px;width:100%;object-fit:contain}h2{font-size:17px}audio{width:100%}p{max-width:700px;color:#78866d}a{color:inherit}</style><h1>Mỗi người bạn, một giọng kể</h1><p>Cùng một đoạn truyện, năm cách diễn xuất. Các giọng dưới đây được tạo bằng AI; bản nghe thử dùng OpenAI Realtime và được lưu sẵn.</p><main><article><img src="/art/mimi.webp" alt=""><h2>Thỏ Mimi — sáng và nhẹ</h2><audio controls preload="none" src="/narration/mimi-3dbc9c6c0790.wav"></audio></article><article><img src="/art/nori.webp" alt=""><h2>Mèo Nori — mềm và lanh lợi</h2><audio controls preload="none" src="/narration/nori-f466c86345b7.wav"></audio></article><article><img src="/art/bobo.webp" alt=""><h2>Chó Bobo — ấm áp và thân thiện</h2><audio controls preload="none" src="/narration/bobo-9ab7442094a3.wav"></audio></article><article><img src="/art/lulu.webp" alt=""><h2>Vịt Lulu — vui và lí lắc</h2><audio controls preload="none" src="/narration/lulu-a78c2da6f003.wav"></audio></article><article><img src="/art/tilo.webp" alt=""><h2>Rùa Tilo — trầm và điềm tĩnh</h2><audio controls preload="none" src="/narration/tilo-38ffd9f6ebf8.wav"></audio></article></main><p><a href="/">Về khu vườn</a></p><script>document.addEventListener('play',e=>document.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()}),true)</script></html>
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Firefly Garden · Five Voice Timbres</title>
+    <style>
+      body {
+        background: #fdf8ec;
+        color: #1f3d2f;
+        font: 17px/1.6 system-ui, sans-serif;
+        margin: auto;
+        padding: 35px;
+        max-width: 1100px;
+      }
+      h1 {
+        font: 35px Georgia, serif;
+        margin-bottom: 10px;
+      }
+      main {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+        margin: 24px 0;
+      }
+      article {
+        padding: 22px;
+        border-radius: 20px;
+        background: #f1ecd9;
+        border: 2px solid #dfd6bc;
+      }
+      img {
+        height: 160px;
+        width: 100%;
+        object-fit: contain;
+      }
+      h2 {
+        font-size: 17px;
+      }
+      audio {
+        width: 100%;
+      }
+      p {
+        max-width: 720px;
+        color: #536658;
+      }
+      a {
+        color: #1e5e47;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Firefly Garden · So sánh 5 chất giọng OpenAI</h1>
+    <p>
+      Năm bản thu sẵn dưới đây sử dụng cùng một câu mở đầu khu vườn để so sánh năm
+      chất giọng OpenAI Realtime (coral, shimmer, ash, verse, sage) trước khi thu
+      thoại riêng từng nhân vật.
+    </p>
+    <main>
+      <article>
+        <img src="/art/mimi.webp" alt="Thỏ Mimi" />
+        <h2>Thỏ Mimi — OpenAI coral (sáng và nhẹ)</h2>
+        <audio controls preload="none" src="/narration/mimi-3dbc9c6c0790.wav"></audio>
+      </article>
+      <article>
+        <img src="/art/nori.webp" alt="Mèo Nori" />
+        <h2>Mèo Nori — OpenAI shimmer (mềm và lanh lợi)</h2>
+        <audio controls preload="none" src="/narration/nori-f466c86345b7.wav"></audio>
+      </article>
+      <article>
+        <img src="/art/bobo.webp" alt="Chó Bobo" />
+        <h2>Chó Bobo — OpenAI ash (ấm áp và thân thiện)</h2>
+        <audio controls preload="none" src="/narration/bobo-9ab7442094a3.wav"></audio>
+      </article>
+      <article>
+        <img src="/art/lulu.webp" alt="Vịt Lulu" />
+        <h2>Vịt Lulu — OpenAI verse (vui và lí lắc)</h2>
+        <audio controls preload="none" src="/narration/lulu-a78c2da6f003.wav"></audio>
+      </article>
+      <article>
+        <img src="/art/tilo.webp" alt="Rùa Tilo" />
+        <h2>Rùa Tilo — OpenAI sage (trầm và điềm tĩnh)</h2>
+        <audio controls preload="none" src="/narration/tilo-38ffd9f6ebf8.wav"></audio>
+      </article>
+    </main>
+    <p><a href="/">Về Firefly Garden</a></p>
+    <script>
+      document.addEventListener(
+        "play",
+        (e) =>
+          document.querySelectorAll("audio").forEach((a) => {
+            if (a !== e.target) a.pause();
+          }),
+        true,
+      );
+    </script>
+  </body>
+</html>

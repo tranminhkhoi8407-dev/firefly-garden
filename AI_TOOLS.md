@@ -4,9 +4,11 @@
 - Built-in OpenAI image generation: original static product artwork (not evidence of the runtime image API). Prompts and asset provenance are retained in `docs/ART.md`.
 - Configured OpenAI Responses API: live species/color analysis, outline, story, review, repair, translation and back-translation. Exact model and usage retained per run.
 - Configured Image API: live character and contextual sprite generation; image prompts and parameters retained.
-- Configured Realtime API (or Azure Speech adapter): live narration from supplied text. Never clones a real person's voice.
-- Optional local faster-whisper: measured word timing/alignment and speech text mismatch detection.
-- eSpeak NG: local synthetic narration for the five authored books in `samples/demo`. The live run uses OpenAI Realtime audio.
+- Configured Realtime API (OpenAI), Azure Speech adapter, or optional Gemini 3.8 TTS adapter (`@google/genai`): live narration from supplied text behind explicit user confirmation and budget caps. Never clones a real person's voice.
+- Optional local faster-whisper: measured word timing/alignment and speech text mismatch detection (upstream Python pipeline).
 - Deterministic demo fixtures: authored multilingual story and static art, explicitly marked `demo`; not an LLM result and not a recognition benchmark.
+- Node.js / Express / React UI polish (AI Studio Build): compatibility audit, localized UI, interactive 2.5D storybook staging, Web Audio procedural ambience, and AI Engineering Inspector consuming existing manifests and artifacts without fabricating scores or spending API credits.
 
-Do not claim an unexecuted API call or unmeasured model accuracy. The current completion and evidence state is in `docs/STATUS.md`.
+The photo-to-book rebuild also used Codex for the Node-to-Python bridge, reference-photo identity, personalized naming, standalone entry, reader artifact isolation, bounded page repairs and automated checks. Entry presentation artwork was generated with the built-in image tool; its provenance is in `frontend/public/art/entry/provenance.json`. The authorized one-photo live pilot uses the locally configured provider key and preserves usage/checkpoints separately from fixture tests.
+
+Do not claim an unexecuted API call or unmeasured model accuracy. Current restoration evidence is in `docs/FLOW-REBUILD.md`; `docs/STATUS.md`, `docs/COMPATIBILITY-AUDIT.md`, and `docs/REQUIREMENTS-TRACEABILITY.md` retain dated earlier records.

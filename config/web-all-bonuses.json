@@ -1,0 +1,10 @@
+{
+  "extends": "web.json",
+  "audio_languages": ["en", "vi", "fr-FR", "es-ES"],
+  "alignment": { "provider": "whisper", "model": "small", "required": true },
+  "bonuses": {
+    "animation": true,
+    "word_timing": true,
+    "all_language_audio": true
+  }
+}

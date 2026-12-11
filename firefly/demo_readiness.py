@@ -36,8 +36,10 @@ def prepared_book_ready(folder: Path, result: dict) -> bool:
         required = set()
         for lang in LOCALES:
             story = read(result["story_files"][lang])
-            if story["main_id"] != result["main_id"] or [p["number"] for p in story["pages"]] != list(
-                range(1, 9)
+            if (
+                story["main_id"] != result["main_id"]
+                or not story["pages"]
+                or [p["number"] for p in story["pages"]] != list(range(1, len(story["pages"]) + 1))
             ):
                 return False
             required.update((lang, p["number"]) for p in story["pages"])

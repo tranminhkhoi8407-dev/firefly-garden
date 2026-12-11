@@ -1,5 +1,5 @@
 {
-  "title": "La aventura de la cinta",
+  "title": "Gatita Nori y el Camino de Pistas",
   "language": "es-ES",
   "main_id": "nori",
   "supporting_id": "pip",
@@ -9,150 +9,260 @@
     {
       "number": 1,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "leaf_gate",
+      "move_reason": "Starting an explorer morning at Leaf Gate",
+      "skill_used_by": [
+        "nori"
+      ],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "En Prado de las Flores, Gatita Nori miraba una bonita cinta. Su color era naranja. Ardilla Pip traía una campanita."
+          "text": "Bajo el arco de la Puerta de las Hojas, Gatita Nori acomodó su bolsita de exploradora y movió su colita naranja."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "nori",
+          "text": "¡Mira bien y descubre! Pip, ¿ves ese rastro brillante de polen dorado en la piedra?"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 1, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at leaf_gate, page 1, pose greeting, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "greeting",
       "expression": "curious"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "leaf_gate",
+      "move_reason": "Pip joins the clue hunt",
+      "skill_used_by": [
+        "nori",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p2s1",
-          "speaker": "nori",
-          "text": "¡Mira bien y descubre!"
+          "speaker": "pip",
+          "text": "¡Anda! ¿Por qué hay chispitas doradas en fila por todo el caminito?"
         },
         {
           "id": "p2s2",
           "speaker": "narrator",
-          "text": "Gatita Nori y Ardilla Pip querían colgar la campanita de la cinta."
+          "text": "Nori miró de cerca con atención: alguien había dejado caer miguitas y polen brillante sin darse cuenta."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 2, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "smiling",
-      "expression": "hopeful"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at leaf_gate, page 2, pose looking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "looking",
+      "expression": "curious"
     },
     {
       "number": 3,
-      "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Follow the ribbon to retrieve it",
-      "skill_used_by": [],
-      "segments": [
-        {
-          "id": "p3s1",
-          "speaker": "narrator",
-          "text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta."
-        }
-      ],
-      "illustration_prompt": "Original 2D gouache, page 3, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "walking",
-      "expression": "surprised"
-    },
-    {
-      "number": 4,
-      "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "",
-      "skill_used_by": [],
-      "segments": [
-        {
-          "id": "p4s1",
-          "speaker": "narrator",
-          "text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila."
-        }
-      ],
-      "illustration_prompt": "Original 2D gouache, page 4, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "looking",
-      "expression": "thoughtful"
-    },
-    {
-      "number": 5,
-      "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Following clues into Flower Meadow",
       "skill_used_by": [
         "nori"
       ],
       "segments": [
         {
-          "id": "p5s1",
+          "id": "p3s1",
           "speaker": "narrator",
-          "text": "Gatita Nori miró con atención y encontró la cinta bajo una hoja. Ahora los amigos podían llevar su cinta a casa."
+          "text": "Las pistas guiaron a ambos al Prado de las Flores, donde el trébol se inclinaba hacia el mismo lado."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "nori",
+          "text": "¡Mira cómo se doblan las hojitas, Pip! Quien pasó por aquí tiene patitas muy chiquitas."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 5, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "using skill",
-      "expression": "focused"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at flower_meadow, page 3, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "thoughtful"
     },
     {
-      "number": 6,
-      "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Hearing a soft sniffle near the fence",
       "skill_used_by": [
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Junto a la cerca de madera, Ratón Teo buscaba preocupado entre el trébol espeso."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "narrator",
+          "text": "Teo había perdido su pequeña lupa de gota de rocío, su tesoro para cuidar las semillas cada mañana."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at flower_meadow, page 4, pose looking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "looking",
+      "expression": "worried"
+    },
+    {
+      "number": 5,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Tracing the path down toward Brook Bridge",
+      "skill_used_by": [
+        "nori",
         "pip"
       ],
       "segments": [
         {
+          "id": "p5s1",
+          "speaker": "nori",
+          "text": "¡No te preocupes, Teo! Seguiremos las pistas hacia el Puente del Arroyo para ver dónde rodó."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "narrator",
+          "text": "El brillo del agua distraía la vista, pero Nori examinó con calma cada sombra junto a los tablones."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at brook_bridge, page 5, pose looking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "looking",
+      "expression": "focused"
+    },
+    {
+      "number": 6,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Noticing a rainbow shimmer inside a hollow root",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
           "id": "p6s1",
-          "speaker": "pip",
-          "text": "¡Un nudito nos ayuda!"
+          "speaker": "narrator",
+          "text": "¡Un momento! Nori vio un diminuto destello de arcoíris brillando entre dos piedras junto al agua."
         },
         {
           "id": "p6s2",
-          "speaker": "narrator",
-          "text": "Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse."
+          "speaker": "nori",
+          "text": "¡Pip, solo el cristal refleja la luz así! ¡La lupa rodó adentro de esa grieta estrecha!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 6, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at brook_bridge, page 6, pose using skill, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "using skill",
+      "expression": "focused"
+    },
+    {
+      "number": 7,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Pip uses a slender reed while Nori guides from above",
+      "skill_used_by": [
+        "nori",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "pip",
+          "text": "El hueco es estrecho—¡meteré mi lazo de liana con cuidado mientras me guías, Nori!"
+        },
+        {
+          "id": "p7s2",
+          "speaker": "narrator",
+          "text": "Nori calculó el ángulo exacto de la luz y guió a Pip para sacar la lupa intacta."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at brook_bridge, page 7, pose helping, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "helping",
       "expression": "pleased"
     },
     {
-      "number": 7,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "Return to hang the repaired bell",
-      "skill_used_by": [],
-      "segments": [
-        {
-          "id": "p7s1",
-          "speaker": "narrator",
-          "text": "Volvieron a Prado de las Flores para colgar la campanita. Gatita Nori sujetó la cinta mientras Ardilla Pip ataba el lazo."
-        }
-      ],
-      "illustration_prompt": "Original 2D gouache, page 7, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "walking home",
-      "expression": "relieved"
-    },
-    {
       "number": 8,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "lotus_pond",
+      "move_reason": "Walking to Lotus Pond as twilight settles",
+      "skill_used_by": [
+        "nori",
+        "teo"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "¡Tilín, tilín! La campanita sonó con la brisa. Gatita Nori y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos."
+          "text": "Llevaron el tesoro hasta el Estanque de Lotos, donde la luna creciente brillaba sobre el agua."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "nori",
+          "text": "¡La encontramos, Teo! ¡Hacer preguntas y mirar con calma nos guió con un arcoíris!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 8, orange cat Nori (curled tail, small fabric explorer satchel) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at lotus_pond, page 8, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "happy"
+    },
+    {
+      "number": 9,
+      "part": "happy_ending",
+      "area_id": "lotus_pond",
+      "move_reason": "Examining glowing pond ripples with the lens",
+      "skill_used_by": [
+        "nori",
+        "pip",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "teo",
+          "text": "¡Gracias, Nori y Pip! Miren por la lupa: ¡cada pétalo de loto guarda un rayito de luna!"
+        },
+        {
+          "id": "p9s2",
+          "speaker": "narrator",
+          "text": "Los tres amigos miraron asombrados los reflejos plateados brillando sobre el estanque."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at lotus_pond, page 9, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 10,
+      "part": "happy_ending",
+      "area_id": "lotus_pond",
+      "move_reason": "Nori notes a new discovery in her explorer satchel",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "narrator",
+          "text": "Nori guardó una hojita de loto en su bolsita, feliz de que su curiosidad ayudara a un amigo."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at lotus_pond, page 10, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "pleased"
+    },
+    {
+      "number": 11,
+      "part": "happy_ending",
+      "area_id": "lotus_pond",
+      "move_reason": "Moonlit farewell beside the fireflies",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Bajo la luna tranquila, Nori descubrió algo hermoso: cuando miramos con curiosidad y cariño, el mundo brilla lleno de magia."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of nori and Pip at lotus_pond, page 11, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "celebrating",
       "expression": "happy"
     }

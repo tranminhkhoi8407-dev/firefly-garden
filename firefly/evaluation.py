@@ -26,7 +26,13 @@ def evaluate(manifest: Path, output: Path, config: dict) -> dict:
         path = manifest.parent / row["file"]
         provider = TextProvider(config, EventLog(output / "events.jsonl", path.name), budget)
         try:
-            result = scan_photo(path, provider, world(), config["unknown_threshold"])
+            if config.get("scan", {}).get("provider") == "yolo":
+                from .scan import scan_yolo
+
+                with provider.log.span("scan_yolo"):
+                    result = scan_yolo(path, config)
+            else:
+                result = scan_photo(path, provider, world(), config["unknown_threshold"])
             rows.append(
                 {
                     "file": row["file"],
@@ -55,6 +61,7 @@ def evaluate(manifest: Path, output: Path, config: dict) -> dict:
 
     report = {
         "mode": "live",
+        "scan_provider": config.get("scan", {}).get("provider", "vision_api"),
         "dataset": str(manifest),
         "species_known": metric(known, lambda r: r["prediction"]["species"] == r["expected_species"]),
         "color_all_known": metric(known, lambda r: r["prediction"]["color"] == r["expected_color"]),

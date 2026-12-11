@@ -1,0 +1,183 @@
+{
+  "title": "El suave hola del farolillo",
+  "language": "es-ES",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bắp empieza en la Puerta de las Hojas para poder escuchar cualquier sonido extraño antes de que comience el paseo.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "En la Puerta de las Hojas, el Perrito Bắp, marrón, con máscara negra, hocico crema, orejas erguidas y cola rizada, estaba bajo hojas grandes. Escuchó con atención y oyó un tintineo pequeñito en lo profundo del Jardín de las Luciérnagas."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Leaf Gate, a welcoming wooden gate beneath broad leaves; the brown dog Bắp with black facial mask, white/cream muzzle blaze, upright ears, and curled tail stands alert and listening, expression curious and kind, pose upright with head tilted; no text.",
+      "pose": "standing alert with head tilted",
+      "expression": "curious and kind"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Bắp sigue el pequeño tintineo por las piedras del camino hasta el Prado de las Flores porque suena suave y seguro de revisar primero.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "El Perrito Bắp troteó hasta el Prado de las Flores porque el tintineo sonaba suave y seguro. Olfateó cerca de las piedras del camino y encontró un aro de farolillo colgando demasiado bajo junto al sendero."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene in Flower Meadow with tiny flowers and smooth stepping stones; the brown dog Bắp with black mask, cream muzzle, upright ears, and curled tail sniffs near a hanging lantern loop that sits low, expression thoughtful, pose low and careful; no text.",
+      "pose": "sniffing near the stones",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Bắp y Pip van al Puente del Arroyo porque el aro del farolillo parece haber ido hacia allí, y el puente da un camino seguro y firme junto al arroyo.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Fueron al Puente del Arroyo porque el aro había ido hacia allí, y el puente firme era más seguro que el arroyo mojado de abajo. La Ardilla Pip miró el aro suelto."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge, a low wooden bridge over a shallow sparkling brook; the brown dog Bắp with black mask and curled tail watches beside Squirrel Pip, a small squirrel with a fluffy tail and little woven belt, as Pip peers at a loose lantern loop, expression focused; no text.",
+      "pose": "watching beside Pip",
+      "expression": "careful and focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Se quedan en el camino del puente porque es el lugar más seguro para trabajar con la enredadera sin bajar al arroyo.",
+      "skill_used_by": [
+        "pip",
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "La Ardilla Pip ató un lazo seguro con una enredadera caída y creó un colgador bien hecho para el farolillo. El Perrito Bắp escuchó el suave tintineo y asintió cuando sonó justo bien."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge; Squirrel Pip ties a fallen vine into a secure loop while the brown dog Bắp with upright ears listens close to the lantern, both visible, expression calm and pleased, pose working together on the bridge rail; no text.",
+      "pose": "listening close while Pip ties",
+      "expression": "calm and pleased"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "El farolillo todavía necesita un último levantón suave, así que suben a la Colina del Viento, donde el camino está abierto y el viento puede probar el lazo con seguridad.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Caminaron hasta la Colina del Viento porque la hierba abierta y el viento suave podían probar el lazo con seguridad. El Perrito Bắp escuchó otra vez y oyó el farolillo golpear suavemente sobre la hierba."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill, a gentle grassy hill with fluttering leaves; the brown dog Bắp with black mask and curled tail stands listening toward a lantern above the grass, expression alert and helpful, pose guiding with one paw; no text.",
+      "pose": "guiding with one paw",
+      "expression": "alert and helpful"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "Se quedan en la colina de hierba porque allí es fácil alcanzar la enredadera caída, y la suave pendiente hace el trabajo sencillo y seguro.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "La Ardilla Pip volvió a usar la enredadera y levantó el lazo un poco más alto y más firme. Al fin, el farolillo quedó en su sitio, brillante y quieto bajo las hojas."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill; Squirrel Pip works on the vine while the brown dog Bắp watches, and the lantern now hangs higher and steady under the leaves, both visible, expression satisfied, pose finishing the repair; no text.",
+      "pose": "watching the finished repair",
+      "expression": "satisfied"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Van al Árbol de los Farolillos para disfrutar del farolillo arreglado, donde la luz cálida hace que el rincón de lectura se sienta acogedor y tranquilo.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "En el Árbol de los Farolillos, la luz cálida llenó el rincón de lectura. El Perrito Bắp sonrió al brillo, y la Ardilla Pip sonrió ampliamente a su lado en el silencio acogedor."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Lantern Tree, an old welcoming tree with warm lanterns and a reading nook; the brown dog Bắp with black mask, cream muzzle, upright ears, curled tail, and Squirrel Pip with fluffy tail stand together looking at the glowing lantern, expression joyful and cozy, pose smiling side by side; no text.",
+      "pose": "smiling side by side",
+      "expression": "joyful and cozy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "Regresan a la Puerta de las Hojas por el mismo camino fácil del jardín para terminar donde empezó la pequeña aventura.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "De vuelta en la Puerta de las Hojas, la Ardilla Pip sonrió y dijo que el nudito sí había ayudado mucho. El Perrito Bắp movió su cola rizada, y el jardín se sintió en paz con el farolillo brillando a salvo detrás de ellos."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene back at Leaf Gate beneath broad leaves; the brown dog Bắp with black facial mask, cream muzzle, upright ears, and curled tail stands peacefully beside Squirrel Pip with fluffy tail and woven belt, both looking relaxed, expression happy and calm, pose resting after the walk; no text.",
+      "pose": "resting after the walk",
+      "expression": "happy and calm"
+    }
+  ]
+}

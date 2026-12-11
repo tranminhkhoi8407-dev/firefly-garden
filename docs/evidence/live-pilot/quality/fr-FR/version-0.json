@@ -1,0 +1,183 @@
+{
+  "title": "Le doux bonjour de la lanterne",
+  "language": "fr-FR",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bắp commence à la porte accueillante pour écouter tout bruit étrange avant que la promenade ne commence.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "À la Porte des Feuilles, le Chien Bắp, brun, avec un masque noir, un museau crème, des oreilles droites et une queue recourbée, se tenait sous de larges feuilles. Il écouta très fort et entendit un petit cliquetis, loin dans le Jardin des Lucioles."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Leaf Gate, a welcoming wooden gate beneath broad leaves; the brown dog Bắp with black facial mask, white/cream muzzle blaze, upright ears, and curled tail stands alert and listening, expression curious and kind, pose upright with head tilted; no text.",
+      "pose": "standing alert with head tilted",
+      "expression": "curious and kind"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Bắp suit le petit cliquetis par les pierres de passage jusqu’à la Prairie des Fleurs, car cela semblait doux et sûr à vérifier d’abord.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Le Chien Bắp trotta jusqu’à la Prairie des Fleurs, car le cliquetis semblait doux et sûr. Il renifla près des pierres de passage et trouva une boucle de lanterne accrochée trop bas, le long du chemin."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene in Flower Meadow with tiny flowers and smooth stepping stones; the brown dog Bắp with black mask, cream muzzle, upright ears, and curled tail sniffs near a hanging lantern loop that sits low, expression thoughtful, pose low and careful; no text.",
+      "pose": "sniffing near the stones",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Bắp et Pip vont au Pont du Ruisseau parce que la boucle de lanterne semble être allée par là, et le pont offre un chemin sûr et stable près du ruisseau.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Ils allèrent au Pont du Ruisseau, car la boucle avait dérivé de ce côté, et le pont stable était plus sûr que le ruisseau mouillé en dessous. L’Écureuil Pip jeta un coup d’œil à la boucle lâche."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "pip",
+          "text": "Un petit nœud nous aide !"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge, a low wooden bridge over a shallow sparkling brook; the brown dog Bắp with black mask and curled tail watches beside Squirrel Pip, a small squirrel with a fluffy tail and little woven belt, as Pip peers at a loose lantern loop, expression focused; no text.",
+      "pose": "watching beside Pip",
+      "expression": "careful and focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Ils restent sur le chemin du pont parce que c’est l’endroit le plus sûr pour travailler avec la liane sans entrer dans le ruisseau.",
+      "skill_used_by": [
+        "pip",
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "L’Écureuil Pip fit une boucle solide avec une liane tombée, créant un joli support pour la lanterne. Le Chien Bắp écouta le petit tintement et hocha la tête quand le son fut juste comme il faut."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge; Squirrel Pip ties a fallen vine into a secure loop while the brown dog Bắp with upright ears listens close to the lantern, both visible, expression calm and pleased, pose working together on the bridge rail; no text.",
+      "pose": "listening close while Pip ties",
+      "expression": "calm and pleased"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "La lanterne a encore besoin d’un dernier petit coup de pouce, alors ils montent à la Colline du Vent, où le chemin est ouvert et où le vent peut aider à tester la boucle en toute sécurité.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Ils marchèrent jusqu’à la Colline du Vent, car l’herbe ouverte et la douce brise pouvaient tester la boucle en sécurité. Le Chien Bắp écouta encore et entendit la lanterne tapoter légèrement au-dessus de l’herbe."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill, a gentle grassy hill with fluttering leaves; the brown dog Bắp with black mask and curled tail stands listening toward a lantern above the grass, expression alert and helpful, pose guiding with one paw; no text.",
+      "pose": "guiding with one paw",
+      "expression": "alert and helpful"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "Ils restent sur la colline herbeuse parce que la liane tombée est facile à atteindre là-bas, et la pente douce rend leur travail simple et sûr.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "L’Écureuil Pip utilisa encore la liane et leva la boucle un peu plus haut et plus ferme. Enfin, la lanterne resta en place, brillante et bien droite sous les feuilles."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill; Squirrel Pip works on the vine while the brown dog Bắp watches, and the lantern now hangs higher and steady under the leaves, both visible, expression satisfied, pose finishing the repair; no text.",
+      "pose": "watching the finished repair",
+      "expression": "satisfied"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Ils vont à l’Arbre aux Lanternes pour profiter de la lanterne réparée, là où la lumière chaude rend le coin lecture douillet et calme.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "À l’Arbre aux Lanternes, une lumière chaude remplit le coin lecture. Le Chien Bắp sourit à l’éclat, et l’Écureuil Pip rayonne près de lui dans le calme douillet."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Lantern Tree, an old welcoming tree with warm lanterns and a reading nook; the brown dog Bắp with black mask, cream muzzle, upright ears, curled tail, and Squirrel Pip with fluffy tail stand together looking at the glowing lantern, expression joyful and cozy, pose smiling side by side; no text.",
+      "pose": "smiling side by side",
+      "expression": "joyful and cozy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "Ils retournent à la Porte des Feuilles par le même chemin facile du jardin pour finir là où la petite aventure a commencé.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "De retour à la Porte des Feuilles, l’Écureuil Pip sourit largement et dit que le petit nœud avait beaucoup aidé. Le Chien Bắp remua sa queue recourbée, et le jardin devint paisible avec la lanterne qui brillait sans danger derrière eux."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "pip",
+          "text": "Un petit nœud nous aide !"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene back at Leaf Gate beneath broad leaves; the brown dog Bắp with black facial mask, cream muzzle, upright ears, and curled tail stands peacefully beside Squirrel Pip with fluffy tail and woven belt, both looking relaxed, expression happy and calm, pose resting after the walk; no text.",
+      "pose": "resting after the walk",
+      "expression": "happy and calm"
+    }
+  ]
+}
