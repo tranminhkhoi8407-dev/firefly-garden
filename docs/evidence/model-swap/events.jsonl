@@ -1,0 +1,5 @@
+{"at": "2026-12-11T07:33:41.225801+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-11T07:33:41.235876+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T07:33:43.131366+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "http", "status": 200, "request_id": "req_b08fd7a30e044addb4cc8606ad390907"}
+{"at": "2026-12-11T07:33:43.131366+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "end", "duration_seconds": 1.891, "attempt": 1}
+{"at": "2026-12-11T07:33:43.145555+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "end", "duration_seconds": 1.922}

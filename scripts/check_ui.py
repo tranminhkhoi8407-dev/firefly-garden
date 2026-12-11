@@ -83,6 +83,15 @@ def main():
             page.goto(url)
             expect(page.locator("h1")).to_contain_text("Hôm nay, mình đi cùng ai?")
             assert page.locator(".garden-friend").count() == 5
+            intro_link = page.get_by_role("button", name="Lời chào của Đom Đóm")
+            intro_link.click()
+            intro = page.get_by_role("dialog", name="Chào mừng đến khu vườn")
+            expect(intro).to_be_visible()
+            intro.get_by_role("button", name="Bỏ qua").click()
+            expect(intro).to_be_hidden()
+            intro_link.click()
+            expect(intro).to_be_visible()
+            intro.get_by_role("button", name="Bỏ qua").click()
             page.get_by_role("button", name="Chọn Thỏ Mimi", exact=True).click()
             expect(page.locator(".reader-page")).to_be_visible(timeout=90000)
             page.get_by_role("button", name="Nghe kể chuyện", exact=True).click()
@@ -151,6 +160,7 @@ def main():
             "mode": "authored demo; zero paid API calls",
             "checks": [
                 "immediate garden and all five accessible friends",
+                "reopen and skip spoken introduction",
                 "friend -> prepared-book readiness -> reader, no new AI generation",
                 "recorded audio playback",
                 "measured word highlight",

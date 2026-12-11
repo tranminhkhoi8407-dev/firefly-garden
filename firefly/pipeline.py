@@ -457,7 +457,9 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
             )
             manifest = read_audio("audio-manifest.json")
 
+        timing_file = None
         if config["mode"] == "live" and config["bonuses"]["word_timing"]:
+            timing_file = "timing-check.json"
             incomplete = [
                 {
                     "language": page.language,
@@ -472,7 +474,7 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
             incomplete = [row for row in incomplete if row["timed_words"] != row["expected_words"]]
             missing_languages = sorted(set(languages) - {page.language for page in manifest.pages})
             write_json(
-                folder / "timing-check.json",
+                folder / timing_file,
                 {
                     "pages": len(manifest.pages),
                     "incomplete_pages": incomplete,
@@ -520,6 +522,7 @@ def run_photo(path: Path, output: Path, config: dict, stop_after: str | None = N
             "scan": scan.model_dump(),
             "character_file": "character.png",
             "animation_file": "character.gif" if animation_ready else None,
+            "timing_file": timing_file,
             "illustrations": illustrations,
             "story_files": {k: f"stories/{k}.json" for k in stories},
             "audio_file": "audio-manifest.json",

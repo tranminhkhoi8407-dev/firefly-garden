@@ -1,5 +1,6 @@
 {
   "extends": "all-bonuses.json",
   "alignment": {"model": "small"},
+  "voice": {"max_output_tokens": 4096, "reserve_per_call_usd": 0.09},
   "bonuses": {"companion_narration": false}
 }

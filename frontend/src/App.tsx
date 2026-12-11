@@ -200,13 +200,8 @@ export default function App() {
   }
   function finishIntro() {
     setIntro(null);
-    save("firefly-intro-seen", true);
     stopGuidance();
     friends();
-  }
-  function start() {
-    if (stored("firefly-intro-seen", false)) friends();
-    else setIntro(0);
   }
   useEffect(() => {
     if (intro === null) return;
@@ -429,6 +424,7 @@ export default function App() {
   const demoOptions = (readiness?.photos || []).filter(
     (p) => p.status === "ready" && p.book_id,
   );
+  const pendingBonuses = Object.keys(book?.result.bonus_failures ?? {});
   return (
     <div className={"firefly-shell view-" + view}>
       <a className="skip-link" href="#main-content">
@@ -542,7 +538,7 @@ export default function App() {
             demo={health?.mode === "demo"}
             demoReady={demoOptions.map((p) => p.main_id || "")}
             guide={guide}
-            onStart={start}
+            onStart={() => setIntro(0)}
             onFriend={chooseFriend}
             onOpen={(id) => void openBook(id)}
             onShelf={() => {
@@ -597,7 +593,7 @@ export default function App() {
               <div className="empty-state">
                 <BookOpen size={40} />
                 <p>Mình cùng tạo cuốn sách đầu tiên nhé!</p>
-                <button className="button primary" onClick={start}>
+                <button className="button primary" onClick={friends}>
                   Chọn một người bạn
                 </button>
               </div>
@@ -1113,6 +1109,9 @@ export default function App() {
           </div>
           <details className="technical-details" open>
             <summary>Kiểm tra, sửa lỗi và đối chiếu</summary>
+            {pendingBonuses.length ? (
+              <p>Cần kiểm tra thêm: {pendingBonuses.join(", ")}</p>
+            ) : null}
             {Object.keys(book.quality).length ? (
               Object.entries(book.quality).map(([lang, q]) => (
                 <p key={lang}>
@@ -1153,6 +1152,15 @@ export default function App() {
             </p>
           </details>
           <div className="artifact-links">
+            {book.result.timing_file ? (
+              <a
+                href={book.files_url + book.result.timing_file}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Báo cáo mốc từng từ
+              </a>
+            ) : null}
             {book.result.animation_file && (
               <a
                 href={book.files_url + book.result.animation_file}

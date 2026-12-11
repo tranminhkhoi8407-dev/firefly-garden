@@ -75,6 +75,8 @@ export type Book = {
     supporting_id: string;
     character_file: string;
     animation_file: string | null;
+    timing_file?: string | null;
+    bonus_failures?: Record<string, string>;
     illustrations: Record<string, string>;
     provenance: string;
     scan: { species: string; color: string; confidence: number };

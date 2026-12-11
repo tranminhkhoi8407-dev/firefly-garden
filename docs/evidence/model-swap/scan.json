@@ -1,0 +1,13 @@
+{
+  "species": "cat",
+  "color": "white",
+  "confidence": 0.9,
+  "reason": "A clear domestic kitten is the dominant subject, with predominantly white fur visible on its head and body; no other supported animal occupies the foreground.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.56,
+    0.43,
+    0.99,
+    0.92
+  ]
+}

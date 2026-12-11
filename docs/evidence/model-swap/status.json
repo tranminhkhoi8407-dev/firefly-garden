@@ -1,0 +1,10 @@
+{
+  "id": "rabbit-white-7183966ba3-live",
+  "mode": "live",
+  "input_name": "rabbit-white.jpg",
+  "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+  "status": "interrupted",
+  "step": "scan",
+  "started_at": "2026-12-11T07:33:41.210140+00:00",
+  "reason": "Intentional interruption after scan; run the same command to resume"
+}

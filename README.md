@@ -1,10 +1,8 @@
 # Firefly Garden · Đom Đóm
 
-Development voice audition tool: [R4A Voice Studio](docs/r4a/README.md), served separately at `/voice-studio.html`. It uses saved genuine references, labels ungenerated candidates and records local preferences without paid generation. See the [Voice Bible](VOICE-BIBLE.md) before approving casting or further API costs.
-
 A photo becomes a picture-book friend, an eight-page adventure, four translations and page-by-page narration. Designed for children aged 5-7: large choices, a short skippable prologue, contextual help and automatic page turning. Adults get uploads, run diagnostics and downloadable evidence.
 
-**Candidate:** Trần Minh Khôi. **Status:** the complete local demo is runnable and browser-tested. Live AI adapters and every bonus path are implemented, but live model quality, scan accuracy and paid usage are **not yet measured**. Add a local API key and follow the live verification steps before submitting this as a completed AI run. See [current evidence](docs/STATUS.md) and [AI tools declaration](AI_TOOLS.md).
+**Candidate:** Trần Minh Khôi. Start with the offline garden, or follow the submission commands with your own API key. The [results report](docs/RESULTS.md) records generated output and remaining verification, and the [AI tools declaration](AI_TOOLS.md) explains how each tool was used.
 
 ![Firefly Garden](docs/screenshots/home-desktop.webp)
 

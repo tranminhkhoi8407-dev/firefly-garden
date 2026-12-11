@@ -133,6 +133,9 @@ export default function Home(p: Props) {
           <ArrowRight size={18} />
         </button>
       </div>
+      <button className="text-button" onClick={p.onStart}>
+        <Volume2 size={18} /> Lời chào của Đom Đóm
+      </button>
       {p.guide && (
         <div className="guide-hint">
           <Volume2 size={18} />

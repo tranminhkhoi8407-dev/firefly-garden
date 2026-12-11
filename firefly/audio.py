@@ -35,6 +35,10 @@ def write_wav(path: Path, raw: bytes, sample_rate: int = 24000):
         f.writeframes(raw)
 
 
+class IncompleteSpeech(ProviderError):
+    pass
+
+
 class VoiceProvider(HTTPProvider):
     def synthesize(self, text: str, language: str, voice: str, destination: Path) -> dict:
         cfg = self.config["voice"]
@@ -158,23 +162,33 @@ class VoiceProvider(HTTPProvider):
                             elif event["type"] == "response.done":
                                 response = event.get("response", {})
                                 usage = response.get("usage", {})
+                                details = usage.get("output_token_details", {})
+                                cost = (
+                                    (
+                                        usage.get("input_tokens", 0) * cfg["text_input_per_million"]
+                                        + details.get("audio_tokens", 0) * cfg["audio_output_per_million"]
+                                        + details.get("text_tokens", 0) * cfg["text_output_per_million"]
+                                    )
+                                    / 1e6
+                                    if usage
+                                    else None
+                                )
+                                self.budget.settle(receipt, cost, usage)
                                 if response.get("status") != "completed":
+                                    reason = (response.get("status_details") or {}).get("reason")
+                                    self.log.event(
+                                        "tts_api",
+                                        "incomplete",
+                                        language=language,
+                                        reason=reason if reason in {"max_output_tokens", "content_filter"} else "other",
+                                        pcm_bytes=len(raw),
+                                    )
+                                    if response.get("status") == "incomplete" and reason != "content_filter":
+                                        raise IncompleteSpeech("TTS response ended before completion")
                                     raise ProviderError("TTS response incomplete; output is not accepted")
                                 break
                         else:
                             raise TimeoutError("TTS deadline")
-                    details = usage.get("output_token_details", {})
-                    cost = (
-                        (
-                            usage.get("input_tokens", 0) * cfg["text_input_per_million"]
-                            + details.get("audio_tokens", 0) * cfg["audio_output_per_million"]
-                            + details.get("text_tokens", 0) * cfg["text_output_per_million"]
-                        )
-                        / 1e6
-                        if usage
-                        else None
-                    )
-                    self.budget.settle(receipt, cost, usage)
                     write_wav(destination, bytes(raw))
                     return {
                         "provider": "openai_realtime",
@@ -183,7 +197,7 @@ class VoiceProvider(HTTPProvider):
                         "transcript": transcript,
                         "usage": usage,
                     }
-            except (TimeoutError, OSError, ConnectionClosed, InvalidStatus):
+            except (TimeoutError, OSError, ConnectionClosed, InvalidStatus, IncompleteSpeech):
                 self.log.event("tts_api", "retry", attempt=attempt + 1, language=language)
                 if attempt + 1 == self.config["max_retries"]:
                     raise ProviderError("TTS transport retries exhausted") from None
