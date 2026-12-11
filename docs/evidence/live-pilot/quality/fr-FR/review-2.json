@@ -1,0 +1,37 @@
+{
+  "round": 2,
+  "passed": false,
+  "deterministic_issues": [
+    {
+      "code": "slogan",
+      "page": 0,
+      "detail": "pip must say exact canonical slogan in its own dialogue",
+      "group": "requirements"
+    }
+  ],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful",
+        "page": 1,
+        "detail": "Translate the possessive sense of the source: \"Un petit nœud nous aide à beaucoup !\" changes \"helps a lot\" into \"helps us a lot\". Smallest fix: use a singular, impersonal wording such as \"Un petit nœud aide beaucoup !\"",
+        "group": "faithful"
+      },
+      {
+        "code": "faithful",
+        "page": 2,
+        "detail": "Keep the source meaning of the sound description: \"une petite mélodie claire\" adds \"clear\" and softens \"faint tinkling tune\". Smallest fix: use a more exact phrase such as \"une légère mélodie tintante\" or \"un tintement léger\".",
+        "group": "faithful"
+      },
+      {
+        "code": "faithful",
+        "page": 4,
+        "detail": "Preserve the source’s stronger urgency: \"libérèrent la clochette\" and \"puisse recommencer\" make the bell sound feel more complete than \"pulled the bell free so the soft song could ring again.\" Smallest fix: use \"tirèrent la clochette pour que la douce chanson puisse revenir\" or equivalent that keeps the song’s return, not a full reset.",
+        "group": "faithful"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

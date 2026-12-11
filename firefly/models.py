@@ -37,7 +37,7 @@ class Page(StrictModel):
     area_id: str
     move_reason: str
     skill_used_by: list[str]
-    segments: list[Segment]
+    segments: list[Segment] = Field(min_length=1, max_length=2)
     illustration_prompt: str
     pose: str
     expression: str
@@ -54,7 +54,7 @@ class Story(StrictModel):
     supporting_id: str
     species: str
     color: str
-    pages: list[Page]
+    pages: list[Page] = Field(min_length=8, max_length=8)
 
 
 class OutlinePage(StrictModel):
@@ -68,7 +68,7 @@ class OutlinePage(StrictModel):
 
 class Outline(StrictModel):
     title: str
-    pages: list[OutlinePage]
+    pages: list[OutlinePage] = Field(min_length=8, max_length=8)
 
 
 class Issue(StrictModel):
@@ -86,7 +86,7 @@ class Review(StrictModel):
 
 class BackTranslation(StrictModel):
     language: str
-    pages: list[str]
+    pages: list[str] = Field(min_length=8, max_length=8)
     differences: list[Issue]
 
 

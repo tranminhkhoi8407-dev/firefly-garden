@@ -37,8 +37,9 @@ Bonuses require >=60% of core points in their own part. No score is promised.
 ## Product decisions
 
 - Original 2D gouache picture-book art in a firefly garden; five friends embody courage, curiosity, kindness, creativity and perseverance.
-- Children see large tap targets and spoken, contextual guidance; adults see upload, config and diagnostics.
-- First visit: short skippable prologue; choose a photo; automatic pipeline; one tap to listen; auto page turn with pause/replay/back always available.
+- Children see large tap targets, photo/camera controls and contextual guidance; adults see configuration and diagnostics.
+- Entry: standalone landing without the app header; child name and age 5–7; camera/upload; automatic animal detection and reference-based character; child names the generated animal; then story, translations and audio. Returning visitors see the landing with their remembered profile and read-again action. One tap listens; pause/replay/back remain available.
+- Personalized web books use the child's chosen animal name with the localized species prefix, retaining canonical skills/slogans. Canonical CLI submission mode keeps the fixed configured names.
 - Each finished story plants a flower in a local garden bookshelf. No pressure, timers or loss mechanics.
 - Each generated story contains only one main and one supporting character, even though all five friends may appear in the separate app introduction.
 - Completion milestones are committed separately and pushed as authorization permits; never fabricate history or treat fixtures as live results.

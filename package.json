@@ -10,7 +10,7 @@
     "dev": "tsx server.ts",
     "build": "tsc -p frontend/tsconfig.json --noEmit && vite build --config frontend/vite.config.ts",
     "start": "node --import tsx scripts/start.mjs",
-    "test": "node --test tests/startup.test.mjs",
+    "test": "node --import tsx --test tests/startup.test.mjs tests/presentation.test.ts",
     "lint": "tsc --noEmit && tsc -p frontend/tsconfig.json --noEmit"
   },
   "dependencies": {

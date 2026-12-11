@@ -79,7 +79,9 @@ export function StoryCards({
                   <CharacterSprite name={`${friend!.id}-1`} />
                 ) : (
                   <img
-                    className={isAllStarsBook ? "story-cover-ensemble" : undefined}
+                    className={
+                      isAllStarsBook ? "story-cover-ensemble" : undefined
+                    }
                     src={book.image}
                     alt={displayTitle}
                     loading="lazy"
@@ -94,7 +96,7 @@ export function StoryCards({
                   <span className="story-friend-line">
                     {isAllStarsBook
                       ? ui.shelfAllStarsLine
-                      : `${meta!.species} ${meta!.name} · ${meta!.value}`}
+                      : `${meta!.species} ${book.character_name || meta!.name} · ${meta!.value}`}
                   </span>
                 )}
                 <strong lang={book.titles?.[locale] ? locale : "vi"}>
@@ -108,7 +110,10 @@ export function StoryCards({
                 )}
                 <span className="story-meta">
                   <BookOpen size={16} />
-                  {ui.shelfPagesMeta(book.pages_count || 8, book.languages?.length || 4)}
+                  {ui.shelfPagesMeta(
+                    book.pages_count || 8,
+                    book.languages?.length || 4,
+                  )}
                   <ArrowRight size={18} />
                 </span>
                 {(typeof savedPage === "number" || isDone) && (
@@ -171,7 +176,9 @@ export default function Home(p: Props) {
   const reduced = useReducedMotion();
   const [attention, setAttention] = useState<string | null>(null);
   const [activeFriendId, setActiveFriendId] = useState<string | null>(null);
-  const [playingGreetingId, setPlayingGreetingId] = useState<string | null>(null);
+  const [playingGreetingId, setPlayingGreetingId] = useState<string | null>(
+    null,
+  );
   const [greetingText, setGreetingText] = useState<string | null>(null);
   const speechEpoch = useRef(0);
   const greetingAudio = useRef<HTMLAudioElement | null>(null);
@@ -195,8 +202,12 @@ export default function Home(p: Props) {
   useEffect(() => {
     // Update visible greeting text if language changes while spotlight open
     if (activeFriendId && greetingText) {
-      const safeLocale = (p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi") as LocaleCode;
-      setGreetingText(FRIEND_GREETINGS[activeFriendId]?.[safeLocale]?.greeting || null);
+      const safeLocale = (
+        p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi"
+      ) as LocaleCode;
+      setGreetingText(
+        FRIEND_GREETINGS[activeFriendId]?.[safeLocale]?.greeting || null,
+      );
     }
   }, [p.locale]);
 
@@ -225,7 +236,8 @@ export default function Home(p: Props) {
     epoch: number,
   ) {
     if (speechEpoch.current !== epoch) return;
-    const entry = FRIEND_GREETINGS[friendId]?.[safeLocale] || FRIEND_GREETINGS.bobo.vi;
+    const entry =
+      FRIEND_GREETINGS[friendId]?.[safeLocale] || FRIEND_GREETINGS.bobo.vi;
     const voiceProfile = getLanguageVoiceProfile(safeLocale);
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       const u = new SpeechSynthesisUtterance(greeting);
@@ -258,8 +270,11 @@ export default function Home(p: Props) {
     }
     stopGreeting();
     const epoch = speechEpoch.current;
-    const safeLocale = (p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi") as LocaleCode;
-    const entry = FRIEND_GREETINGS[friendId]?.[safeLocale] || FRIEND_GREETINGS.bobo.vi;
+    const safeLocale = (
+      p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi"
+    ) as LocaleCode;
+    const entry =
+      FRIEND_GREETINGS[friendId]?.[safeLocale] || FRIEND_GREETINGS.bobo.vi;
 
     setGreetingText(entry.greeting);
     setPlayingGreetingId(friendId);
@@ -304,7 +319,9 @@ export default function Home(p: Props) {
   const inspectedReady = inspectedFriend
     ? !p.demo || p.demoReady?.includes(inspectedFriend.id)
     : false;
-  const safeLocale = (p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi") as LocaleCode;
+  const safeLocale = (
+    p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi"
+  ) as LocaleCode;
   const currentGreetingLine = inspectedFriend
     ? FRIEND_GREETINGS[inspectedFriend.id]?.[safeLocale]?.greeting
     : null;
@@ -348,7 +365,10 @@ export default function Home(p: Props) {
               <UserRound size={15} />
               <span>
                 {p.childProfile.name
-                  ? ui.childProfileBadge(p.childProfile.name, p.childProfile.age)
+                  ? ui.childProfileBadge(
+                      p.childProfile.name,
+                      p.childProfile.age,
+                    )
                   : `${ui.scanEditProfileBtn} (${p.childProfile.age} ${ui.welcomeAgeUnit})`}
               </span>
             </button>
@@ -363,7 +383,10 @@ export default function Home(p: Props) {
               <span>{ui.gardenScanButton}</span>
             </button>
           )}
-          <div className="spark-counter" aria-label={ui.sparkLabel(p.sparksCount || 0)}>
+          <div
+            className="spark-counter"
+            aria-label={ui.sparkLabel(p.sparksCount || 0)}
+          >
             <Sparkles size={17} aria-hidden="true" />
             <span>{ui.sparkLabel(p.sparksCount || 0)}</span>
           </div>
@@ -501,8 +524,8 @@ export default function Home(p: Props) {
             </div>
             <p className="friend-spotlight-note">
               <span>
-                {inspectedReady ? ui.gardenReadyDemo : ui.gardenUnavailableDemo} ·{" "}
-                {ui.gardenGreetingNotice}
+                {inspectedReady ? ui.gardenReadyDemo : ui.gardenUnavailableDemo}{" "}
+                · {ui.gardenGreetingNotice}
               </span>
               <a href="/voice-studio.html" className="spotlight-studio-link">
                 {ui.gardenStudioVoiceLink}

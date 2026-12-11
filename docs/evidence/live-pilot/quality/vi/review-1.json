@@ -1,0 +1,24 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful",
+        "page": 4,
+        "detail": "Source says the lantern is a guide for the path; the translation changes it to a generic holder. Replace with a phrase that keeps the same object and function, e.g. “chỗ treo cho chiếc đèn lồng”.",
+        "group": "faithful"
+      },
+      {
+        "code": "faithful",
+        "page": 7,
+        "detail": "Source says the lantern’s light fills the reading nook, but the translation omits the source meaning of the nook being filled and only says the light is there. Keep the fuller image, e.g. “ánh sáng ấm tràn đầy góc đọc sách”.",
+        "group": "faithful"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

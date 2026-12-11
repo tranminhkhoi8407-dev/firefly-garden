@@ -88,9 +88,12 @@ for (const mode of ["development", "production"]) {
       const capabilities = await (await get("/api/journeys/capabilities")).json();
       assert.equal(capabilities.mode, "demo");
       assert.equal(capabilities.paid_requests, 0);
-      const response = await post("/api/journeys", { photo_id: "dog-brown", child: { name: "Bông", age: 6 } });
+      const input = { request_id: "a".repeat(24), photo_id: "dog-brown", child: { name: "Bông", age: 6 } };
+      const response = await post("/api/journeys", input);
       assert.equal(response.status, 202);
       const created = await response.json();
+      assert.equal((await (await post("/api/journeys", input)).json()).id, created.id);
+      assert.equal((await post("/api/journeys", { ...input, photo_id: "cat-orange" })).status, 409);
       const waitFor = async (expected) => {
         for (let i = 0; i < 120; i++) {
           const current = await (await get(`/api/journeys/${created.id}`)).json();
@@ -104,6 +107,7 @@ for (const mode of ["development", "production"]) {
       assert.ok(named.character_url);
       assert.equal(named.book_id, null);
       assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "<script>" })).status, 422);
+      assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "Pip" })).status, 422);
       assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "Bắp" })).status, 202);
       const complete = await waitFor("complete");
       const personalBook = await (await get(`/api/books/${complete.book_id}`)).json();

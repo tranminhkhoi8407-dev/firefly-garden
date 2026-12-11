@@ -1,0 +1,36 @@
+{
+  "round": 0,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful",
+        "page": 1,
+        "detail": "“loin dans” weakens the source’s stronger direction “deep in” and makes the sound feel less clearly located. Use a closer spatial cue.",
+        "group": "faithful"
+      },
+      {
+        "code": "faithful",
+        "page": 4,
+        "detail": "“un joli support” adds a decorative nuance not present in the source’s neutral repair object. Keep the repair meaning more exact.",
+        "group": "faithful"
+      },
+      {
+        "code": "natural",
+        "page": 4,
+        "detail": "“faire une boucle solide” is less natural here for making a secure repair. Use a more idiomatic phrasing for tying a secure loop.",
+        "group": "natural"
+      },
+      {
+        "code": "natural",
+        "page": 8,
+        "detail": "“sourit largement” sounds slightly unnatural for a child story here; the source is simply “grinned”. Use a more natural French equivalent.",
+        "group": "natural"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

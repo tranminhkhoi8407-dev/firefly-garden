@@ -1,0 +1,183 @@
+{
+  "title": "The Lantern’s Soft Hello",
+  "language": "en",
+  "main_id": "bobo",
+  "supporting_id": "pip",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bắp starts at the welcoming gate so he can listen for any strange sound before the walk begins.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, the brown Dog Bắp with a black mask, cream muzzle, upright ears, and curled tail stood under broad leaves. He listened hard and heard a tiny clink deep in Firefly Garden."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Leaf Gate, a welcoming wooden gate beneath broad leaves; the brown dog Bắp with black facial mask, white/cream muzzle blaze, upright ears, and curled tail stands alert and listening, expression curious and kind, pose upright with head tilted; no text.",
+      "pose": "standing alert with head tilted",
+      "expression": "curious and kind"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Bắp follows the small clink along the clear stepping stones to Flower Meadow because it sounds gentle and safe to check there first.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Dog Bắp trotted to Flower Meadow because the clink sounded soft and safe. He sniffed near the stepping stones and found a lantern loop hanging too low by the path."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene in Flower Meadow with tiny flowers and smooth stepping stones; the brown dog Bắp with black mask, cream muzzle, upright ears, and curled tail sniffs near a hanging lantern loop that sits low, expression thoughtful, pose low and careful; no text.",
+      "pose": "sniffing near the stones",
+      "expression": "thoughtful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Bắp and Pip move to Brook Bridge because the lantern loop seems to have drifted that way, and the bridge gives a safe, steady path beside the brook.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "They went to Brook Bridge because the loop had drifted that way, and the steady bridge was safer than the wet brook below. Squirrel Pip peeked at the loose loop."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge, a low wooden bridge over a shallow sparkling brook; the brown dog Bắp with black mask and curled tail watches beside Squirrel Pip, a small squirrel with a fluffy tail and little woven belt, as Pip peers at a loose lantern loop, expression focused; no text.",
+      "pose": "watching beside Pip",
+      "expression": "careful and focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "They stay on the bridge path because it is the safest place to work with the vine without stepping into the brook.",
+      "skill_used_by": [
+        "pip",
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Squirrel Pip tied a secure loop with a fallen vine, making a neat holder for the lantern. Dog Bắp listened for the soft jingle and nodded when it sounded just right."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Brook Bridge; Squirrel Pip ties a fallen vine into a secure loop while the brown dog Bắp with upright ears listens close to the lantern, both visible, expression calm and pleased, pose working together on the bridge rail; no text.",
+      "pose": "listening close while Pip ties",
+      "expression": "calm and pleased"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "The lantern still needs one more gentle lift, so they walk up Breezy Hill where the path is open and the wind can help test the loop safely.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "They walked to Breezy Hill because open grass and gentle wind could test the loop safely. Dog Bắp listened again and heard the lantern tap lightly from above the grass."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill, a gentle grassy hill with fluttering leaves; the brown dog Bắp with black mask and curled tail stands listening toward a lantern above the grass, expression alert and helpful, pose guiding with one paw; no text.",
+      "pose": "guiding with one paw",
+      "expression": "alert and helpful"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "They remain on the grassy hill because the fallen vine is easy to reach there, and the gentle slope keeps their work simple and safe.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Squirrel Pip used the vine again and lifted the loop a little higher and firmer. At last, the lantern rested in place, bright and steady under the leaves."
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene on Breezy Hill; Squirrel Pip works on the vine while the brown dog Bắp watches, and the lantern now hangs higher and steady under the leaves, both visible, expression satisfied, pose finishing the repair; no text.",
+      "pose": "watching the finished repair",
+      "expression": "satisfied"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They walk to Lantern Tree to enjoy the repaired lantern where warm light makes the reading nook feel cozy and calm.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "At Lantern Tree, warm light filled the reading nook. Dog Bắp smiled at the glow, and Squirrel Pip beamed beside him in the cozy quiet."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene at Lantern Tree, an old welcoming tree with warm lanterns and a reading nook; the brown dog Bắp with black mask, cream muzzle, upright ears, curled tail, and Squirrel Pip with fluffy tail stand together looking at the glowing lantern, expression joyful and cozy, pose smiling side by side; no text.",
+      "pose": "smiling side by side",
+      "expression": "joyful and cozy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "They return to Leaf Gate by the same easy garden path so they can end where the little adventure began.",
+      "skill_used_by": [
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Back at Leaf Gate, Squirrel Pip grinned and said the little knot had helped a lot. Dog Bắp wagged his curled tail, and the garden felt peaceful with the lantern shining safely behind them."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "pip",
+          "text": "A little knot helps a lot!"
+        }
+      ],
+      "illustration_prompt": "Simple children’s book scene back at Leaf Gate beneath broad leaves; the brown dog Bắp with black facial mask, cream muzzle, upright ears, and curled tail stands peacefully beside Squirrel Pip with fluffy tail and woven belt, both looking relaxed, expression happy and calm, pose resting after the walk; no text.",
+      "pose": "resting after the walk",
+      "expression": "happy and calm"
+    }
+  ]
+}

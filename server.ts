@@ -737,6 +737,7 @@ async function startServer() {
         species: book.scan?.species,
         color: book.scan?.color,
         pages_count: pagesCount,
+        character_name: (book.personalization as { character_name?: string } | undefined)?.character_name || null,
       });
     }
     res.json(result);
@@ -1106,7 +1107,8 @@ async function startServer() {
             ? parsed.bbox.map((n) => Math.max(0, Math.min(1, Number(n))))
             : [];
         const mainId = SPECIES_TO_FRIEND[species] || null;
-        const bookId = species !== "unknown" ? resolveBookForSpecies(species) : null;
+        // A live scan is input for a new job, never a species-only shortcut to a stock book.
+        const bookId = null;
 
         const scanRecord = {
           photo_id: photo.id,

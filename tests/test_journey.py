@@ -28,7 +28,8 @@ def test_personalization_is_local_and_keeps_species_prefix():
             validate_name(unsafe)
 
 
-def test_photo_reference_survives_naming_without_regenerating_character(tmp_path, monkeypatch):
+@pytest.mark.parametrize("yolo_species", ["dog", "unknown"])
+def test_photo_reference_survives_naming_without_regenerating_character(tmp_path, monkeypatch, yolo_species):
     config = load_config(ROOT / "config/web.json")
     monkeypatch.setenv("FIREFLY_BUDGET_LEDGER", str(tmp_path / "ledger.json"))
     config["bonuses"]["translation_review"] = False
@@ -40,8 +41,8 @@ def test_photo_reference_survives_naming_without_regenerating_character(tmp_path
     monkeypatch.setattr(
         "firefly.scan.scan_yolo",
         lambda *a: Scan(
-            species="dog",
-            color="yellow",
+            species=yolo_species,
+            color="brown" if yolo_species != "unknown" else None,
             confidence=0.9,
             reason="TEST",
             ambiguous_color=False,

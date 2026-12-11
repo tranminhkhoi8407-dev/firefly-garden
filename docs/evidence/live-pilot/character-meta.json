@@ -1,0 +1,22 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "medium",
+  "seed": null,
+  "seed_supported": false,
+  "reference": "input.jpg",
+  "usage": {
+    "input_tokens": 1111,
+    "input_tokens_details": {
+      "image_tokens": 768,
+      "text_tokens": 343
+    },
+    "output_tokens": 1449,
+    "output_tokens_details": {
+      "image_tokens": 1449,
+      "text_tokens": 0
+    },
+    "total_tokens": 2560
+  }
+}

@@ -1,7 +1,7 @@
 from firefly.config import world
-from firefly.content import checked_story
+from firefly.content import checked_story, translate_story
 from firefly.demo import fixture_story
-from firefly.models import Issue, Review
+from firefly.models import BackTranslation, Issue, Review
 from firefly.pronunciation import map_measured_words, prepare
 from firefly.validation import validate_story
 
@@ -78,7 +78,7 @@ def test_unmatched_speech_never_gets_fake_timestamps():
     assert not mapped and coverage == 0
 
 
-def test_translation_repair_restores_source_identity(tmp_path):
+def test_translation_normalizes_source_identity_before_review(tmp_path):
     w = world()
     source = fixture_story("mimi", "white", "en", w)
     correct = fixture_story("mimi", "white", "vi", w)
@@ -95,4 +95,71 @@ def test_translation_repair_restores_source_identity(tmp_path):
 
     result = checked_story(wrong, w, Stub(), tmp_path, 1, source)
     assert result.color == source.color
+    assert '"brown"' in (tmp_path / "version-0.json").read_text(encoding="utf8")
+    assert '"white"' in (tmp_path / "normalized-0.json").read_text(encoding="utf8")
+
+
+def test_back_translation_labels_target_locale_and_keeps_diagnostic(tmp_path):
+    import pytest
+
+    w = world()
+    source = fixture_story("mimi", "white", "en", w)
+    translated = fixture_story("mimi", "white", "fr-FR", w)
+
+    class Stub:
+        def generate(self, instruction, kind, step):
+            if kind is BackTranslation:
+                assert 'exactly "fr-FR"' in instruction
+                return BackTranslation(language="en", pages=[p.text for p in source.pages], differences=[])
+            return translated
+
+    config = {"bonuses": {"translation_review": False, "back_translation": True}}
+    with pytest.raises(ValueError, match="target locale label"):
+        translate_story(source, "fr-FR", w, Stub(), tmp_path, config)
+    # Preserve an invalid response for review instead of discarding a billed result.
+    assert (tmp_path / "back-translation/fr-FR.json").exists()
+    with pytest.raises(ValueError):
+        BackTranslation(language="fr-FR", pages=["only one page"], differences=[])
+
+
+def test_word_repair_changes_only_flagged_page(tmp_path):
+    from firefly.models import Page
+
+    w = world()
+    story = fixture_story("mimi", "white", "en", w)
+    expected = story.model_copy(deep=True)
+    story.pages[2].segments[0].text += " extra" * 45
+
+    class Stub:
+        def generate(self, instruction, kind, step):
+            if kind is Review:
+                return Review(passed=True, issues=[], notes="TEST ONLY")
+            assert kind is Page and step == "repair_en_1_page_3"
+            return expected.pages[2].model_copy(deep=True)
+
+    result = checked_story(story, w, Stub(), tmp_path, 2)
+    assert result == expected
     assert (tmp_path / "version-1.json").exists()
+
+
+def test_translation_canonical_slogans_and_identity_are_code_owned(tmp_path):
+    w = world()
+    source = fixture_story("mimi", "white", "en", w)
+    translated = fixture_story("mimi", "white", "fr-FR", w)
+    translated.species, translated.color = "lapin", "blanc"
+    source_segments = {s.id: s for p in source.pages for s in p.segments}
+    for page in translated.pages:
+        for segment in page.segments:
+            original = source_segments[segment.id]
+            if segment.speaker != "narrator":
+                actor = next(c for c in w["characters"] if c["id"] == segment.speaker)
+                if original.text == actor["locales"]["en"]["slogan"]:
+                    segment.text = "A literal translation must be replaced."
+
+    class Stub:
+        def generate(self, instruction, kind, step):
+            assert kind is Review and "approved short adaptations" in instruction
+            return Review(passed=True, issues=[], notes="TEST ONLY")
+
+    result = checked_story(translated, w, Stub(), tmp_path, 0, source)
+    assert result == fixture_story("mimi", "white", "fr-FR", w)

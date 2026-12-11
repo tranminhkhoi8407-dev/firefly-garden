@@ -15,8 +15,11 @@ import {
   Volume2,
 } from "lucide-react";
 import { FRIEND_GREETINGS, getUi } from "./i18n";
-import { activePerformanceSegment, validatePerformanceManifest } from "./performance";
-import type { HotspotDef } from "./scenes";
+import {
+  activePerformanceSegment,
+  validatePerformanceManifest,
+} from "./performance";
+import { resolveSceneMode, type HotspotDef } from "./scenes";
 import { FRIENDS, LANGUAGES, save, stored } from "./shared";
 import { soundscape } from "./soundscape";
 import StoryScene from "./StoryScene";
@@ -28,10 +31,8 @@ import type {
   World,
 } from "./types";
 import {
-  fetchOpenAISpeechUrl,
   getLanguageVoiceProfile,
   pickSpecializedBrowserVoice,
-  resolveOpenAIVoice,
 } from "./voiceProfiles";
 
 function formatTime(sec: number) {
@@ -74,11 +75,28 @@ export default function Reader({
   suspended?: boolean;
 }) {
   const ui = getUi(locale);
+  const runtimeBook = resolveSceneMode(book, 1) === "runtime-artifact";
+  const audioLabels = (
+    {
+      vi: ["Nghe truyện", "Tạm dừng", "Chạm nút để nghe câu chuyện."],
+      en: ["Listen to the story", "Pause", "Tap to listen to your story."],
+      "fr-FR": [
+        "Écouter le conte",
+        "Pause",
+        "Appuie pour écouter ton histoire.",
+      ],
+      "es-ES": [
+        "Escuchar el cuento",
+        "Pausar",
+        "Toca para escuchar tu cuento.",
+      ],
+    } as Record<string, string[]>
+  )[locale] || [ui.readerPlay, ui.readerPause, ui.readerListenHint];
+  const playLabel = runtimeBook ? audioLabels[0] : ui.readerVideoWatchBtn;
+  const pauseLabel = runtimeBook ? audioLabels[1] : ui.readerPause;
   const [page, setPage] = useState(() => {
     const initialStory =
-      book.stories[locale] ||
-      book.stories.vi ||
-      Object.values(book.stories)[0];
+      book.stories[locale] || book.stories.vi || Object.values(book.stories)[0];
     const maxPage = Math.max(0, (initialStory?.pages.length || 8) - 1);
     return Math.max(0, Math.min(maxPage, initialPage || 0));
   });
@@ -124,13 +142,23 @@ export default function Reader({
   const current = story.pages[page];
   const langProfile = getLanguageVoiceProfile(storyLocale);
 
-  // Filter out any legacy eSpeak fixtures so eSpeak audio never plays
-  const activeCollection = characterVoice ? book.character_audio || book.audio : book.audio;
+  // Play only recordings whose manifest text matches the displayed page.
+  const activeCollection = characterVoice
+    ? book.character_audio || book.audio
+    : book.audio;
   const isEspeakFixture = activeCollection?.provider === "espeak_fixture";
   const rawClip = activeCollection?.pages.find(
     (c) => c.language === storyLocale && c.page === page + 1,
   );
-  const clip = isEspeakFixture ? undefined : rawClip;
+  const normalizePageText = (value: string) =>
+    value.trim().replace(/\s+/g, " ");
+  const pageText = current.segments.map((segment) => segment.text).join(" ");
+  const clip =
+    rawClip?.file &&
+    rawClip.text &&
+    normalizePageText(rawClip.text) === normalizePageText(pageText)
+      ? rawClip
+      : undefined;
 
   const hasRecordedWords = Boolean(clip?.words && clip.words.length > 0);
   const friend = FRIENDS.find((f) => f.id === story.main_id) || FRIENDS[0];
@@ -151,7 +179,8 @@ export default function Reader({
     };
     warm();
     window.speechSynthesis.addEventListener("voiceschanged", warm);
-    return () => window.speechSynthesis.removeEventListener("voiceschanged", warm);
+    return () =>
+      window.speechSynthesis.removeEventListener("voiceschanged", warm);
   }, []);
 
   // Build unified segment timeline (for both cinema scrubber & multi-segment speech)
@@ -244,13 +273,13 @@ export default function Reader({
         null
       );
     }
-    if (segmentTimeline.length && clip?.file) {
-      const ratio = duration > 0 ? currentTime / duration : 0;
-      const idx = Math.min(
-        current.segments.length - 1,
-        Math.max(0, Math.floor(ratio * current.segments.length)),
+    if (clip?.words.length && word >= 0) {
+      const measured = segmentTimeline.findIndex(
+        (segment) =>
+          word >= segment.wordStartIdx &&
+          word < segment.wordStartIdx + segment.wordCount,
       );
-      return current.segments[idx] || null;
+      return current.segments[measured] || null;
     }
     return current.segments[0] || null;
   }, [
@@ -262,7 +291,8 @@ export default function Reader({
     clip?.file,
     currentTime,
     duration,
-    segmentTimeline.length,
+    segmentTimeline,
+    word,
   ]);
 
   const chapters = useMemo(() => {
@@ -349,9 +379,11 @@ export default function Reader({
     const isChapter = current.part.startsWith("chapter_");
     const chOffset = isChapter ? ((current.number - 1) % 6) + 1 : 0;
     const isProblemBeat =
-      current.part === "problem" || (isChapter && (chOffset === 2 || chOffset === 3));
+      current.part === "problem" ||
+      (isChapter && (chOffset === 2 || chOffset === 3));
     const isSolutionBeat =
-      current.part === "solution" || (isChapter && (chOffset === 4 || chOffset === 5));
+      current.part === "solution" ||
+      (isChapter && (chOffset === 4 || chOffset === 5));
     if (!isProblemBeat && !isSolutionBeat) return null;
     const actor = current.skill_used_by?.[0]
       ? world?.characters.find((c) => c.id === current.skill_used_by?.[0])
@@ -374,7 +406,7 @@ export default function Reader({
         : `¿Qué habilidad ayudó a los dos amigos en esta escena?`;
     }
     return isProblemBeat
-      ? `What gentle idea do you think ${actorName} and Pip might try next?`
+      ? `What gentle idea do you think ${actorName} and their friend might try next?`
       : `How did ${actorName}’s special gift help in this scene?`;
   }, [
     current.part,
@@ -506,7 +538,6 @@ export default function Reader({
 
     boundarySeen.current = false;
     const segStartedAt = performance.now();
-    const segDurationMs = (meta?.estDuration || 3) * 1000;
 
     u.onboundary = (event) => {
       if (attempt.current !== request || blocked.current || !meta) return;
@@ -514,7 +545,10 @@ export default function Reader({
         boundarySeen.current = true;
         const prefix = seg.text.slice(0, event.charIndex).trim();
         const wordIdxOffset = prefix ? prefix.split(/\s+/).length : 0;
-        const clamped = Math.min(meta.wordCount - 1, Math.max(0, wordIdxOffset));
+        const clamped = Math.min(
+          meta.wordCount - 1,
+          Math.max(0, wordIdxOffset),
+        );
         setWord(meta.wordStartIdx + clamped);
       }
     };
@@ -522,15 +556,8 @@ export default function Reader({
     synthTick.current = window.setInterval(() => {
       if (attempt.current !== request || blocked.current || !meta) return;
       const elapsedSec = (performance.now() - segStartedAt) / 1000;
-      const progress = Math.min(0.98, elapsedSec / Math.max(0.5, segDurationMs / 1000));
-      setCurrentTime(meta.startSec + progress * meta.estDuration);
-      if (!boundarySeen.current && meta.wordCount > 0) {
-        const wOffset = Math.min(
-          meta.wordCount - 1,
-          Math.floor(progress * meta.wordCount),
-        );
-        setWord(meta.wordStartIdx + wOffset);
-      }
+      // Elapsed browser playback is UI feedback, never word timing evidence.
+      setCurrentTime((meta?.startSec || 0) + elapsedSec);
     }, 90);
 
     u.onend = () => {
@@ -570,73 +597,11 @@ export default function Reader({
     setSpokenSpeakerId(seg.speaker);
     if (meta) {
       setCurrentTime(meta.startSec);
-      setWord(meta.wordStartIdx);
+      setWord(-1);
     }
 
-    // Background-prefetch the next segment so page playback flows seamlessly like a video
-    const nextSeg = segments[idx + 1];
-    if (nextSeg) {
-      void fetchOpenAISpeechUrl({
-        text: nextSeg.text,
-        language: storyLocale,
-        speaker: nextSeg.speaker,
-        voice: resolveOpenAIVoice(storyLocale, nextSeg.speaker),
-      });
-    }
-
-    const speechUrl = await fetchOpenAISpeechUrl({
-      text: seg.text,
-      language: storyLocale,
-      speaker: seg.speaker,
-      voice: resolveOpenAIVoice(storyLocale, seg.speaker),
-    });
-
-    if (attempt.current !== request || blocked.current) return;
-
-    if (speechUrl) {
-      const segEl = new Audio(speechUrl);
-      segEl.playbackRate = playbackRate;
-      segmentAudio.current = segEl;
-      segEl.ontimeupdate = () => {
-        if (attempt.current !== request || blocked.current || !meta) return;
-        const dur = Number.isFinite(segEl.duration) && segEl.duration > 0
-          ? segEl.duration
-          : meta.estDuration;
-        const progress = Math.min(0.99, Math.max(0, segEl.currentTime / dur));
-        setCurrentTime(meta.startSec + progress * meta.estDuration);
-        if (meta.wordCount > 0) {
-          const wOffset = Math.min(
-            meta.wordCount - 1,
-            Math.floor(progress * meta.wordCount),
-          );
-          setWord(meta.wordStartIdx + wOffset);
-        }
-      };
-      segEl.onended = () => {
-        clearSegmentAudio();
-        if (attempt.current === request && !blocked.current) {
-          void speakSegmentQueue(segments, idx + 1, request);
-        }
-      };
-      segEl.onerror = () => {
-        clearSegmentAudio();
-        if (attempt.current === request && !blocked.current) {
-          speakBrowserUtterance(segments, idx, request);
-        }
-      };
-      try {
-        await segEl.play();
-        setLoading(false);
-        setPlaying(true);
-        return;
-      } catch {
-        clearSegmentAudio();
-        if (attempt.current !== request || blocked.current) return;
-        speakBrowserUtterance(segments, idx, request);
-        return;
-      }
-    }
-
+    // Missing FR/ES recordings may use the device voice. Paid synthesis belongs
+    // to the explicit generation job or adult studio, never a reader prefetch.
     setLoading(false);
     setPlaying(true);
     speakBrowserUtterance(segments, idx, request);
@@ -658,7 +623,8 @@ export default function Reader({
       element.playbackRate = playbackRate;
       if (startSegmentIdx > 0 && segmentTimeline[startSegmentIdx]) {
         const ratio =
-          segmentTimeline[startSegmentIdx].startSec / Math.max(1, synthTotalDuration);
+          segmentTimeline[startSegmentIdx].startSec /
+          Math.max(1, synthTotalDuration);
         if (element.duration > 0) {
           element.currentTime = ratio * element.duration;
         }
@@ -787,8 +753,7 @@ export default function Reader({
           <BookOpen size={15} />
           {story.title}
         </span>
-        <div className="reader-top-actions">
-        </div>
+        <div className="reader-top-actions"></div>
       </div>
 
       <div className="book-layout">
@@ -821,10 +786,20 @@ export default function Reader({
               <Sparkles size={16} />
               <div>
                 <strong>
-                  {(activeHotspot.labels[storyLocale] || activeHotspot.labels.en).title}
+                  {
+                    (
+                      activeHotspot.labels[storyLocale] ||
+                      activeHotspot.labels.en
+                    ).title
+                  }
                 </strong>
                 <p>
-                  {(activeHotspot.labels[storyLocale] || activeHotspot.labels.en).detail}
+                  {
+                    (
+                      activeHotspot.labels[storyLocale] ||
+                      activeHotspot.labels.en
+                    ).detail
+                  }
                 </p>
               </div>
             </div>
@@ -833,7 +808,9 @@ export default function Reader({
             <MapPin size={16} />
             {area(current.area_id)}
           </div>
-          <p className="tap-friends-guide">{ui.readerTapFriendHint}</p>
+          {resolveSceneMode(book, current.number) !== "runtime-artifact" && (
+            <p className="tap-friends-guide">{ui.readerTapFriendHint}</p>
+          )}
         </div>
 
         <div className="text-page">
@@ -915,7 +892,7 @@ export default function Reader({
           max={Math.max(activeTimelineDuration, 0.1)}
           step={0.05}
           value={Math.min(currentTime, activeTimelineDuration)}
-          aria-label={ui.readerVideoWatchBtn}
+          aria-label={playLabel}
           onChange={(e) => {
             const nextTime = Number(e.target.value);
             setCurrentTime(nextTime);
@@ -936,7 +913,7 @@ export default function Reader({
         </span>
       </div>
 
-      <div className="reader-controls" aria-label={ui.readerVideoWatchBtn}>
+      <div className="reader-controls" aria-label={playLabel}>
         <button
           type="button"
           className="page-arrow"
@@ -954,13 +931,15 @@ export default function Reader({
           {guide && (
             <div className="listen-hint">
               <Volume2 size={16} />
-              {ui.readerListenHint}
+              {runtimeBook ? audioLabels[2] : ui.readerListenHint}
             </div>
           )}
           <button
             type="button"
-            className={"button primary listen-button " + (guide ? "guided" : "")}
-            aria-label={playing || loading ? ui.readerPause : ui.readerVideoWatchBtn}
+            className={
+              "button primary listen-button " + (guide ? "guided" : "")
+            }
+            aria-label={playing || loading ? pauseLabel : playLabel}
             aria-busy={loading}
             onClick={() => play()}
           >
@@ -969,11 +948,7 @@ export default function Reader({
             ) : (
               <Play size={22} fill="currentColor" />
             )}
-            {loading
-              ? ui.readerLoading
-              : playing
-                ? ui.readerPause
-                : ui.readerVideoWatchBtn}
+            {loading ? ui.readerLoading : playing ? pauseLabel : playLabel}
           </button>
           <button
             type="button"
@@ -1126,7 +1101,10 @@ export default function Reader({
         ))}
       </div>
 
-      <section className="reader-learning-bar" aria-label={ui.readerLearningTitle}>
+      <section
+        className="reader-learning-bar"
+        aria-label={ui.readerLearningTitle}
+      >
         <div className="learning-triggers">
           <button
             type="button"
@@ -1140,7 +1118,9 @@ export default function Reader({
           {reflectionPrompt && (
             <button
               type="button"
-              className={"reader-chip " + (learnTab === "reflect" ? "active" : "")}
+              className={
+                "reader-chip " + (learnTab === "reflect" ? "active" : "")
+              }
               aria-expanded={learnTab === "reflect"}
               onClick={() =>
                 setLearnTab((t) => (t === "reflect" ? null : "reflect"))
@@ -1210,7 +1190,9 @@ export default function Reader({
         src={clip?.file ? file(clip.file) : undefined}
         preload="metadata"
         onLoadedMetadata={() => {
-          setDuration(audio.current?.duration || clip?.duration || synthTotalDuration);
+          setDuration(
+            audio.current?.duration || clip?.duration || synthTotalDuration,
+          );
         }}
         onPlay={() => {
           if (blocked.current) audio.current?.pause();

@@ -9,4 +9,6 @@
 - Deterministic demo fixtures: authored multilingual story and static art, explicitly marked `demo`; not an LLM result and not a recognition benchmark.
 - Node.js / Express / React UI polish (AI Studio Build): compatibility audit, localized UI, interactive 2.5D storybook staging, Web Audio procedural ambience, and AI Engineering Inspector consuming existing manifests and artifacts without fabricating scores or spending API credits.
 
-Do not claim an unexecuted API call or unmeasured model accuracy. The current completion and evidence state is in `docs/STATUS.md`, `docs/COMPATIBILITY-AUDIT.md`, and `docs/REQUIREMENTS-TRACEABILITY.md`.
+The photo-to-book rebuild also used Codex for the Node-to-Python bridge, reference-photo identity, personalized naming, standalone entry, reader artifact isolation, bounded page repairs and automated checks. Entry presentation artwork was generated with the built-in image tool; its provenance is in `frontend/public/art/entry/provenance.json`. The authorized one-photo live pilot uses the locally configured provider key and preserves usage/checkpoints separately from fixture tests.
+
+Do not claim an unexecuted API call or unmeasured model accuracy. Current restoration evidence is in `docs/FLOW-REBUILD.md`; `docs/STATUS.md`, `docs/COMPATIBILITY-AUDIT.md`, and `docs/REQUIREMENTS-TRACEABILITY.md` retain dated earlier records.

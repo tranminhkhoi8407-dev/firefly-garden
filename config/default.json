@@ -1,5 +1,6 @@
 {
   "mode": "live",
+  "area_ids": ["leaf_gate", "flower_meadow", "brook_bridge", "windy_hill", "lantern_tree"],
   "text": {
     "provider": "openai",
     "model": "gpt-5.4-mini",

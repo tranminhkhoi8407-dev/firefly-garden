@@ -1,0 +1,13 @@
+{
+  "species": "dog",
+  "dominant_color": "brown",
+  "features": [
+    "short tan/brown coat",
+    "black facial mask",
+    "white/cream muzzle blaze",
+    "black nose",
+    "upright ears",
+    "curled tail"
+  ],
+  "uncertainty": "Species appears to be a dog, but breed is unclear; color is based on the visible coat, with black and white/cream facial markings."
+}

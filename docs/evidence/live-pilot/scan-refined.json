@@ -1,0 +1,15 @@
+{
+  "species": "dog",
+  "color": "brown",
+  "confidence": 0.6143,
+  "reason": "YOLO detected 'dog' (conf=0.61) with dominant orange coat/shell.; identity/color reviewed against photo reference",
+  "ambiguous_color": true,
+  "bbox": [
+    0.2315,
+    0.0167,
+    0.8193,
+    0.9986
+  ],
+  "color_source": "vision_reference_review",
+  "species_source": "local_yolo_verified_by_vision"
+}

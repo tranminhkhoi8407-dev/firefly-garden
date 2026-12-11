@@ -1,11 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import {
-  Maximize2,
-  Minimize2,
-  Pause,
-  RotateCcw,
-  Sparkles,
-} from "lucide-react";
+import { Maximize2, Minimize2, Pause, RotateCcw, Sparkles } from "lucide-react";
 import { getUi } from "./i18n";
 import { presentationFor, sceneBackdrop, sprite } from "./presentation";
 import {
@@ -179,9 +173,9 @@ export default function StoryScene({
   // Direct character-to-character interaction state
   const [mainBubble, setMainBubble] = useState<string | null>(null);
   const [pipBubble, setPipBubble] = useState<string | null>(null);
-  const [hoppingActor, setHoppingActor] = useState<"main" | "pip" | "both" | null>(
-    null,
-  );
+  const [hoppingActor, setHoppingActor] = useState<
+    "main" | "pip" | "both" | null
+  >(null);
   const interactionTimers = useRef<number[]>([]);
 
   function clearInteractionTimers() {
@@ -208,7 +202,7 @@ export default function StoryScene({
     const id = window.setInterval(() => setAnimBeat((b) => !b), 650);
     // Automatically sequence character chat when playing story video
     const t = window.setTimeout(() => {
-      triggerDialogue("main");
+      if (mode !== "runtime-artifact") triggerDialogue("main");
     }, 400);
     return () => {
       window.clearInterval(id);
@@ -284,11 +278,18 @@ export default function StoryScene({
       : book.result.main_id);
 
   const activeMeta = friendMeta(activeFriendId, locale);
-  const activeFriendName = activeMeta.species
-    ? `${activeMeta.species} ${activeMeta.name}`
-    : activeMeta.name || name;
+  const customName = book.world?.characters.find(
+    (actor) => actor.id === activeFriendId,
+  )?.locales[locale]?.name;
+  const activeFriendName =
+    customName ||
+    (activeMeta.species
+      ? `${activeMeta.species} ${activeMeta.name}`
+      : activeMeta.name || name);
 
-  const [transitioning, setTransitioning] = useState<"next" | "prev" | null>(null);
+  const [transitioning, setTransitioning] = useState<"next" | "prev" | null>(
+    null,
+  );
   const [areaChanged, setAreaChanged] = useState(false);
   const prevBookRef = useRef(book.id);
   const prevPageRef = useRef(current.number);
@@ -312,7 +313,12 @@ export default function StoryScene({
       setTransitioning(dir);
       setAreaChanged(changedArea);
       if (!reduced && !suspended) {
-        soundscape.playSceneTransition(oldArea, current.area_id, activeFriendId, false);
+        soundscape.playSceneTransition(
+          oldArea,
+          current.area_id,
+          activeFriendId,
+          false,
+        );
       }
       const timer = window.setTimeout(() => {
         setTransitioning(null);
@@ -320,7 +326,14 @@ export default function StoryScene({
       }, 700);
       return () => window.clearTimeout(timer);
     }
-  }, [book.id, current.number, current.area_id, activeFriendId, reduced, suspended]);
+  }, [
+    book.id,
+    current.number,
+    current.area_id,
+    activeFriendId,
+    reduced,
+    suspended,
+  ]);
 
   const fallbackPoses: Record<number, [number, number]> = {
     1: [2, 2],
@@ -335,7 +348,9 @@ export default function StoryScene({
   };
   const poses = fallbackPoses[current.number] || [1, 1];
   const illustration = book.result.illustrations?.[String(current.number)];
-  const hotspots = !failed ? getHotspotsForPage(book, current.number, mode, current) : [];
+  const hotspots = !failed
+    ? getHotspotsForPage(book, current.number, mode, current)
+    : [];
   const interaction = getSceneInteraction(
     book,
     current,
@@ -382,7 +397,9 @@ export default function StoryScene({
 
   const activeSpriteName =
     activeFriendId === "bobo"
-      ? (mode === "bobo-portrait" ? `bobo-${boboPortraitPose}` : `bobo-${boboPortraitPose}`)
+      ? mode === "bobo-portrait"
+        ? `bobo-${boboPortraitPose}`
+        : `bobo-${boboPortraitPose}`
       : `${activeFriendId}-${mainSpriteVariant}`;
 
   function triggerDialogue(starter: "main" | "pip") {
@@ -446,7 +463,9 @@ export default function StoryScene({
         <div className="stage-sunbeams" aria-hidden="true" />
       )}
       {isWindyArea && <div className="stage-wind-streaks" aria-hidden="true" />}
-      {isWaterArea && <div className="stage-water-shimmer" aria-hidden="true" />}
+      {isWaterArea && (
+        <div className="stage-water-shimmer" aria-hidden="true" />
+      )}
       <div className="stage-fireflies" aria-hidden="true">
         <span className="firefly-orb f1" />
         <span className="firefly-orb f2" />
@@ -503,18 +522,14 @@ export default function StoryScene({
             type="button"
             className="theater-toggle-btn"
             aria-label={
-              theaterMode
-                ? ui.readerVideoExitTheater
-                : ui.readerVideoTheater
+              theaterMode ? ui.readerVideoExitTheater : ui.readerVideoTheater
             }
             aria-pressed={theaterMode}
             onClick={onToggleTheater}
           >
             {theaterMode ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
             <span>
-              {theaterMode
-                ? ui.readerVideoExitTheater
-                : ui.readerVideoTheater}
+              {theaterMode ? ui.readerVideoExitTheater : ui.readerVideoTheater}
             </span>
           </button>
         )}
@@ -536,7 +551,9 @@ export default function StoryScene({
               className={
                 "stage-actor-btn scene-bobo " +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (mainSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
+                (mainSpeaking
+                  ? "actor-active actor-video-speaking actor-speech-glow "
+                  : "") +
                 (hoppingActor === "main" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
@@ -561,7 +578,9 @@ export default function StoryScene({
               className={
                 "stage-actor-btn scene-pip " +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (pipSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
+                (pipSpeaking
+                  ? "actor-active actor-video-speaking actor-speech-glow "
+                  : "") +
                 (hoppingActor === "pip" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
@@ -603,11 +622,16 @@ export default function StoryScene({
                     type="button"
                     key={spot.id}
                     className={"scene-hotspot " + (isSelected ? "active" : "")}
-                    style={{ left: `${spot.xPercent}%`, top: `${spot.yPercent}%` }}
+                    style={{
+                      left: `${spot.xPercent}%`,
+                      top: `${spot.yPercent}%`,
+                    }}
                     aria-label={info.title}
                     aria-pressed={isSelected}
                     onClick={() => {
-                      onAwardSpark?.(`spot:${book.id}:${current.number}:${spot.id}`);
+                      onAwardSpark?.(
+                        `spot:${book.id}:${current.number}:${spot.id}`,
+                      );
                       onSelectHotspot(spot);
                     }}
                   >
@@ -619,7 +643,8 @@ export default function StoryScene({
               })}
             {stageSubtitles}
           </div>
-        ) : (mode === "bobo-portrait" || mode === "demo-r3-portrait") && !failed ? (
+        ) : (mode === "bobo-portrait" || mode === "demo-r3-portrait") &&
+          !failed ? (
           <div
             className={
               "portrait-stage enchanted-portrait " +
@@ -649,9 +674,13 @@ export default function StoryScene({
               type="button"
               className={
                 "stage-actor-btn " +
-                (mode === "bobo-portrait" && activeFriendId === "bobo" ? "portrait-bobo " : "portrait-main-demo ") +
+                (mode === "bobo-portrait" && activeFriendId === "bobo"
+                  ? "portrait-bobo "
+                  : "portrait-main-demo ") +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (mainSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
+                (mainSpeaking
+                  ? "actor-active actor-video-speaking actor-speech-glow "
+                  : "") +
                 (hoppingActor === "main" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
@@ -665,10 +694,7 @@ export default function StoryScene({
                   <span>{mainBubble}</span>
                 </span>
               )}
-              <CharacterSprite
-                eager
-                name={activeSpriteName}
-              />
+              <CharacterSprite eager name={activeSpriteName} />
             </button>
 
             <button
@@ -676,7 +702,9 @@ export default function StoryScene({
               className={
                 "stage-actor-btn portrait-pip " +
                 (isPlayingScene ? "actor-video-idle " : "") +
-                (pipSpeaking ? "actor-active actor-video-speaking actor-speech-glow " : "") +
+                (pipSpeaking
+                  ? "actor-active actor-video-speaking actor-speech-glow "
+                  : "") +
                 (hoppingActor === "pip" || hoppingActor === "both"
                   ? "actor-hopping"
                   : "")
@@ -702,11 +730,16 @@ export default function StoryScene({
                     type="button"
                     key={spot.id}
                     className={"scene-hotspot " + (isSelected ? "active" : "")}
-                    style={{ left: `${spot.xPercent}%`, top: `${spot.yPercent}%` }}
+                    style={{
+                      left: `${spot.xPercent}%`,
+                      top: `${spot.yPercent}%`,
+                    }}
                     aria-label={info.title}
                     aria-pressed={isSelected}
                     onClick={() => {
-                      onAwardSpark?.(`spot:${book.id}:${current.number}:${spot.id}`);
+                      onAwardSpark?.(
+                        `spot:${book.id}:${current.number}:${spot.id}`,
+                      );
                       onSelectHotspot(spot);
                     }}
                   >
@@ -721,7 +754,9 @@ export default function StoryScene({
         ) : (
           <div className="runtime-stage">
             <img
-              src={book.files_url + (illustration || book.result.character_file)}
+              src={
+                book.files_url + (illustration || book.result.character_file)
+              }
               alt={name}
               onError={(e) => {
                 e.currentTarget.hidden = true;
@@ -739,7 +774,8 @@ export default function StoryScene({
             ? ui.readerSceneCaptionFull
             : illustration && !registered
               ? ui.readerSceneCaptionIllustration
-              : mode === "bobo-portrait" || (mode === "demo-r3-portrait" && !failed)
+              : mode === "bobo-portrait" ||
+                  (mode === "demo-r3-portrait" && !failed)
                 ? ui.readerSceneCaptionPortrait
                 : ui.readerSceneCaptionSingle}
         </span>

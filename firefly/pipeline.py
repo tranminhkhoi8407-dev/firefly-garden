@@ -228,14 +228,13 @@ def run_photo(
 
         stage("scan", scan_key, scan_action, [folder / "scan.json"])
         scan = Scan.model_validate_json((folder / "scan.json").read_text(encoding="utf-8"))
-        if scan.species == "unknown":
+        uses_reference = config["mode"] == "live" and config.get("reference_photo", False)
+        if scan.species == "unknown" and not uses_reference:
             state.update(status="skipped_unknown", step="scan", finished_at=now(), reason=scan.reason)
             write_json(folder / "status.json", state)
             return state
-        main, support = story_characters(scan, data, sha)
-
         appearance = None
-        if config["mode"] == "live" and config.get("reference_photo", False):
+        if uses_reference:
 
             def appearance_action():
                 observed = text.generate(
@@ -260,19 +259,47 @@ def run_photo(
                 [folder / "appearance.json"],
             )
             appearance = json.loads((folder / "appearance.json").read_text(encoding="utf-8"))
-            if appearance["species"] != scan.species or appearance["dominant_color"] is None:
-                raise ValueError(
-                    "The photo's animal identity could not be verified. Please choose a clearer photo."
+            if (
+                appearance["species"] == "unknown"
+                or appearance["dominant_color"] is None
+                or (scan.species != "unknown" and appearance["species"] != scan.species)
+            ):
+                state.update(
+                    status="skipped_unknown",
+                    step="appearance",
+                    finished_at=now(),
+                    reason="Photo identity could not be verified. Choose a clearer photo.",
                 )
-            scan = scan.model_copy(update={"color": appearance["dominant_color"]})
+                write_json(folder / "status.json", state)
+                return state
+            species_source = (
+                "vision_fallback_after_yolo_unknown"
+                if scan.species == "unknown"
+                else "local_yolo_verified_by_vision"
+            )
+            scan = scan.model_copy(
+                update={
+                    "species": appearance["species"],
+                    "color": appearance["dominant_color"],
+                    "reason": scan.reason + "; identity/color reviewed against photo reference",
+                }
+            )
             write_json(
                 folder / "scan-refined.json",
                 {
                     **scan.model_dump(),
                     "color_source": "vision_reference_review",
-                    "species_source": "local_yolo_verified_by_vision",
+                    "species_source": species_source,
                 },
             )
+
+        main, support = story_characters(scan, data, sha)
+        if appearance:
+            # Photo observations override stock ears/markings/accessories for this book.
+            main = {**main, "visual": "; ".join(appearance["features"])}
+            data["characters"] = [
+                main if actor["id"] == main["id"] else actor for actor in data["characters"]
+            ]
 
         def character_action():
             if config["mode"] == "demo":
@@ -320,6 +347,10 @@ def run_photo(
         )
         if personalization and personalization.get("character_name"):
             data = personalize(data, main["id"], personalization["character_name"])
+            child_age = personalization.get("child", {}).get("age", 6)
+            if child_age not in {5, 6, 7}:
+                raise ValueError("Reader age must be 5–7")
+            data["reader"] = {"age": child_age}
             main = next(c for c in data["characters"] if c["id"] == main["id"])
             support = next(c for c in data["characters"] if c["id"] == support["id"])
         write_json(folder / "world.used.json", data)
@@ -336,7 +367,13 @@ def run_photo(
                 "fixture_version": digest((ROOT / "firefly/demo.py").read_bytes())
                 if config["mode"] == "demo"
                 else None,
-                "prompts": prompt_hash("outline", "story", "review", "repair"),
+                "prompts": prompt_hash("outline", "story", "review", "repair", "repair_page"),
+                "writer_implementation": digest(
+                    {
+                        name: (ROOT / f"firefly/{name}.py").read_bytes().hex()
+                        for name in ["content", "models", "validation"]
+                    }
+                ),
             }
         )
 

@@ -8,6 +8,7 @@ const registrations = [
     matches: (book: Book) => {
       const story = book.stories.en;
       if (
+        !book.id.startsWith("sample-") ||
         book.result.mode !== "demo" ||
         book.result.scan.species !== "dog" ||
         book.result.scan.color !== "brown" ||

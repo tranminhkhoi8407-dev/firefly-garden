@@ -1,5 +1,7 @@
 # Implementation and evidence status
 
+Historical 2026-12-09 record below. The restored Node/Python flow, current checks and authorized live pilot are recorded in [FLOW-REBUILD.md](FLOW-REBUILD.md); earlier missing-key and zero-paid statements below describe their original date only.
+
 Updated 2026-12-09 (Asia/Bangkok). No OpenAI key was supplied during development. No paid user API calls have been made.
 
 **Working now:** Windows local app, five original characters, licensed source photos, intro/contextual guide, automatic fixture jobs, four-language reader, 96 recorded eSpeak page clips, measured highlighting, auto-turn, flower bookshelf, adult uploads/diagnostics, ZIP and standalone viewer. Python and browser checks are recorded in [RESULTS.md](RESULTS.md).

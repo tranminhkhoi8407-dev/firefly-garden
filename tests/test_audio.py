@@ -73,3 +73,42 @@ def test_fixture_voices_have_real_events_in_four_locales():
         raw, rate, events = synthesize(text, lang, False)
         assert len(raw) > rate and events
         assert 0 <= events[0]["start"] < events[-1]["end"] <= len(raw) / (rate * 2) + 0.1
+
+
+def test_core_main_and_narrator_keep_fixed_voice_companion_is_explicit(tmp_path):
+    from firefly.audio import Aligner, build_audio, write_wav
+    from firefly.config import world
+    from firefly.demo import fixture_story
+
+    cfg = load_config()
+    cfg["audio_languages"] = ["en"]
+    cfg["bonuses"]["word_timing"] = False
+    data = world()
+    story = fixture_story("bobo", "brown", "en", data)
+    calls = []
+
+    class Stub:
+        config = cfg
+        log = EventLog(tmp_path / "events.jsonl", "TEST ONLY")
+
+        def synthesize(self, text, language, voice, destination):
+            calls.append(voice)
+            write_wav(destination, b"\x00\x01" * int(max(1, len(text.split()) * 0.2) * 24000))
+            return {"provider": "TEST ONLY"}
+
+    build_audio(
+        {"en": story}, data, cfg, Stub(), tmp_path / "book", tmp_path / "cache", Aligner(cfg["alignment"])
+    )
+    assert set(calls) == {cfg["voice"]["voices"]["en"], cfg["voice"]["supporting_voices"]["en"]}
+    calls.clear()
+    build_audio(
+        {"en": story},
+        data,
+        cfg,
+        Stub(),
+        tmp_path / "book",
+        tmp_path / "cache",
+        Aligner(cfg["alignment"]),
+        companion=True,
+    )
+    assert "ash" in calls  # Optional character narration remains available separately.

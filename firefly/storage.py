@@ -29,7 +29,16 @@ def write_json(path: Path, value) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_name(path.name + f".{os.getpid()}.{threading.get_ident()}.tmp")
     temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    temp.replace(path)
+    # A Windows reader/virus scanner can briefly hold the destination open.
+    # Retry the same atomic replacement, never re-run a paid generation step.
+    for attempt in range(6):
+        try:
+            temp.replace(path)
+            break
+        except PermissionError:
+            if attempt == 5:
+                raise
+            time.sleep(0.01 * 2**attempt)
 
 
 class EventLog:

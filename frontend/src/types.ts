@@ -92,6 +92,7 @@ export type DemoReadiness = {
 };
 
 export type LibraryBook = {
+  character_name?: string | null;
   id: string;
   main_id: string;
   supporting_id?: string;
@@ -183,6 +184,7 @@ export type PerformanceManifest = {
 };
 
 export type Book = {
+  world?: World;
   id: string;
   files_url: string;
   result: {

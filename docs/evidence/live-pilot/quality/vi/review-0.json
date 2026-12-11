@@ -1,0 +1,30 @@
+{
+  "round": 0,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful",
+        "page": 1,
+        "detail": "Translate the source’s “Firefly Garden” more literally; “Vườn Đom Đóm” is acceptable, but if the setting name is meant to be a fixed place, keep it consistent across the book. Smallest fix: verify and standardize the place name used for this location throughout. Source: “deep in Firefly Garden”. Translation: “sâu trong Vườn Đom Đóm”.",
+        "group": "faithful"
+      },
+      {
+        "code": "natural",
+        "page": 3,
+        "detail": "Use a more natural child-friendly verb for the squirrel looking at the loop. “ló nhìn” sounds awkward here. Smallest fix: change to “nhìn” or “thò đầu nhìn”. Quote: “Sóc Pip ló nhìn cái quai bị lỏng”.",
+        "group": "natural"
+      },
+      {
+        "code": "natural",
+        "page": 5,
+        "detail": "“Cỏ trống” is unnatural in Vietnamese for this scene. Smallest fix: replace with a more natural phrase like “bãi cỏ trống” or “bãi cỏ rộng”. Quote: “vì cỏ trống và ngọn gió nhẹ”.",
+        "group": "natural"
+      }
+    ],
+    "notes": "The translation is largely faithful and child-friendly. Main repairs are a more natural verb on page 3 and a more natural phrase on page 5."
+  },
+  "kind": "live_review"
+}

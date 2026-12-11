@@ -1,0 +1,63 @@
+{
+  "language": "vi",
+  "pages": [
+    "At Leaf Gate, the brown dog Bắp with a black mask, cream muzzle, upright ears, and curled tail stood beneath broad leaves. He listened closely and heard a very small jingling deep in Firefly Garden.",
+    "Dog Bắp ran to Flower Meadow because the little jingling sounded very soft and safe. He sniffed near the stepping stones and found a lantern loop hanging too low beside the path.",
+    "They went to Brook Bridge because the lantern loop seemed to have floated over there, and the sturdy bridge was a safe route beside the brook. Squirrel Pip looked at the loose loop.",
+    "Squirrel Pip tied a strong loop from a fallen vine, making a place to hang the lantern. Dog Bắp listened to the soft jingling and nodded when it sounded just right.",
+    "They went to Breezy Hill because the wide grass and gentle wind could safely test the hanging loop. Dog Bắp listened again and heard the lantern lightly touching above the grass.",
+    "Squirrel Pip used the vine again and lifted the loop a little higher and firmer. In the end, the lantern lay still in the right place, bright and steady under the leaves.",
+    "At Lantern Tree, warm light filled the reading nook. Dog Bắp smiled at the light, and Squirrel Pip smiled brightly beside him in the warm quiet.",
+    "Back at Leaf Gate, Squirrel Pip smiled and said the little knot had helped a lot. Dog Bắp wagged his curled tail, and the garden was very peaceful as the lantern shone safely behind them."
+  ],
+  "differences": [
+    {
+      "code": "meaning",
+      "page": 1,
+      "detail": "The back-translation says he heard a very small jingling, while the original says a tiny clink. This is a minor wording change, not a substantive difference.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "meaning",
+      "page": 2,
+      "detail": "'ran' replaces 'trotted'. Same motion and direction; harmless wording difference.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "meaning",
+      "page": 3,
+      "detail": "'floated over there' changes the implied movement of the loop from drifting that way. The core idea remains that the loop ended up toward the bridge.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "meaning",
+      "page": 4,
+      "detail": "'making a place to hang the lantern' is a paraphrase of making a neat holder for the lantern. No meaningful change.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "meaning",
+      "page": 5,
+      "detail": "'wide grass' is a looser rendering of 'open grass'; no meaningful change in location or action.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "meaning",
+      "page": 6,
+      "detail": "'lay still in the right place' paraphrases 'rested in place'. Meaning is preserved.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "meaning",
+      "page": 7,
+      "detail": "'smiled at the light' and 'smiled brightly' are slight wording changes from smiling at the glow and beaming beside him. No change in scene or roles.",
+      "group": "harmless wording"
+    },
+    {
+      "code": "meaning",
+      "page": 8,
+      "detail": "'the garden was very peaceful' paraphrases 'the garden felt peaceful'; meaning preserved.",
+      "group": "harmless wording"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{"at": "2026-12-11T16:45:53.360642+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-11T16:45:56.848555+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "end", "duration_seconds": 3.484}
+{"at": "2026-12-11T16:45:56.851096+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-11T16:45:56.860603+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:46:00.690644+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_ffb8f698b9d449b59dc9df44ad9d763b"}
+{"at": "2026-12-11T16:46:00.692669+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 3.828, "attempt": 1}
+{"at": "2026-12-11T16:46:00.696667+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "end", "duration_seconds": 3.844}
+{"at": "2026-12-11T16:46:00.699668+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-11T16:46:00.702336+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:46:20.724680+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_fbdfe995439941bc8c43ef8e43ecfd96"}
+{"at": "2026-12-11T16:46:20.725680+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "end", "duration_seconds": 20.031, "attempt": 1}
+{"at": "2026-12-11T16:46:20.764302+00:00", "photo": "dog-brown.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:46:28.965534+00:00", "photo": "dog-brown.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_fdc0b921828b405db81bd0f210b51750"}
+{"at": "2026-12-11T16:46:28.966558+00:00", "photo": "dog-brown.jpg", "step": "character_identity", "event": "end", "duration_seconds": 8.203, "attempt": 1}
+{"at": "2026-12-11T16:46:28.972867+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "end", "duration_seconds": 28.265}
+{"at": "2026-12-11T16:48:19.972673+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T16:48:19.974671+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-11T16:48:19.980177+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T16:48:19.987697+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T16:48:19.991209+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:48:28.008435+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_dd861173562a40f6a95b701e40a4231e"}
+{"at": "2026-12-11T16:48:28.008435+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "end", "duration_seconds": 8.015, "attempt": 1}
+{"at": "2026-12-11T16:48:28.016900+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:48:36.161273+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_9fb35a945eff479a8ab1be70bd3efabf"}
+{"at": "2026-12-11T16:48:36.162022+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "end", "duration_seconds": 8.156, "attempt": 1}
+{"at": "2026-12-11T16:48:36.167836+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:48:38.575040+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_5af3dda351e04f5bbb210369f2f41e75"}
+{"at": "2026-12-11T16:48:38.576040+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 2.407, "attempt": 1}
+{"at": "2026-12-11T16:48:38.583044+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:48:44.227113+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_1c07b20a922e46829c982d60efb62829"}
+{"at": "2026-12-11T16:48:44.228114+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 5.656, "attempt": 1}
+{"at": "2026-12-11T16:48:44.232556+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:48:47.107043+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_bfd075a6c01443328e26ae9171b51b17"}
+{"at": "2026-12-11T16:48:47.107043+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 2.875, "attempt": 1}
+{"at": "2026-12-11T16:48:47.114217+00:00", "photo": "dog-brown.jpg", "step": "repair_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:48:52.733907+00:00", "photo": "dog-brown.jpg", "step": "repair_en_2", "event": "http", "status": 200, "request_id": "req_f7d7214958d74c8b8e302ad7217f76b7"}
+{"at": "2026-12-11T16:48:52.733907+00:00", "photo": "dog-brown.jpg", "step": "repair_en_2", "event": "end", "duration_seconds": 5.625, "attempt": 1}
+{"at": "2026-12-11T16:48:52.740266+00:00", "photo": "dog-brown.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:48:54.016030+00:00", "photo": "dog-brown.jpg", "step": "review_en_2", "event": "http", "status": 200, "request_id": "req_456d96286d9d44af869dad30cc559fad"}
+{"at": "2026-12-11T16:48:54.016030+00:00", "photo": "dog-brown.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 1.265, "attempt": 1}
+{"at": "2026-12-11T16:48:54.019035+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "error", "duration_seconds": 34.031, "error_type": "ValueError"}
+{"at": "2026-12-11T16:48:54.020195+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T16:54:38.413081+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T16:54:38.416142+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-11T16:54:38.421275+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T16:54:38.429925+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T16:54:38.434692+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:54:45.506517+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_aef92bd427bf43b793b8992cef0f1f74"}
+{"at": "2026-12-11T16:54:45.507517+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "end", "duration_seconds": 7.078, "attempt": 1}
+{"at": "2026-12-11T16:54:45.517430+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:54:54.774502+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_7fbe732df52f43478ccfdf453cfdde19"}
+{"at": "2026-12-11T16:54:54.774502+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "end", "duration_seconds": 9.266, "attempt": 1}
+{"at": "2026-12-11T16:54:54.790019+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:54:56.330687+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_4c4c51b2436f4d2680baef61a7a39815"}
+{"at": "2026-12-11T16:54:56.332078+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 1.532, "attempt": 1}
+{"at": "2026-12-11T16:54:56.337493+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:55:01.516397+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_b82602ccb9704a778937cb35fc911b61"}
+{"at": "2026-12-11T16:55:01.517719+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 5.172, "attempt": 1}
+{"at": "2026-12-11T16:55:01.531961+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:55:02.779461+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_ef01070d2b2c488ea13dc4392380ffdb"}
+{"at": "2026-12-11T16:55:02.779461+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 1.25, "attempt": 1}
+{"at": "2026-12-11T16:55:02.791953+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "end", "duration_seconds": 24.359}
+{"at": "2026-12-11T16:55:02.798179+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-11T16:55:02.798179+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:55:12.641543+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "request_id": "req_672034b800f04b388757af760ab9bed5"}
+{"at": "2026-12-11T16:55:12.641543+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 9.844, "attempt": 1}
+{"at": "2026-12-11T16:55:12.659468+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:55:15.637205+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "http", "status": 200, "request_id": "req_e98c8afb366c4ee7b9e78b3800e05774"}
+{"at": "2026-12-11T16:55:15.637205+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "end", "duration_seconds": 2.984, "attempt": 1}
+{"at": "2026-12-11T16:55:15.644200+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:55:20.679198+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "request_id": "req_7a58559fb5614f5fb56f2863326e3a0e"}
+{"at": "2026-12-11T16:55:20.679198+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 5.047, "attempt": 1}
+{"at": "2026-12-11T16:55:20.694814+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:55:22.164035+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "request_id": "req_66544396643d4798ba0b10557f663895"}
+{"at": "2026-12-11T16:55:22.164035+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 1.468, "attempt": 1}
+{"at": "2026-12-11T16:55:22.164035+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:55:26.789628+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "http", "status": 200, "request_id": "req_29b661a8ac044852ae434efcab86eec8"}
+{"at": "2026-12-11T16:55:26.789628+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "end", "duration_seconds": 4.625, "attempt": 1}
+{"at": "2026-12-11T16:55:26.789628+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "error", "duration_seconds": 24.0, "error_type": "ValueError"}
+{"at": "2026-12-11T16:55:26.789628+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T16:58:26.458747+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T16:58:26.462746+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-11T16:58:26.469914+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T16:58:26.477174+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T16:58:26.481686+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:58:39.517366+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_15d94995e5444f219d9fa3305bb61335"}
+{"at": "2026-12-11T16:58:39.517366+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "end", "duration_seconds": 13.031, "attempt": 1}
+{"at": "2026-12-11T16:58:39.525638+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:58:52.326497+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_26d038d3d0254afbb5cc307c4ebce2a1"}
+{"at": "2026-12-11T16:58:52.327019+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "end", "duration_seconds": 12.797, "attempt": 1}
+{"at": "2026-12-11T16:58:52.348153+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:58:54.621849+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_5daf27db435e4b9fbc9bb00f38e0b41e"}
+{"at": "2026-12-11T16:58:54.621849+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 2.282, "attempt": 1}
+{"at": "2026-12-11T16:58:54.629870+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:59:02.484067+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_c7dbd79517a143689e3c708cc522a98c"}
+{"at": "2026-12-11T16:59:02.484067+00:00", "photo": "dog-brown.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 7.859, "attempt": 1}
+{"at": "2026-12-11T16:59:02.497034+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:59:04.495498+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_aa11039c189348a5bf30dede58aaa5b0"}
+{"at": "2026-12-11T16:59:04.495498+00:00", "photo": "dog-brown.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 2.0, "attempt": 1}
+{"at": "2026-12-11T16:59:04.504518+00:00", "photo": "dog-brown.jpg", "step": "repair_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:59:10.637028+00:00", "photo": "dog-brown.jpg", "step": "repair_en_2", "event": "http", "status": 200, "request_id": "req_7e2bcf7bed074dbea729755ca86edfba"}
+{"at": "2026-12-11T16:59:10.637778+00:00", "photo": "dog-brown.jpg", "step": "repair_en_2", "event": "end", "duration_seconds": 6.14, "attempt": 1}
+{"at": "2026-12-11T16:59:10.647915+00:00", "photo": "dog-brown.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T16:59:13.922649+00:00", "photo": "dog-brown.jpg", "step": "review_en_2", "event": "http", "status": 200, "request_id": "req_6237edc12e444c019a567af64e53572f"}
+{"at": "2026-12-11T16:59:13.923649+00:00", "photo": "dog-brown.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 3.265, "attempt": 1}
+{"at": "2026-12-11T16:59:13.930984+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "error", "duration_seconds": 47.453, "error_type": "ValueError"}
+{"at": "2026-12-11T16:59:13.930984+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T17:01:52.217342+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T17:01:52.219776+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-11T17:01:52.226882+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T17:01:52.233038+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T17:01:52.239061+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:01.710346+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_c17fd86270664242bfacd253733a4c23"}
+{"at": "2026-12-11T17:02:01.711349+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "end", "duration_seconds": 9.484, "attempt": 1}
+{"at": "2026-12-11T17:02:01.718542+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:15.048369+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_3fabbe5301f847c0a40cc904c1c553f2"}
+{"at": "2026-12-11T17:02:15.048369+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "end", "duration_seconds": 13.328, "attempt": 1}
+{"at": "2026-12-11T17:02:15.070221+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:16.967628+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_88dfb742acc546889f22569f56fb01c5"}
+{"at": "2026-12-11T17:02:16.967628+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 1.89, "attempt": 1}
+{"at": "2026-12-11T17:02:16.986023+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "end", "duration_seconds": 24.75}
+{"at": "2026-12-11T17:02:16.990632+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-11T17:02:16.996145+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:24.297783+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "request_id": "req_65f0189023e4461b89f1e5e720f20f48"}
+{"at": "2026-12-11T17:02:24.298783+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 7.296, "attempt": 1}
+{"at": "2026-12-11T17:02:24.318708+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:26.051119+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "http", "status": 200, "request_id": "req_b11d3ba3b41745b6bfdb63c927741152"}
+{"at": "2026-12-11T17:02:26.052120+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "end", "duration_seconds": 1.718, "attempt": 1}
+{"at": "2026-12-11T17:02:26.062244+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:34.429881+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "request_id": "req_fe4019691d66404d9cb8bb72fb1dc702"}
+{"at": "2026-12-11T17:02:34.430887+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 8.375, "attempt": 1}
+{"at": "2026-12-11T17:02:34.443164+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:37.351734+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "request_id": "req_ca63fe72a378403fbd345315e6942469"}
+{"at": "2026-12-11T17:02:37.352731+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 2.906, "attempt": 1}
+{"at": "2026-12-11T17:02:37.361628+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:43.823625+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_2", "event": "http", "status": 200, "request_id": "req_d2a64914271c49d49d2d6a5aa36b899a"}
+{"at": "2026-12-11T17:02:43.823625+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_2", "event": "end", "duration_seconds": 6.469, "attempt": 1}
+{"at": "2026-12-11T17:02:43.836454+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:02:46.706477+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_2", "event": "http", "status": 200, "request_id": "req_3f5095c812964a0c8cb5430f616c918b"}
+{"at": "2026-12-11T17:02:46.707574+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_2", "event": "end", "duration_seconds": 2.86, "attempt": 1}
+{"at": "2026-12-11T17:02:46.713585+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "error", "duration_seconds": 29.718, "error_type": "ValueError"}
+{"at": "2026-12-11T17:02:46.713585+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-11T17:11:17.569080+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-11T17:11:17.569080+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-11T17:11:17.582552+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-11T17:11:17.591115+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-11T17:11:17.595961+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:11:24.972910+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_46e6565d604e4edaba4e077087aba32c"}
+{"at": "2026-12-11T17:11:24.972910+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "end", "duration_seconds": 7.375, "attempt": 1}
+{"at": "2026-12-11T17:11:24.981623+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:11:35.644043+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_7f621eeb257b4118bd0646328ad20fd5"}
+{"at": "2026-12-11T17:11:35.644043+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "end", "duration_seconds": 10.656, "attempt": 1}
+{"at": "2026-12-11T17:11:35.667597+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:11:37.846321+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_1a8b389a05a6431ab185389f82f0b205"}
+{"at": "2026-12-11T17:11:37.846321+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 2.172, "attempt": 1}
+{"at": "2026-12-11T17:11:37.880267+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "end", "duration_seconds": 20.282}
+{"at": "2026-12-11T17:11:37.884812+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-11T17:11:37.888813+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:11:49.872893+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "request_id": "req_6f5b45af18ed492c921cde64ea8dc246"}
+{"at": "2026-12-11T17:11:49.872893+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 11.985, "attempt": 1}
+{"at": "2026-12-11T17:11:49.893506+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:11:52.269231+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "http", "status": 200, "request_id": "req_569ca3ec79d34fc3afee9481f16e19ab"}
+{"at": "2026-12-11T17:11:52.269231+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "end", "duration_seconds": 2.375, "attempt": 1}
+{"at": "2026-12-11T17:11:52.289603+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:11:58.501717+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "request_id": "req_d6a2e478d7314b4cb61b7e06cbd2a873"}
+{"at": "2026-12-11T17:11:58.501717+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 6.204, "attempt": 1}
+{"at": "2026-12-11T17:11:58.517797+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:00.314568+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "request_id": "req_dd5b3f2f68a7423290e39f58e44e5ee2"}
+{"at": "2026-12-11T17:12:00.314568+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 1.797, "attempt": 1}
+{"at": "2026-12-11T17:12:00.326425+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:05.781941+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "http", "status": 200, "request_id": "req_e0b0fcfaab8744abbdd02a08ef201e08"}
+{"at": "2026-12-11T17:12:05.782949+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "end", "duration_seconds": 5.453, "attempt": 1}
+{"at": "2026-12-11T17:12:05.795418+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 27.906}
+{"at": "2026-12-11T17:12:05.798700+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "start"}
+{"at": "2026-12-11T17:12:05.802635+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:15.907035+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "http", "status": 200, "request_id": "req_006c6e9959104cf78bcb1c4a5bac7810"}
+{"at": "2026-12-11T17:12:15.908159+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 10.094, "attempt": 1}
+{"at": "2026-12-11T17:12:15.924234+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:18.506199+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_0", "event": "http", "status": 200, "request_id": "req_3650488baafd467c905cc74a73f4784f"}
+{"at": "2026-12-11T17:12:18.507202+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_0", "event": "end", "duration_seconds": 2.594, "attempt": 1}
+{"at": "2026-12-11T17:12:18.518503+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:24.350669+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_1", "event": "http", "status": 200, "request_id": "req_7ce0e700e687477b8afdd86663540a67"}
+{"at": "2026-12-11T17:12:24.351181+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_1", "event": "end", "duration_seconds": 5.844, "attempt": 1}
+{"at": "2026-12-11T17:12:24.365144+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:28.148487+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_1", "event": "http", "status": 200, "request_id": "req_f405480d78164d20bc39ca5f3e007f89"}
+{"at": "2026-12-11T17:12:28.148487+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_1", "event": "end", "duration_seconds": 3.781, "attempt": 1}
+{"at": "2026-12-11T17:12:28.158019+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:34.457172+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_2", "event": "http", "status": 200, "request_id": "req_b9b7eaed01bc460e9a7cdf911f3c8a2b"}
+{"at": "2026-12-11T17:12:34.457172+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_2", "event": "end", "duration_seconds": 6.297, "attempt": 1}
+{"at": "2026-12-11T17:12:34.483662+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:36.004341+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_2", "event": "http", "status": 200, "request_id": "req_55f6d7d9cdc04afb85a1569397fa23a0"}
+{"at": "2026-12-11T17:12:36.004341+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_2", "event": "end", "duration_seconds": 1.516, "attempt": 1}
+{"at": "2026-12-11T17:12:36.028508+00:00", "photo": "dog-brown.jpg", "step": "back_translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:42.470158+00:00", "photo": "dog-brown.jpg", "step": "back_translate_es-ES", "event": "http", "status": 200, "request_id": "req_4323ff8570bf473f8e3843985635ed72"}
+{"at": "2026-12-11T17:12:42.470158+00:00", "photo": "dog-brown.jpg", "step": "back_translate_es-ES", "event": "end", "duration_seconds": 6.437, "attempt": 1}
+{"at": "2026-12-11T17:12:42.470158+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 36.672}
+{"at": "2026-12-11T17:12:42.485973+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-11T17:12:42.485973+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:53.651959+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "http", "status": 200, "request_id": "req_7ff10d16ad4b483c9a40ce24dc79dc3b"}
+{"at": "2026-12-11T17:12:53.659128+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 11.172, "attempt": 1}
+{"at": "2026-12-11T17:12:53.670417+00:00", "photo": "dog-brown.jpg", "step": "review_vi_0", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:12:56.101131+00:00", "photo": "dog-brown.jpg", "step": "review_vi_0", "event": "http", "status": 200, "request_id": "req_e1f229ddc2b142a4be0324343fcc2b5a"}
+{"at": "2026-12-11T17:12:56.102133+00:00", "photo": "dog-brown.jpg", "step": "review_vi_0", "event": "end", "duration_seconds": 2.438, "attempt": 1}
+{"at": "2026-12-11T17:12:56.114132+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:13:02.236858+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_1", "event": "http", "status": 200, "request_id": "req_a270aac56eb14c4fa7e3c0fbb859279f"}
+{"at": "2026-12-11T17:13:02.236858+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_1", "event": "end", "duration_seconds": 6.125, "attempt": 1}
+{"at": "2026-12-11T17:13:02.250975+00:00", "photo": "dog-brown.jpg", "step": "review_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:13:04.303794+00:00", "photo": "dog-brown.jpg", "step": "review_vi_1", "event": "http", "status": 200, "request_id": "req_d7cd30a41f294c18a4c512755a2b83f0"}
+{"at": "2026-12-11T17:13:04.304793+00:00", "photo": "dog-brown.jpg", "step": "review_vi_1", "event": "end", "duration_seconds": 2.062, "attempt": 1}
+{"at": "2026-12-11T17:13:04.314253+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:13:09.924049+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_2", "event": "http", "status": 200, "request_id": "req_3bbff7a7d1be46248dce12f5870431d9"}
+{"at": "2026-12-11T17:13:09.924049+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_2", "event": "end", "duration_seconds": 5.609, "attempt": 1}
+{"at": "2026-12-11T17:13:09.939725+00:00", "photo": "dog-brown.jpg", "step": "review_vi_2", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:13:11.080049+00:00", "photo": "dog-brown.jpg", "step": "review_vi_2", "event": "http", "status": 200, "request_id": "req_e71cee8aa7f944cb8f967c9902ff6380"}
+{"at": "2026-12-11T17:13:11.080049+00:00", "photo": "dog-brown.jpg", "step": "review_vi_2", "event": "end", "duration_seconds": 1.141, "attempt": 1}
+{"at": "2026-12-11T17:13:11.105891+00:00", "photo": "dog-brown.jpg", "step": "back_translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-11T17:13:17.080099+00:00", "photo": "dog-brown.jpg", "step": "back_translate_vi", "event": "http", "status": 200, "request_id": "req_5c3461d34e564972b0b56810ed13466c"}
+{"at": "2026-12-11T17:13:17.080099+00:00", "photo": "dog-brown.jpg", "step": "back_translate_vi", "event": "end", "duration_seconds": 5.969, "attempt": 1}
+{"at": "2026-12-11T17:13:17.087856+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 34.609}
+{"at": "2026-12-11T17:13:17.098423+00:00", "photo": "dog-brown.jpg", "step": "audio", "event": "start"}
+{"at": "2026-12-11T17:13:17.111830+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:24.140714+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 7.031, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:24.265649+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:30.399076+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.141, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:30.446815+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:36.248105+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.797, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:36.311086+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:41.581730+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.266, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:41.632046+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T17:13:46.033357+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.391, "language": "en", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T17:13:46.068117+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:51.348230+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.265, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:51.399907+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:56.729672+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.328, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:13:56.783964+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:03.131114+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.359, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:03.191652+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:08.808132+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.625, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:08.860569+00:00", "photo": "dog-brown.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 7, "segment": "p7s2"}
+{"at": "2026-12-11T17:14:08.865189+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:14.296583+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.421, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:14.355222+00:00", "photo": "dog-brown.jpg", "step": "tts_cache", "event": "hit", "language": "en", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T17:14:14.362424+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:20.551069+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.187, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:20.611138+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:25.315415+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.703, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:25.361603+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:30.635478+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.281, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:30.701649+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:36.023503+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.328, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:36.080771+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T17:14:40.463090+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.39, "language": "vi", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-11T17:14:40.507539+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:45.846407+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.328, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:45.899985+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:51.810442+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.906, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:51.864072+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:57.475824+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.625, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:14:57.529156+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:15:03.345042+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.812, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:15:03.393858+00:00", "photo": "dog-brown.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 7, "segment": "p7s2"}
+{"at": "2026-12-11T17:15:03.401767+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:15:09.000323+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.594, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-11T17:15:09.053333+00:00", "photo": "dog-brown.jpg", "step": "tts_cache", "event": "hit", "language": "vi", "page": 8, "segment": "p8s2"}
+{"at": "2026-12-11T17:15:09.072990+00:00", "photo": "dog-brown.jpg", "step": "audio", "event": "end", "duration_seconds": 111.985}

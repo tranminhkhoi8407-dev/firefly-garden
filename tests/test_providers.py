@@ -8,6 +8,13 @@ from firefly.providers import ProviderError, TextProvider
 from firefly.storage import Budget, EventLog
 
 
+def test_unfilled_prompt_fails_before_a_paid_request():
+    from firefly.providers import prompt
+
+    with pytest.raises(ValueError, match="Unfilled prompt"):
+        prompt("review", story={})
+
+
 def test_schema_request_and_usage_reconciliation(tmp_path, monkeypatch):
     monkeypatch.setenv("OPENAI_API_KEY", "test-only-not-a-real-key")
     cfg = load_config()

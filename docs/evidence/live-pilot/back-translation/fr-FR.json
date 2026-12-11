@@ -1,0 +1,69 @@
+{
+  "language": "fr-FR",
+  "pages": [
+    "At Leaf Gate, the brown dog Bắp with a black mask, cream muzzle, upright ears, and curled tail stood under broad leaves. He listened hard and heard a tiny clink deep in Firefly Garden.",
+    "Dog Bắp trotted to Flower Meadow because the clink sounded soft and safe. He sniffed near the stepping stones and found a lantern loop hanging too low by the path.",
+    "They went to Brook Bridge because the loop had drifted that way, and the steady bridge was safer than the wet brook below. Squirrel Pip peeked at the loose loop.",
+    "Squirrel Pip tied a secure loop with a fallen vine, making a neat holder for the lantern. Dog Bắp listened for the soft jingle and nodded when it sounded just right.",
+    "They walked to Breezy Hill because open grass and gentle wind could test the loop safely. Dog Bắp listened again and heard the lantern tap lightly from above the grass.",
+    "Squirrel Pip used the vine again and lifted the loop a little higher and firmer. At last, the lantern rested in place, bright and steady under the leaves.",
+    "At Lantern Tree, warm light filled the reading nook. Dog Bắp smiled at the glow, and Squirrel Pip beamed beside him in the cozy quiet.",
+    "Back at Leaf Gate, Squirrel Pip grinned and said the little knot had helped a lot. Dog Bắp wagged his curled tail, and the garden felt peaceful with the lantern shining safely behind them."
+  ],
+  "differences": [
+    {
+      "code": "AGENT_NAME",
+      "page": 1,
+      "detail": "The original identifies the dog as Bắp; the target text says 'le Chien Bắp' as well, so the agent is preserved. No meaningful agent change here.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 1,
+      "detail": "'Heard a tiny clink' vs 'heard a small clinking sound' / 'little click': only lexical variation.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 2,
+      "detail": "'clear stepping stones' becomes 'stones of passage' in the target move_reason; same role, different phrasing.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 3,
+      "detail": "'peeked' vs 'jeter un coup d’œil' and 'little knot helps a lot' vs 'un petit nœud nous aide'; equivalent meaning.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 4,
+      "detail": "'made a neat holder' vs 'creating a simple support' is a mild wording shift; no substantive change.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 5,
+      "detail": "'Breezy Hill' is translated as 'Colline du Vent'; same location, no scene change.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 6,
+      "detail": "'rested in place' vs 'stayed in place' and 'bright and steady' vs 'bright and standing straight'; equivalent outcome.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 7,
+      "detail": "'reading nook filled with warm light' becomes 'warm light filled the reading nook'; same meaning.",
+      "group": "harmless"
+    },
+    {
+      "code": "WORDING",
+      "page": 8,
+      "detail": "'returned' / 'back at' / 'little knot helped a lot' are straightforward equivalents in the target.",
+      "group": "harmless"
+    }
+  ]
+}

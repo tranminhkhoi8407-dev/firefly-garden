@@ -1,0 +1,36 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "register",
+        "page": 3,
+        "detail": "Use the standard species-name order for the first mention. Change «la Ardilla Pip» to «Pip, la ardilla» or «la ardilla Pip» if your style guide allows apposition, but avoid the capitalized species noun here.",
+        "group": "accurate and consistent"
+      },
+      {
+        "code": "faithfulness",
+        "page": 7,
+        "detail": "The source says Pip is beside Bắp in the cozy quiet, not that she is smiling broadly. Replace «sonrió ampliamente» with a closer rendering of the source’s gentle, shared warmth.",
+        "group": "faithful"
+      },
+      {
+        "code": "naturalness",
+        "page": 4,
+        "detail": "«colgador bien hecho» sounds unnatural for a lantern loop in a children’s story. Use a more idiomatic noun such as «soporte» or «sujeción».",
+        "group": "natural"
+      },
+      {
+        "code": "child-friendly",
+        "page": 5,
+        "detail": "«levantón» is not a child-friendly choice here. Use a simpler word like «levantita» or «subida».",
+        "group": "child-friendly"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}
