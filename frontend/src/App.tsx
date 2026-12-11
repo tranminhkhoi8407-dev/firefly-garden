@@ -3,6 +3,7 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Camera,
   Check,
   ChevronDown,
   Flower2,
@@ -37,8 +38,10 @@ import {
   stored,
 } from "./shared";
 import { soundscape } from "./soundscape";
+import WelcomeScan from "./WelcomeScan";
 import type {
   Book,
+  ChildProfile,
   DemoReadiness,
   Health,
   Job,
@@ -60,7 +63,24 @@ export default function App() {
     [health, setHealth] = useState<Health | null>(null),
     [photos, setPhotos] = useState<Photo[]>([]),
     [library, setLibrary] = useState<LibraryBook[]>([]);
-  const [view, setView] = useState<"home" | "shelf" | "reader">("home"),
+  const [childProfile, setChildProfile] = useState<ChildProfile>(() =>
+    stored<ChildProfile>("firefly-child-profile-v1", {
+      name: "",
+      age: 6,
+      completedWelcome: false,
+    }),
+  );
+  const [view, setView] = useState<
+    "welcome" | "scan" | "home" | "shelf" | "reader"
+  >(() =>
+    stored<ChildProfile>("firefly-child-profile-v1", {
+      name: "",
+      age: 6,
+      completedWelcome: false,
+    }).completedWelcome
+      ? "home"
+      : "welcome",
+  ),
     [book, setBook] = useState<Book | null>(null),
     [locale, setLocale] = useState<string>(() => stored("firefly-locale", "vi"));
   const [sound, setSound] = useState<boolean>(() =>
@@ -550,7 +570,11 @@ export default function App() {
 
   const filteredLibrary = useMemo(() => {
     return library.filter((item) => {
-      if (shelfFriendFilter !== "all" && item.main_id !== shelfFriendFilter) {
+      if (
+        shelfFriendFilter !== "all" &&
+        item.main_id !== shelfFriendFilter &&
+        !item.id.includes("festival-all-stars")
+      ) {
         return false;
       }
       if (shelfFavOnly && !favorites.includes(item.id)) {
@@ -603,6 +627,17 @@ export default function App() {
               }}
             >
               {ui.navGarden}
+            </button>
+            <button
+              className={view === "scan" || view === "welcome" ? "active" : ""}
+              onClick={() => {
+                setView("scan");
+                setBook(null);
+                window.scrollTo({ top: 0 });
+              }}
+            >
+              <Camera size={16} />
+              <span>{ui.navScan}</span>
             </button>
             <button
               className={view === "shelf" ? "active" : ""}
@@ -702,6 +737,42 @@ export default function App() {
             initialPage={readingProgress[book.id] || 0}
             suspended={adult || intro !== null || completed}
           />
+        ) : view === "welcome" || view === "scan" ? (
+          <WelcomeScan
+            mode={view}
+            locale={locale}
+            profile={childProfile}
+            photos={photos}
+            token={token}
+            bedtime={bedtime}
+            onSaveProfile={(next, goTo) => {
+              setChildProfile(next);
+              save("firefly-child-profile-v1", next);
+              if (
+                next.age === 5 &&
+                typeof window !== "undefined" &&
+                window.localStorage.getItem("firefly-playback-rate") === null
+              ) {
+                save("firefly-playback-rate", 0.75);
+              }
+              setView(goTo);
+              window.scrollTo({ top: 0 });
+            }}
+            onChangeMode={(m) => {
+              setView(m);
+              window.scrollTo({ top: 0 });
+            }}
+            onOpenBook={(id) => void openBook(id)}
+            onChooseFriend={chooseFriend}
+            onGoGarden={() => {
+              setView("home");
+              window.scrollTo({ top: 0 });
+            }}
+            onRefreshPhotos={async () => {
+              await refresh();
+            }}
+            onAwardSpark={handleAwardSpark}
+          />
         ) : view === "home" ? (
           <Home
             library={library}
@@ -711,10 +782,19 @@ export default function App() {
             guide={guide}
             bedtime={bedtime}
             sparksCount={sparks.length}
+            childProfile={childProfile}
             onAwardSpark={handleAwardSpark}
             onStart={start}
             onFriend={chooseFriend}
             onOpen={(id) => void openBook(id)}
+            onOpenScan={() => {
+              setView("scan");
+              window.scrollTo({ top: 0 });
+            }}
+            onEditProfile={() => {
+              setView("welcome");
+              window.scrollTo({ top: 0 });
+            }}
             onShelf={() => {
               setView("shelf");
               window.scrollTo({ top: 0 });
@@ -1285,12 +1365,19 @@ export default function App() {
           <div className="completion-art">
             <Flower2 size={93} />
             <img
+              className={book.id.includes("festival-all-stars") ? "completion-ensemble" : undefined}
               src={
-                activeFriend.id === "bobo"
-                  ? "/art/r3/bobo-8.webp"
-                  : friendSprite(activeFriend.id, true)
+                book.id.includes("festival-all-stars")
+                  ? `${book.files_url}${book.result.character_file || "character.png"}`
+                  : activeFriend.id === "bobo"
+                    ? "/art/r3/bobo-8.webp"
+                    : friendSprite(activeFriend.id, true)
               }
-              alt={activeFriendDisplay.name}
+              alt={
+                book.id.includes("festival-all-stars")
+                  ? ui.shelfAllStarsLine
+                  : activeFriendDisplay.name
+              }
             />
             <Sparkles size={26} />
           </div>

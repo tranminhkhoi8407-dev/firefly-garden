@@ -1,5 +1,5 @@
 {
-  "title": "La aventura de la cinta",
+  "title": "Tortuga Tilo y el Camino Paso a Paso",
   "language": "es-ES",
   "main_id": "tilo",
   "supporting_id": "pip",
@@ -9,150 +9,258 @@
     {
       "number": 1,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "brook_bridge",
+      "move_reason": "Meeting at Brook Bridge in the cool morning",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "En Prado de las Flores, Tortuga Tilo miraba una bonita cinta. Su color era marrón. Ardilla Pip traía una campanita."
+          "text": "Por la mañana en el Puente del Arroyo, Tortuga Tilo lucía su cuello de hojita verde y su caparazón en espiral."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "tilo",
+          "text": "¡Un paso cada vez! Buenos días, Pip—¿llevamos esta estrella al Gran Roble?"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 1, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at brook_bridge, page 1, pose greeting, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "greeting",
-      "expression": "curious"
+      "expression": "happy"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "brook_bridge",
+      "move_reason": "Pip checks the long distance ahead",
+      "skill_used_by": [
+        "tilo",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p2s1",
-          "speaker": "tilo",
-          "text": "¡Un paso cada vez!"
+          "speaker": "pip",
+          "text": "La cima está tan lejos y caminamos despacio… ¿Llegaremos antes de que anochezca?"
         },
         {
           "id": "p2s2",
           "speaker": "narrator",
-          "text": "Tortuga Tilo y Ardilla Pip querían colgar la campanita de la cinta."
+          "text": "Tilo sonrió tranquilo: recordaba cada piedra seca del arroyo para cruzar sin resbalar."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 2, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "smiling",
-      "expression": "hopeful"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at brook_bridge, page 2, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "curious"
     },
     {
       "number": 3,
-      "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Follow the ribbon to retrieve it",
-      "skill_used_by": [],
+      "part": "beginning",
+      "area_id": "windy_hill",
+      "move_reason": "Climbing across Breezy Hill",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "¡Fuuu! Una brisa llevó la cinta hacia Puente del Arroyo. Los dos amigos la siguieron para traerla de vuelta."
+          "text": "En la Colina del Viento, las ráfagas inclinaban las cañas doradas sobre la cuesta."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "tilo",
+          "text": "Mantengamos un ritmo firme, Pip. ¡Ir demasiado rápido hace tropezar!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 3, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at windy_hill, page 3, pose walking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "walking",
-      "expression": "surprised"
+      "expression": "focused"
     },
     {
       "number": 4,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "windy_hill",
+      "move_reason": "Pip tires from running too fast",
+      "skill_used_by": [
+        "pip"
+      ],
       "segments": [
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "En Puente del Arroyo, la cinta estaba fuera de su alcance. Ardilla Pip encontró una enredadera caída. Juntos pensaron una solución tranquila."
+          "text": "Pip corrió muy rápido hacia adelante y pronto se sentó agotado junto a una roca."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "Uf… esta cuesta parece infinita, Tilo. Mis patitas están cansadas—¿y si volvemos?"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 4, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at windy_hill, page 4, pose looking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "looking",
-      "expression": "thoughtful"
+      "expression": "worried"
     },
     {
       "number": 5,
-      "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "part": "problem",
+      "area_id": "leaf_gate",
+      "move_reason": "Resting briefly in the shade of Leaf Gate",
       "skill_used_by": [
         "tilo"
       ],
       "segments": [
         {
           "id": "p5s1",
+          "speaker": "tilo",
+          "text": "Descansemos bajo la sombra de la Puerta de las Hojas, Pip. ¡Contemos solo los siguientes tres pasos, no toda la montaña!"
+        },
+        {
+          "id": "p5s2",
           "speaker": "narrator",
-          "text": "Tortuga Tilo recordó un camino seco y llegó hasta la cinta paso a paso. Ahora los amigos podían llevar su cinta a casa."
+          "text": "Tilo compartió agua fresca y enseñó que mirar solo las piedras cercanas hace el camino ligero."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 5, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "using skill",
-      "expression": "focused"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at leaf_gate, page 5, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "area_id": "leaf_gate",
+      "move_reason": "Walking together in a calm steady rhythm",
       "skill_used_by": [
+        "tilo",
         "pip"
       ],
       "segments": [
         {
           "id": "p6s1",
-          "speaker": "pip",
-          "text": "¡Un nudito nos ayuda!"
+          "speaker": "narrator",
+          "text": "Uno, dos, tres… Tilo marcó un paso constante y Pip lo siguió tranquilo sin correr ni rendirse."
         },
         {
           "id": "p6s2",
-          "speaker": "narrator",
-          "text": "Ardilla Pip hizo un lazo firme con la enredadera alrededor de la cinta y la campanita. Ya no podían soltarse."
+          "speaker": "pip",
+          "text": "¡Oye! Al seguir tu ritmo tranquilo, ¡subir se siente alegre y nada cansado!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 6, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "helping",
-      "expression": "pleased"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at leaf_gate, page 6, pose using skill, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "using skill",
+      "expression": "focused"
     },
     {
       "number": 7,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "Return to hang the repaired bell",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "old_oak",
+      "move_reason": "Reaching the mossy stairs of Great Firefly Oak",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Volvieron a Prado de las Flores para colgar la campanita. Tortuga Tilo sujetó la cinta mientras Ardilla Pip ataba el lazo."
+          "text": "Al llegar el crepúsculo estrellado, el Gran Roble brilló con sus escalones de raíces cubiertas de musgo."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "tilo",
+          "text": "Aquí estamos—cada raíz es solo un pasito más. ¡Subamos juntos!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 7, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "walking home",
-      "expression": "relieved"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 7, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "focused"
     },
     {
       "number": 8,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "old_oak",
+      "move_reason": "Reaching the lantern branch step by step",
+      "skill_used_by": [
+        "tilo",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "¡Tilín, tilín! La campanita sonó con la brisa. Tortuga Tilo y Ardilla Pip sonrieron. Sus talentos diferentes habían creado algo bonito juntos."
+          "text": "Paso tras paso… Tilo recordó cada raíz seca y guió a su amigo hasta la rama más alta."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "pip",
+          "text": "¡Llegamos arriba, Tilo! ¡Nuestra estrella ilumina todo el cielo nocturno!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 8, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 8, pose helping, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 9,
+      "part": "happy_ending",
+      "area_id": "old_oak",
+      "move_reason": "Gazing down the path they walked together",
+      "skill_used_by": [
+        "tilo",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "narrator",
+          "text": "Al mirar atrás hacia el Puente, la Colina y la Puerta bajo la luna plateada, sonrieron orgullosos."
+        },
+        {
+          "id": "p9s2",
+          "speaker": "tilo",
+          "text": "¿Ves, Pip? No hace falta correr aprisa—¡los pasos constantes llegan lejísimos!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 9, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 10,
+      "part": "happy_ending",
+      "area_id": "old_oak",
+      "move_reason": "Celebrating beneath glowing oak lanterns",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "narrator",
+          "text": "Cientos de luciérnagas doradas bailaron alrededor del caparazón de Tilo como estrellitas felices."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 10, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "pleased"
+    },
+    {
+      "number": 11,
+      "part": "happy_ending",
+      "area_id": "old_oak",
+      "move_reason": "Closing thought on perseverance",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Tortuga Tilo asintió bajo las estrellas: sin importar lo alta que parezca una meta, la constancia paso a paso siempre nos lleva allí."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 11, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "celebrating",
       "expression": "happy"
     }

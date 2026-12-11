@@ -6,8 +6,10 @@ export type TranslationBundle = {
   skipToContent: string;
   navAria: string;
   navGarden: string;
+  navScan: string;
   navShelf: string;
   navVoiceStudio: string;
+  childProfileBadge: (name: string, age: number) => string;
   languageAria: string;
   soundOnAria: string;
   soundOffAria: string;
@@ -25,12 +27,14 @@ export type TranslationBundle = {
   introNext: string;
   introEnter: string;
   gardenTitle: string;
+  gardenTitleNamed: (name: string) => string;
   gardenSubtitle: string;
   gardenSelectFriend: string;
   gardenFriendHint: string;
   gardenHideGuide: string;
   gardenDemoNote: string;
   gardenBooksButton: string;
+  gardenScanButton: string;
   gardenPlayGreeting: string;
   gardenStopGreeting: string;
   gardenOpenStory: string;
@@ -55,6 +59,8 @@ export type TranslationBundle = {
   shelfPagesMeta: (pages: number, langs: number) => string;
   shelfResumePage: (page: number) => string;
   shelfCompletedBadge: string;
+  shelfEpicBadge: string;
+  shelfAllStarsLine: string;
   shelfFavAdd: string;
   shelfFavRemove: string;
   readerBack: string;
@@ -212,6 +218,40 @@ export type TranslationBundle = {
     recheckDemo: string;
     retryJob: string;
   };
+  welcomeBadge: string;
+  welcomeTitle: string;
+  welcomeSubtitle: string;
+  welcomeNameLabel: string;
+  welcomeNamePlaceholder: string;
+  welcomeAgeLabel: string;
+  welcomeAgeUnit: string;
+  welcomeContinueScan: string;
+  welcomeSkipGarden: string;
+  scanStepEyebrow: string;
+  scanTitle: string;
+  scanSubtitle: string;
+  scanCameraBtn: string;
+  scanCaptureBtn: string;
+  scanCancelCameraBtn: string;
+  scanUploadBtn: string;
+  scanQuickTitle: string;
+  scanUnknownSampleTag: string;
+  scanScanning: string;
+  scanResultSpecies: string;
+  scanResultColor: string;
+  scanResultConfidence: string;
+  scanMatchCta: (name: string) => string;
+  scanOpenGardenFriendBtn: (name: string) => string;
+  scanUnknownTitle: string;
+  scanUnknownBody: string;
+  scanRetryBtn: string;
+  scanGoGardenBtn: string;
+  scanLiveTag: string;
+  scanFixtureTag: string;
+  scanNoCameraError: string;
+  scanEditProfileBtn: string;
+  speciesLabels: Record<string, string>;
+  colorLabels: Record<string, string>;
 };
 
 const VI: TranslationBundle = {
@@ -220,8 +260,10 @@ const VI: TranslationBundle = {
   skipToContent: "Đến nội dung",
   navAria: "Điều hướng chính",
   navGarden: "Khu vườn",
+  navScan: "Quét ảnh",
   navShelf: "Tủ sách của bé",
   navVoiceStudio: "Phòng thử giọng",
+  childProfileBadge: (name, age) => `Bé ${name} · ${age} tuổi`,
   languageAria: "Chọn ngôn ngữ",
   soundOnAria: "Tắt lời hướng dẫn",
   soundOffAria: "Bật lời hướng dẫn",
@@ -245,19 +287,21 @@ const VI: TranslationBundle = {
     },
     {
       title: "Câu chuyện đang chờ bé.",
-      body: "Chạm vào một bạn nhỏ để nghe lời chào riêng và cùng nhau bước vào chuyến phiêu lưu tám trang!",
+      body: "Chạm vào một bạn nhỏ để nghe lời chào riêng và cùng nhau bước vào những chuyến phiêu lưu đầy cảnh sắc!",
     },
   ],
   introSkip: "Bỏ qua",
   introNext: "Tiếp nào",
   introEnter: "Bước vào Firefly Garden",
   gardenTitle: "Hôm nay, mình đi cùng ai?",
+  gardenTitleNamed: (name) => `Chào ${name}, hôm nay mình đi cùng ai?`,
   gardenSubtitle: "Chạm vào một bạn nhỏ để làm quen, nghe bạn chào và mở truyện nhé!",
   gardenSelectFriend: "Chọn một người bạn",
   gardenFriendHint: "Chạm vào người bạn mà bé muốn trò chuyện nhé!",
   gardenHideGuide: "Ẩn hướng dẫn",
   gardenDemoNote: "",
   gardenBooksButton: "Tủ sách & kỷ niệm",
+  gardenScanButton: "Chụp / Quét ảnh bạn thú",
   gardenPlayGreeting: "Nghe bạn chào",
   gardenStopGreeting: "Dừng lời chào",
   gardenOpenStory: "Xem & nghe truyện",
@@ -282,6 +326,8 @@ const VI: TranslationBundle = {
   shelfPagesMeta: (pages, langs) => `${pages} cảnh truyện · ${langs} ngôn ngữ`,
   shelfResumePage: (page) => `Xem tiếp trang ${page}`,
   shelfCompletedBadge: "Đã xem xong",
+  shelfEpicBadge: "Đại Hội 30 Trang · 5 Bạn Nhỏ",
+  shelfAllStarsLine: "5 Bạn Nhỏ · Mimi, Nori, Bobo, Lulu & Tilo",
   shelfFavAdd: "Thêm vào yêu thích",
   shelfFavRemove: "Bỏ yêu thích",
   readerBack: "Về khu vườn",
@@ -456,6 +502,53 @@ const VI: TranslationBundle = {
     recheckDemo: "Kiểm tra lại sách mẫu",
     retryJob: "Thử tạo lại",
   },
+  welcomeBadge: "CÁNH CỔNG ĐOM ĐÓM",
+  welcomeTitle: "Chào bạn nhỏ đến với Khu Vườn Đom Đóm!",
+  welcomeSubtitle: "Cho các bạn thú biết tên và tuổi của bé để cùng mở khóa chuyến phiêu lưu đầu tiên nhé.",
+  welcomeNameLabel: "Tên gọi của bé",
+  welcomeNamePlaceholder: "Ví dụ: Bông, Sóc, Minh Anh…",
+  welcomeAgeLabel: "Năm nay bé mấy tuổi rồi?",
+  welcomeAgeUnit: "tuổi",
+  welcomeContinueScan: "Chụp hoặc gửi ảnh bạn thú",
+  welcomeSkipGarden: "Vào thẳng khu vườn",
+  scanStepEyebrow: "KÍNH LÚP ĐOM ĐÓM · BƯỚC 2",
+  scanTitle: "Gửi ảnh người bạn nhỏ mà bé muốn nghe kể",
+  scanSubtitle: "Chụp ảnh bằng camera, tải ảnh lên hoặc chạm một bức ảnh bên dưới — đom đóm sẽ nhận ra loài vật & màu sắc ngay!",
+  scanCameraBtn: "Mở máy ảnh chụp ngay",
+  scanCaptureBtn: "Chụp ảnh này",
+  scanCancelCameraBtn: "Đóng máy ảnh",
+  scanUploadBtn: "Chọn ảnh từ máy",
+  scanQuickTitle: "Hoặc chạm chọn nhanh một bức ảnh mẫu để thử tài đom đóm:",
+  scanUnknownSampleTag: "Thử loài lạ",
+  scanScanning: "Đom đóm đang soi kỹ từng nét dễ thương…",
+  scanResultSpecies: "Loài vật nhận ra",
+  scanResultColor: "Màu sắc nổi bật",
+  scanResultConfidence: "Độ chắc chắn",
+  scanMatchCta: (name) => `Mở ngay truyện của ${name}`,
+  scanOpenGardenFriendBtn: (name) => `Vào vườn thăm ${name}`,
+  scanUnknownTitle: "Ồ! Một người bạn lạ từ phương xa",
+  scanUnknownBody: "Khu vườn hiện có 5 bạn: Thỏ Mimi, Mèo Nori, Chó Bobo, Vịt Lulu và Rùa Tilo. Bé thử chụp ảnh một trong 5 bạn ấy hoặc vào vườn làm quen nhé!",
+  scanRetryBtn: "Chụp hoặc thử ảnh khác",
+  scanGoGardenBtn: "Vào Khu Vườn Đom Đóm",
+  scanLiveTag: "Nhận diện AI trực tiếp",
+  scanFixtureTag: "Ảnh kiểm chuẩn khu vườn",
+  scanNoCameraError: "Chưa mở được máy ảnh trên thiết bị này. Bé có thể chọn ảnh từ máy hoặc chạm ảnh mẫu bên dưới nhé!",
+  scanEditProfileBtn: "Đổi tên & tuổi",
+  speciesLabels: {
+    rabbit: "Thỏ",
+    cat: "Mèo",
+    dog: "Chó",
+    duck: "Vịt",
+    turtle: "Rùa",
+    unknown: "Bạn lạ ngoài vườn",
+  },
+  colorLabels: {
+    white: "Trắng tinh",
+    black: "Đen mun",
+    brown: "Nâu ấm",
+    orange: "Cam rực rỡ",
+    yellow: "Vàng tươi",
+  },
 };
 
 const EN: TranslationBundle = {
@@ -464,8 +557,10 @@ const EN: TranslationBundle = {
   skipToContent: "Skip to content",
   navAria: "Main navigation",
   navGarden: "Garden",
+  navScan: "Animal Scan",
   navShelf: "My Bookshelf",
   navVoiceStudio: "Voice Studio",
+  childProfileBadge: (name, age) => `${name} · Age ${age}`,
   languageAria: "Choose language",
   soundOnAria: "Turn off spoken guidance",
   soundOffAria: "Turn on spoken guidance",
@@ -489,19 +584,21 @@ const EN: TranslationBundle = {
     },
     {
       title: "Your adventure is waiting.",
-      body: "Tap an animal friend to hear their own greeting and open an interactive eight-page story together.",
+      body: "Tap an animal friend to hear their own greeting and explore interactive story worlds together.",
     },
   ],
   introSkip: "Skip",
   introNext: "Next",
   introEnter: "Step into Firefly Garden",
   gardenTitle: "Who shall we explore with today?",
+  gardenTitleNamed: (name) => `Hi ${name}, who shall we explore with today?`,
   gardenSubtitle: "Tap a friend to meet them, hear their personal greeting, or open their story.",
   gardenSelectFriend: "Choose an animal friend",
   gardenFriendHint: "Tap any friend you would like to chat with!",
   gardenHideGuide: "Hide hint",
   gardenDemoNote: "",
   gardenBooksButton: "Bookshelf & Memories",
+  gardenScanButton: "Scan an Animal Photo",
   gardenPlayGreeting: "Hear greeting",
   gardenStopGreeting: "Stop greeting",
   gardenOpenStory: "Watch & Listen",
@@ -526,6 +623,8 @@ const EN: TranslationBundle = {
   shelfPagesMeta: (pages, langs) => `${pages} scenes · ${langs} languages`,
   shelfResumePage: (page) => `Continue scene ${page}`,
   shelfCompletedBadge: "Finished",
+  shelfEpicBadge: "Epic 30-Page Story · 5 Friends",
+  shelfAllStarsLine: "All 5 Friends · Mimi, Nori, Bobo, Lulu & Tilo",
   shelfFavAdd: "Add to favorites",
   shelfFavRemove: "Remove favorite",
   readerBack: "Garden",
@@ -700,6 +799,53 @@ const EN: TranslationBundle = {
     recheckDemo: "Recheck demo books",
     retryJob: "Retry",
   },
+  welcomeBadge: "FIREFLY GATE",
+  welcomeTitle: "Welcome to Firefly Garden!",
+  welcomeSubtitle: "Tell the woodland friends your name and age so they can open your very first story adventure.",
+  welcomeNameLabel: "Your name or nickname",
+  welcomeNamePlaceholder: "e.g., Lily, Leo, Sunny…",
+  welcomeAgeLabel: "How old are you?",
+  welcomeAgeUnit: "years old",
+  welcomeContinueScan: "Take or upload an animal photo",
+  welcomeSkipGarden: "Go straight to the garden",
+  scanStepEyebrow: "FIREFLY LENS · STEP 2",
+  scanTitle: "Show us which animal friend you want to hear about",
+  scanSubtitle: "Use your camera, pick a photo, or tap a sample card below — the fireflies will spot the species and color right away!",
+  scanCameraBtn: "Open Camera",
+  scanCaptureBtn: "Snap Photo",
+  scanCancelCameraBtn: "Close Camera",
+  scanUploadBtn: "Upload Photo",
+  scanQuickTitle: "Or tap a sample photo to test the firefly vision lens:",
+  scanUnknownSampleTag: "Try unknown",
+  scanScanning: "The fireflies are gently looking at your photo…",
+  scanResultSpecies: "Species found",
+  scanResultColor: "Main color",
+  scanResultConfidence: "Match confidence",
+  scanMatchCta: (name) => `Open ${name}'s Story Now`,
+  scanOpenGardenFriendBtn: (name) => `Visit ${name} in Garden`,
+  scanUnknownTitle: "Oh! A visitor from far away",
+  scanUnknownBody: "Firefly Garden holds stories for Rabbit Mimi, Cat Nori, Dog Bobo, Duck Lulu, and Turtle Tilo. Try one of these five friends or explore the garden!",
+  scanRetryBtn: "Try another photo",
+  scanGoGardenBtn: "Explore Firefly Garden",
+  scanLiveTag: "Live AI Vision",
+  scanFixtureTag: "Garden Sample Benchmark",
+  scanNoCameraError: "Could not open camera on this device. Please upload an image or pick a sample photo below.",
+  scanEditProfileBtn: "Change name & age",
+  speciesLabels: {
+    rabbit: "Rabbit",
+    cat: "Cat",
+    dog: "Dog",
+    duck: "Duck",
+    turtle: "Turtle",
+    unknown: "Unknown visitor",
+  },
+  colorLabels: {
+    white: "Pure white",
+    black: "Midnight black",
+    brown: "Warm brown",
+    orange: "Bright orange",
+    yellow: "Sunny yellow",
+  },
 };
 
 const FR: TranslationBundle = {
@@ -709,8 +855,10 @@ const FR: TranslationBundle = {
   skipToContent: "Aller au contenu",
   navAria: "Navigation principale",
   navGarden: "Jardin",
+  navScan: "Scanner",
   navShelf: "Bibliothèque",
   navVoiceStudio: "Studio vocal",
+  childProfileBadge: (name, age) => `${name} · ${age} ans`,
   languageAria: "Choisir la langue",
   soundOnAria: "Couper le guide vocal",
   soundOffAria: "Activer le guide vocal",
@@ -734,19 +882,21 @@ const FR: TranslationBundle = {
     },
     {
       title: "L'aventure t'attend.",
-      body: "Touche un ami pour écouter son propre bonjour et ouvrir un livre interactif de huit pages.",
+      body: "Touche un ami pour écouter son propre bonjour et explorer de merveilleux paysages ensemble.",
     },
   ],
   introSkip: "Passer",
   introNext: "Suivant",
   introEnter: "Entrer dans Firefly Garden",
   gardenTitle: "Avec qui partons-nous aujourd’hui ?",
+  gardenTitleNamed: (name) => `Coucou ${name}, avec qui partons-nous aujourd’hui ?`,
   gardenSubtitle: "Touche un ami pour écouter son bonjour ou ouvrir son histoire.",
   gardenSelectFriend: "Choisir un ami",
   gardenFriendHint: "Touche l’ami que tu veux rencontrer !",
   gardenHideGuide: "Masquer l’aide",
   gardenDemoNote: "",
   gardenBooksButton: "Bibliothèque & Souvenirs",
+  gardenScanButton: "Scanner un animal",
   gardenPlayGreeting: "Écouter bonjour",
   gardenStopGreeting: "Arrêter",
   gardenOpenStory: "Regarder & Écouter",
@@ -764,6 +914,8 @@ const FR: TranslationBundle = {
   shelfPagesMeta: (pages, langs) => `${pages} scènes · ${langs} langues`,
   shelfResumePage: (page) => `Reprendre scène ${page}`,
   shelfCompletedBadge: "Terminé",
+  shelfEpicBadge: "Épopée 30 Scènes · 5 Amis",
+  shelfAllStarsLine: "Les 5 Amis · Mimi, Nori, Bobo, Lulu & Tilo",
   readerBack: "Jardin",
   readerInspect: "",
   readerParts: {
@@ -816,6 +968,53 @@ const FR: TranslationBundle = {
   adultTabTechnical: "",
   adultLanguageLabel: "Langue du récit et des voix",
   closeLabel: "Fermer",
+  welcomeBadge: "PORTAIL DES LUCIOLES",
+  welcomeTitle: "Bienvenue dans Firefly Garden !",
+  welcomeSubtitle: "Dis-nous ton prénom et ton âge pour débloquer ton premier conte illustré.",
+  welcomeNameLabel: "Ton prénom",
+  welcomeNamePlaceholder: "Ex. : Léa, Léo, Camille…",
+  welcomeAgeLabel: "Quel âge as-tu ?",
+  welcomeAgeUnit: "ans",
+  welcomeContinueScan: "Prendre ou envoyer une photo d’animal",
+  welcomeSkipGarden: "Aller directement au jardin",
+  scanStepEyebrow: "LOUPE DES LUCIOLES · ÉTAPE 2",
+  scanTitle: "Montre-nous l’ami animal que tu veux écouter",
+  scanSubtitle: "Utilise la caméra, importe une photo ou touche un exemple ci-dessous.",
+  scanCameraBtn: "Ouvrir la caméra",
+  scanCaptureBtn: "Prendre la photo",
+  scanCancelCameraBtn: "Fermer la caméra",
+  scanUploadBtn: "Choisir une photo",
+  scanQuickTitle: "Ou touche une photo d’exemple :",
+  scanUnknownSampleTag: "Tester inconnu",
+  scanScanning: "Les lucioles observent doucement ta photo…",
+  scanResultSpecies: "Espèce détectée",
+  scanResultColor: "Couleur principale",
+  scanResultConfidence: "Confiance",
+  scanMatchCta: (name) => `Ouvrir l’histoire de ${name}`,
+  scanOpenGardenFriendBtn: (name) => `Voir ${name} au jardin`,
+  scanUnknownTitle: "Oh ! Un ami inconnu venu de loin",
+  scanUnknownBody: "Le jardin abrite Mimi (lapine), Nori (chat), Bobo (chien), Lulu (cane) et Tilo (tortue). Essaie un de ces cinq amis ou visite le jardin !",
+  scanRetryBtn: "Essayer une autre photo",
+  scanGoGardenBtn: "Entrer dans le jardin",
+  scanLiveTag: "Vision IA en direct",
+  scanFixtureTag: "Échantillon du jardin",
+  scanNoCameraError: "Impossible d’ouvrir la caméra ici. Importe une photo ou choisis un exemple ci-dessous.",
+  scanEditProfileBtn: "Changer prénom & âge",
+  speciesLabels: {
+    rabbit: "Lapin",
+    cat: "Chat",
+    dog: "Chien",
+    duck: "Canard",
+    turtle: "Tortue",
+    unknown: "Visiteur inconnu",
+  },
+  colorLabels: {
+    white: "Blanc pur",
+    black: "Noir nuit",
+    brown: "Brun chaud",
+    orange: "Orange vif",
+    yellow: "Jaune doré",
+  },
 };
 
 const ES: TranslationBundle = {
@@ -825,8 +1024,10 @@ const ES: TranslationBundle = {
   skipToContent: "Ir al contenido",
   navAria: "Navegación principal",
   navGarden: "Jardín",
+  navScan: "Escanear",
   navShelf: "Mi Biblioteca",
   navVoiceStudio: "Estudio de Voz",
+  childProfileBadge: (name, age) => `${name} · ${age} años`,
   languageAria: "Elegir idioma",
   soundOnAria: "Silenciar guía hablada",
   soundOffAria: "Activar guía hablada",
@@ -850,19 +1051,21 @@ const ES: TranslationBundle = {
     },
     {
       title: "La aventura te espera.",
-      body: "Toca a un amigo para oír su saludo propio y abrir juntos un cuento interactivo de ocho páginas.",
+      body: "Toca a un amigo para oír su saludo propio y explorar juntos mágicos escenarios ilustrados.",
     },
   ],
   introSkip: "Saltar",
   introNext: "Siguiente",
   introEnter: "Entrar a Firefly Garden",
   gardenTitle: "¿Con quién exploramos hoy?",
+  gardenTitleNamed: (name) => `¡Hola ${name}! ¿Con quién exploramos hoy?`,
   gardenSubtitle: "Toca a un amigo para oír su saludo propio o abrir su cuento.",
   gardenSelectFriend: "Elige un amigo",
   gardenFriendHint: "¡Toca al amigo que quieras conocer!",
   gardenHideGuide: "Ocultar ayuda",
   gardenDemoNote: "",
   gardenBooksButton: "Biblioteca y Recuerdos",
+  gardenScanButton: "Escanear un animal",
   gardenPlayGreeting: "Oír saludo",
   gardenStopGreeting: "Detener",
   gardenOpenStory: "Ver y Escuchar",
@@ -880,6 +1083,8 @@ const ES: TranslationBundle = {
   shelfPagesMeta: (pages, langs) => `${pages} escenas · ${langs} idiomas`,
   shelfResumePage: (page) => `Seguir en escena ${page}`,
   shelfCompletedBadge: "Completado",
+  shelfEpicBadge: "Gran Aventura · 30 Escenas",
+  shelfAllStarsLine: "Los 5 Amigos · Mimi, Nori, Bobo, Lulu y Tilo",
   readerBack: "Jardín",
   readerInspect: "",
   readerParts: {
@@ -932,6 +1137,53 @@ const ES: TranslationBundle = {
   adultTabTechnical: "",
   adultLanguageLabel: "Idioma del cuento y las voces",
   closeLabel: "Cerrar",
+  welcomeBadge: "PUERTA DE LAS LUCIÉRNAGAS",
+  welcomeTitle: "¡Bienvenido a Firefly Garden!",
+  welcomeSubtitle: "Cuéntanos tu nombre y tu edad para abrir tu primera aventura ilustrada.",
+  welcomeNameLabel: "Tu nombre",
+  welcomeNamePlaceholder: "Ej.: Sofía, Mateo, Luna…",
+  welcomeAgeLabel: "¿Cuántos años tienes?",
+  welcomeAgeUnit: "años",
+  welcomeContinueScan: "Tomar o subir foto de un animal",
+  welcomeSkipGarden: "Ir directo al jardín",
+  scanStepEyebrow: "LUPA MÁGICA · PASO 2",
+  scanTitle: "Muéstranos el amigo animal del cuento",
+  scanSubtitle: "Usa la cámara, sube una foto o toca un ejemplo abajo.",
+  scanCameraBtn: "Abrir cámara",
+  scanCaptureBtn: "Tomar foto",
+  scanCancelCameraBtn: "Cerrar cámara",
+  scanUploadBtn: "Subir foto",
+  scanQuickTitle: "O toca una foto de ejemplo:",
+  scanUnknownSampleTag: "Probar desconocido",
+  scanScanning: "Las luciérnagas observan tu foto con cariño…",
+  scanResultSpecies: "Especie detectada",
+  scanResultColor: "Color principal",
+  scanResultConfidence: "Confianza",
+  scanMatchCta: (name) => `Abrir el cuento de ${name}`,
+  scanOpenGardenFriendBtn: (name) => `Ver a ${name} en el jardín`,
+  scanUnknownTitle: "¡Oh! Un visitante desconocido",
+  scanUnknownBody: "El jardín guarda cuentos de Mimi (coneja), Nori (gato), Bobo (perro), Lulu (pata) y Tilo (tortuga). ¡Prueba con uno de ellos o visita el jardín!",
+  scanRetryBtn: "Probar otra foto",
+  scanGoGardenBtn: "Ir a Firefly Garden",
+  scanLiveTag: "Visión IA en vivo",
+  scanFixtureTag: "Muestra del jardín",
+  scanNoCameraError: "No se pudo abrir la cámara. Sube una foto o elige un ejemplo abajo.",
+  scanEditProfileBtn: "Cambiar nombre y edad",
+  speciesLabels: {
+    rabbit: "Conejo",
+    cat: "Gato",
+    dog: "Perro",
+    duck: "Pato",
+    turtle: "Tortuga",
+    unknown: "Visitante desconocido",
+  },
+  colorLabels: {
+    white: "Blanco puro",
+    black: "Negro noche",
+    brown: "Marrón cálido",
+    orange: "Naranja vivo",
+    yellow: "Amarillo sol",
+  },
 };
 
 const BUNDLES: Record<string, TranslationBundle> = {

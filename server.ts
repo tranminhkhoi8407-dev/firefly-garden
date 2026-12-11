@@ -1,4 +1,4 @@
-import { GoogleGenAI } from "@google/genai";
+import { GoogleGenAI, ThinkingLevel, Type } from "@google/genai";
 import archiver from "archiver";
 import crypto from "node:crypto";
 import fs from "node:fs";
@@ -29,6 +29,18 @@ const ALLOWED_BOOK_FILES = new Set([
   ".txt",
   ".html",
 ]);
+
+// Standard server-side Gemini Vision/Text client (never exposed to browser)
+const geminiAi = process.env.GEMINI_API_KEY
+  ? new GoogleGenAI({
+      apiKey: process.env.GEMINI_API_KEY,
+      httpOptions: {
+        headers: {
+          "User-Agent": "aistudio-build",
+        },
+      },
+    })
+  : null;
 
 // Dedicated v1beta TTS client for optional server-side Gemini 3.8 TTS synthesis (never auto-invoked)
 const ttsAi = process.env.GEMINI_API_KEY
@@ -431,8 +443,10 @@ async function startServer() {
   );
   const jobsDir = path.join(outputDir, ".jobs");
   const uploadsDir = path.join(outputDir, ".uploads");
+  const scansDir = path.join(outputDir, ".scans");
   fs.mkdirSync(jobsDir, { recursive: true });
   fs.mkdirSync(uploadsDir, { recursive: true });
+  fs.mkdirSync(scansDir, { recursive: true });
 
   // Mark any previously interrupted jobs
   for (const file of fs.readdirSync(jobsDir)) {
@@ -616,6 +630,7 @@ async function startServer() {
         demo_reader: true,
         voice_studio: true,
         gemini_tts_adapter: Boolean(ttsAi),
+        gemini_vision_scan: Boolean(geminiAi),
         live_batch_worker: false,
       },
     });
@@ -919,6 +934,263 @@ async function startServer() {
       };
       writeJson(path.join(uploadsDir, ident + ".json"), row);
       res.json({ ...row, url: `/api/photos/${ident}/image` });
+    });
+  });
+
+  const ALLOWED_SPECIES = new Set(["rabbit", "cat", "dog", "duck", "turtle"]);
+  const ALLOWED_COLORS = new Set(["white", "black", "brown", "orange", "yellow"]);
+  const SPECIES_TO_FRIEND: Record<string, string> = {
+    rabbit: "mimi",
+    cat: "nori",
+    dog: "bobo",
+    duck: "lulu",
+    turtle: "tilo",
+  };
+
+  function resolveBookForSpecies(species: string): string | null {
+    const mainId = SPECIES_TO_FRIEND[species];
+    if (!mainId) return null;
+    for (const [ident, { folder, result }] of listBooks().entries()) {
+      if (
+        result.main_id === mainId &&
+        !ident.includes("festival-all-stars") &&
+        preparedBookReady(folder, result)
+      ) {
+        return ident;
+      }
+    }
+    return null;
+  }
+
+  app.get("/api/scans/:ident", (req, res) => {
+    const ident = req.params.ident;
+    if (!/^[a-zA-Z0-9_-]{1,120}$/.test(ident)) {
+      res.status(400).json({ detail: "Invalid scan identifier" });
+      return;
+    }
+    const scanFile = path.join(scansDir, `${ident}.json`);
+    if (!fs.existsSync(scanFile)) {
+      res.status(404).json({ detail: "Scan result not found" });
+      return;
+    }
+    res.json(readJson(scanFile));
+  });
+
+  app.post("/api/scan", async (req, res) => {
+    if (!authorize(req, res)) return;
+    if (!checkRateLimit(req, res)) return;
+    const photoId = typeof req.body?.photo_id === "string" ? req.body.photo_id.trim() : "";
+    if (!photoId) {
+      res.status(422).json({ detail: "photo_id is required" });
+      return;
+    }
+    const photo = listPhotos().find((p) => p.id === photoId);
+    if (!photo || !fs.existsSync(photo.path)) {
+      res.status(404).json({ detail: "Unknown photo ID" });
+      return;
+    }
+
+    const imgBuf = fs.readFileSync(photo.path);
+    const detected = detectImageExt(imgBuf);
+    if (!detected) {
+      res.status(400).json({ detail: "Unreadable image format" });
+      return;
+    }
+    const photoSha = digest(imgBuf);
+
+    // 1. Live Vision scan via Gemini when GEMINI_API_KEY is configured
+    if (geminiAi) {
+      const scanPromptPath = path.join(ROOT, "prompts/scan.md");
+      const basePrompt = fs.existsSync(scanPromptPath)
+        ? fs.readFileSync(scanPromptPath, "utf-8")
+        : "";
+      const promptText =
+        basePrompt
+          .replace("{species}", "rabbit, cat, dog, duck, turtle")
+          .replace("{colors}", "white, black, brown, orange, yellow") +
+        "\n\nReturn strict JSON matching the schema. For bbox, return normalized [xmin, ymin, xmax, ymax] coordinates in 0..1 relative to image width and height, or [] when unknown.";
+
+      try {
+        const response = await geminiAi.models.generateContent({
+          model: "gemini-4-hydrogen",
+          contents: {
+            parts: [
+              {
+                inlineData: {
+                  mimeType: detected.mime,
+                  data: imgBuf.toString("base64"),
+                },
+              },
+              { text: promptText },
+            ],
+          },
+          config: {
+            systemInstruction:
+              "You are a computer-vision animal recognition classifier for a children's picture-book app. Be strictly accurate on the 5 supported species (rabbit, cat, dog, duck, turtle) and 5 coat/shell colors (white, black, brown, orange, yellow). Reject unrelated animals as unknown.",
+            thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+            responseMimeType: "application/json",
+            responseSchema: {
+              type: Type.OBJECT,
+              properties: {
+                species: {
+                  type: Type.STRING,
+                  description:
+                    "One of: rabbit, cat, dog, duck, turtle, or unknown.",
+                },
+                color: {
+                  type: Type.STRING,
+                  description:
+                    "Dominant animal color: white, black, brown, orange, yellow, or none if unknown.",
+                },
+                confidence: {
+                  type: Type.NUMBER,
+                  description: "Model confidence score between 0 and 1.",
+                },
+                ambiguous_color: {
+                  type: Type.BOOLEAN,
+                  description: "True if coat/shell has multiple competing colors.",
+                },
+                reason: {
+                  type: Type.STRING,
+                  description: "Short visual explanation of the dominant subject.",
+                },
+                bbox: {
+                  type: Type.ARRAY,
+                  items: { type: Type.NUMBER },
+                  description:
+                    "Normalized [xmin, ymin, xmax, ymax] in 0..1, or empty array when unknown.",
+                },
+              },
+              required: [
+                "species",
+                "color",
+                "confidence",
+                "ambiguous_color",
+                "reason",
+                "bbox",
+              ],
+            },
+          },
+        });
+
+        const parsed = JSON.parse((response.text ?? "{}").trim()) as {
+          species?: string;
+          color?: string | null;
+          confidence?: number;
+          ambiguous_color?: boolean;
+          reason?: string;
+          bbox?: number[];
+        };
+
+        const rawSpecies = String(parsed.species || "unknown").toLowerCase().trim();
+        const species = ALLOWED_SPECIES.has(rawSpecies) ? rawSpecies : "unknown";
+        const rawColor = String(parsed.color || "").toLowerCase().trim();
+        const color =
+          species === "unknown" || !ALLOWED_COLORS.has(rawColor) ? null : rawColor;
+        const confidence = Math.max(0, Math.min(1, Number(parsed.confidence ?? 0.5)));
+        const bbox =
+          species !== "unknown" &&
+          Array.isArray(parsed.bbox) &&
+          parsed.bbox.length === 4 &&
+          parsed.bbox.every((n) => Number.isFinite(n))
+            ? parsed.bbox.map((n) => Math.max(0, Math.min(1, Number(n))))
+            : [];
+        const mainId = SPECIES_TO_FRIEND[species] || null;
+        const bookId = species !== "unknown" ? resolveBookForSpecies(species) : null;
+
+        const scanRecord = {
+          photo_id: photo.id,
+          file: photo.file,
+          sha256: photoSha,
+          species,
+          color,
+          main_id: mainId,
+          book_id: bookId,
+          confidence,
+          ambiguous_color: Boolean(parsed.ambiguous_color),
+          reason: String(parsed.reason || ""),
+          bbox,
+          scan_source: "live_gemini_vision",
+          model: "gemini-4-hydrogen",
+          scanned_at: new Date().toISOString(),
+        };
+
+        writeJson(path.join(scansDir, `${photo.id}.json`), scanRecord);
+        const uploadMetaPath = path.join(uploadsDir, `${photo.id}.json`);
+        if (fs.existsSync(uploadMetaPath)) {
+          const uploadMeta = readJson<Record<string, unknown>>(uploadMetaPath);
+          writeJson(uploadMetaPath, {
+            ...uploadMeta,
+            species,
+            color,
+            main_id: mainId,
+            confidence,
+            bbox,
+          });
+        }
+
+        res.json(scanRecord);
+        return;
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : "Vision scan failed";
+        const status = msg.includes("429") || msg.includes("RESOURCE_EXHAUSTED") ? 429 : 502;
+        res.status(status).json({ detail: `Animal scan failed: ${msg}` });
+        return;
+      }
+    }
+
+    // 2. When GEMINI_API_KEY is absent, allow explicitly labeled recorded benchmark rows for the 10 test photos only
+    const evidencePath = path.join(ROOT, "docs/evidence/scan/metrics.json");
+    if (fs.existsSync(evidencePath)) {
+      try {
+        const evidence = readJson<{
+          rows?: {
+            file: string;
+            prediction: {
+              species: string;
+              color: string | null;
+              confidence: number;
+              reason: string;
+              ambiguous_color: boolean;
+              bbox: number[];
+            };
+          }[];
+        }>(evidencePath);
+        const row = evidence.rows?.find((r) => r.file === photo.file);
+        if (row) {
+          const species = ALLOWED_SPECIES.has(row.prediction.species)
+            ? row.prediction.species
+            : "unknown";
+          const mainId = SPECIES_TO_FRIEND[species] || null;
+          const bookId = species !== "unknown" ? resolveBookForSpecies(species) : null;
+          const scanRecord = {
+            photo_id: photo.id,
+            file: photo.file,
+            sha256: photoSha,
+            species,
+            color: row.prediction.color,
+            main_id: mainId,
+            book_id: bookId,
+            confidence: row.prediction.confidence,
+            ambiguous_color: row.prediction.ambiguous_color,
+            reason: row.prediction.reason,
+            bbox: row.prediction.bbox || [],
+            scan_source: "recorded_benchmark_fixture",
+            model: "recorded-scan-evidence",
+            scanned_at: new Date().toISOString(),
+          };
+          writeJson(path.join(scansDir, `${photo.id}.json`), scanRecord);
+          res.json(scanRecord);
+          return;
+        }
+      } catch {
+        /* ignore malformed benchmark evidence */
+      }
+    }
+
+    res.status(503).json({
+      detail:
+        "Live animal scan requires GEMINI_API_KEY on the server. Configure GEMINI_API_KEY in Settings > Secrets, or test with the labeled sample photos.",
     });
   });
 
@@ -1414,11 +1686,35 @@ async function startServer() {
     });
   });
 
+  app.use("/api", (_req: Request, res: Response) => {
+    res.status(404).json({ detail: "API endpoint not found" });
+  });
+
+  app.use((err: unknown, req: Request, res: Response, next: NextFunction) => {
+    if (!req.path.startsWith("/api/")) {
+      next(err);
+      return;
+    }
+    const status =
+      typeof (err as { status?: number })?.status === "number"
+        ? (err as { status: number }).status
+        : 500;
+    const message =
+      err instanceof Error ? err.message : "Unexpected server error";
+    res.status(status).json({ detail: message });
+  });
+
+  const isSpaHtmlRequest = (req: Request) => {
+    if (req.method !== "GET" || req.path.startsWith("/api/")) return false;
+    const ext = path.extname(req.path).toLowerCase();
+    return !ext || ext === ".html";
+  };
+
   if (process.env.NODE_ENV === "production") {
     const distDir = path.join(ROOT, "frontend/dist");
     app.use(express.static(distDir));
     app.use((req: Request, res: Response, next: NextFunction) => {
-      if (req.method !== "GET" || req.path.startsWith("/api/")) {
+      if (!isSpaHtmlRequest(req)) {
         next();
         return;
       }
@@ -1441,7 +1737,7 @@ async function startServer() {
     });
     app.use(vite.middlewares);
     app.use(async (req: Request, res: Response, next: NextFunction) => {
-      if (req.method !== "GET" || req.path.startsWith("/api/")) {
+      if (!isSpaHtmlRequest(req)) {
         next();
         return;
       }

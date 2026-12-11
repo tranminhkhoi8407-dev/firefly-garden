@@ -1,5 +1,5 @@
 {
-  "title": "L’aventure du petit ruban",
+  "title": "Chien Bobo et le Ruban de Gentillesse",
   "language": "fr-FR",
   "main_id": "bobo",
   "supporting_id": "pip",
@@ -10,149 +10,258 @@
       "number": 1,
       "part": "beginning",
       "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "move_reason": "Morning walk in Flower Meadow with Bobo and Pip",
+      "skill_used_by": [
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "À Prairie des Fleurs, Chien Bobo admirait un joli ruban. Sa couleur était brune. Écureuil Pip apportait une toute petite clochette."
+          "text": "À la Prairie des Fleurs ensoleillée, Chien Bobo ajusta son foulard vert cœur et salua gentiment Écureuil Pip."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "Bonjour Pip ! Quelle jolie clochette dorée—allons l'accrocher ensemble à l'Arbre aux Lanternes !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 1, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at flower_meadow, page 1, pose greeting, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "greeting",
-      "expression": "curious"
+      "expression": "happy"
     },
     {
       "number": 2,
       "part": "beginning",
       "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "move_reason": "Admiring the coral ribbon in the meadow breeze",
+      "skill_used_by": [
+        "bobo",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p2s1",
-          "speaker": "bobo",
-          "text": "Je suis là pour aider !"
+          "speaker": "pip",
+          "text": "Oui, Bobo ! Oh regarde—la brise vient d'emporter notre ruban corail vers le Pont du Ruisseau !"
         },
         {
           "id": "p2s2",
           "speaker": "narrator",
-          "text": "Chien Bobo et Écureuil Pip voulaient accrocher la clochette au ruban."
+          "text": "Les deux amis suivirent doucement le vent pendant que Bobo tendait ses grandes oreilles attentives."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 2, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "smiling",
-      "expression": "hopeful"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at flower_meadow, page 2, pose looking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "looking",
+      "expression": "curious"
     },
     {
       "number": 3,
-      "part": "problem",
+      "part": "beginning",
       "area_id": "brook_bridge",
-      "move_reason": "Follow the ribbon to retrieve it",
-      "skill_used_by": [],
+      "move_reason": "Arriving at Brook Bridge beside the clear stream",
+      "skill_used_by": [
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Hou ! Une brise emporta le ruban vers Pont du Ruisseau. Les deux amis le suivirent pour le rapporter."
+          "text": "Au Pont du Ruisseau, l'eau claire chantait doucement autour des galets lisses."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "bobo",
+          "text": "Écoute bien, Pip ! J'entends un léger bruissement sur la pierre de l'autre côté de l'eau !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 3, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at brook_bridge, page 3, pose walking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "walking",
-      "expression": "surprised"
+      "expression": "curious"
     },
     {
       "number": 4,
       "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "",
-      "skill_used_by": [],
+      "move_reason": "Spotting the coral ribbon out of reach across the brook",
+      "skill_used_by": [
+        "bobo",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "À Pont du Ruisseau, le ruban était hors de portée. Écureuil Pip trouva une liane tombée. Ensemble, les deux amis cherchèrent une solution toute douce."
+          "text": "Le ruban corail reposait sur la pierre d'en face, juste un peu trop loin sans se mouiller les pattes."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "Oh là là, c'est trop loin pour moi et je dois garder la clochette bien au sec !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 4, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at brook_bridge, page 4, pose looking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "looking",
-      "expression": "thoughtful"
+      "expression": "worried"
     },
     {
       "number": 5,
-      "part": "solution",
+      "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "",
+      "move_reason": "Bobo comforts Pip and looks for a gentle solution",
       "skill_used_by": [
         "bobo"
       ],
       "segments": [
         {
           "id": "p5s1",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider ! Ne t'inquiète pas, Pip, garde la clochette au sec pendant qu'on essaye doucement."
+        },
+        {
+          "id": "p5s2",
           "speaker": "narrator",
-          "text": "Chien Bobo a écouté le bruissement du ruban pour le retrouver. Les deux amis pouvaient maintenant rapporter leur ruban."
+          "text": "Bobo repéra une liane souple près du pont en bois, parfaite pour ramener le ruban sans éclaboussure."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 5, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "using skill",
-      "expression": "focused"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at brook_bridge, page 5, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
     },
     {
       "number": 6,
       "part": "solution",
       "area_id": "brook_bridge",
-      "move_reason": "",
+      "move_reason": "Pip ties a secure vine loop while Bobo holds steady",
       "skill_used_by": [
+        "bobo",
         "pip"
       ],
       "segments": [
         {
           "id": "p6s1",
-          "speaker": "pip",
-          "text": "Un petit nœud nous aide !"
+          "speaker": "narrator",
+          "text": "Chien Bobo tint fermement un bout pendant qu'Écureuil Pip nouait la liane avec adresse."
         },
         {
           "id": "p6s2",
-          "speaker": "narrator",
-          "text": "Écureuil Pip fit une boucle solide avec la liane autour du ruban et de la clochette. Plus rien ne pouvait glisser."
+          "speaker": "pip",
+          "text": "Un petit nœud nous aide ! Tirons tout doucement ensemble, Bobo !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 6, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at brook_bridge, page 6, pose helping, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "helping",
-      "expression": "pleased"
+      "expression": "focused"
     },
     {
       "number": 7,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "Return to hang the repaired bell",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Treating the ribbon and attaching the bell safely",
+      "skill_used_by": [
+        "bobo",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Les deux amis revinrent à Prairie des Fleurs pour accrocher leur clochette. Chien Bobo tenait le ruban pendant que Écureuil Pip attachait la boucle."
+          "text": "Le ruban corail glissa doucement jusqu'à leurs pattes, tout propre et bien sec !"
+        },
+        {
+          "id": "p7s2",
+          "speaker": "bobo",
+          "text": "Accrochons maintenant la clochette dorée au ruban. Ding-ding—quel son tout doux !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 7, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "walking home",
-      "expression": "relieved"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at brook_bridge, page 7, pose helping, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "helping",
+      "expression": "pleased"
     },
     {
       "number": 8,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "leaf_gate",
+      "move_reason": "Walking through Leaf Gate and helping tiny travelers",
+      "skill_used_by": [
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Ding, ding ! La clochette chantait dans la brise. Chien Bobo et Écureuil Pip souriaient. Leurs talents différents avaient créé une jolie chose, ensemble."
+          "text": "Sous la Porte des Feuilles, Bobo s'arrêta en entendant un petit scarabée bloqué par une grande feuille tombée."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "bobo",
+          "text": "Laisse-moi pousser cette feuille doucement pour libérer ton chemin, petit voisin !"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 8, brown dog Bobo (floppy ears, muted green heart kerchief) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at leaf_gate, page 8, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "happy"
+    },
+    {
+      "number": 9,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Hanging the kindness bell at Lantern Tree",
+      "skill_used_by": [
+        "bobo",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "narrator",
+          "text": "Au crépuscule près de l'Arbre aux Lanternes, Bobo et Pip suspendirent le ruban corail et la clochette près du coin lecture."
+        },
+        {
+          "id": "p9s2",
+          "speaker": "pip",
+          "text": "Quand cette clochette chante, tout le jardin sait qu'un ami gentil est prêt à aider !"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at lantern_tree, page 9, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 10,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Warm firefly glow welcomes all friends",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "narrator",
+          "text": "La brise du soir fit chanter la clochette pendant que de douces lucioles entouraient le foulard cœur de Bobo."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at lantern_tree, page 10, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "pleased"
+    },
+    {
+      "number": 11,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Gentle reflection on kindness",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Bobo sourit tendrement dans la nuit douce : la gentillesse commence toujours en prenant le temps d'écouter et d'aider."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of bobo and Pip at lantern_tree, page 11, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "celebrating",
       "expression": "happy"
     }

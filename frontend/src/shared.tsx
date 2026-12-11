@@ -107,13 +107,15 @@ export async function api<T>(
     if ((error as Error).name === "AbortError") throw error;
     throw new Error(ui.errors.network);
   }
+  const rawText = await response.text();
+  const trimmed = rawText.trimStart();
   if (!response.ok) {
     let detail = "";
     try {
-      const data = await response.json();
+      const data = JSON.parse(rawText) as { detail?: unknown };
       if (typeof data.detail === "string") detail = data.detail;
     } catch {
-      /* no response body */
+      /* response body is not JSON (e.g. proxy HTML error page) */
     }
     const messages: Record<number, string> = {
       401: ui.errors.unauthorized,
@@ -133,7 +135,14 @@ export async function api<T>(
           : messages[response.status] || ui.errors.generic,
     );
   }
-  return response.json() as Promise<T>;
+  if (!trimmed || trimmed.startsWith("<")) {
+    throw new Error(ui.errors.network);
+  }
+  try {
+    return JSON.parse(rawText) as T;
+  } catch {
+    throw new Error(ui.errors.generic);
+  }
 }
 
 export function getSparks(): string[] {

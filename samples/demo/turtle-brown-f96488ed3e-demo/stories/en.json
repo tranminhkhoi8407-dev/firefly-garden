@@ -1,5 +1,5 @@
 {
-  "title": "The Little Ribbon Adventure",
+  "title": "Turtle Tilo and the Steady Oak Trail",
   "language": "en",
   "main_id": "tilo",
   "supporting_id": "pip",
@@ -9,150 +9,258 @@
     {
       "number": 1,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "brook_bridge",
+      "move_reason": "Meeting at Brook Bridge in the cool morning",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "At Flower Meadow, Turtle Tilo admired a bright ribbon. Turtle Tilo was brown. Squirrel Pip brought a tiny bell."
+          "text": "In the morning mist by Brook Bridge, Turtle Tilo wore a neat leaf collar beside his rounded spiral shell."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "tilo",
+          "text": "One step at a time! Good morning, Pip—shall we carry this firefly star up to Great Firefly Oak?"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 1, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at brook_bridge, page 1, pose greeting, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "greeting",
-      "expression": "curious"
+      "expression": "happy"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "brook_bridge",
+      "move_reason": "Pip checks the long distance ahead",
+      "skill_used_by": [
+        "tilo",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p2s1",
-          "speaker": "tilo",
-          "text": "One step at a time!"
+          "speaker": "pip",
+          "text": "That summit looks miles away, and we're taking small slow steps. Will we reach it by sunset?"
         },
         {
           "id": "p2s2",
           "speaker": "narrator",
-          "text": "Turtle Tilo and Squirrel Pip wanted to hang the bell from the ribbon."
+          "text": "Tilo smiled serenely. He remembered every dry stepping stone across the brook so neither friend ever slipped."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 2, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "smiling",
-      "expression": "hopeful"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at brook_bridge, page 2, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "curious"
     },
     {
       "number": 3,
-      "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Follow the ribbon to retrieve it",
-      "skill_used_by": [],
+      "part": "beginning",
+      "area_id": "windy_hill",
+      "move_reason": "Climbing across Breezy Hill",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Whoosh! A breeze carried the ribbon toward Brook Bridge. The two friends followed it to bring their ribbon back."
+          "text": "Reaching Breezy Hill, brisk golden gusts bent the tall reeds across the uphill track."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "tilo",
+          "text": "Keep a steady beat on the moss, Pip. Rushing only makes paws stumble!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 3, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at windy_hill, page 3, pose walking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "walking",
-      "expression": "surprised"
+      "expression": "focused"
     },
     {
       "number": 4,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "",
-      "skill_used_by": [],
+      "area_id": "windy_hill",
+      "move_reason": "Pip tires from running too fast",
+      "skill_used_by": [
+        "pip"
+      ],
       "segments": [
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan."
+          "text": "Squirrel Pip darted far ahead in bursts, then sat panting beside a mossy boulder with tired paws."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "pip",
+          "text": "Phew… this hill feels endless, Tilo. My legs are worn out—maybe we should turn back?"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 4, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at windy_hill, page 4, pose looking, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "looking",
-      "expression": "thoughtful"
+      "expression": "worried"
     },
     {
       "number": 5,
-      "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "part": "problem",
+      "area_id": "leaf_gate",
+      "move_reason": "Resting briefly in the shade of Leaf Gate",
       "skill_used_by": [
         "tilo"
       ],
       "segments": [
         {
           "id": "p5s1",
+          "speaker": "tilo",
+          "text": "Let's rest a moment in Leaf Gate's cool shade, Pip. Count just the next three steps, not the whole mountain!"
+        },
+        {
+          "id": "p5s2",
           "speaker": "narrator",
-          "text": "Turtle Tilo remembered a dry path and reached the ribbon step by step. Now the friends could bring their ribbon home."
+          "text": "Tilo shared cool water and showed Pip how looking only at the next few stones makes any long journey feel light."
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 5, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "using skill",
-      "expression": "focused"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at leaf_gate, page 5, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "hopeful"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "",
+      "area_id": "leaf_gate",
+      "move_reason": "Walking together in a calm steady rhythm",
       "skill_used_by": [
+        "tilo",
         "pip"
       ],
       "segments": [
         {
           "id": "p6s1",
-          "speaker": "pip",
-          "text": "A little knot helps a lot!"
+          "speaker": "narrator",
+          "text": "One, two, three… Tilo led at a calm pace while Pip matched his steady rhythm without rushing or quitting."
         },
         {
           "id": "p6s2",
-          "speaker": "narrator",
-          "text": "Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now."
+          "speaker": "pip",
+          "text": "Hey! Matching your steady beat makes walking uphill feel peaceful instead of tiring!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 6, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, brook_bridge, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "helping",
-      "expression": "pleased"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at leaf_gate, page 6, pose using skill, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "using skill",
+      "expression": "focused"
     },
     {
       "number": 7,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "Return to hang the repaired bell",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "old_oak",
+      "move_reason": "Reaching the mossy stairs of Great Firefly Oak",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "They returned to Flower Meadow to hang their little bell. Turtle Tilo held the ribbon while Squirrel Pip fastened the loop."
+          "text": "As indigo twilight arrived, Great Firefly Oak rose ahead with curving mossy root stairs glowing softly under paper lanterns."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "tilo",
+          "text": "Here we are—each root is just one gentle step. Let's climb them together!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 7, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
-      "pose": "walking home",
-      "expression": "relieved"
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 7, pose walking, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "walking",
+      "expression": "focused"
     },
     {
       "number": 8,
-      "part": "happy_ending",
-      "area_id": "flower_meadow",
-      "move_reason": "",
-      "skill_used_by": [],
+      "part": "solution",
+      "area_id": "old_oak",
+      "move_reason": "Reaching the lantern branch step by step",
+      "skill_used_by": [
+        "tilo",
+        "pip"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Ting, ting! The little bell sang in the breeze. Turtle Tilo and Squirrel Pip smiled. Their different talents had made one lovely thing together."
+          "text": "Step after steady step… Tilo recalled every dry root ledge and carried both friends safely up to the highest lantern bough."
+        },
+        {
+          "id": "p8s2",
+          "speaker": "pip",
+          "text": "We made it to the top! Our firefly star is lighting up the whole starry sky, Tilo!"
         }
       ],
-      "illustration_prompt": "Original 2D gouache, page 8, brown turtle Tilo (rounded spiral shell, little leaf collar) and Squirrel Pip only, flower_meadow, small ribbon and bell, warm cream paper, no text, consistent reference identity.",
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 8, pose helping, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "helping",
+      "expression": "pleased"
+    },
+    {
+      "number": 9,
+      "part": "happy_ending",
+      "area_id": "old_oak",
+      "move_reason": "Gazing down the path they walked together",
+      "skill_used_by": [
+        "tilo",
+        "pip"
+      ],
+      "segments": [
+        {
+          "id": "p9s1",
+          "speaker": "narrator",
+          "text": "Looking back across Brook Bridge, Breezy Hill, and Leaf Gate gleaming under silver moonlight, they gasped in wonder."
+        },
+        {
+          "id": "p9s2",
+          "speaker": "tilo",
+          "text": "See, Pip? You don't have to race fast—steady steps carry you across whole valleys!"
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 9, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "celebrating",
+      "expression": "happy"
+    },
+    {
+      "number": 10,
+      "part": "happy_ending",
+      "area_id": "old_oak",
+      "move_reason": "Celebrating beneath glowing oak lanterns",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p10s1",
+          "speaker": "narrator",
+          "text": "Hundreds of golden fireflies swirled softly around Tilo's spiral shell like tiny stars cheering them on."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 10, pose smiling, warm storybook textures, child-friendly 5-7, no text.",
+      "pose": "smiling",
+      "expression": "pleased"
+    },
+    {
+      "number": 11,
+      "part": "happy_ending",
+      "area_id": "old_oak",
+      "move_reason": "Closing thought on perseverance",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p11s1",
+          "speaker": "narrator",
+          "text": "Turtle Tilo nodded peacefully under the stars: no matter how tall a hill seems, calm patience one step at a time always carries us home."
+        }
+      ],
+      "illustration_prompt": "Original 2D gouache picture-book illustration of tilo and Pip at old_oak, page 11, pose celebrating, warm storybook textures, child-friendly 5-7, no text.",
       "pose": "celebrating",
       "expression": "happy"
     }

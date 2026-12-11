@@ -2,12 +2,14 @@ import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
+  Camera,
   CheckCircle2,
   Flower2,
   Headphones,
   Heart,
   Pause,
   Sparkles,
+  UserRound,
   Volume2,
   X,
 } from "lucide-react";
@@ -16,7 +18,7 @@ import { isVerifiedDemoBookIdentity } from "./scenes";
 import { friendMeta, FRIENDS } from "./shared";
 import { soundscape } from "./soundscape";
 import { CharacterSprite, Scenery, useReducedMotion } from "./StoryScene";
-import type { LibraryBook, LocaleCode } from "./types";
+import type { ChildProfile, LibraryBook, LocaleCode } from "./types";
 import {
   fetchOpenAISpeechUrl,
   getLanguageVoiceProfile,
@@ -46,7 +48,11 @@ export function StoryCards({
     <div className="story-grid">
       {books.map((book) => {
         const friend = FRIENDS.find((f) => f.id === book.main_id);
+        const isAllStarsBook =
+          book.id.includes("festival-all-stars") ||
+          (book.pages_count || 0) >= 20;
         const useAuthoredCover =
+          !isAllStarsBook &&
           !!friend &&
           isVerifiedDemoBookIdentity(
             book.main_id,
@@ -73,6 +79,7 @@ export function StoryCards({
                   <CharacterSprite name={`${friend!.id}-1`} />
                 ) : (
                   <img
+                    className={isAllStarsBook ? "story-cover-ensemble" : undefined}
                     src={book.image}
                     alt={displayTitle}
                     loading="lazy"
@@ -83,18 +90,20 @@ export function StoryCards({
                 </span>
               </span>
               <span className="story-details">
-                {meta && (
+                {(isAllStarsBook || meta) && (
                   <span className="story-friend-line">
-                    {meta.species} {meta.name} · {meta.value}
+                    {isAllStarsBook
+                      ? ui.shelfAllStarsLine
+                      : `${meta!.species} ${meta!.name} · ${meta!.value}`}
                   </span>
                 )}
                 <strong lang={book.titles?.[locale] ? locale : "vi"}>
                   {displayTitle}
                 </strong>
-                {book.pages_count && book.pages_count >= 20 && (
+                {isAllStarsBook && (
                   <span className="epic-story-badge">
                     <Sparkles size={13} />
-                    {locale === "vi" ? "Đại Hội 30 Trang · 5 Bạn Nhỏ" : "Epic 30-Page Story · 5 Friends"}
+                    {ui.shelfEpicBadge}
                   </span>
                 )}
                 <span className="story-meta">
@@ -145,10 +154,13 @@ type Props = {
   guide: boolean;
   bedtime?: boolean;
   sparksCount?: number;
+  childProfile?: ChildProfile | null;
   onAwardSpark?: (sparkId: string) => void;
   onStart: () => void;
   onFriend: (id: string) => void;
   onOpen: (id: string) => void;
+  onOpenScan?: () => void;
+  onEditProfile?: () => void;
   onShelf: () => void;
   onAdult: () => void;
   onHideGuide: () => void;
@@ -318,11 +330,39 @@ export default function Home(p: Props) {
           </div>
         )}
         <div className="garden-invitation-copy">
-          <h1>{ui.gardenTitle}</h1>
+          <h1>
+            {p.childProfile?.name
+              ? ui.gardenTitleNamed(p.childProfile.name)
+              : ui.gardenTitle}
+          </h1>
           <p>{ui.gardenSubtitle}</p>
         </div>
 
         <div className="garden-top-actions">
+          {p.onEditProfile && p.childProfile && (
+            <button
+              type="button"
+              className="child-pill-btn"
+              onClick={p.onEditProfile}
+            >
+              <UserRound size={15} />
+              <span>
+                {p.childProfile.name
+                  ? ui.childProfileBadge(p.childProfile.name, p.childProfile.age)
+                  : `${ui.scanEditProfileBtn} (${p.childProfile.age} ${ui.welcomeAgeUnit})`}
+              </span>
+            </button>
+          )}
+          {p.onOpenScan && (
+            <button
+              type="button"
+              className="garden-scan-cta"
+              onClick={p.onOpenScan}
+            >
+              <Camera size={19} />
+              <span>{ui.gardenScanButton}</span>
+            </button>
+          )}
           <div className="spark-counter" aria-label={ui.sparkLabel(p.sparksCount || 0)}>
             <Sparkles size={17} aria-hidden="true" />
             <span>{ui.sparkLabel(p.sparksCount || 0)}</span>

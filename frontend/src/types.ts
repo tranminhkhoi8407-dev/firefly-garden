@@ -52,7 +52,31 @@ export type Health = {
     voice_studio: boolean;
     gemini_tts_adapter: boolean;
     live_batch_worker: boolean;
+    gemini_vision_scan?: boolean;
   };
+};
+
+export type ChildProfile = {
+  name: string;
+  age: 5 | 6 | 7;
+  completedWelcome: boolean;
+};
+
+export type ScanResult = {
+  photo_id: string;
+  file: string;
+  sha256?: string;
+  species: string;
+  color: string | null;
+  main_id: string | null;
+  book_id: string | null;
+  confidence: number;
+  ambiguous_color: boolean;
+  reason: string;
+  bbox: number[];
+  scan_source: string;
+  model: string;
+  scanned_at: string;
 };
 
 export type DemoReadiness = {

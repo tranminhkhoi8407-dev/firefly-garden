@@ -431,7 +431,7 @@ const pagesData = [
   {
     number: 19,
     part: "chapter_4",
-    area_id: "brook_bridge",
+    area_id: "lotus_pond",
     active_friend: "lulu",
     speakers: {
       vi: [
@@ -453,7 +453,7 @@ const pagesData = [
   {
     number: 20,
     part: "chapter_4",
-    area_id: "brook_bridge",
+    area_id: "lotus_pond",
     active_friend: "lulu",
     speakers: {
       vi: [
@@ -475,7 +475,7 @@ const pagesData = [
   {
     number: 21,
     part: "chapter_4",
-    area_id: "brook_bridge",
+    area_id: "lotus_pond",
     active_friend: "lulu",
     speakers: {
       vi: [
@@ -501,7 +501,7 @@ const pagesData = [
   {
     number: 22,
     part: "chapter_4",
-    area_id: "brook_bridge",
+    area_id: "lotus_pond",
     active_friend: "lulu",
     speakers: {
       vi: [
@@ -523,7 +523,7 @@ const pagesData = [
   {
     number: 23,
     part: "chapter_4",
-    area_id: "brook_bridge",
+    area_id: "lotus_pond",
     active_friend: "lulu",
     speakers: {
       vi: [
@@ -545,7 +545,7 @@ const pagesData = [
   {
     number: 24,
     part: "chapter_4",
-    area_id: "brook_bridge",
+    area_id: "lotus_pond",
     active_friend: "lulu",
     speakers: {
       vi: [

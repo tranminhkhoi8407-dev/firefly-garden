@@ -7,13 +7,14 @@ import {
   Sparkles,
 } from "lucide-react";
 import { getUi } from "./i18n";
-import { presentationFor, sprite } from "./presentation";
+import { presentationFor, sceneBackdrop, sprite } from "./presentation";
 import {
   getHotspotsForPage,
   getSceneInteraction,
   resolveSceneMode,
   type HotspotDef,
 } from "./scenes";
+import { friendMeta } from "./shared";
 import { soundscape } from "./soundscape";
 import type { Book, Page, PerformanceSegment } from "./types";
 
@@ -56,7 +57,41 @@ export function CharacterSprite({
   );
 }
 
-export function Scenery({ garden = false }: { garden?: boolean }) {
+const AREA_BACKDROP: Record<string, string> = {
+  flower_meadow: "flower-meadow",
+  windy_hill: "windy-hill",
+  leaf_gate: "leaf-gate",
+  lotus_pond: "lotus-pond",
+  lantern_tree: "firefly-oak",
+  old_oak: "firefly-oak",
+};
+
+export function Scenery({
+  garden = false,
+  areaId = "brook_bridge",
+}: {
+  garden?: boolean;
+  areaId?: string;
+}) {
+  const backdropName =
+    !garden && areaId !== "brook_bridge" ? AREA_BACKDROP[areaId] : undefined;
+
+  if (backdropName) {
+    return (
+      <img
+        key={backdropName}
+        className={`scene-layer scene-backdrop scene-backdrop-${areaId}`}
+        src={sceneBackdrop(backdropName)}
+        sizes="100vw"
+        alt=""
+        onError={(e) => {
+          e.stopPropagation();
+          e.currentTarget.style.display = "none";
+        }}
+      />
+    );
+  }
+
   return (
     <>
       <img
@@ -159,6 +194,9 @@ export default function StoryScene({
     setMainBubble(null);
     setPipBubble(null);
     setHoppingActor(null);
+    setFailed(false);
+    setActive(false);
+    setManual(false);
     return clearInteractionTimers;
   }, [book.id, current.number, locale]);
 
@@ -230,32 +268,6 @@ export default function StoryScene({
     return () => document.removeEventListener("visibilitychange", hide);
   }, []);
 
-  const [transitioning, setTransitioning] = useState<"next" | "prev" | null>(null);
-  const prevPageRef = useRef(current.number);
-
-  useEffect(() => {
-    if (prevPageRef.current !== current.number) {
-      const dir = current.number > prevPageRef.current ? "next" : "prev";
-      prevPageRef.current = current.number;
-      setTransitioning(dir);
-      const timer = window.setTimeout(() => setTransitioning(null), 650);
-      return () => window.clearTimeout(timer);
-    }
-  }, [current.number]);
-
-  const fallbackPoses: Record<number, [number, number]> = {
-    1: [2, 2],
-    2: [8, 1],
-    3: [3, 3],
-    5: [6, 6],
-    7: [1, 1],
-    8: [8, 8],
-  };
-  const poses = fallbackPoses[current.number] || [1, 1];
-  const illustration = book.result.illustrations?.[String(current.number)];
-  const hotspots = !failed ? getHotspotsForPage(book, current.number, mode) : [];
-  const interaction = getSceneInteraction(book, current, locale, name, "Pip");
-
   const isAllStarsBook = book.id.includes("festival-all-stars");
   const activeFriendId =
     current.skill_used_by?.[0] ||
@@ -271,14 +283,67 @@ export default function StoryScene({
               : "tilo"
       : book.result.main_id);
 
-  const activeFriendName =
-    {
-      mimi: "Thỏ Mimi",
-      nori: "Mèo Nori",
-      bobo: "Chó Bobo",
-      lulu: "Vịt Lulu",
-      tilo: "Rùa Tilo",
-    }[activeFriendId] || name;
+  const activeMeta = friendMeta(activeFriendId, locale);
+  const activeFriendName = activeMeta.species
+    ? `${activeMeta.species} ${activeMeta.name}`
+    : activeMeta.name || name;
+
+  const [transitioning, setTransitioning] = useState<"next" | "prev" | null>(null);
+  const [areaChanged, setAreaChanged] = useState(false);
+  const prevBookRef = useRef(book.id);
+  const prevPageRef = useRef(current.number);
+  const prevAreaRef = useRef(current.area_id);
+
+  useEffect(() => {
+    if (prevBookRef.current !== book.id) {
+      prevBookRef.current = book.id;
+      prevPageRef.current = current.number;
+      prevAreaRef.current = current.area_id;
+      setTransitioning(null);
+      setAreaChanged(false);
+      return;
+    }
+    if (prevPageRef.current !== current.number) {
+      const dir = current.number > prevPageRef.current ? "next" : "prev";
+      const changedArea = prevAreaRef.current !== current.area_id;
+      const oldArea = prevAreaRef.current;
+      prevPageRef.current = current.number;
+      prevAreaRef.current = current.area_id;
+      setTransitioning(dir);
+      setAreaChanged(changedArea);
+      if (!reduced && !suspended) {
+        soundscape.playSceneTransition(oldArea, current.area_id, activeFriendId, false);
+      }
+      const timer = window.setTimeout(() => {
+        setTransitioning(null);
+        setAreaChanged(false);
+      }, 700);
+      return () => window.clearTimeout(timer);
+    }
+  }, [book.id, current.number, current.area_id, activeFriendId, reduced, suspended]);
+
+  const fallbackPoses: Record<number, [number, number]> = {
+    1: [2, 2],
+    2: [8, 1],
+    3: [3, 3],
+    5: [6, 6],
+    7: [1, 1],
+    8: [8, 8],
+    9: [3, 2],
+    10: [6, 8],
+    11: [8, 8],
+  };
+  const poses = fallbackPoses[current.number] || [1, 1];
+  const illustration = book.result.illustrations?.[String(current.number)];
+  const hotspots = !failed ? getHotspotsForPage(book, current.number, mode, current) : [];
+  const interaction = getSceneInteraction(
+    book,
+    current,
+    locale,
+    activeFriendName,
+    "Pip",
+    activeFriendId,
+  );
 
   const effectiveSpeaker = activeSegment?.speaker || spokenSpeakerId;
   const mainSpeaking =
@@ -322,7 +387,7 @@ export default function StoryScene({
 
   function triggerDialogue(starter: "main" | "pip") {
     clearInteractionTimers();
-    soundscape.playFriendMotif(starter === "main" ? book.result.main_id : "pip");
+    soundscape.playFriendMotif(starter === "main" ? activeFriendId : "pip");
     onAwardSpark?.(`chat:${book.id}:${current.number}`);
 
     if (starter === "main") {
@@ -362,20 +427,45 @@ export default function StoryScene({
     );
   }
 
+  const isNightGlowArea =
+    current.area_id === "old_oak" ||
+    current.area_id === "lantern_tree" ||
+    current.area_id === "lotus_pond";
+  const isWindyArea = current.area_id === "windy_hill";
+  const isWaterArea =
+    current.area_id === "lotus_pond" || current.area_id === "brook_bridge";
+  const showEnsembleCast =
+    isAllStarsBook && (current.number === 1 || current.number >= 29);
+  const ensembleOthers = ["mimi", "nori", "bobo", "lulu", "tilo"].filter(
+    (id) => id !== activeFriendId,
+  );
+
   const stageAtmosphere = !reduced && (
     <>
-      <div className="stage-sunbeams" aria-hidden="true" />
+      {current.area_id !== "old_oak" && (
+        <div className="stage-sunbeams" aria-hidden="true" />
+      )}
+      {isWindyArea && <div className="stage-wind-streaks" aria-hidden="true" />}
+      {isWaterArea && <div className="stage-water-shimmer" aria-hidden="true" />}
       <div className="stage-fireflies" aria-hidden="true">
         <span className="firefly-orb f1" />
         <span className="firefly-orb f2" />
         <span className="firefly-orb f3" />
         <span className="firefly-orb f4" />
+        {isNightGlowArea && (
+          <>
+            <span className="firefly-orb f5" />
+            <span className="firefly-orb f6" />
+          </>
+        )}
       </div>
-      <div className="stage-petals" aria-hidden="true">
-        <span className="stage-petal p1" />
-        <span className="stage-petal p2" />
-        <span className="stage-petal p3" />
-      </div>
+      {!isNightGlowArea && (
+        <div className="stage-petals" aria-hidden="true">
+          <span className="stage-petal p1" />
+          <span className="stage-petal p2" />
+          <span className="stage-petal p3" />
+        </div>
+      )}
     </>
   );
 
@@ -398,8 +488,10 @@ export default function StoryScene({
       <div
         className={
           "video-stage-frame " +
+          `scene-area-${current.area_id} ` +
           (isPlayingScene ? "stage-playing " : "") +
           (theaterMode ? "theater-stage " : "") +
+          (areaChanged ? "scene-area-changed " : "") +
           (transitioning ? `scene-turning-${transitioning} ` : "")
         }
       >
@@ -434,7 +526,7 @@ export default function StoryScene({
             aria-label={`${activeFriendName} & Pip (${current.pose}, ${current.expression})`}
             onErrorCapture={() => setFailed(true)}
           >
-            <Scenery />
+            <Scenery areaId={current.area_id} />
             {stageAtmosphere}
             <span className="scene-shadow bobo-shadow actor-contact-shadow" />
             <span className="scene-shadow pip-shadow actor-contact-shadow" />
@@ -537,8 +629,19 @@ export default function StoryScene({
             aria-label={`${activeFriendName} & Pip (${current.pose}, ${current.expression})`}
             onErrorCapture={() => setFailed(true)}
           >
-            <Scenery />
+            <Scenery areaId={current.area_id} />
             {stageAtmosphere}
+            {showEnsembleCast && (
+              <div className="ensemble-friends" aria-hidden="true">
+                {ensembleOthers.map((fid) => (
+                  <CharacterSprite
+                    key={fid}
+                    className={`ensemble-cameo ensemble-${fid}`}
+                    name={fid === "bobo" ? "bobo-8" : `${fid}-2`}
+                  />
+                ))}
+              </div>
+            )}
             <span className="scene-shadow portrait-shadow-main actor-contact-shadow" />
             <span className="scene-shadow portrait-shadow-pip actor-contact-shadow" />
 

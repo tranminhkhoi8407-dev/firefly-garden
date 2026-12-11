@@ -74,9 +74,14 @@ export default function Reader({
   suspended?: boolean;
 }) {
   const ui = getUi(locale);
-  const [page, setPage] = useState(() =>
-    Math.max(0, Math.min(7, initialPage || 0)),
-  );
+  const [page, setPage] = useState(() => {
+    const initialStory =
+      book.stories[locale] ||
+      book.stories.vi ||
+      Object.values(book.stories)[0];
+    const maxPage = Math.max(0, (initialStory?.pages.length || 8) - 1);
+    return Math.max(0, Math.min(maxPage, initialPage || 0));
+  });
   const [playing, setPlaying] = useState(false);
   const [word, setWord] = useState(-1);
   const [currentTime, setCurrentTime] = useState(0);
@@ -287,7 +292,10 @@ export default function Reader({
   // Source-grounded multilingual vocabulary rows from canonical world & loaded story
   const vocabItems = useMemo(() => {
     const items: { label: string; values: Record<string, string> }[] = [];
-    const mainChar = world?.characters.find((c) => c.id === story.main_id);
+    const activeMainId =
+      (book.id.includes("festival-all-stars") && current.skill_used_by?.[0]) ||
+      story.main_id;
+    const mainChar = world?.characters.find((c) => c.id === activeMainId);
     const supportChar = world?.characters.find(
       (c) => c.id === story.supporting_id,
     );
@@ -327,6 +335,7 @@ export default function Reader({
     }
     return items;
   }, [
+    book.id,
     world,
     story.main_id,
     story.supporting_id,
@@ -337,32 +346,39 @@ export default function Reader({
   ]);
 
   const reflectionPrompt = useMemo(() => {
-    if (current.part !== "problem" && current.part !== "solution") return null;
+    const isChapter = current.part.startsWith("chapter_");
+    const chOffset = isChapter ? ((current.number - 1) % 6) + 1 : 0;
+    const isProblemBeat =
+      current.part === "problem" || (isChapter && (chOffset === 2 || chOffset === 3));
+    const isSolutionBeat =
+      current.part === "solution" || (isChapter && (chOffset === 4 || chOffset === 5));
+    if (!isProblemBeat && !isSolutionBeat) return null;
     const actor = current.skill_used_by?.[0]
       ? world?.characters.find((c) => c.id === current.skill_used_by?.[0])
       : world?.characters.find((c) => c.id === story.main_id);
     const actorName =
       actor?.locales[storyLocale]?.name || actor?.given_name || friend.name;
     if (storyLocale === "vi") {
-      return current.part === "problem"
+      return isProblemBeat
         ? `Theo bé, ${actorName} và bạn có thể làm gì khi gặp trở ngại ở ${area(current.area_id)}?`
         : `Kỹ năng nào đã giúp hai bạn nhỏ giải quyết khó khăn ở cảnh này nhỉ?`;
     }
     if (storyLocale === "fr-FR") {
-      return current.part === "problem"
+      return isProblemBeat
         ? `À ton avis, comment ${actorName} et son ami peuvent-ils résoudre ce petit souci ?`
         : `Quel talent a aidé nos deux amis sur cette scène ?`;
     }
     if (storyLocale === "es-ES") {
-      return current.part === "problem"
+      return isProblemBeat
         ? `¿Qué crees que pueden hacer ${actorName} y su amigo aquí?`
         : `¿Qué habilidad ayudó a los dos amigos en esta escena?`;
     }
-    return current.part === "problem"
+    return isProblemBeat
       ? `What gentle idea do you think ${actorName} and Pip might try next?`
       : `How did ${actorName}’s special gift help in this scene?`;
   }, [
     current.part,
+    current.number,
     current.skill_used_by,
     current.area_id,
     storyLocale,
@@ -370,6 +386,10 @@ export default function Reader({
     story.main_id,
     friend.name,
   ]);
+
+  useEffect(() => {
+    soundscape.setAreaAmbience(current.area_id);
+  }, [current.area_id]);
 
   useEffect(() => {
     soundscape.setNarrationDucking(playing);
@@ -723,7 +743,7 @@ export default function Reader({
         e.target instanceof HTMLSelectElement
       )
         return;
-      if (e.key === "ArrowRight" && page < 7) {
+      if (e.key === "ArrowRight" && page < story.pages.length - 1) {
         stop();
         soundscape.playPageTurn();
         setPage((p) => p + 1);
@@ -736,7 +756,7 @@ export default function Reader({
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
-  }, [page]);
+  }, [page, story.pages.length]);
 
   let index = 0;
   const activeTimelineDuration = clip?.file
@@ -774,7 +794,7 @@ export default function Reader({
       <div className="book-layout">
         <div className="picture-page integrated-picture">
           <StoryScene
-            key={book.id + ":" + current.number + ":" + storyLocale}
+            key={book.id + ":" + storyLocale}
             book={book}
             current={current}
             playing={playing}
@@ -1009,7 +1029,12 @@ export default function Reader({
       )}
 
       <div className="reader-options">
-        <div className="page-dots" aria-label={ui.readerPageSelect}>
+        <div
+          className={
+            "page-dots" + (story.pages.length > 12 ? " page-dots-many" : "")
+          }
+          aria-label={ui.readerPageSelect}
+        >
           {story.pages.map((p, i) => (
             <button
               type="button"

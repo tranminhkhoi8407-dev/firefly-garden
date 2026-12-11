@@ -130,122 +130,194 @@ export const BOBO_PAGE_HOTSPOTS: Record<number, HotspotDef[]> = {
   ],
 };
 
+const AREA_HOTSPOTS: Record<string, HotspotDef[]> = {
+  flower_meadow: [
+    {
+      id: "meadow-daisies",
+      xPercent: 16,
+      yPercent: 74,
+      labels: {
+        vi: { title: "Khóm hoa cúc sớm", detail: "Hoa cúc trắng và cỏ ba lá rung rinh trong nắng ấm Bãi Hoa." },
+        en: { title: "Morning daisies", detail: "White daisies and sunny clover line the gentle garden path." },
+        "fr-FR": { title: "Pâquerettes du matin", detail: "Les pâquerettes blanches bordent le petit chemin de pierre." },
+        "es-ES": { title: "Margaritas de la mañana", detail: "Margaritas blancas y tréboles brillan bajo el sol suave." },
+      },
+    },
+    {
+      id: "meadow-fence",
+      xPercent: 76,
+      yPercent: 45,
+      labels: {
+        vi: { title: "Hàng rào gỗ thơm nắng", detail: "Cánh cổng gỗ nhỏ mở ra những cuộc phiêu lưu mới trong vườn." },
+        en: { title: "Sunlit wooden fence", detail: "A cozy timber garden fence wrapped in blooming climbing vines." },
+        "fr-FR": { title: "Clôture fleurie", detail: "Une douce barrière en bois couverte de fleurs grimpantes." },
+        "es-ES": { title: "Cerca florida", detail: "Una cálida cerca de madera rodeada de flores silvestres." },
+      },
+    },
+  ],
+  brook_bridge: [
+    {
+      id: "brook-planks",
+      xPercent: 24,
+      yPercent: 76,
+      labels: {
+        vi: { title: "Phiến đá & Cầu Suối", detail: "Tiếng nước chảy róc rách quanh những viên cuội mát rượi dưới chân cầu." },
+        en: { title: "Brook stepping stones", detail: "Cool water ripples softly around smooth woodland stones." },
+        "fr-FR": { title: "Pierres du ruisseau", detail: "L’eau claire chante doucement autour des galets polis." },
+        "es-ES": { title: "Piedras del arroyo", detail: "El agua fresca corre suave entre piedras lisas." },
+      },
+    },
+    {
+      id: "brook-ferns",
+      xPercent: 83,
+      yPercent: 32,
+      labels: {
+        vi: { title: "Tán dương xỉ ven bờ", detail: "Những tán lá xanh che mát cả dòng suối nhỏ quanh năm." },
+        en: { title: "Streamside ferns", detail: "Cool green forest ferns arch over the sparkling stream." },
+        "fr-FR": { title: "Fougères du bord", detail: "De belles fougères vertes abritent la rive du ruisseau." },
+        "es-ES": { title: "Helechos del arroyo", detail: "Helechos verdes dan sombra al pequeño arroyo cristalino." },
+      },
+    },
+  ],
+  windy_hill: [
+    {
+      id: "bamboo-chime",
+      xPercent: 28,
+      yPercent: 33,
+      labels: {
+        vi: { title: "Chuông gió ống trúc", detail: "Mỗi khi gió lướt qua, những ống trúc ngân lên giai điệu dịu êm." },
+        en: { title: "Bamboo wind chimes", detail: "Hollow golden bamboo chimes sing softly whenever the hill breeze blows." },
+        "fr-FR": { title: "Carillon en bambou", detail: "Les tubes de bambou chantent doucement dans la brise." },
+        "es-ES": { title: "Campanas de bambú", detail: "Los tubos de bambú cantan suave cuando sopla la brisa." },
+      },
+    },
+    {
+      id: "golden-reeds",
+      xPercent: 82,
+      yPercent: 56,
+      labels: {
+        vi: { title: "Cỏ lau đung đưa", detail: "Những ngọn cỏ lau vàng óng nghiêng mình kể hướng gió thổi." },
+        en: { title: "Swaying golden reeds", detail: "Tall hillside reeds sway like golden waves in the afternoon breeze." },
+        "fr-FR": { title: "Roseaux dorés", detail: "Les grands roseaux ondulent comme des vagues dorées." },
+        "es-ES": { title: "Cañas doradas", detail: "Las cañas altas se mecen como olas doradas en la colina." },
+      },
+    },
+  ],
+  leaf_gate: [
+    {
+      id: "vine-arch",
+      xPercent: 50,
+      yPercent: 22,
+      labels: {
+        vi: { title: "Vòm Cổng Lá cổ tích", detail: "Những nhánh dây leo và nụ hoa phát sáng kết thành cổng chào rừng xanh." },
+        en: { title: "Glowing vine arch", detail: "Braided leaves and warm flower-bud lanterns crown the woodland gate." },
+        "fr-FR": { title: "Arche de feuillage", detail: "Des lianes fleuries et lanternes forment la porte du bois." },
+        "es-ES": { title: "Arco de hojas", detail: "Enredaderas y farolitos de flor coronan la entrada al bosque." },
+      },
+    },
+    {
+      id: "moss-trail",
+      xPercent: 18,
+      yPercent: 72,
+      labels: {
+        vi: { title: "Thảm rêu & nắng xiên", detail: "Ánh nắng lọc qua tán rừng tạo nên những đốm sáng ấm áp trên lối đi." },
+        en: { title: "Dappled moss trail", detail: "Golden sunbeams dot the soft mossy path deep inside the woods." },
+        "fr-FR": { title: "Sentier moussu", detail: "Des taches de soleil éclairent le doux chemin de mousse." },
+        "es-ES": { title: "Sendero de musgo", detail: "Rayos dorados salpican el camino suave de musgo." },
+      },
+    },
+  ],
+  lotus_pond: [
+    {
+      id: "pink-lotus",
+      xPercent: 26,
+      yPercent: 56,
+      labels: {
+        vi: { title: "Đóa sen hồng tỏa hương", detail: "Cánh sen hồng hé nở bên lá xanh tròn in bóng trăng non." },
+        en: { title: "Blooming pink lotus", detail: "Velvet pink lotus petals float softly beside round emerald lily pads." },
+        "fr-FR": { title: "Lotus rose épanoui", detail: "Des pétales de lotus rose flottent doucement sur les nénuphars." },
+        "es-ES": { title: "Loto rosado", detail: "Pétalos rosados flotan suavemente junto a las hojas verdes." },
+      },
+    },
+    {
+      id: "crescent-moon",
+      xPercent: 50,
+      yPercent: 18,
+      labels: {
+        vi: { title: "Trăng lưỡi liềm soi nước", detail: "Ánh trăng vàng dịu dàng phản chiếu lấp lánh trên mặt đầm tĩnh lặng." },
+        en: { title: "Crescent moon reflection", detail: "A glowing crescent moon shimmers quietly across the twilight water." },
+        "fr-FR": { title: "Reflet du croissant de lune", detail: "La lune dorée scintille doucement sur l'eau du soir." },
+        "es-ES": { title: "Reflejo de luna creciente", detail: "La luna dorada brilla tranquila sobre el agua al anochecer." },
+      },
+    },
+  ],
+  lantern_tree: [
+    {
+      id: "amber-lantern",
+      xPercent: 22,
+      yPercent: 34,
+      labels: {
+        vi: { title: "Đèn lồng giấy ấm áp", detail: "Ánh đèn vàng treo dọc cành sồi dẫn lối cho các bạn nhỏ về đêm." },
+        en: { title: "Glowing paper lanterns", detail: "Warm amber paper lanterns sway softly along the oak branches." },
+        "fr-FR": { title: "Lanternes ambrées", detail: "De douces lanternes dorées éclairent les branches du grand chêne." },
+        "es-ES": { title: "Farolillos dorados", detail: "Cálidos farolillos de papel alumbran las ramas del roble." },
+      },
+    },
+    {
+      id: "root-steps",
+      xPercent: 80,
+      yPercent: 68,
+      labels: {
+        vi: { title: "Bậc thang rễ cây rêu xanh", detail: "Những chiếc rễ cổ thụ uốn lượn thành từng bậc thang vững chãi." },
+        en: { title: "Mossy root stairs", detail: "Ancient curving oak roots form cozy natural steps up the tree." },
+        "fr-FR": { title: "Escaliers de racines", detail: "Les vieilles racines moussues forment un joli escalier naturel." },
+        "es-ES": { title: "Escalones de raíces", detail: "Raíces antiguas con musgo forman cómodos escalones naturales." },
+      },
+    },
+  ],
+  old_oak: [
+    {
+      id: "oak-fireflies",
+      xPercent: 20,
+      yPercent: 28,
+      labels: {
+        vi: { title: "Đàn đom đóm sao đêm", detail: "Hàng ngàn đom đóm lấp lánh hòa cùng bầu trời đầy sao trên Cây Cổ Thụ." },
+        en: { title: "Firefly star chorus", detail: "Hundreds of warm golden fireflies dance beneath the starry canopy." },
+        "fr-FR": { title: "Chœur des lucioles", detail: "Des centaines de lucioles dorées dansent sous le ciel étoilé." },
+        "es-ES": { title: "Coro de luciérnagas", detail: "Cientos de luciérnagas doradas bailan bajo el cielo estrellado." },
+      },
+    },
+    {
+      id: "oak-root-steps",
+      xPercent: 78,
+      yPercent: 66,
+      labels: {
+        vi: { title: "Con đường rễ cổ thụ", detail: "Từng bậc rễ cây nâng bước năm người bạn lên đỉnh cây ngắm sao." },
+        en: { title: "Great oak root path", detail: "Steady mossy root ledges lead all five friends step by step to the summit." },
+        "fr-FR": { title: "Sentier des racines", detail: "Les marches de racines guident les cinq amis jusqu'au sommet." },
+        "es-ES": { title: "Camino del gran roble", detail: "Los peldaños de raíces llevan a los cinco amigos paso a paso a la cima." },
+      },
+    },
+  ],
+};
+
 export function getHotspotsForPage(
   book: Book,
   pageNumber: number,
   mode: SceneMode,
+  page?: Page,
 ): HotspotDef[] {
   if (mode === "bobo-full" && BOBO_PAGE_HOTSPOTS[pageNumber]) {
     return BOBO_PAGE_HOTSPOTS[pageNumber];
   }
+  if (page?.area_id && AREA_HOTSPOTS[page.area_id]) {
+    return AREA_HOTSPOTS[page.area_id];
+  }
   const mainId = book.result.main_id;
-  const partHotspots: Record<number, HotspotDef[]> = {
-    1: [
-      {
-        id: `lantern-${mainId}-1`,
-        xPercent: 18,
-        yPercent: 25,
-        labels: {
-          vi: { title: "Ánh đom đóm buổi sớm", detail: "Một đốm sáng nhỏ dẫn lối cho hai người bạn bắt đầu hành trình." },
-          en: { title: "Morning firefly glow", detail: "A tiny lantern spark lights the meadow for both friends." },
-          "fr-FR": { title: "Lueur du matin", detail: "Une petite luciole éclaire le début du voyage." },
-          "es-ES": { title: "Brillo de luciérnaga", detail: "Una pequeña chispa ilumina el inicio de la aventura." },
-        },
-      },
-    ],
-    2: [
-      {
-        id: `leaf-clue-${mainId}-2`,
-        xPercent: 84,
-        yPercent: 32,
-        labels: {
-          vi: { title: "Tán lá khu vườn", detail: "Dưới những chiếc lá xanh mát có thể giấu một bí mật nho nhỏ!" },
-          en: { title: "Garden fern", detail: "Cool forest leaves sway gently as the friends look around." },
-          "fr-FR": { title: "Fougère du jardin", detail: "Sous les feuilles vertes se cache parfois une jolie surprise." },
-          "es-ES": { title: "Helecho del jardín", detail: "Las hojas verdes esconden pistas suaves para explorar." },
-        },
-      },
-    ],
-    3: [
-      {
-        id: `brook-stone-${mainId}-3`,
-        xPercent: 16,
-        yPercent: 78,
-        labels: {
-          vi: { title: "Phiến đá rêu xanh", detail: "Những hòn đá mát rượi ven lối đi giúp hai bạn đứng vững." },
-          en: { title: "Mossy stepping stone", detail: "Smooth woodland stones along the gentle garden trail." },
-          "fr-FR": { title: "Pierre moussue", detail: "Des pierres douces le long du sentier du jardin." },
-          "es-ES": { title: "Piedra con musgo", detail: "Piedras suaves para caminar junto al arroyo." },
-        },
-      },
-    ],
-    4: [
-      {
-        id: `mystery-spark-${mainId}-4`,
-        xPercent: 85,
-        yPercent: 28,
-        labels: {
-          vi: { title: "Dấu hỏi lấp lánh", detail: "Một thử thách nhỏ vừa xuất hiện — hai bạn cùng nghĩ cách nhé!" },
-          en: { title: "Curious sparkle", detail: "A small puzzle appears — good thing two friends are better than one!" },
-          "fr-FR": { title: "Étincelle curieuse", detail: "Un petit défi apparaît — à deux, c'est toujours plus facile !" },
-          "es-ES": { title: "Chispa curiosa", detail: "Aparece un pequeño reto — ¡juntos será más fácil!" },
-        },
-      },
-    ],
-    5: [
-      {
-        id: `heart-bloom-${mainId}-5`,
-        xPercent: 50,
-        yPercent: 24,
-        labels: {
-          vi: { title: "Ý tưởng dịu dàng", detail: "Hai người bạn đang lắng nghe nhau để tìm ra cách thật khéo." },
-          en: { title: "Shared idea", detail: "Listening to each other sparks a gentle new plan." },
-          "fr-FR": { title: "Idée partagée", detail: "S'écouter fait naître une merveilleuse idée." },
-          "es-ES": { title: "Idea compartida", detail: "Escucharse con cariño trae una idea brillante." },
-        },
-      },
-    ],
-    6: [
-      {
-        id: `teamwork-glow-${mainId}-6`,
-        xPercent: 82,
-        yPercent: 72,
-        labels: {
-          vi: { title: "Sức mạnh đồng đội", detail: "Mỗi bạn góp một tay, việc khó bỗng hóa nhẹ nhàng!" },
-          en: { title: "Teamwork charm", detail: "Each friend adds their gift and things click into place!" },
-          "fr-FR": { title: "Esprit d'équipe", detail: "Chaque ami apporte son talent et tout devient possible !" },
-          "es-ES": { title: "Trabajo en equipo", detail: "Cada amigo aporta su don y todo encaja genial." },
-        },
-      },
-    ],
-    7: [
-      {
-        id: `cheer-spark-${mainId}-7`,
-        xPercent: 18,
-        yPercent: 28,
-        labels: {
-          vi: { title: "Ánh sáng niềm vui", detail: "Khu vườn reo vui khi hai bạn nhỏ làm được rồi!" },
-          en: { title: "Joyful glow", detail: "Fireflies dance brighter as the friends succeed together!" },
-          "fr-FR": { title: "Éclat de joie", detail: "Les lucioles brillent plus fort pour fêter leur réussite !" },
-          "es-ES": { title: "Brillo alegre", detail: "¡Las luciérnagas brillan más fuerte para celebrar!" },
-        },
-      },
-    ],
-    8: [
-      {
-        id: `memory-petal-${mainId}-8`,
-        xPercent: 50,
-        yPercent: 22,
-        labels: {
-          vi: { title: "Bông hoa kỷ niệm", detail: "Cuốn sách sắp khép lại, một bông hoa mới sắp nở vì bé!" },
-          en: { title: "Memory blossom", detail: "Every shared adventure plants a flower in your Memory Garden!" },
-          "fr-FR": { title: "Fleur souvenir", detail: "Chaque aventure partagée fait éclore une jolie fleur !" },
-          "es-ES": { title: "Flor de recuerdo", detail: "¡Cada aventura compartida planta una flor mágica!" },
-        },
-      },
-    ],
-  };
-  return partHotspots[pageNumber] || [];
+  if (pageNumber <= 8) {
+    return AREA_HOTSPOTS.flower_meadow.map((s) => ({ ...s, id: `${s.id}-${mainId}-${pageNumber}` }));
+  }
+  return AREA_HOTSPOTS.lantern_tree;
 }
 
 export type SceneDialoguePair = {
@@ -641,25 +713,33 @@ export function getSceneInteraction(
   locale: string,
   mainName: string,
   pipName: string,
+  activeFriendId?: string,
 ): SceneDialoguePair {
   const safeLocale = (locale in INTERACTION_COPY ? locale : "vi") as LocaleCode;
-  const mainId = book.result.main_id;
+  const charId =
+    activeFriendId && activeFriendId in INTERACTION_COPY[safeLocale]
+      ? activeFriendId
+      : book.result.main_id;
   const charLines =
-    INTERACTION_COPY[safeLocale][mainId] ||
+    INTERACTION_COPY[safeLocale][charId] ||
     INTERACTION_COPY[safeLocale].bobo ||
     INTERACTION_COPY.vi.bobo;
 
+  const chapterOffset = page.part.startsWith("chapter_")
+    ? ((page.number - 1) % 6) + 1
+    : null;
+
   const bucket =
-    page.number <= 2
+    page.part === "beginning" || (chapterOffset !== null && chapterOffset <= 1)
       ? charLines.greeting
-      : page.number <= 4
+      : page.part === "problem" || (chapterOffset !== null && chapterOffset <= 3)
         ? charLines.problem
-        : page.number <= 6
+        : page.part === "solution" || (chapterOffset !== null && chapterOffset <= 5)
           ? charLines.solution
           : charLines.ending;
 
-  // Prefer actual dialogue segments from the story page if present!
-  const mainSeg = page.segments.find((s) => s.speaker === mainId)?.text;
+  // Prefer actual dialogue segments from the story page if present
+  const mainSeg = page.segments.find((s) => s.speaker === charId || s.speaker === book.result.main_id)?.text;
   const pipSeg = page.segments.find((s) => s.speaker === "pip")?.text;
 
   const mainLine = mainSeg || bucket[0].replace(/\{main\}/g, mainName);
@@ -729,7 +809,7 @@ export function resolveSceneMode(book: Book, pageNumber: number): SceneMode {
       book.result.scan?.species,
       book.result.scan?.color,
     ) &&
-    ["mimi", "nori", "lulu", "tilo"].includes(book.result.main_id)
+    ["mimi", "nori", "bobo", "lulu", "tilo"].includes(book.result.main_id)
   ) {
     return "demo-r3-portrait";
   }
