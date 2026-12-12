@@ -25,7 +25,9 @@ def test_topics_use_configured_skills_and_stable_varied_situations():
         assert 2 <= len(set(chosen["page_areas"])) <= 3
         data["story_theme"] = chosen
         main, support = story_characters(scan, data, "0" * 64)
-        assert main["skill"] and support["id"] == topic["supporting_id"]
+        # The second character is the first 3D garden friend of the topic that is not a dog.
+        expected = next(h for h in topic["helper_ids"] if h != "bobo")
+        assert main["skill"] and support["id"] == expected and support["species"] != "dog"
         assert {topic_for(topic["id"], str(i))["situation_id"] for i in range(30)} == {
             f"{topic['id']}-{i}" for i in range(1, 4)
         }
@@ -172,10 +174,10 @@ def test_eight_two_reference_scenes_resume_with_same_identity(tmp_path, monkeypa
     )
     first = run_photo(photo, tmp_path / "out", stop_after="illustration_3", **params)
     assert first["status"] == "interrupted", first
-    assert len(calls) == 6
+    assert len(calls) == 5  # Main, four-frame sheet, three scenes; Pip reuses its 3D art.
     second = run_photo(photo, tmp_path / "out", stop_after="illustration_8", **params)
     assert second["status"] == "interrupted", second
-    assert len(calls) == 11  # Main, four-frame sheet, supporting portrait, eight scene requests.
+    assert len(calls) == 10  # Main, four-frame sheet, eight scene requests (no supporting portrait).
     book = tmp_path / "out" / f"book-{ident}"
     plan = json.loads((book / "scene-plan.json").read_text(encoding="utf8"))
     assert len(plan["pages"]) == 8 and plan["topic"]["id"] == "perseverance"
@@ -185,4 +187,31 @@ def test_eight_two_reference_scenes_resume_with_same_identity(tmp_path, monkeypa
     params["personalization"]["topic_id"] = "curiosity"
     another = run_photo(photo, tmp_path / "out", stop_after="character", **params)
     assert another["status"] == "interrupted"
-    assert len(calls) == 11  # A new adventure keeps the already-approved portrait.
+    assert len(calls) == 10  # A new adventure keeps the already-approved portrait.
+
+
+def test_garden_friend_as_second_character_is_valid_only_for_another_species():
+    data = world()
+    story = fixture_story("bobo", "white", "en", data)
+    friend = story.model_copy(update={"supporting_id": "lulu"})
+    same = story.model_copy(update={"supporting_id": "bobo"})
+    rabbit_helper_for_rabbit = fixture_story("mimi", "white", "en", data).model_copy(update={"supporting_id": "mimi"})
+    assert not any(i.code == "roles" for i in validate_story(friend, data))
+    assert any(i.code == "characters" for i in validate_story(same, data))
+    assert any(i.code == "characters" for i in validate_story(rabbit_helper_for_rabbit, data))
+
+
+def test_friend_art_is_reused_as_supporting_reference_without_purchase(tmp_path):
+    from firefly.scenes import supporting_portrait
+
+    class NoImages:
+        def generate(self, *args, **kwargs):
+            raise AssertionError("A garden friend with 3D art must not be generated again")
+
+    actor = next(c for c in world()["characters"] if c["id"] == "nori")
+    rel = supporting_portrait(actor, NoImages(), None, {}, tmp_path / "cache", tmp_path)
+    assert rel == "cast/nori/character.png"
+    with Image.open(tmp_path / rel) as portrait:
+        assert portrait.mode == "RGB" and portrait.size == (512, 512)
+    meta = json.loads((tmp_path / "cast/nori/character-meta.json").read_text(encoding="utf-8"))
+    assert meta["provider"] == "authored_art"

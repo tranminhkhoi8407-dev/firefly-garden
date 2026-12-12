@@ -61,6 +61,8 @@ const AREA_BACKDROP: Record<string, string> = {
   old_oak: "firefly-oak",
 };
 
+const GARDEN_FRIEND_ART = new Set(["mimi", "nori", "bobo", "lulu", "tilo", "pip"]);
+
 export function Scenery({
   garden = false,
   areaId = "brook_bridge",
@@ -363,11 +365,12 @@ export default function StoryScene({
   const mainChatName =
     book.world?.characters.find((actor) => actor.id === book.result.main_id)
       ?.locales[locale]?.name || name;
-  // Generated books: the supporting friend's own portrait, or the authored Pip art for Pip.
-  const supportPortrait = book.result.supporting_character_file
-    ? book.files_url + book.result.supporting_character_file
-    : supportId === "pip"
-      ? sprite("pip-1")
+  // Garden friends (Mimi, Nori, Bobo, Lulu, Tilo, Pip) use their transparent 3D cut-out; other
+  // supporting friends use the portrait made for the book, if any.
+  const supportPortrait = GARDEN_FRIEND_ART.has(supportId)
+    ? sprite(`${supportId}-1`)
+    : book.result.supporting_character_file
+      ? book.files_url + book.result.supporting_character_file
       : null;
   const interaction = runtimeChat
     ? getRuntimeInteraction(book, current, locale, mainChatName, supportName)

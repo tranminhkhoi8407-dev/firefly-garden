@@ -59,8 +59,12 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
     areas = {a["id"] for a in world["areas"]}
     if story.main_id == story.supporting_id or not allowed_ids <= chars.keys():
         return [issue("characters", 0, "Exactly two distinct canonical character IDs required")]
-    if chars[story.main_id]["role"] != "main" or chars[story.supporting_id]["role"] != "supporting":
-        issues.append(issue("roles", 0, "Choose one main and one configured supporting character"))
+    helper = chars[story.supporting_id]
+    helper_ok = helper["role"] == "supporting" or (
+        helper["role"] == "main" and helper["species"] != chars[story.main_id]["species"]
+    )
+    if chars[story.main_id]["role"] != "main" or not helper_ok:
+        issues.append(issue("roles", 0, "Choose one main and one supporting friend of another species"))
     if story.species != chars[story.main_id]["species"] or story.color not in world["colors"]:
         issues.append(issue("identity", 0, "Main species/color does not match canonical input"))
     if language not in world["locale_rules"]:

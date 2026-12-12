@@ -40,8 +40,16 @@ def scan_photo(path: Path, provider: TextProvider, world: dict, threshold: float
 
 def story_characters(scan: Scan, world: dict, input_hash: str) -> tuple[dict, dict]:
     main = next(c for c in world["characters"] if c["role"] == "main" and c["species"] == scan.species)
+    theme = world.get("story_theme", {})
+    chars = {c["id"]: c for c in world["characters"]}
+    # Second character: one of the garden friends that already has 3D art, of another species than
+    # the photo animal, chosen for the topic (its skill complements the theme). No extra drawing needed.
+    for helper in theme.get("helper_ids", []):
+        friend = chars.get(helper)
+        if friend and friend["id"] != main["id"] and friend["species"] != main["species"]:
+            return main, friend
     supports = [c for c in world["characters"] if c["role"] == "supporting"]
-    requested = world.get("story_theme", {}).get("supporting_id")
+    requested = theme.get("supporting_id")
     support = next(
         (c for c in supports if c["id"] == requested), supports[int(input_hash[:8], 16) % len(supports)]
     )

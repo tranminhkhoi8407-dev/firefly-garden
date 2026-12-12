@@ -12,8 +12,37 @@ from .models import Scan, SceneCheck
 from .providers import prompt
 from .storage import digest, write_json
 
+FRIEND_ART = ROOT / "frontend/public/art/r3"
+
+
+def friend_art(actor_id: str):
+    """Authored 3D cut-out of a garden friend (Mimi, Nori, Bobo, Lulu, Tilo, Pip), if there is one."""
+    path = FRIEND_ART / f"{actor_id}-1.webp"
+    return path if path.is_file() else None
+
 
 def supporting_portrait(support, images, text, config, cache, folder):
+    destination = folder / "cast" / support["id"]
+    art = friend_art(support["id"])
+    if art:
+        # The garden friends already have approved 3D art: use it as the scene reference, no purchase.
+        from PIL import Image
+
+        destination.mkdir(parents=True, exist_ok=True)
+        with Image.open(art) as source:
+            sheet = Image.new("RGBA", source.size, (250, 244, 230, 255))
+            sheet.alpha_composite(source.convert("RGBA"))
+            sheet.convert("RGB").save(destination / "character.png")
+        write_json(
+            destination / "character-meta.json",
+            {
+                "provider": "authored_art",
+                "source": art.relative_to(ROOT).as_posix(),
+                "sha256": digest((destination / "character.png").read_bytes()),
+                "note": "Approved garden-friend 3D art on the portrait cream background; not generated for this book.",
+            },
+        )
+        return (destination / "character.png").relative_to(folder).as_posix()
     key = digest(
         {
             "actor": support,

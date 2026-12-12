@@ -27,7 +27,7 @@ from firefly.config import ROOT, budget_path, character, load_config  # noqa: E4
 from firefly.models import Story  # noqa: E402
 from firefly.providers import ImageProvider, ProviderError, TextProvider  # noqa: E402
 from firefly.render import render_viewer  # noqa: E402
-from firefly.scenes import create_scene, scene_plan, supporting_portrait  # noqa: E402
+from firefly.scenes import create_scene, friend_art, scene_plan, supporting_portrait  # noqa: E402
 from firefly.storage import Budget, EventLog, digest, write_json  # noqa: E402
 
 CAST_FILES = ["character.png", "character-meta.json", "character-check.json", "character.prompt.txt"]
@@ -55,12 +55,15 @@ def add_scenes(folder: Path, config: dict, reuse: list[Path], dry_run: bool) -> 
             if not passed(folder / f"illustrations/page-{p.number}.check.json")]
     needs_cast = not (cast_dir / "character.png").exists()
     donor = next((d for d in reuse if (d / "cast" / support["id"] / "character.png").exists()), None)
+    art = friend_art(support["id"])
+    source = "exists" if not needs_cast else (
+        f"reuse {donor.name}" if donor else ("3D garden-friend art" if art else "generate"))
     plan = {"book": folder.name, "supporting": support["id"], "scenes_to_make": todo,
-            "supporting_portrait": "exists" if not needs_cast else (f"reuse {donor.name}" if donor else "generate")}
+            "supporting_portrait": source}
     if dry_run:
         repairs = config.get("max_scene_repairs", 1)
         price = config["image"].get("usd_per_image", 0)
-        images = len(todo) * (1 + repairs) + (2 if needs_cast and not donor else 0)
+        images = len(todo) * (1 + repairs) + (2 if source == "generate" else 0)
         plan["max_images"] = images
         plan["max_image_cost_usd"] = round(images * price, 2)
         return plan
@@ -71,7 +74,7 @@ def add_scenes(folder: Path, config: dict, reuse: list[Path], dry_run: bool) -> 
     images = ImageProvider(config, log, budget)
     provenance = {}
     if needs_cast:
-        if donor:
+        if donor and not art:
             # Same world character, same art direction: reuse the checked portrait instead of paying again.
             cast_dir.mkdir(parents=True, exist_ok=True)
             for name in CAST_FILES:
@@ -81,7 +84,7 @@ def add_scenes(folder: Path, config: dict, reuse: list[Path], dry_run: bool) -> 
                                                  "sha256": digest((cast_dir / "character.png").read_bytes())}
         else:
             supporting_portrait(support, images, text, config, folder.parent / ".cache/cast", folder)
-            provenance["supporting_portrait"] = {"generated": True}
+            provenance["supporting_portrait"] = {"source": "3D garden-friend art" if art else "generated"}
     write_json(folder / "scene-plan.json", scene_plan(story, data))
     failures = {}
     for page in story.pages:

@@ -52,6 +52,8 @@ The reader highlights the word being spoken from those timings on every animatio
 
 Scene illustrations (main and supporting friend acting out each page) exist for the Bông and Teo book. `scripts/add_scenes.py` can add them to the three live books without changing their stories; its dry run estimates 8–9 images per book (at most $12.48 for all three with one repair per scene). That paid run has not been made.
 
+Since 2026-12-13, new books choose their second character among the five garden friends with 3D art (another species than the photo, picked by topic), and the portrait style asks for the same matte-clay 3D look in a single drawing. These rules are covered by offline tests only: no book has been generated with them yet, and whether the gateway's image model follows the 3D style needs one paid test image. The three published live books keep their original cast (Pip, Teo, Uma); the cat book reuses Teo's portrait from the Bông book for its chat stage.
+
 ## Cost
 
 The gateway's billing endpoint reported **$8.96** used in total on this key by the end of the session (hard limit $20). That includes every development run on the gateway: two rabbit pilot runs, the three-photo batch, the cat rerun, Part B and the Part A scan. The local ledger is a deliberately conservative estimate and reads higher; the provider's billing is authoritative. Two avoidable costs: changing which review steps use the checker model changed the text configuration digest, so the rabbit portrait and sprite were regenerated in the batch; and the cat portrait had to be regenerated after the prompt fix.

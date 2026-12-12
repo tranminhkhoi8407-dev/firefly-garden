@@ -3678,3 +3678,12 @@ body {
     animation: none;
   }
 }
+/* Portrait-only generated books: the slow Ken Burns pan must never reveal the stage edges. */
+.runtime-stage:not(.runtime-scene) {
+  background: #182b20;
+}
+.runtime-stage .scene-layer.scene-backdrop {
+  inset: -7%;
+  width: 114%;
+  height: 114%;
+}

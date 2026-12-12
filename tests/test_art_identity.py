@@ -26,7 +26,7 @@ def test_structured_portrait_prompt_supports_five_pairs(species, color):
         appearance="no visible accessories",
         **art_variables(True),
     )
-    assert species in text and color in text and "2.5D" in text and "red nose" in text
+    assert species in text and color in text and "3D" in text and "matte-clay" in text and "red nose" in text
     assert "Add NO bows" in text and "NEGATIVE" in text
 
 

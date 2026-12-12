@@ -70,7 +70,7 @@
     ]
   },
   "scene_plan_file": "scene-plan.json",
-  "supporting_character_file": null,
+  "supporting_character_file": "cast/teo/character.png",
   "provenance": "live API outputs",
   "companion_audio_file": null
 }
