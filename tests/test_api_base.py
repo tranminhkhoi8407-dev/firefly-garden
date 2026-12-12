@@ -327,6 +327,8 @@ def test_checker_model_only_for_quality_gates(gateway, monkeypatch):
         with pytest.raises(Stop):
             p.generate("hi", Scan, step)
     creative = {s: sent[s] for s in ["story_api", "translate_vi", "appearance_api"]}
+    portrait = sent.pop("character_identity")
+    assert portrait["model"] == "gpt-5.1"  # The cheap checker passed a photo-like portrait as 3D clay.
     checks = {s: sent[s] for s in sent if s not in creative and s != "review_en_0"}
     assert all(b["model"] == "gpt-5.1" and b["reasoning"] == {"effort": "none"} for b in creative.values())
     assert all(b["model"] == "gpt-4.1-mini" and "reasoning" not in b for b in checks.values())

@@ -74,6 +74,7 @@ def test_photo_reference_survives_naming_without_regenerating_character(tmp_path
 
     def image(self, instruction, destination, reference=None):
         calls["image"] += 1
+        reference = reference[0] if isinstance(reference, list) else reference  # Photo, then style reference.
         assert reference.name == "input.jpg" and "red nose" in instruction
         Image.new("RGB", (32, 32), "yellow").save(destination)
         return {"provider": "TEST ONLY", "reference": reference.name}

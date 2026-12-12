@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "Species: clearly a dog in both images. Dominant color: light brown/tan matches, with cream/white underside and dark muzzle areas preserved. Nose: black and rounded in both, correctly retained. Eyes: amber/brown in source; stylized large round amber/brown eyes in candidate, placed similarly and consistent with storybook style. Ears: large upright ears with slightly folded tips and darker inner fur are maintained in outline and coloration, simplified into smooth sculpted forms. Face patches: distinct white strip from forehead down muzzle and under chin is present; darker shading around eyes and sides of muzzle is preserved as stylized patches. Tongue: visible and pink in both. Proportions: candidate has cute garden-friend proportions (larger rounded head, big eyes, short sturdy legs) but still reflects the source dog’s overall look and markings. Style: candidate is a single 3D clay-like, matte, toy-like figure with simplified fur, eye-level three-quarter view; background is plain, lighting is soft and appropriate. Pose: friendly neutral standing pose suitable for children and consistent with the context; only one animal visible. No added accessories such as collars or clothing. All required checks pass.",
+  "accessories_match": true,
+  "style_matches": true
+}

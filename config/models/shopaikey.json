@@ -14,7 +14,6 @@
     "review_model_reasoning_effort": null,
     "review_model_steps": [
       "back_translate_",
-      "character_identity",
       "sprite_identity",
       "scene_identity"
     ]
@@ -89,5 +88,5 @@
   "max_retry_wait_seconds": 60,
   "timeout_seconds": 120,
   "_retries": "The gateway returned short-lived HTTP 500 'Database error' bursts and a 180 s hang on 2026-12-12, so requests wait 5, 10, 20, 40 s between up to five attempts and time out after 120 s instead of 180 s.",
-  "_review": "Story and translation reviews (review_*) use gpt-5.1: on 2026-12-12 gpt-4.1-mini flagged correct Vietnamese pronouns and listed 'no issue' notes as findings. The cheaper checker keeps back-translation and image identity checks."
+  "_review": "Story and translation reviews (review_*) use gpt-5.1: on 2026-12-12 gpt-4.1-mini flagged correct Vietnamese pronouns and listed 'no issue' notes as findings. The cheaper checker keeps back-translation, sprite and scene identity checks. The main portrait check uses gpt-5.1: on 2026-12-13 gpt-4.1-mini passed a near-photographic portrait as '3D matte clay' (outputs/style-test)."
 }

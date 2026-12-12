@@ -86,7 +86,7 @@ def test_live_branches_and_resume_with_fake_providers(tmp_path, monkeypatch):
 
     def image(self, instruction, destination, reference=None):
         calls["images"].append(reference.name if reference else None)
-        if reference:
+        if reference and reference.name == "character.png":
             sheet = Image.new("RGB", (64, 16))
             for index, color in enumerate(["red", "blue", "green", "yellow"]):
                 sheet.paste(Image.new("RGB", (16, 16), color), (index * 16, 0))
@@ -113,7 +113,8 @@ def test_live_branches_and_resume_with_fake_providers(tmp_path, monkeypatch):
     first = run_batch([photo], output, config)
     assert first["completed"] == 1, first
     folder = output / first["photos"][0]["id"]
-    assert calls["images"] == [None, "character.png"]
+    # No photo: the portrait gets only a garden friend's 3D art as its style reference.
+    assert calls["images"] == ["nori-1.png", "character.png"]
     assert set(calls["voices"]) == {"marin", "cedar", "coral"}
     assert len(list((folder / "back-translation").glob("*.json"))) == 3
     assert len(list((folder / "quality").glob("*/result.json"))) == 4

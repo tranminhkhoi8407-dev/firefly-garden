@@ -64,7 +64,9 @@ def test_invented_bow_is_repaired_once_and_resume_does_not_repay(tmp_path):
     class Images:
         def generate(self, instruction, destination, reference):
             calls["images"] += 1
-            assert reference == source and "Add NO bows" in instruction
+            photo, style = reference
+            assert photo == source and style.name.endswith("-1.png") and "Add NO bows" in instruction
+            assert "STYLE REFERENCE ONLY" in instruction
             if calls["images"] == 2:
                 assert "invented bow" in instruction
             Image.new("RGB", (24, 24), "white" if calls["images"] == 1 else "ivory").save(destination)
@@ -101,3 +103,15 @@ def test_invented_bow_is_repaired_once_and_resume_does_not_repay(tmp_path):
     assert calls == {"images": 2, "reviews": 2}
     failed = list((tmp_path / "character-attempts").glob("*/character-check.json"))
     assert len(failed) == 1 and json.loads(failed[0].read_text())["accessories_match"] is False
+
+
+@pytest.mark.parametrize("species", ["dog", "cat", "rabbit", "duck", "turtle"])
+def test_style_reference_is_a_garden_friend_of_another_species(species):
+    from firefly.art import style_reference
+    from firefly.config import world
+
+    ref = style_reference(species)
+    friend = next(c for c in world()["characters"] if ref.name == f"{c['id']}-1.png")
+    assert friend["species"] != species
+    with Image.open(ref) as image:
+        assert image.mode == "RGB"

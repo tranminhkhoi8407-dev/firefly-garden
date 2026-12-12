@@ -1,7 +1,17 @@
 {
-  "version": "photo-faithful-3d-clay-v3",
-  "style": "Original stylized 3D children's storybook figure from the same world as the Firefly Garden friends: smooth hand-sculpted matte-clay volumes with a tiny clay grain, fur/feathers/shell simplified into a few solid engraved tufts or rounded forms, friendly rounded shapes, expressive dark eyes with a soft upper-left catchlight, warm afternoon key light from the upper left with a gentle cool fill and a soft contact shadow, eye-level three-quarter camera. Preserve the SOURCE animal's silhouette, head/body proportions and exact color-patch arrangement while turning photographic microtexture into sculpted clay forms; slightly rounder friendly shapes are fine but the animal must stay recognizable as the one in the photo. Clearly a dimensional 3D clay figure: not a photograph, not a realistic painting, not individual hair strands, not watercolor/gouache, not fluffy plush and not glossy plastic.",
-  "reference_policy": "The source photo is the authority for the main animal's visible identity. Preserve exact visible nose color, facial markings, secondary coat colors, eye placement, ear shape and head/body proportions. Do not invent hidden features. Add NO bows, ribbons, collars, scarves, badges, clothes or other accessories absent from the source. Do not borrow the garden's stock character accessories. Preserve existing visible accessories only.",
+  "version": "photo-faithful-3d-clay-v4",
+  "style": "Original stylized 3D children's storybook figure from the same world as the Firefly Garden friends, rendered like a modern animated-film character: smooth hand-sculpted matte-clay volumes with a tiny clay grain, fur/feathers/shell simplified into a few solid sculpted tufts or rounded forms, cute friendly proportions like the garden friends (a slightly larger rounded head, big round glossy eyes with a soft upper-left catchlight, a small rounded muzzle or beak, short sturdy legs, full body standing on the ground), warm afternoon key light from the upper left with a gentle cool fill and a soft contact shadow, eye-level three-quarter camera. Keep the SOURCE animal's coat colors, exact color-patch arrangement, nose color, eye color and ear shape so the child recognizes their own animal. Clearly a dimensional 3D toy-like clay figure: not a photograph, not a realistic painting, no individual hair strands or whiskers texture, not watercolor/gouache, not fluffy plush and not glossy plastic.",
+  "reference_policy": "The source photo is the authority for the main animal's visible identity. Preserve exact visible nose color, facial markings, secondary coat colors, eye color and ear shape; head and body proportions may be stylized into the garden friends' cute shapes. Do not invent hidden features. Add NO bows, ribbons, collars, scarves, badges, clothes or other accessories absent from the source. Do not borrow the garden's stock character accessories. Preserve existing visible accessories only.",
   "background": "Plain warm cream, simple soft grounding shadow, generous margins, one character and no text.",
-  "negative": "No invented accessories, recolored nose, changed facial markings, oversized eyes, unrelated stock animal, extra animals, extra limbs, human hands, text, logos, watermarks, dangerous or frightening imagery."
+  "negative": "No invented accessories, recolored nose, changed facial markings, unrelated stock animal, extra animals, extra limbs, human hands, photorealistic fur, realistic painting, text, logos, watermarks, dangerous or frightening imagery.",
+  "style_reference": {
+    "friends": [
+      "nori",
+      "mimi",
+      "lulu",
+      "tilo",
+      "bobo"
+    ],
+    "policy": "The LAST attached image is a STYLE REFERENCE ONLY, a different garden friend: copy its 3D clay material, lighting, rendering finish, cute proportions and cream background. NEVER copy its species, face, colors, markings, pose or accessories (no bandana, bag, scarf or flower)."
+  }
 }

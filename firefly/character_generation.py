@@ -3,7 +3,7 @@
 import json
 import shutil
 
-from .art import art_variables, direction
+from .art import art_variables, direction, style_reference
 from .models import CharacterCheck
 from .providers import prompt
 from .storage import digest, write_json
@@ -20,11 +20,13 @@ def character_recipe(scan, main, config, reference=None, appearance=None):
         appearance=appearance or main["visual"],
         **variables,
     )
+    style = style_reference(scan.species)
     key = digest(
         {
             "prompt": instruction,
             "image_config": config["image"],
             "source": digest(reference.read_bytes()) if reference else None,
+            "style_reference": digest(style.read_bytes()) if style else None,
         }
     )
     return instruction, key
@@ -48,7 +50,10 @@ def create_character(scan, main, images, text, folder, config, reference=None, a
         "figure; flat watercolor, a realistic painting or a photo-like rendering is not the requested material. "
         "For consistent_features require the source's "
         "distinguishing features, without demanding unseen details. Set passed true only when ALL checks pass. "
-        "Explain specific visible mismatches. The first image, if two are supplied, is the authoritative photo. "
+        "Explain specific visible mismatches. When a source photo is supplied it is the FIRST image and the "
+        "authority for identity. The cute garden-friend proportions (bigger rounded head, big round eyes, short "
+        "legs, full body) are intended: judge identity by colors, markings, nose, eye color and ear shape, not by "
+        "realistic proportions. "
         "IMPORTANT: evaluate style, single-character framing and background ONLY in the LAST image, "
         "which is the generated candidate. The first SOURCE photo may be photographic and contain people "
         "or scenery; those are not defects of the candidate. Do not confuse the two images. "
@@ -74,11 +79,15 @@ def create_character(scan, main, images, text, folder, config, reference=None, a
         if not reuse:
             generation_prompt = instruction + (f"\nCORRECT THESE DEFECTS: {feedback}" if feedback else "")
             (folder / "character.prompt.txt").write_text(generation_prompt, encoding="utf8")
+            style = style_reference(scan.species)
+            refs = [r for r in (reference, style) if r]
             metadata = (
-                images.generate(generation_prompt, portrait, reference)
-                if reference
+                images.generate(generation_prompt, portrait, refs[0] if len(refs) == 1 else refs)
+                if refs
                 else images.generate(generation_prompt, portrait)
             )
+            if style:
+                metadata = {**metadata, "style_reference": style.name}
             receipt = {
                 **metadata,
                 "generation_key": key,

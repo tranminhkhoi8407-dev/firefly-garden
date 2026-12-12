@@ -94,7 +94,7 @@ def test_character_rejects_contradictory_pass_flag(tmp_path):
     from firefly.pipeline import create_character
 
     class Images:
-        def generate(self, instruction, destination):
+        def generate(self, instruction, destination, reference=None):
             Image.new("RGB", (16, 16), "white").save(destination)
             return {"provider": "unit-test"}
 
