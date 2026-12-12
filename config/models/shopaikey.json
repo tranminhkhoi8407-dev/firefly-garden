@@ -11,7 +11,13 @@
     "review_model": "gpt-4.1-mini",
     "review_input_per_million": 0.48,
     "review_output_per_million": 1.92,
-    "review_model_reasoning_effort": null
+    "review_model_reasoning_effort": null,
+    "review_model_steps": [
+      "back_translate_",
+      "character_identity",
+      "sprite_identity",
+      "scene_identity"
+    ]
   },
   "image": {
     "provider": "openai",
@@ -82,5 +88,6 @@
   "retry_base_seconds": 5,
   "max_retry_wait_seconds": 60,
   "timeout_seconds": 120,
-  "_retries": "The gateway returned short-lived HTTP 500 'Database error' bursts and a 180 s hang on 2026-12-12, so requests wait 5, 10, 20, 40 s between up to five attempts and time out after 120 s instead of 180 s."
+  "_retries": "The gateway returned short-lived HTTP 500 'Database error' bursts and a 180 s hang on 2026-12-12, so requests wait 5, 10, 20, 40 s between up to five attempts and time out after 120 s instead of 180 s.",
+  "_review": "Story and translation reviews (review_*) use gpt-5.1: on 2026-12-12 gpt-4.1-mini flagged correct Vietnamese pronouns and listed 'no issue' notes as findings. The cheaper checker keeps back-translation and image identity checks."
 }

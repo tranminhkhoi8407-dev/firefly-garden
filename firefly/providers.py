@@ -138,7 +138,7 @@ class TextProvider(HTTPProvider):
             content.append({"type": "input_text", "text": f"IMAGE {index + 1} OF {len(images)}:"})
             content.append({"type": "input_image", "image_url": image_data(path), "detail": "high"})
         # Optional cheaper checker model: quality gates (reviews, back-translation, identity checks) only.
-        checker = bool(cfg.get("review_model")) and step.startswith(CHECK_STEPS)
+        checker = bool(cfg.get("review_model")) and step.startswith(tuple(cfg.get("review_model_steps", CHECK_STEPS)))
         model = cfg["review_model"] if checker else cfg["model"]
         input_price = cfg.get("review_input_per_million", cfg["input_per_million"]) if checker else cfg["input_per_million"]
         output_price = (

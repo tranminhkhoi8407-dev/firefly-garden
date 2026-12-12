@@ -327,9 +327,11 @@ def test_checker_model_only_for_quality_gates(gateway, monkeypatch):
         with pytest.raises(Stop):
             p.generate("hi", Scan, step)
     creative = {s: sent[s] for s in ["story_api", "translate_vi", "appearance_api"]}
-    checks = {s: sent[s] for s in sent if s not in creative}
+    checks = {s: sent[s] for s in sent if s not in creative and s != "review_en_0"}
     assert all(b["model"] == "gpt-5.1" and b["reasoning"] == {"effort": "none"} for b in creative.values())
     assert all(b["model"] == "gpt-4.1-mini" and "reasoning" not in b for b in checks.values())
+    # Story/translation reviews stay on the strong model (review_model_steps), with low reasoning effort.
+    assert sent["review_en_0"]["model"] == "gpt-5.1" and sent["review_en_0"]["reasoning"] == {"effort": "low"}
 
 
 def test_429_is_settled_at_zero_and_reports_status(gateway, monkeypatch, tmp_path):

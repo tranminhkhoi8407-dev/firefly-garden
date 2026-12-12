@@ -114,4 +114,6 @@ def map_measured_words(
         }
         for i, ranges in sorted(intervals.items())
     ]
-    return output, len(intervals) / max(1, len(spoken.display_words))
+    # Coverage counts spoken words only: French "!" / "?" after a space is a display token but is never voiced.
+    lexical = {i for i, word in enumerate(spoken.display_words) if any(c.isalnum() for c in word)}
+    return output, len(lexical & intervals.keys()) / max(1, len(lexical))

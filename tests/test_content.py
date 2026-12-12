@@ -200,3 +200,10 @@ def test_repeated_english_slogan_is_cut_from_the_extra_line():
     dedupe_slogans(story, w, ["mimi", "pip"])
     assert extra.text == "Maybe I can make a little light here."
     assert sum(slogan in s.text for p in story.pages for s in p.segments if s.speaker == "mimi") == 1
+
+
+def test_french_spaced_punctuation_does_not_lower_word_coverage():
+    spoken = prepare("On essaie !", "fr-FR", world())
+    measured = [{"word": "On", "start": 0.1, "end": 0.3}, {"word": "essaie", "start": 0.3, "end": 0.8}]
+    mapped, coverage = map_measured_words(spoken, measured)
+    assert coverage == 1 and [m["word"] for m in mapped] == ["On", "essaie"]
