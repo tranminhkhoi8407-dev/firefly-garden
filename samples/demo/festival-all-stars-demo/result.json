@@ -34,5 +34,8 @@
     "calls": 0,
     "billing_authority": "provider dashboard; this app cannot observe other applications"
   },
-  "provenance": "AUTHORED 30-PAGE ALL-STARS EPIC DEMO"
+  "provenance": "AUTHORED 30-PAGE ALL-STARS EPIC DEMO",
+  "companion_audio_file": null,
+  "timing_file": "timing-check.json",
+  "revoice_provenance_file": "revoice-provenance.json"
 }
