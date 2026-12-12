@@ -9,7 +9,7 @@ from .providers import prompt
 from .storage import digest, write_json
 
 
-def create_character(scan, main, images, text, folder, config, reference=None, appearance=None):
+def character_recipe(scan, main, config, reference=None, appearance=None):
     variables = art_variables(bool(reference))
     instruction = prompt(
         "character",
@@ -27,6 +27,11 @@ def create_character(scan, main, images, text, folder, config, reference=None, a
             "source": digest(reference.read_bytes()) if reference else None,
         }
     )
+    return instruction, key
+
+
+def create_character(scan, main, images, text, folder, config, reference=None, appearance=None):
+    instruction, key = character_recipe(scan, main, config, reference, appearance)
     portrait, meta = folder / "character.png", folder / "character-meta.json"
     check_file = folder / "character-check.json"
     context_file = folder / "character-check-context.json"
@@ -42,10 +47,21 @@ def create_character(scan, main, images, text, folder, config, reference=None, a
         "explicit configured identity details. For style_matches require softly dimensional 2.5D book art; "
         "flat watercolor is not the requested material. For consistent_features require the source's "
         "distinguishing features, without demanding unseen details. Set passed true only when ALL checks pass. "
-        "Explain specific visible mismatches. The first image, if two are supplied, is the authoritative photo."
+        "Explain specific visible mismatches. The first image, if two are supplied, is the authoritative photo. "
+        "IMPORTANT: evaluate style, single-character framing and background ONLY in the LAST image, "
+        "which is the generated candidate. The first SOURCE photo may be photographic and contain people "
+        "or scenery; those are not defects of the candidate. Do not confuse the two images. "
+        "The textual feature notes are fallible observations, not ground truth. When a note contradicts "
+        "the actual photo, judge the actual visible photo. Do not fail a tiny ambiguous/occluded feature "
+        "whose original color or shape cannot be resolved; explain uncertainty. A clearly visible wrong "
+        "nose color, changed patch or ear MUST fail consistent_features. Preserve face/coat shape and "
+        "markings while accepting simplification of individual hair strands into soft sculpted tufts."
     )
     limit = config.get("max_character_repairs", 1)
-    receipt = json.loads(meta.read_text(encoding="utf8")) if meta.exists() else {}
+    try:
+        receipt = json.loads(meta.read_text(encoding="utf8")) if meta.exists() else {}
+    except ValueError:
+        receipt = {}
     reuse = (
         portrait.exists()
         and receipt.get("generation_key") == key

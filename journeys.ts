@@ -19,6 +19,7 @@ type Journey = {
   created_at: string;
   action: "prepare" | "finish";
   character_name?: string;
+  topic_id?: string;
   status: string;
   step: string;
   error?: string;
@@ -105,7 +106,11 @@ export function registerJourneys(app: Express, options: Options) {
       output: booksRoot,
       status_file: stateFile(id),
       personalization: job.character_name
-        ? { character_name: job.character_name, child: job.child }
+        ? {
+            character_name: job.character_name,
+            child: job.child,
+            topic_id: job.topic_id,
+          }
         : null,
     });
     write(stateFile(id), {
@@ -207,6 +212,7 @@ export function registerJourneys(app: Express, options: Options) {
       id,
       child: job.child,
       character_name: job.character_name || "",
+      topic_id: job.topic_id || "kindness",
       photo_id: job.photo_id,
       photo_url: `/api/photos/${encodeURIComponent(job.photo_id)}/image`,
       created_at: job.created_at,
@@ -228,6 +234,12 @@ export function registerJourneys(app: Express, options: Options) {
     };
   }
 
+  app.get("/api/story-topics", (_req, res) => {
+    const value = read<{
+      topics: { id: string; labels: Record<string, string> }[];
+    }>(path.join(root, "config/story-topics.json"));
+    res.json(value.topics.map(({ id, labels }) => ({ id, labels })));
+  });
   app.get("/api/journeys/capabilities", async (_req, res, next) => {
     try {
       res.json(await doctor());
@@ -289,11 +301,9 @@ export function registerJourneys(app: Express, options: Options) {
             .readFileSync(previousPhoto.path)
             .equals(fs.readFileSync(photo.path))
         ) {
-          res
-            .status(409)
-            .json({
-              detail: "This request identifier belongs to a different input.",
-            });
+          res.status(409).json({
+            detail: "This request identifier belongs to a different input.",
+          });
           return;
         }
         res.status(202).json(snapshot(id));
@@ -371,6 +381,24 @@ export function registerJourneys(app: Express, options: Options) {
         return;
       }
       job.character_name = name;
+      const topics = read<{ topics: { id: string }[] }>(
+        path.join(root, "config/story-topics.json"),
+      ).topics;
+      const topic = req.body?.topic_id ?? job.topic_id ?? "kindness";
+      if (!topics.some((t) => t.id === topic)) {
+        res.status(422).json({ detail: "Choose a supported story topic." });
+        return;
+      }
+      if (job.action === "finish" && job.topic_id && topic !== job.topic_id) {
+        res
+          .status(409)
+          .json({
+            detail:
+              "A saved book keeps its chosen topic. Start a new book for another adventure.",
+          });
+        return;
+      }
+      job.topic_id = topic;
       const world = read<{
         characters: { given_name: string; species: string; role: string }[];
         banned_words: Record<string, string[]>;
@@ -391,12 +419,10 @@ export function registerJourneys(app: Express, options: Options) {
           ).test(name);
         });
       if (collision || banned) {
-        res
-          .status(422)
-          .json({
-            detail:
-              "Choose another friendly name that is different from the other characters.",
-          });
+        res.status(422).json({
+          detail:
+            "Choose another friendly name that is different from the other characters.",
+        });
         return;
       }
       job.action = "finish";

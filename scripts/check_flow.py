@@ -44,10 +44,27 @@ def main():
         for device, width, height in [("desktop", 1440, 1000), ("mobile", 390, 844)]:
             context = browser.new_context(viewport={"width": width, "height": height}, permissions=["camera"])
             page = context.new_page()
+            created_requests = []
+            page.on(
+                "request",
+                lambda r: (
+                    created_requests.append(r.url)
+                    if r.method == "POST" and r.url.endswith("/api/journeys")
+                    else None
+                ),
+            )
             page.on("pageerror", lambda error: errors.append(str(error)))
             page.on(
                 "console", lambda message: errors.append(message.text) if message.type == "error" else None
             )
+            if device == "mobile":
+                page.route(
+                    "**/api/story-topics",
+                    lambda route: route.fulfill(
+                        status=200, content_type="text/html", body="Temporary proxy response"
+                    ),
+                    times=1,
+                )
             page.goto(args.url, wait_until="networkidle")
             assert "Firefly Garden" in page.title()
             assert page.locator("header.site-header").count() == 0
@@ -82,16 +99,57 @@ def main():
             )
             assert page.locator("header.site-header").count() == 0
             expect(page.get_by_text("không phải kết quả AI trực tiếp", exact=False)).to_be_visible()
+            if device == "mobile":
+                expect(page.locator("#topic-help[role=alert]")).to_be_visible()
+                expect(
+                    page.get_by_role("button", name="Cùng bắt đầu chuyến phiêu lưu", exact=True)
+                ).to_be_disabled()
+                page.locator("#topic-help").get_by_role("button", name="Kiểm tra lại", exact=True).click()
+                expect(page.get_by_label("Bé muốn khám phá điều gì?", exact=True)).to_be_enabled()
             shot("naming")
+            job_id = page.evaluate("JSON.parse(localStorage.getItem('firefly-journey-v1'))")
+            if device == "desktop":
+                page.route(
+                    "**/api/journeys/" + job_id,
+                    lambda route: route.fulfill(
+                        status=200, content_type="text/html", body="Temporary proxy response"
+                    ),
+                    times=1,
+                )
+                count = len(created_requests)
+                page.reload(wait_until="networkidle")
+                expect(
+                    page.get_by_role("button", name="Tiếp tục cuốn sách đang tạo", exact=True)
+                ).to_be_visible()
+                page.get_by_role("button", name="Tiếp tục cuốn sách đang tạo", exact=True).click()
+                expect(
+                    page.get_by_role("heading", name="Bé muốn gọi bạn ấy là gì?", exact=True)
+                ).to_be_visible()
+                assert len(created_requests) == count
+            page.get_by_label("Bé muốn khám phá điều gì?", exact=True).select_option("perseverance")
             page.get_by_label("Tên bạn thú", exact=True).fill("Bắp")
             page.get_by_role("button", name="Cùng bắt đầu chuyến phiêu lưu", exact=True).click()
             expect(page.get_by_role("heading", name="Một cuốn sách dành cho bé!", exact=True)).to_be_visible(
                 timeout=30_000
             )
             shot("ready")
+            if device == "desktop":
+                previous_id = job_id
+                page.get_by_role("button", name="Một chuyến phiêu lưu mới với bạn ấy", exact=True).click()
+                expect(
+                    page.get_by_role("heading", name="Bé muốn gọi bạn ấy là gì?", exact=True)
+                ).to_be_visible(timeout=30_000)
+                expect(page.get_by_label("Tên bạn thú", exact=True)).to_have_value("Bắp")
+                job_id = page.evaluate("JSON.parse(localStorage.getItem('firefly-journey-v1'))")
+                assert job_id != previous_id
+                page.get_by_label("Bé muốn khám phá điều gì?", exact=True).select_option("curiosity")
+                page.get_by_role("button", name="Cùng bắt đầu chuyến phiêu lưu", exact=True).click()
+                expect(
+                    page.get_by_role("heading", name="Một cuốn sách dành cho bé!", exact=True)
+                ).to_be_visible(timeout=30_000)
             # Exercise a proxy returning HTML instead of JSON: opening failure must be visible and retryable.
-            job_id = page.evaluate("JSON.parse(localStorage.getItem('firefly-journey-v1'))")
             route_pattern = "**/api/books/book-" + job_id
+            assert page.evaluate("JSON.parse(localStorage.getItem('firefly-journey-v1'))") == ""
             page.route(
                 route_pattern,
                 lambda route: route.fulfill(
@@ -148,6 +206,7 @@ def main():
                 "aria-pressed", "true"
             )
             expect(page.get_by_role("button", name="Đọc tiếp truyện của bé", exact=True)).to_be_visible()
+            assert page.get_by_role("button", name="Tiếp tục cuốn sách đang tạo", exact=True).count() == 0
             assert page.locator("header.site-header").count() == 0
             # Unsupported inputs stop before naming/story and offer a new photo.
             page.locator("input[type=file]").set_input_files(str(ROOT / "data/photos/unknown-horse.jpg"))
@@ -180,6 +239,9 @@ def main():
             "immediate bookshelf and reopen",
             "opening recovery",
             "returning reader",
+            "topic catalog transient failure recovery",
+            "saved job transient failure recovery without new creation",
+            "another adventure with remembered source and name",
             "unknown rejection",
             "no horizontal overflow",
             "no runtime/console errors",

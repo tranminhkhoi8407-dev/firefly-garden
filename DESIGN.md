@@ -180,15 +180,15 @@ components:
 
 **Creative North Star: "A small living story stage"**
 
-Original matte-clay animal friends inhabit a warm, layered picture-book world. Soft sculpted volumes, expressive faces and tactile accessories carry the magic; quiet paper surfaces, woodland ink and generous reading text make the experience approachable for children aged 5–7. The approved R2 direction became the integrated R3 foundation on 11 December 2026. The subsequent authorized photo-to-book entry extends that world with a golden main action; it preserves the garden and reader rather than replacing their established tokens.
+Original animal friends inhabit a warm, dimensional picture-book world. Soft sculpted volumes, expressive faces and source-faithful identity carry the magic; quiet paper surfaces, woodland ink and generous reading text make the experience approachable for children aged 5–7. The approved matte-clay R2 direction became the integrated R3 foundation on 11 December 2026. The photo-to-book entry extends that world with a golden main action. New generated portraits and scenes follow the 12 December photo-faithful 2.5D contract, while the existing garden, authored reader artwork and their established tokens remain intact.
 
 The garden and reader let the artwork lead. The independent entry uses the same original materials around native profile and photo controls, with a static illustrated garden and actual job artifacts in processing states. Family preferences and technical evidence use calmer task-oriented structure. Controls remain recognizable and semantic. The product's confirmed rejection of generic SaaS presentation, excessive cards, glassmorphism and meaningless motion applies here; legitimate book covers and adult form containers still have a purpose.
 
-Authority: [PRODUCT.md](PRODUCT.md), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual [entry styles](frontend/src/entry.css) and R3 styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. This record does not claim finished production art for every page: the registered Bobo/Pip story has full layered scenes on pages 4 and 6; its other six pages have labeled contextual portraits. The entry plate is generated static presentation art with [provenance](frontend/public/art/entry/provenance.json), separate from a child's generated character. No child usability study, lip-sync certification or live AI quality result follows from this visual record.
+Authority: [PRODUCT.md](PRODUCT.md), the shared [art-direction contract](config/art-direction.json), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual [entry styles](frontend/src/entry.css) and reader styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. At the 11 December R3 milestone, the registered Bobo/Pip story had full layered scenes on pages 4 and 6 and labeled contextual portraits on its other six pages; that authored presentation remains separate from new runtime per-page scene generation. The entry plate is generated static presentation art with [provenance](frontend/public/art/entry/provenance.json), separate from a child's generated character. Implemented image review and scene generation do not establish a completed live book, child usability, lip-sync certification or general model quality.
 
 **Key Characteristics:**
 
-- Original matte-clay characters, shared warm light and recognizable accessories.
+- Original sculpted characters, shared warm light and source-faithful visual identity.
 - Independent environment, actor and prop layers with readable story action.
 - Warm paper, woodland ink and restrained controls.
 - A scoped golden entry action with clear profile and photo controls.
@@ -228,7 +228,7 @@ This restrained cream/forest palette with a single golden action is an approved 
 - **Field Paper** (`field-fill`) and **Field Edge** (`field-line`): native select and access-code field.
 - **Clay Focus** (`focus`): the shell's visible keyboard outline; it is an accessibility cue rather than another call-to-action accent.
 
-**The Identity Color Rule.** Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal. In reference-photo generation, observed coat markings, ears, eyes and visible accessories take precedence over stock visual accessories; canonical species, values, skills and stable IDs remain product contracts.
+**The Identity Color Rule.** Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal. In reference-photo generation, the source photo governs visible nose color, facial markings, secondary coat colors, eyes, ears and proportions. Preserve visible accessories only; invent none and infer no hidden features. Canonical species, values, skills and stable IDs remain product contracts.
 
 Synthesized sidecar tonal ramps are inspection aids, not additional shipped colors.
 
@@ -287,7 +287,9 @@ Controls use modest rounded corners; broad artwork and book surfaces use the sur
 
 The scoped entry uses its field radius for name inputs and age choices, its action radius for the main button, photo target and comparison images, and its error radius for recovery messages. Fields use solid 1.5px edges; the photo target uses a dashed 1.5px edge. These larger child-facing forms do not change the existing adult field or reader button geometry.
 
-Organic character silhouettes are real matte-clay assets, not CSS blobs, flat substitute icons or furry reinterpretations. Bobo's floppy ears and blue heart scarf and Pip's sculpted curled tail and woven belt are identifying details of the approved story presentation. Their neutral crown relationship is approximately 65%; crouching action is allowed to change apparent height. This reference relationship does not constrain every future cast member.
+Organic character silhouettes are real authored or generated assets, not CSS blobs or flat substitute icons. The new `photo-faithful-2.5d-v2` contract uses grouped soft fur tufts or simplified feather/shell forms, broad gentle shading, matte surfaces and contact shadows. Simplify photographic microtexture into sculpted forms while retaining the source silhouette and facial proportions; avoid individual photoreal hair strands, glossy plastic, oversized eyes and baby-head proportions.
+
+Bobo's floppy ears and blue heart scarf and Pip's sculpted curled tail and woven belt remain identifying details of the approved 11 December authored story presentation. Their neutral crown relationship is approximately 65%; crouching action may change apparent height. That historical reference neither supplies accessories for a photographed animal nor constrains every future cast member. The shared art-direction file governs new portraits, sprites and book scenes; it does not relabel or regenerate preserved assets.
 
 ## Components
 
@@ -303,7 +305,9 @@ Compact semantic navigation keeps garden, shelf and adult entry reachable. Text 
 
 ### Photo-to-Book Entry
 
-An open invitation, not a marketing or app-header shell. A small brand and native four-locale selector frame one primary task. The child supplies a name, chooses age 5, 6 or 7 through `aria-pressed` buttons, and uploads or captures a photo. The source image and actual generated character remain distinct figures; naming, real processing progress, readiness, unsupported-photo recovery and resumable failure reuse this visual grammar. Return visits keep the landing and remembered local profile, with explicit resume and read-again actions when saved resources exist. The garden remains available through the labeled demo path.
+An open invitation, not a marketing or app-header shell. A small brand and native four-locale selector frame one primary task. The child supplies a name, chooses age 5, 6 or 7 through `aria-pressed` buttons, and uploads or captures a photo. The source image and actual generated character remain distinct figures; naming, topic selection, real processing progress, readiness, unsupported-photo recovery and resumable failure reuse this visual grammar. Return visits keep the landing and remembered local profile. Resume is shown only after a saved job is verified as unfinished; complete, unsupported and missing jobs clear that saved resume reference. A completed saved book can instead supply read-again. The garden remains available through the labeled demo path.
+
+At animal naming, a labeled native select offers five localized topics from the shared catalog: kindness and sharing, trying something new, curiosity and discovery, creating together, and one step at a time. It uses the entry-field geometry (55px minimum height, 18px text, 12px corners, 12px/16px padding and the solid field edge), with a short 14px/1.55 helper connected by `aria-describedby`. The continuation action waits for a valid topic catalog. A ready book offers a quiet new-adventure action that reuses its source photo and child profile, carries forward the animal name and suggests the next topic for the child to confirm at naming. A saved book keeps its chosen topic; retrying a job does not silently change it.
 
 The full-width golden action has a 61px minimum height (57px on mobile), 1px gold edge, diffuse shadow and 160ms brightness hover feedback. It has no invented raised or moving active state. Fields and age choices have a 55px minimum height (initial form controls reduce to 51px on mobile); the selected age uses Entry Leaf with cream text. The photo target has a 160px minimum height (145px on mobile), a real file input, a preview and a separate 44px camera action. Supporting back, resume, read-again and adult actions retain 44px minimum heights and visible focus. The sample-photo disclosure and its thumbnails are secondary examples, not generation evidence.
 
@@ -313,7 +317,7 @@ Only the character arrival uses a brief 450ms clipped reveal; processing indicat
 
 ### Book Covers and Memory Garden
 
-Book cards are legitimate content containers: warm-sheet image area, pale-leaf details, literary title and quiet metadata. They use the surface radius and no raised hover shadow. Completion flowers record local memories without pressure mechanics.
+Book cards are legitimate content containers: warm-sheet image area, pale-leaf details, literary title and quiet metadata. When present, the book's topic appears as an ordinary localized metadata line, using English only as a missing-label fallback. It is not a new badge or accent treatment. Cards use the surface radius and no raised hover shadow. Completion flowers record local memories without pressure mechanics.
 
 **The Book Artifact Rule.** A live, unmatched or metadata-incomplete shelf book uses its own `book.image`. Clay covers are limited to recognized authored `sample-` demo books with exact known species/color matches. The reader's Bobo/Pip presentation additionally matches source story segments, speakers, areas and identity. Never substitute a default friend because only a character name matches.
 
@@ -327,7 +331,9 @@ Paper dialogs have broad rounded corners, a soft backdrop and a clearly named cl
 
 ### Layered Story Stage
 
-Real raster scenery and transparent sprites occupy separate layers. The registered authored Bobo/Pip adventure uses full scenes on pages 4 and 6; other pages explicitly show contextual portraits. Other books retain their runtime illustration or character artifact. Decorative internal images sit inside an accessible scene description; source prose stays selectable DOM text and retains its actual content language.
+Real raster scenery and transparent sprites occupy separate layers in the retained authored presentation. The registered Bobo/Pip adventure uses its approved full scenes on pages 4 and 6; other pages explicitly show contextual portraits. For new live books with scene generation enabled, each of the eight pages has a story-specific plan and illustration rather than a repeated character portrait. The generation path uses the main and supporting character reference assets, page event, area and prior events, then performs bounded identity/action/style review and retains the image, prompt, receipt and check. This describes the implemented path, not a claim that a current live run has passed it.
+
+The runtime reader displays the current page's actual illustration when one exists and otherwise the book's character artifact. It retains the soft sheet ground, 3:2 stage (square on mobile), contained imagery and visible character name. Keying the stage by book/page gives each arriving scene one 220ms opacity transition from 0.25 to 1; reduced motion removes it. Runtime books keep ordinary read/listen controls and do not imply a video or speaking stock-character performance. Decorative internal images sit inside an accessible scene description; source prose stays selectable DOM text and retains its actual content language.
 
 Page 4 preserves the planning beat, fallen vine and unreachable coral ribbon across the shallow gap. Page 6 brings Pip's loop-tightening action closer while Bobo watches. These are approved narrative examples, not a universal template for later stories. The prepared art is labeled development artwork and does not establish live generation accuracy.
 
@@ -335,7 +341,7 @@ Page 4 preserves the planning beat, fallen vine and unreachable coral ribbon acr
 
 Pause, replay, previous/next, numbered pages, exit and auto-turn remain reachable. Word highlighting follows measured timings only; the visual system never supplies estimated word positions. The current Pip action is a single four-frame performance at 400ms intervals, triggered by deliberate replay or an audio-start cue, then held. It stops under suspending overlays or document hiding. Reduced motion holds the legible final still and disables performance playback; R3 does not expose R2's manual frame inspector.
 
-Brief scene arrival (220ms opacity) and flower reveal (650ms clipping) provide contextual feedback only when motion is allowed. No continuous parallax, bobbing, scaling or rotation runs alongside reading. This performance is neither continuous knot physics nor certified mouth synchronization.
+The R3 authored scene arrival (220ms opacity), runtime scene arrival (220ms opacity from 0.25) and flower reveal (650ms clipping) provide contextual feedback only when motion is allowed. The new runtime illustration path adds no continuous parallax, bobbing, scaling or rotation alongside reading. The retained authored performance is neither continuous knot physics nor certified mouth synchronization.
 
 ## Do's and Don'ts
 
@@ -349,6 +355,7 @@ Brief scene arrival (220ms opacity) and flower reveal (650ms clipping) provide c
 - **Do** label authored demos, contextual portraits and development artwork honestly.
 - **Do** scope Entry Paper, Entry Forest Ink and Firefly Gold to the photo-to-book entry while retaining the reader/garden tokens.
 - **Do** show the actual source photo and job character during transformation, and preserve observed photo identity in personalized books.
+- **Do** apply the shared photo-faithful 2.5D contract to new generated art and retain per-page image provenance and checks.
 
 ### Don't:
 
@@ -359,5 +366,6 @@ Brief scene arrival (220ms opacity) and flower reveal (650ms clipping) provide c
 - **Don't** run decorative loops or parallax beside reading text.
 - **Don't** claim eight full production scenes, lip-sync, child-study validation or live AI accuracy from this adoption.
 - **Don't** bypass the explicit animal-naming step, automatically reopen a saved job, or present the static entry plate as a generated result for the child's photo.
+- **Don't** invent accessories or hidden identity features for a photographed main animal, or present an implemented scene-review path as proof of successful live image quality.
 
-The R3 finish review requested two material fixes: shelf identity routing and hard action shadows. Its follow-up ship verdict cleared those two fixes without a visible introduced regression; it was not a new whole-product certification. The remaining six portrait pages and absent child study are declared limits, not adopted defects or a request to expand beyond R3.
+The 11 December R3 finish review requested two material fixes: shelf identity routing and hard action shadows. Its follow-up ship verdict cleared those two fixes without a visible introduced regression; it was not a new whole-product certification. The six contextual-portrait pages remain a limit of that authored R3 book, separate from the 12 December runtime-scene implementation. No child study has been established by these records.

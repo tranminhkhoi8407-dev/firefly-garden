@@ -37,6 +37,9 @@ def load_config(path: str | Path | None = None, _seen: set[Path] | None = None) 
         raise ValueError("max_repairs must be between 0 and 5")
     if config["max_cost_usd"] <= 0:
         raise ValueError("max_cost_usd must be positive")
+    for key in ["max_character_repairs", "max_scene_repairs", "max_sprite_repairs"]:
+        if not 0 <= config.get(key, 1) <= 2:
+            raise ValueError(f"{key} must be between 0 and 2")
     if set(config["languages"]) != {"en", "vi", "fr-FR", "es-ES"}:
         raise ValueError("All four story languages are required")
     return config

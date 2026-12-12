@@ -84,6 +84,25 @@ class Review(StrictModel):
     notes: str
 
 
+class SkillEvidence(StrictModel):
+    character_id: str
+    page: int
+    segment_id: str
+    effect: str
+
+
+class MoveEvidence(StrictModel):
+    page: int
+    source_page: int
+    segment_id: str
+    reason_is_explicit: bool
+
+
+class StoryReview(Review):
+    skill_evidence: list[SkillEvidence]
+    move_evidence: list[MoveEvidence]
+
+
 class BackTranslation(StrictModel):
     language: str
     pages: list[str] = Field(min_length=8, max_length=8)
@@ -103,6 +122,21 @@ class IdentityCheck(StrictModel):
 class CharacterCheck(IdentityCheck):
     accessories_match: bool
     style_matches: bool
+
+
+class SpriteCheck(CharacterCheck):
+    single_row: bool
+
+
+class SceneCheck(StrictModel):
+    passed: bool
+    main_identity: bool
+    supporting_identity: bool
+    only_allowed_cast: bool
+    action_matches: bool
+    style_matches: bool
+    safe: bool
+    notes: str
 
 
 class WordTiming(StrictModel):

@@ -88,6 +88,7 @@ for (const mode of ["development", "production"]) {
       const capabilities = await (await get("/api/journeys/capabilities")).json();
       assert.equal(capabilities.mode, "demo");
       assert.equal(capabilities.paid_requests, 0);
+      assert.equal((await (await get("/api/story-topics")).json()).length, 5);
       const input = { request_id: "a".repeat(24), photo_id: "dog-brown", child: { name: "Bông", age: 6 } };
       const response = await post("/api/journeys", input);
       assert.equal(response.status, 202);
@@ -108,10 +109,12 @@ for (const mode of ["development", "production"]) {
       assert.equal(named.book_id, null);
       assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "<script>" })).status, 422);
       assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "Pip" })).status, 422);
-      assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "Bắp" })).status, 202);
+      assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "Bắp", topic_id: "invented-topic" })).status, 422);
+      assert.equal((await post(`/api/journeys/${created.id}/continue`, { character_name: "Bắp", topic_id: "perseverance" })).status, 202);
       const complete = await waitFor("complete");
       const personalBook = await (await get(`/api/books/${complete.book_id}`)).json();
       assert.equal(personalBook.result.personalization.character_name, "Bắp");
+      assert.equal(personalBook.result.topic.id, "perseverance");
       assert.equal(personalBook.stories.en.pages.length, 8);
       assert.ok(JSON.stringify(personalBook.stories).includes("Bắp"));
       assert.equal(personalBook.world.characters.find((c) => c.id === "bobo").given_name, "Bắp");

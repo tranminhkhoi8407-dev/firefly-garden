@@ -1,0 +1,6 @@
+Create ONE original 2.5D children's book scene for exactly this page event: {page}.
+Image 1 is the authoritative MAIN animal identity. Image 2 is the authoritative SUPPORTING animal identity. Retain each one's face, nose, coat markings, proportions and allowed accessories; never swap identities. Main identity data: {main}. Supporting identity data: {support}.
+Only these two animals may appear; no background creatures, crowds, speaking objects or human hands. Show either or both as the page event requires. The main animal must remain recognizable. Never add a bow, collar, scarf or clothing to the main animal that its identity reference does not contain.
+LOCATION: {area}. Surroundings and props must match this page's actual event. Prior pages for prop/position continuity: {previous}. The current page event is authoritative; do not illustrate a later outcome early.
+STYLE: {style}. Natural soft dimensional characters grounded by contact shadows. Layered foreground, middle ground and background with calm readable depth. Medium or wide shot when needed to show both animals' actions. Keep expressive faces and important props visible, avoid tiny characters lost in scenery.
+NEGATIVE: {negative} No captions, letters, panels, montage, page number or watermark. This scene is not the isolated cream-background portrait.

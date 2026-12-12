@@ -385,6 +385,7 @@ export default function App() {
         species: b.result.scan.species,
         color: b.result.scan.color,
         pages_count: (b.stories[locale] || b.stories.en).pages.length,
+        topic: b.result.topic,
         character_name: b.world?.characters.find(
           (actor) => actor.id === b.result.main_id,
         )?.given_name,

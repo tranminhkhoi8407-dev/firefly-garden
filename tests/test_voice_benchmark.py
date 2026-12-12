@@ -2,22 +2,28 @@ import json
 import socket
 
 from firefly.audio import VoiceProvider
-from firefly.config import ROOT
-from firefly.models import Story
+from firefly.config import ROOT, world
+from firefly.demo import fixture_story
 from firefly.neural_demo_audio import voice_blocks
 from scripts.prepare_voice_benchmark import build_catalog, sha
 
 
 def test_fixed_neural_roles_and_companion_are_separate_in_all_languages():
     settings = json.loads((ROOT / "config/demo.json").read_text())["demo_narration"]
-    folder = ROOT / "samples/demo/dog-brown-746a342ce5-demo/stories"
     for language in ["en", "vi", "fr-FR", "es-ES"]:
-        story = Story.model_validate_json((folder / (language + ".json")).read_text(encoding="utf-8"))
+        story = fixture_story("bobo", "brown", language, world())
         fixed = voice_blocks(story, settings, language)
         for block in fixed:
-            expected = settings["supporting_voices"][language] if block["actor"] == "pip" else settings["voices"][language]
+            expected = (
+                settings["supporting_voices"][language]
+                if block["actor"] == "pip"
+                else settings["voices"][language]
+            )
             assert block["voice"] == expected
-        assert {b["voice"] for b in fixed} == {"marin", "cedar"}
+        assert {b["voice"] for b in fixed} == {
+            settings["voices"][language],
+            settings["supporting_voices"][language],
+        }
         companion = voice_blocks(story, settings, language, companion=True)
         assert {b["voice"] for b in companion} == {"ash", "cedar"}
         assert " ".join(b["text"] for b in fixed) == " ".join(b["text"] for b in companion)
@@ -47,8 +53,11 @@ def test_benchmark_only_reads_real_saved_audio_and_cannot_synthesize(monkeypatch
 
 def test_reference_reuse_is_visible_and_does_not_approve_a_new_performance():
     catalog, _ = build_catalog()
-    bobo_alt = next(r for r in catalog["matrix"] if r["character"] == "bobo"
-                    and r["language"] == "vi" and r["candidate"] == "openai-sage")
+    bobo_alt = next(
+        r
+        for r in catalog["matrix"]
+        if r["character"] == "bobo" and r["language"] == "vi" and r["candidate"] == "openai-sage"
+    )
     assert bobo_alt["reference_sample_ids"] == ["saved-tilo"]
     assert bobo_alt["new_script_status"] == "not_generated"
     narrator = next(s for s in catalog["samples"] if s["id"] == "saved-narrator")

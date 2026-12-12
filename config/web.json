@@ -6,19 +6,45 @@
     "confidence": 0.28
   },
   "reference_photo": true,
-  "area_ids": ["leaf_gate", "flower_meadow", "brook_bridge", "windy_hill", "lantern_tree"],
+  "area_ids": [
+    "leaf_gate",
+    "flower_meadow",
+    "brook_bridge",
+    "windy_hill",
+    "lantern_tree"
+  ],
   "image": {
     "model": "gpt-image-2.6-sunburst",
     "size": "1024x1024",
-    "quality": "medium"
+    "quality": "medium",
+    "complexity": "medium"
   },
-  "alignment": { "provider": "none", "required": false },
+  "alignment": {
+    "provider": "none",
+    "required": false
+  },
   "bonuses": {
-    "animation": false,
+    "animation": true,
     "all_language_audio": false,
     "word_timing": false,
-    "character_voices": true
+    "character_voices": true,
+    "illustrations": true
   },
-  "audio_languages": ["en", "vi"],
-  "companion_narration": false
+  "audio_languages": [
+    "en",
+    "vi"
+  ],
+  "companion_narration": false,
+  "story_topic": "kindness",
+  "text": {
+    "reasoning_effort": "low"
+  },
+  "max_character_repairs": 1,
+  "max_scene_repairs": 1,
+  "scene_image": {
+    "size": "1536x1024"
+  },
+  "animation_image": {
+    "size": "1536x1024"
+  }
 }

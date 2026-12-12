@@ -36,7 +36,7 @@ Bonuses require >=60% of core points in their own part. No score is promised.
 
 ## Product decisions
 
-- Original 2D gouache picture-book art in a firefly garden; five friends embody courage, curiosity, kindness, creativity and perseverance.
+- New photo-based books use softly dimensional 2.5D picture-book art in a firefly garden, preserving visible photo traits without invented accessories. Existing authored 2D gouache assets retain their provenance. Five topics cover courage, curiosity, kindness, creativity and perseverance.
 - Children see large tap targets, photo/camera controls and contextual guidance; adults see configuration and diagnostics.
 - Entry: standalone landing without the app header; child name and age 5–7; camera/upload; automatic animal detection and reference-based character; child names the generated animal; then story, translations and audio. Returning visitors see the landing with their remembered profile and read-again action. One tap listens; pause/replay/back remain available.
 - Personalized web books use the child's chosen animal name with the localized species prefix, retaining canonical skills/slogans. Canonical CLI submission mode keeps the fixed configured names.

@@ -738,6 +738,7 @@ async function startServer() {
         color: book.scan?.color,
         pages_count: pagesCount,
         character_name: (book.personalization as { character_name?: string } | undefined)?.character_name || null,
+        topic: book.topic || null,
       });
     }
     res.json(result);

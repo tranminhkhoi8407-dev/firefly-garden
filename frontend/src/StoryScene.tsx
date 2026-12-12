@@ -752,7 +752,11 @@ export default function StoryScene({
             {stageSubtitles}
           </div>
         ) : (
-          <div className="runtime-stage">
+          <div
+            key={`${book.id}:${current.number}`}
+            className={`runtime-stage ${illustration ? "runtime-scene" : ""}`}
+            data-scene-page={current.number}
+          >
             <img
               src={
                 book.files_url + (illustration || book.result.character_file)

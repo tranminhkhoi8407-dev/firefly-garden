@@ -24,8 +24,10 @@ type Journey = {
   step: string;
   mode: string;
   character_name: string;
+  topic_id?: string;
   child: { name: string; age: number };
   photo_url: string;
+  photo_id: string;
   character_url: string | null;
   book_id: string | null;
   error?: string;
@@ -61,6 +63,11 @@ export default function PhotoJourney(p: Props) {
   const [preview, setPreview] = useState("");
   const [journey, setJourney] = useState<Journey | null>(null);
   const [animalName, setAnimalName] = useState("");
+  const [topicId, setTopicId] = useState("kindness");
+  const [topics, setTopics] = useState<
+    { id: string; labels: Record<string, string> }[]
+  >([]);
+  const [topicFailed, setTopicFailed] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [networkError, setNetworkError] = useState(false);
@@ -70,7 +77,10 @@ export default function PhotoJourney(p: Props) {
   const [resumeId, setResumeId] = useState(() =>
     stored<string>(savedJourneyKey, ""),
   );
-  const [lastBook] = useState(() => stored<string>("firefly-last-book-v1", ""));
+  const [lastBook, setLastBook] = useState(() =>
+    stored<string>("firefly-last-book-v1", ""),
+  );
+  const [resumeAvailable, setResumeAvailable] = useState(false);
   const [cameraOpen, setCameraOpen] = useState(false);
   const video = useRef<HTMLVideoElement>(null);
   const stream = useRef<MediaStream | null>(null);
@@ -79,6 +89,10 @@ export default function PhotoJourney(p: Props) {
   const heading = useRef<HTMLHeadingElement>(null);
   const creating = useRef(false);
   const requestId = useRef("");
+  const adventureId = useRef("");
+  useEffect(() => {
+    adventureId.current = "";
+  }, [journey?.id]);
 
   useEffect(() => {
     requestId.current = "";
@@ -105,6 +119,82 @@ export default function PhotoJourney(p: Props) {
     if (!response.ok) throw new RequestFailure(response.status);
     return response.json() as Promise<T>;
   }
+
+  async function loadTopics(signal?: AbortSignal) {
+    setTopicFailed(false);
+    try {
+      const value = await request<typeof topics>(
+        "/api/story-topics",
+        undefined,
+        signal,
+      );
+      if (!value.length) throw new Error("Empty topic catalog");
+      if (!signal?.aborted) setTopics(value);
+    } catch {
+      if (!signal?.aborted) setTopicFailed(true);
+    }
+  }
+  useEffect(() => {
+    const controller = new AbortController();
+    void loadTopics(controller.signal);
+    return () => controller.abort();
+  }, []);
+
+  useEffect(() => {
+    if (!resumeId) {
+      setResumeAvailable(false);
+      return;
+    }
+    const controller = new AbortController();
+    void request<Journey>(
+      `/api/journeys/${resumeId}`,
+      undefined,
+      controller.signal,
+    )
+      .then((current) => {
+        if (controller.signal.aborted) return;
+        if (
+          current.status === "complete" ||
+          current.status === "skipped_unknown"
+        ) {
+          if (current.book_id) {
+            setLastBook(current.book_id);
+            save("firefly-last-book-v1", current.book_id);
+          }
+          setResumeId("");
+          save(savedJourneyKey, "");
+        } else {
+          setResumeAvailable(true);
+        }
+      })
+      .catch((failure) => {
+        if (
+          !controller.signal.aborted &&
+          failure instanceof RequestFailure &&
+          failure.status === 404
+        ) {
+          setResumeId("");
+          save(savedJourneyKey, "");
+        } else if (!controller.signal.aborted) {
+          setResumeAvailable(true);
+        }
+      });
+    return () => controller.abort();
+  }, [resumeId]);
+
+  useEffect(() => {
+    if (
+      journey?.status === "complete" ||
+      journey?.status === "skipped_unknown"
+    ) {
+      setResumeId("");
+      save(savedJourneyKey, "");
+      if (journey.book_id) {
+        setLastBook(journey.book_id);
+        save("firefly-last-book-v1", journey.book_id);
+      }
+    }
+  }, [journey?.status, journey?.book_id]);
 
   useEffect(() => {
     if (!selectedFile) return;
@@ -304,6 +394,10 @@ export default function PhotoJourney(p: Props) {
       setJourney(
         await request<Journey>(`/api/journeys/${journey.id}/continue`, {
           character_name: animalName.trim() || journey.character_name,
+          topic_id:
+            journey.topic_id && journey.character_name
+              ? journey.topic_id
+              : topicId,
         }),
       );
     } catch (failure) {
@@ -324,9 +418,41 @@ export default function PhotoJourney(p: Props) {
       const current = await request<Journey>(`/api/journeys/${resumeId}`);
       setJourney(current);
       setAnimalName(current.character_name || "");
+      setTopicId(current.topic_id || "kindness");
     } catch {
       setError(c.requestFailed);
     } finally {
+      setBusy(false);
+    }
+  }
+
+  async function anotherAdventure() {
+    if (!journey || creating.current) return;
+    creating.current = true;
+    setBusy(true);
+    setError("");
+    const previousName = journey.character_name;
+    try {
+      adventureId.current ||= crypto
+        .randomUUID()
+        .replaceAll("-", "")
+        .slice(0, 24);
+      const current = await request<Journey>("/api/journeys", {
+        request_id: adventureId.current,
+        photo_id: journey.photo_id,
+        child: journey.child,
+      });
+      setJourney(current);
+      setAnimalName(previousName);
+      const index = topics.findIndex((t) => t.id === topicId);
+      setTopicId(topics[(index + 1) % topics.length]?.id || "kindness");
+      setResumeId(current.id);
+      save(savedJourneyKey, current.id);
+      window.scrollTo({ top: 0, behavior: "instant" });
+    } catch {
+      setError(c.requestFailed);
+    } finally {
+      creating.current = false;
       setBusy(false);
     }
   }
@@ -336,7 +462,15 @@ export default function PhotoJourney(p: Props) {
   const isUnknown = journey?.status === "skipped_unknown";
   const isFailed =
     journey && ["failed", "interrupted"].includes(journey.status);
-  const phases = [c.scan, c.drawing, c.naming, c.story, c.translation, c.audio];
+  const phases = [
+    c.scan,
+    c.drawing,
+    c.naming,
+    c.story,
+    c.translation,
+    c.scenes,
+    c.audio,
+  ];
   const phase = !journey
     ? 0
     : journey.step === "scan" || journey.step === "appearance"
@@ -349,9 +483,12 @@ export default function PhotoJourney(p: Props) {
             ? 3
             : journey.step.startsWith("translate")
               ? 4
-              : isReady
-                ? 6
-                : 5;
+              : journey.step.startsWith("illustration_") ||
+                  ["animation", "supporting_character"].includes(journey.step)
+                ? 5
+                : isReady
+                  ? 7
+                  : 6;
   const illustration = (
     <picture>
       <source
@@ -438,7 +575,7 @@ export default function PhotoJourney(p: Props) {
                       ? c.problemLead
                       : journey.status === "queued"
                         ? c.queued
-                        : phases[Math.min(phase, 5)]}
+                        : phases[Math.min(phase, 6)]}
             </p>
             {!isUnknown && (
               <div
@@ -485,7 +622,47 @@ export default function PhotoJourney(p: Props) {
                   placeholder={c.animalHint}
                   autoComplete="off"
                 />
-                <button className="entry-primary" disabled={busy} type="submit">
+                <label htmlFor="story-topic">{c.topic}</label>
+                <select
+                  id="story-topic"
+                  value={topicId}
+                  onChange={(e) => setTopicId(e.target.value)}
+                  disabled={!topics.length}
+                  aria-describedby="topic-help"
+                >
+                  {topics.map((topic) => (
+                    <option key={topic.id} value={topic.id}>
+                      {topic.labels[p.locale] || topic.labels.en}
+                    </option>
+                  ))}
+                </select>
+                <div
+                  id="topic-help"
+                  className="entry-topic-help"
+                  role={topicFailed ? "alert" : undefined}
+                >
+                  {topicFailed ? (
+                    <>
+                      {c.network}{" "}
+                      <button
+                        type="button"
+                        className="entry-camera-link"
+                        onClick={() => void loadTopics()}
+                      >
+                        {c.check}
+                      </button>
+                    </>
+                  ) : topics.length ? (
+                    c.topicHelp
+                  ) : (
+                    c.loading
+                  )}
+                </div>
+                <button
+                  className="entry-primary"
+                  disabled={busy || !topics.length}
+                  type="submit"
+                >
                   {busy ? (
                     <LoaderCircle className="entry-spin" size={20} />
                   ) : (
@@ -510,6 +687,15 @@ export default function PhotoJourney(p: Props) {
                   <ArrowRight size={20} />
                 </button>
                 <p className="entry-read-note">{c.readNote}</p>
+                <div className="entry-secondary">
+                  <button
+                    type="button"
+                    disabled={busy || p.opening}
+                    onClick={() => void anotherAdventure()}
+                  >
+                    {c.anotherAdventure}
+                  </button>
+                </div>
               </>
             ) : isUnknown ? (
               <button
@@ -677,7 +863,7 @@ export default function PhotoJourney(p: Props) {
                 </button>
               )}
             </div>
-            {resumeId && (
+            {resumeId && resumeAvailable && (
               <button
                 className="entry-resume"
                 disabled={busy}

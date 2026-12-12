@@ -102,6 +102,11 @@ export function StoryCards({
                 <strong lang={book.titles?.[locale] ? locale : "vi"}>
                   {displayTitle}
                 </strong>
+                {book.topic && (
+                  <span className="story-friend-line">
+                    {book.topic.labels[locale] || book.topic.labels.en}
+                  </span>
+                )}
                 {isAllStarsBook && (
                   <span className="epic-story-badge">
                     <Sparkles size={13} />

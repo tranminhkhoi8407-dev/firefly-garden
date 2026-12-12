@@ -101,7 +101,8 @@ class TextProvider(HTTPProvider):
         )
         schema = model_type.model_json_schema()
         content = [{"type": "input_text", "text": instruction}]
-        for path in images or []:
+        for index, path in enumerate(images or []):
+            content.append({"type": "input_text", "text": f"IMAGE {index + 1} OF {len(images)}:"})
             content.append({"type": "input_image", "image_url": image_data(path), "detail": "high"})
         payload = {
             "model": cfg["model"],

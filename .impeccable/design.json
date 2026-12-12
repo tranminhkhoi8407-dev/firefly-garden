@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T16:46:32.751222+00:00",
+  "generatedAt": "2026-12-12T04:58:25.451318+00:00",
   "title": "Design System: Firefly Garden / Đom Đóm",
   "extensions": {
     "colorMeta": {
@@ -492,6 +492,11 @@
         "name": "entry-processing-indicator",
         "value": "1.5s linear infinite",
         "purpose": "Spinner only while processing; removed for reduced motion."
+      },
+      {
+        "name": "runtime-scene-arrival",
+        "value": "220ms ease-out",
+        "purpose": "One opacity arrival from 0.25 to 1 for the current runtime page illustration; keyed by book/page and removed for reduced motion."
       }
     ],
     "breakpoints": [
@@ -568,9 +573,9 @@
     {
       "name": "Book cover container",
       "kind": "card",
-      "description": "Asset-free preview of the existing shelf container. The actual cover must use the book artifact or an exact authorized authored match; the empty image area is not substitute art.",
-      "html": "<button class=\"ds-book\" type=\"button\"><span class=\"ds-book-cover\" aria-hidden=\"true\"></span><span class=\"ds-book-details\"><strong>Cuộc phiêu lưu của Bobo</strong><span>8 trang · 4 ngôn ngữ</span></span></button>",
-      "css": ".ds-book{display:block;width:300px;max-width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;text-align:left;background:var(--wash,#e9ecdf);color:var(--ink,#263f32);cursor:pointer;box-shadow:none}.ds-book-cover{display:block;height:250px;background:var(--sheet,#eee9de)}.ds-book-details{display:block;padding:20px}.ds-book-details strong{display:block;font:500 23px/1.4 Lora,serif}.ds-book-details>span{display:block;margin-top:14px;font:400 14px Nunito,sans-serif;color:var(--soft,#526451)}.ds-book:hover{background:#dee6d6;box-shadow:none;transform:none}.ds-book:focus-visible{outline:3px solid var(--focus,#9d513f);outline-offset:4px;}",
+      "description": "Asset-free preview of the existing shelf container and localized topic metadata. The actual cover must use the book artifact or an exact authorized authored match; the empty image area is not substitute art.",
+      "html": "<button class=\"ds-book\" type=\"button\"><span class=\"ds-book-cover\" aria-hidden=\"true\"></span><span class=\"ds-book-details\"><strong>Cuộc phiêu lưu của Bobo</strong><span class=\"ds-book-topic\">Tử tế và sẻ chia</span><span>8 trang · 4 ngôn ngữ</span></span></button>",
+      "css": ".ds-book{display:block;width:300px;max-width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;text-align:left;background:var(--wash,#e9ecdf);color:var(--ink,#263f32);cursor:pointer;box-shadow:none}.ds-book-cover{display:block;height:250px;background:var(--sheet,#eee9de)}.ds-book-details{display:block;padding:20px}.ds-book-details strong{display:block;font:500 23px/1.4 Lora,serif}.ds-book-details>span{display:block;margin-top:14px;font:400 14px Nunito,sans-serif;color:var(--soft,#526451)}.ds-book:hover{background:#dee6d6;box-shadow:none;transform:none}.ds-book:focus-visible{outline:3px solid var(--focus,#9d513f);outline-offset:4px;}.ds-book-details>.ds-book-topic{font-size:13px;font-weight:700;color:#b8672b;margin-top:0;margin-bottom:6px}",
       "refersTo": "book-card"
     },
     {
@@ -590,12 +595,12 @@
       "css": ".ds-entry-primary{box-sizing:border-box;display:flex;justify-content:center;align-items:center;gap:11px;width:100%;min-height:61px;border:1px solid #c18416;border-radius:14px;padding:14px 20px;background:linear-gradient(180deg,#ffdb70,#f5b534);color:#193623;font:900 19px/1.35 Nunito,sans-serif;box-shadow:0 5px 15px #86611c1a;cursor:pointer;transition:filter 160ms ease}.ds-entry-primary svg{margin-left:auto;flex-shrink:0}.ds-entry-primary:hover{filter:brightness(.97)}.ds-entry-primary:focus-visible{outline:3px solid #9d513f;outline-offset:4px}.ds-entry-primary:active{transform:none}.ds-entry-primary:disabled{opacity:.65;cursor:wait}@media(max-width:800px){.ds-entry-primary{min-height:57px;padding:12px 17px;font-size:17px}}@media(prefers-reduced-motion:reduce){.ds-entry-primary{transition:none}}"
     },
     {
-      "name": "Entry name field",
+      "name": "Entry naming and topic fields",
       "kind": "input",
       "refersTo": "entry-field",
-      "description": "Native child or animal-name input with a visible label and generous target.",
-      "html": "<label class=\"ds-entry-label\">Tên của bé<input class=\"ds-entry-field\" autocomplete=\"given-name\" maxlength=\"28\" placeholder=\"Bé tên là gì?\"></label>",
-      "css": ".ds-entry-label{display:block;color:#183c2a;font:800 17px/1.5 Nunito,sans-serif}.ds-entry-field{box-sizing:border-box;display:block;margin-top:9px;width:100%;min-height:55px;padding:12px 16px;border:1.5px solid #99ad8e;border-radius:12px;background:transparent;color:#183c2a;caret-color:#183c2a;font:400 18px/1.6 Nunito,sans-serif}.ds-entry-field::placeholder{color:#68715e;opacity:1}.ds-entry-field:hover,.ds-entry-field:active{border-color:#99ad8e}.ds-entry-field:focus-visible{outline:3px solid #9d513f;outline-offset:4px}@media(max-width:800px){.ds-entry-label{font-size:16px}.ds-entry-field{min-height:51px}}"
+      "description": "Native animal-name input and five-topic selector at the explicit naming step; both reuse the entry-field token and remain 55px minimum height on mobile.",
+      "html": "<div class=\"ds-entry-naming\"><label for=\"ds-animal-name\">Tên bạn thú</label><input id=\"ds-animal-name\" class=\"ds-entry-field\" autocomplete=\"off\" maxlength=\"28\" placeholder=\"Ví dụ: Bắp, Nắng, Bông…\"><label for=\"ds-story-topic\">Bé muốn khám phá điều gì?</label><select id=\"ds-story-topic\" class=\"ds-entry-field\" aria-describedby=\"ds-topic-help\"><option>Tử tế và sẻ chia</option><option>Dũng cảm thử điều mới</option><option>Tò mò và khám phá</option><option>Sáng tạo cùng bạn</option><option>Kiên trì từng bước</option></select><p class=\"ds-entry-help\" id=\"ds-topic-help\">Mỗi chủ đề mở ra một chuyến phiêu lưu mới.</p></div>",
+      "css": ".ds-entry-naming{color:#183c2a;font:400 16px/1.6 Nunito,sans-serif}.ds-entry-naming>label{display:block;margin-bottom:9px;font:800 17px/1.5 Nunito,sans-serif}.ds-entry-field{box-sizing:border-box;display:block;width:100%;min-height:55px;padding:12px 16px;border:1.5px solid #99ad8e;border-radius:12px;background:transparent;color:#183c2a;caret-color:#183c2a;font:400 18px/1.6 Nunito,sans-serif}.ds-entry-naming>input{margin-bottom:22px}.ds-entry-field::placeholder{color:#68715e;opacity:1}.ds-entry-field:hover,.ds-entry-field:active{border-color:#99ad8e}.ds-entry-field:focus-visible{outline:3px solid #9d513f;outline-offset:4px}.ds-entry-field:disabled{opacity:.65}.ds-entry-help{color:#53614e;font-size:14px;line-height:1.55;margin:10px 0 22px}"
     },
     {
       "name": "Entry age choices",
@@ -616,9 +621,9 @@
   ],
   "narrative": {
     "northStar": "A small living story stage",
-    "overview": "Original matte-clay animal friends inhabit a warm, layered picture-book world. Soft sculpted volumes, expressive faces and tactile accessories carry the magic; quiet paper surfaces, woodland ink and generous reading text make the experience approachable for children aged 5–7. The approved R2 direction became the integrated R3 foundation on 11 December 2026. The subsequent authorized photo-to-book entry extends that world with a golden main action; it preserves the garden and reader rather than replacing their established tokens.\n\nThe garden and reader let the artwork lead. The independent entry uses the same original materials around native profile and photo controls, with a static illustrated garden and actual job artifacts in processing states. Family preferences and technical evidence use calmer task-oriented structure. Controls remain recognizable and semantic. The product's confirmed rejection of generic SaaS presentation, excessive cards, glassmorphism and meaningless motion applies here; legitimate book covers and adult form containers still have a purpose.\n\nAuthority: [PRODUCT.md](PRODUCT.md), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual [entry styles](frontend/src/entry.css) and R3 styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. This record does not claim finished production art for every page: the registered Bobo/Pip story has full layered scenes on pages 4 and 6; its other six pages have labeled contextual portraits. The entry plate is generated static presentation art with [provenance](frontend/public/art/entry/provenance.json), separate from a child's generated character. No child usability study, lip-sync certification or live AI quality result follows from this visual record.",
+    "overview": "Original animal friends inhabit a warm, dimensional picture-book world. Soft sculpted volumes, expressive faces and source-faithful identity carry the magic; quiet paper surfaces, woodland ink and generous reading text make the experience approachable for children aged 5–7. The approved matte-clay R2 direction became the integrated R3 foundation on 11 December 2026. The photo-to-book entry extends that world with a golden main action. New generated portraits and scenes follow the 12 December photo-faithful 2.5D contract, while the existing garden, authored reader artwork and their established tokens remain intact.\n\nThe garden and reader let the artwork lead. The independent entry uses the same original materials around native profile and photo controls, with a static illustrated garden and actual job artifacts in processing states. Family preferences and technical evidence use calmer task-oriented structure. Controls remain recognizable and semantic. The product's confirmed rejection of generic SaaS presentation, excessive cards, glassmorphism and meaningless motion applies here; legitimate book covers and adult form containers still have a purpose.\n\nAuthority: [PRODUCT.md](PRODUCT.md), the shared [art-direction contract](config/art-direction.json), [R3 direction](docs/r3/DIRECTION.md), the approved [clay reference](docs/r2/raw/reference-clay.png) and [environment master](docs/r2/raw/environment-master.png), and the actual [entry styles](frontend/src/entry.css) and reader styles/components. The scoped [R2 design record](docs/r2/DESIGN.md) remains historical. At the 11 December R3 milestone, the registered Bobo/Pip story had full layered scenes on pages 4 and 6 and labeled contextual portraits on its other six pages; that authored presentation remains separate from new runtime per-page scene generation. The entry plate is generated static presentation art with [provenance](frontend/public/art/entry/provenance.json), separate from a child's generated character. Implemented image review and scene generation do not establish a completed live book, child usability, lip-sync certification or general model quality.",
     "keyCharacteristics": [
-      "Original matte-clay characters, shared warm light and recognizable accessories.",
+      "Original sculpted characters, shared warm light and source-faithful visual identity.",
       "Independent environment, actor and prop layers with readable story action.",
       "Warm paper, woodland ink and restrained controls.",
       "A scoped golden entry action with clear profile and photo controls.",
@@ -629,7 +634,7 @@
     "rules": [
       {
         "name": "The Identity Color Rule",
-        "body": "Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal. In reference-photo generation, observed coat markings, ears, eyes and visible accessories take precedence over stock visual accessories; canonical species, values, skills and stable IDs remain product contracts.",
+        "body": "Character coats and identifying accessories belong to their source identity. The blue heart scarf, flax belt and coral ribbon in the approved Bobo/Pip artwork do not become universal UI accents or permission to recolor a live animal. In reference-photo generation, the source photo governs visible nose color, facial markings, secondary coat colors, eyes, ears and proportions. Preserve visible accessories only; invent none and infer no hidden features. Canonical species, values, skills and stable IDs remain product contracts.",
         "section": "colors"
       },
       {
@@ -661,7 +666,8 @@
       "**Do** retain large core controls, visible focus, reduced-motion stills and manual reading/navigation.",
       "**Do** label authored demos, contextual portraits and development artwork honestly.",
       "**Do** scope Entry Paper, Entry Forest Ink and Firefly Gold to the photo-to-book entry while retaining the reader/garden tokens.",
-      "**Do** show the actual source photo and job character during transformation, and preserve observed photo identity in personalized books."
+      "**Do** show the actual source photo and job character during transformation, and preserve observed photo identity in personalized books.",
+      "**Do** apply the shared photo-faithful 2.5D contract to new generated art and retain per-page image provenance and checks."
     ],
     "donts": [
       "**Don't** turn garden friends into generic sprite cards or add marketing sections before the entry's profile/photo task.",
@@ -670,7 +676,8 @@
       "**Don't** promote benchmark coordinates, one page's composition or R4 assets into universal rules.",
       "**Don't** run decorative loops or parallax beside reading text.",
       "**Don't** claim eight full production scenes, lip-sync, child-study validation or live AI accuracy from this adoption.",
-      "**Don't** bypass the explicit animal-naming step, automatically reopen a saved job, or present the static entry plate as a generated result for the child's photo."
+      "**Don't** bypass the explicit animal-naming step, automatically reopen a saved job, or present the static entry plate as a generated result for the child's photo.",
+      "**Don't** invent accessories or hidden identity features for a photographed main animal, or present an implemented scene-review path as proof of successful live image quality."
     ]
   }
 }

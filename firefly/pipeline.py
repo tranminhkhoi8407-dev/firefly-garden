@@ -8,18 +8,21 @@ from pathlib import Path
 from filelock import FileLock
 from PIL import Image
 
-from .art import art_variables, direction
+from .art import direction
 from .audio import Aligner, VoiceProvider, build_audio
-from .character_generation import create_character
+from .character_generation import character_recipe, create_character
 from .config import ROOT, budget_path, world
 from .content import make_story, scan_photo, story_characters, translate_story
 from .demo import fixture_story
-from .models import Appearance, IdentityCheck, Scan, Story
+from .models import Appearance, Scan, Story
 from .personalization import personalize
-from .providers import ImageProvider, TextProvider, prompt
+from .providers import ImageProvider, TextProvider
 from .render import render_viewer
 from .scan import inspect_appearance, refine_scan
+from .scenes import create_scene, scene_instruction, scene_plan, supporting_portrait
+from .sprites import create_animation
 from .storage import Budget, Checkpoints, EventLog, digest, now, write_json
+from .topics import topic_for
 
 
 class Stopped(RuntimeError):
@@ -50,60 +53,6 @@ def fixture_scan(path: Path, data: dict) -> Scan:
         ambiguous_color=record.get("ambiguous_color", False),
         bbox=[],
     )
-
-
-def create_animation(scan, main, story, images, text, folder):
-    contexts = [
-        {"page": p.number, "pose": p.pose, "expression": p.expression}
-        for p in [story.pages[0], story.pages[2], story.pages[4], story.pages[7]]
-    ]
-    instruction = prompt(
-        "sprite",
-        species=scan.species,
-        color=scan.color,
-        visual=main["visual"],
-        contexts=contexts,
-        **art_variables(True),
-    )
-    (folder / "sprites.prompt.txt").write_text(instruction, encoding="utf-8")
-    sprite = folder / "sprites.png"
-    metadata = images.generate(instruction, sprite, folder / "character.png")
-    check = text.generate(
-        prompt("identity", species=scan.species, color=scan.color, visual=main["visual"], contexts=contexts),
-        IdentityCheck,
-        "sprite_identity",
-        [folder / "character.png", sprite],
-    )
-    write_json(folder / "sprites-check.json", check.model_dump())
-    write_json(
-        folder / "sprites-meta.json",
-        {
-            **metadata,
-            "contexts": contexts,
-            "method": "Reference image editing plus visual review; frames are not claimed identical merely because a seed is fixed.",
-        },
-    )
-    if not all(
-        [
-            check.passed,
-            check.frame_count == 4,
-            check.species_matches,
-            check.color_matches,
-            check.consistent_features,
-            check.poses_match_context,
-        ]
-    ):
-        raise ValueError("Sprite failed measured identity/context review; see sprites-check.json")
-    with Image.open(sprite) as src:
-        width = src.width // 4
-        frames = [src.crop((i * width, 0, (i + 1) * width, src.height)).convert("RGB") for i in range(4)]
-        frames[0].save(
-            folder / "character.gif",
-            save_all=True,
-            append_images=frames[1:],
-            duration=[650, 650, 650, 900],
-            loop=0,
-        )
 
 
 def run_photo(
@@ -164,13 +113,19 @@ def run_photo(
         with Image.open(path) as im:
             im.verify()
         input_copy = folder / "input.jpg"
-        if not input_copy.exists():
+        input_record = folder / "input-source.json"
+        if (
+            not input_copy.exists()
+            or not input_record.exists()
+            or json.loads(input_record.read_text())["sha256"] != sha
+        ):
             from PIL import ImageOps
 
             with Image.open(path) as im:
                 im = ImageOps.exif_transpose(im).convert("RGB")
                 im.thumbnail((1600, 1600))
                 im.save(input_copy, "JPEG", quality=90)
+            write_json(input_record, {"sha256": sha})
         scan_key = digest(
             {
                 "input": sha,
@@ -207,19 +162,29 @@ def run_photo(
         if uses_reference:
 
             def appearance_action():
-                observed = inspect_appearance(input_copy, scan, text)
-                write_json(folder / "appearance.json", observed.model_dump())
+                cached = output / ".cache/appearance" / appearance_key
+                cached.mkdir(parents=True, exist_ok=True)
+                with FileLock(str(cached / "cache.lock")):
+                    cp = Checkpoints(cached, config)
+                    if not cp.valid("appearance", appearance_key):
+                        observed = inspect_appearance(input_copy, scan, text)
+                        write_json(cached / "appearance.json", observed.model_dump())
+                        cp.finish("appearance", appearance_key, [cached / "appearance.json"])
+                    else:
+                        log.event("appearance", "shared_cache_hit")
+                    shutil.copy2(cached / "appearance.json", folder / "appearance.json")
 
+            appearance_key = digest(
+                {
+                    "input": sha,
+                    "scan": scan.model_dump(),
+                    "text": config["text"],
+                    "prompt": prompt_hash("appearance"),
+                }
+            )
             stage(
                 "appearance",
-                digest(
-                    {
-                        "input": sha,
-                        "scan": scan.model_dump(),
-                        "text": config["text"],
-                        "prompt": prompt_hash("appearance"),
-                    }
-                ),
+                appearance_key,
                 appearance_action,
                 [folder / "appearance.json"],
             )
@@ -244,6 +209,11 @@ def run_photo(
                 write_json(folder / "status.json", state)
                 return state
 
+        requested_topic = (personalization or {}).get("topic_id") or config.get("story_topic")
+        if requested_topic:
+            data["story_theme"] = topic_for(
+                requested_topic, instance_id or sha, [a["id"] for a in data["areas"]]
+            )
         main, support = story_characters(scan, data, sha)
         if appearance:
             # Photo observations override stock ears/markings/accessories for this book.
@@ -264,16 +234,52 @@ def run_photo(
                     },
                 )
             else:
-                create_character(
-                    scan,
-                    main,
-                    images,
-                    text,
-                    folder,
-                    config,
-                    input_copy if config.get("reference_photo") else None,
-                    appearance,
-                )
+                cached = output / ".cache/characters" / char_key
+                reference = input_copy if config.get("reference_photo") else None
+                _, generation_key = character_recipe(scan, main, config, reference, appearance)
+                # Re-audit an unchanged candidate after a checker update without buying another image.
+                if cached.parent.exists():
+                    for old in cached.parent.glob("*/character-meta.json"):
+                        try:
+                            saved = json.loads(old.read_text(encoding="utf8"))
+                            candidate = old.parent / "character.png"
+                            if (
+                                saved.get("generation_key") == generation_key
+                                and candidate.exists()
+                                and saved.get("sha256") == digest(candidate.read_bytes())
+                            ):
+                                cached = old.parent
+                                break
+                        except (ValueError, OSError):
+                            continue
+                cached.mkdir(parents=True, exist_ok=True)
+                names = [
+                    "character.png",
+                    "character-meta.json",
+                    "character-check.json",
+                    "character.prompt.txt",
+                ]
+                with FileLock(str(cached / "cache.lock")):
+                    cp = Checkpoints(cached, config)
+                    try:
+                        if not cp.valid("character", char_key):
+                            create_character(
+                                scan,
+                                main,
+                                images,
+                                text,
+                                cached,
+                                config,
+                                input_copy if config.get("reference_photo") else None,
+                                appearance,
+                            )
+                            cp.finish("character", char_key, [cached / name for name in names])
+                        else:
+                            log.event("character", "shared_cache_hit")
+                    finally:
+                        for name in names:
+                            if (cached / name).exists():
+                                shutil.copy2(cached / name, folder / name)
 
         char_key = digest(
             {
@@ -349,6 +355,8 @@ def run_photo(
             ),
         )
         stories = {"en": Story.model_validate_json((folder / "stories/en.json").read_text(encoding="utf-8"))}
+        # Authored fixtures retain their actual cast even when a topic is selected for UX testing.
+        support = next(c for c in data["characters"] if c["id"] == stories["en"].supporting_id)
         for lang in config["languages"]:
             if lang == "en":
                 continue
@@ -397,6 +405,9 @@ def run_photo(
                     "config": config["image"],
                     "text": config["text"],
                     "prompts": prompt_hash("sprite", "identity"),
+                    "art_direction": direction(),
+                    "animation_image": config.get("animation_image"),
+                    "implementation": digest((ROOT / "firefly/sprites.py").read_bytes()),
                 }
             )
             stage(
@@ -411,26 +422,58 @@ def run_photo(
                     folder / "sprites.prompt.txt",
                 ],
             )
-        illustration_prompts = {str(p.number): p.illustration_prompt for p in stories["en"].pages}
+        plan = scene_plan(stories["en"], data)
+        write_json(folder / "scene-plan.json", plan)
+        illustration_prompts = {
+            str(p.number): scene_instruction(p, stories["en"], main, support, data)
+            for p in stories["en"].pages
+        }
         write_json(folder / "illustration-prompts.json", illustration_prompts)
         illustrations = {}
+        supporting_file = f"cast/{support['id']}/character.png"
         if config["bonuses"]["illustrations"] and config["mode"] == "live":
+            support_key = digest(
+                {
+                    "actor": support,
+                    "art": direction(),
+                    "image": config["image"],
+                    "critic": config["text"],
+                    "code": digest((ROOT / "firefly/scenes.py").read_bytes()),
+                }
+            )
+            stage(
+                "supporting_character",
+                support_key,
+                lambda: supporting_portrait(support, images, text, config, output / ".cache/cast", folder),
+                lambda: list((folder / "cast" / support["id"]).glob("*")),
+            )
             for page in stories["en"].pages:
                 dest = folder / f"illustrations/page-{page.number}.png"
                 key = digest(
                     {
-                        "prompt": page.illustration_prompt,
-                        "reference": digest((folder / "character.png").read_bytes()),
-                        "config": config["image"],
+                        "prompt": illustration_prompts[str(page.number)],
+                        "art": direction(),
+                        "references": [
+                            digest((folder / f).read_bytes()) for f in ["character.png", supporting_file]
+                        ],
+                        "image": config["image"],
+                        "critic": config["text"],
+                        "scene_image": config.get("scene_image"),
+                        "code": digest((ROOT / "firefly/scenes.py").read_bytes()),
                     }
                 )
                 stage(
                     f"illustration_{page.number}",
                     key,
-                    lambda p=page, d=dest: images.generate(
-                        p.illustration_prompt, d, folder / "character.png"
+                    lambda p=page: create_scene(
+                        p, stories["en"], main, support, data, images, text, config, folder, supporting_file
                     ),
-                    [dest],
+                    [
+                        dest,
+                        dest.with_suffix(".meta.json"),
+                        dest.with_suffix(".check.json"),
+                        dest.with_suffix(".prompt.txt"),
+                    ],
                 )
                 illustrations[str(page.number)] = dest.relative_to(folder).as_posix()
         audio_key = digest(
@@ -565,6 +608,11 @@ def run_photo(
             "budget": budget.summary(),
             "personalization": personalization or {},
             "world_file": "world.used.json",
+            "topic": data.get("story_theme"),
+            "scene_plan_file": "scene-plan.json",
+            "supporting_character_file": supporting_file
+            if config["bonuses"]["illustrations"] and config["mode"] == "live"
+            else None,
             "provenance": "live API outputs"
             if config["mode"] == "live"
             else "AUTHORED DEMO — not a scored AI run",

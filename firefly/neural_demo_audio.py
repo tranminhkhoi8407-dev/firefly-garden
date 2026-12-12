@@ -228,6 +228,8 @@ def voice_blocks(story, settings, language, companion=False):
             actor = story.main_id if companion and segment.speaker == "narrator" else segment.speaker
             if actor == "narrator":
                 voice, delivery = settings["voices"][language], ""
+            elif actor == story.main_id and not companion:
+                voice, delivery = settings["voices"][language], ""
             elif actor in profiles:
                 voice, delivery = profiles[actor]["openai_voice"], profiles[actor]["delivery"]
             else:

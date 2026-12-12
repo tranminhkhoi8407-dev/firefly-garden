@@ -3,7 +3,7 @@
 - OpenAI ChatGPT / Codex: requirements analysis, implementation assistance, debugging, tests, copy and documentation. Repository commits identify AI-assisted work. The candidate must review and be able to explain the code.
 - Built-in OpenAI image generation: original static product artwork (not evidence of the runtime image API). Prompts and asset provenance are retained in `docs/ART.md`.
 - Configured OpenAI Responses API: live species/color analysis, outline, story, review, repair, translation and back-translation. Exact model and usage retained per run.
-- Configured Image API: live character and contextual sprite generation; image prompts and parameters retained.
+- Configured Image API: live photo-reference portraits, contextual four-frame pose sheets, supporting-character portraits and two-reference page illustrations; prompts, parameters, failed attempts and visual reviews retained.
 - Configured Realtime API (OpenAI), Azure Speech adapter, or optional Gemini 3.8 TTS adapter (`@google/genai`): live narration from supplied text behind explicit user confirmation and budget caps. Never clones a real person's voice.
 - Optional local faster-whisper: measured word timing/alignment and speech text mismatch detection (upstream Python pipeline).
 - Deterministic demo fixtures: authored multilingual story and static art, explicitly marked `demo`; not an LLM result and not a recognition benchmark.

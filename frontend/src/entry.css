@@ -144,6 +144,7 @@
 }
 .entry-form input:not([type="file"]),
 .entry-naming input,
+.entry-naming select,
 .entry-adult input {
   display: block;
   width: 100%;
@@ -475,6 +476,12 @@
 }
 .entry-naming input {
   margin-bottom: 22px;
+}
+.entry-topic-help {
+  color: var(--entry-soft);
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 10px 0 22px;
 }
 .entry-progress {
   list-style: none;

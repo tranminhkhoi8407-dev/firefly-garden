@@ -92,6 +92,7 @@ export type DemoReadiness = {
 };
 
 export type LibraryBook = {
+  topic?: { id: string; labels: Record<string, string> } | null;
   character_name?: string | null;
   id: string;
   main_id: string;
@@ -163,7 +164,8 @@ export type PerformanceSegment = {
   model: string | null;
   start: number | null;
   end: number | null;
-  timing_source: "unmeasured" | "validated_pcm_concatenation" | "provider_segment_events";
+  timing_source:
+    "unmeasured" | "validated_pcm_concatenation" | "provider_segment_events";
   emotion: string;
   emotion_source: "editorial";
   action: string | null;
@@ -192,6 +194,13 @@ export type Book = {
     main_id: string;
     supporting_id: string;
     character_file: string;
+    scene_plan_file?: string;
+    supporting_character_file?: string | null;
+    topic?: {
+      id: string;
+      labels: Record<string, string>;
+      situation_id: string;
+    } | null;
     animation_file: string | null;
     timing_file?: string | null;
     bonus_failures?: Record<string, string>;

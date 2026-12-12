@@ -34,6 +34,8 @@ def test_photo_reference_survives_naming_without_regenerating_character(tmp_path
     monkeypatch.setenv("FIREFLY_BUDGET_LEDGER", str(tmp_path / "ledger.json"))
     config["bonuses"]["translation_review"] = False
     config["bonuses"]["back_translation"] = False
+    config["bonuses"]["animation"] = False
+    config["bonuses"]["illustrations"] = False
     photo = tmp_path / "my-dog.png"
     Image.new("RGB", (32, 32), "yellow").save(photo)
     calls = {"image": 0, "story": 0}

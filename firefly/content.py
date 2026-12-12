@@ -5,11 +5,12 @@ import shutil
 import uuid
 from pathlib import Path
 
+from .art import art_variables
 from .config import character
-from .models import BackTranslation, Issue, Outline, Page, Review, Scan, Story
+from .models import BackTranslation, Issue, Outline, Page, Review, Scan, Story, StoryReview
 from .providers import TextProvider, prompt
 from .storage import write_json
-from .validation import validate_story
+from .validation import validate_evidence, validate_story
 
 
 def scan_photo(path: Path, provider: TextProvider, world: dict, threshold: float) -> Scan:
@@ -40,7 +41,10 @@ def scan_photo(path: Path, provider: TextProvider, world: dict, threshold: float
 def story_characters(scan: Scan, world: dict, input_hash: str) -> tuple[dict, dict]:
     main = next(c for c in world["characters"] if c["role"] == "main" and c["species"] == scan.species)
     supports = [c for c in world["characters"] if c["role"] == "supporting"]
-    support = supports[int(input_hash[:8], 16) % len(supports)]
+    requested = world.get("story_theme", {}).get("supporting_id")
+    support = next(
+        (c for c in supports if c["id"] == requested), supports[int(input_hash[:8], 16) % len(supports)]
+    )
     return main, support
 
 
@@ -59,6 +63,7 @@ def checked_story(
         archive.mkdir(parents=True)
         for file in previous:
             shutil.copy2(file, archive / file.name)
+            file.unlink()
     # A translation may initially contain a wrong identity. Its repair target is
     # the English source, not the erroneous first translation.
     expected = source or story
@@ -127,8 +132,23 @@ def checked_story(
                 areas=world["areas"],
             )
         )
-        review = provider.generate(instruction, Review, f"review_{story.language}_{round_no}")
-        issues = deterministic + review.issues
+        evidence_required = source is None and bool(world.get("story_theme"))
+        if evidence_required:
+            instruction += (
+                "\nReturn skill_evidence for BOTH characters: character_id, page, segment_id of the actual "
+                "prose showing that skill, and its useful effect on the problem. Do not cite a slogan alone. "
+                "Return move_evidence for EVERY area change: page (destination page), source_page (the "
+                "page containing the explanation, which may be an earlier plan), segment_id of prose "
+                "explaining the reason, reason_is_explicit. Never invent evidence from metadata; missing "
+                "evidence must produce an issue. A reason already stated on an earlier page is valid. Topic: "
+                + str(world["story_theme"])
+            )
+        review = provider.generate(
+            instruction, StoryReview if evidence_required else Review, f"review_{story.language}_{round_no}"
+        )
+        issues = (
+            deterministic + review.issues + (validate_evidence(story, review) if evidence_required else [])
+        )
         # An internally contradictory critic never silently passes.
         passed = not issues and review.passed
         evidence = {
@@ -138,6 +158,18 @@ def checked_story(
             "semantic_review": review.model_dump(),
             "kind": "live_review",
         }
+        if evidence_required:
+            segments = {s.id: s.text for p in story.pages for s in p.segments}
+            evidence["prose_citations"] = {
+                "skills": [
+                    {**e.model_dump(), "source_text": segments.get(e.segment_id)}
+                    for e in review.skill_evidence
+                ],
+                "moves": [
+                    {**e.model_dump(), "source_text": segments.get(e.segment_id)}
+                    for e in review.move_evidence
+                ],
+            }
         write_json(folder / f"review-{round_no}.json", evidence)
         if passed:
             write_json(
@@ -207,6 +239,8 @@ def make_story(
         species=scan.species,
         color=scan.color,
         reader_age=world.get("reader", {}).get("age", 6),
+        theme=world.get("story_theme", {"purpose": "Cooperation through the two configured skills"}),
+        style=art_variables(True)["style"],
         identity={
             "main_id": main["id"],
             "supporting_id": support["id"],
@@ -215,9 +249,29 @@ def make_story(
             "color": scan.color,
         },
     )
+    route = world.get("story_theme", {}).get("page_areas")
+    if route:
+        common["areas"] = [a for a in world["areas"] if a["id"] in route]
     outline = provider.generate(
         prompt("outline", location=world["location"]["en"], **common), Outline, "outline_api"
     )
+    if route:
+        for attempt in range(config["max_repairs"] + 1):
+            valid = [p.number for p in outline.pages] == list(range(1, 9)) and [
+                p.area_id for p in outline.pages
+            ] == route
+            write_json(folder / f"outline-attempt-{attempt}.json", outline.model_dump())
+            if valid:
+                break
+            if attempt == config["max_repairs"]:
+                raise ValueError("Outline did not follow the configured eight-scene route")
+            outline = provider.generate(
+                prompt("outline", location=world["location"]["en"], **common)
+                + "\nRepair this outline; follow page_areas EXACTLY while keeping a coherent story: "
+                + outline.model_dump_json(),
+                Outline,
+                f"outline_repair_{attempt + 1}",
+            )
     write_json(folder / "outline.json", outline.model_dump())
     story = provider.generate(prompt("story", outline=outline.model_dump(), **common), Story, "story_api")
     if (story.main_id, story.supporting_id, story.species, story.color, story.language) != (

@@ -13,7 +13,7 @@ Requires **Node.js 22.12+ within version 22, or Node.js 24+**, with npm. This ch
 Open PowerShell in the repository root (the folder containing `server.ts` and `package.json`):
 
 ```powershell
-cd C:\Users\Admin\Desktop\game
+cd C:\Users\Admin\Desktop\Tran-Minh-Khoi
 npm ci
 npm run dev
 ```
@@ -22,7 +22,9 @@ Open **http://localhost:3000**. Keep the terminal running. Stop the server with 
 
 The Express server serves both the API and Vite frontend on the same port. Install dependencies at the **repository root**, not inside `frontend/`. The root `package-lock.json` records the current complete app dependencies; `frontend/package-lock.json` and `bun.lock` are older import artifacts.
 
-The first screen is a standalone landing, separate from the garden/reader header. Enter the child's name and age, choose/capture an animal photo, then select **Tạo bạn thú của bé**. New live work requires the worker and key described below. The generated character appears before the animal-name form; naming continues the same job into story, translation and page audio. Returning visitors see their remembered profile and a read-again action.
+The first screen is a standalone landing, separate from the garden/reader header. Enter the child's name and age, choose/capture an animal photo, then select **Tạo bạn thú của bé**. New live work requires the worker and key described below. The generated character appears before the animal-name and topic form. Naming continues the same job into story, translations, scene illustrations and page audio. Returning visitors see their remembered profile and a read-again action. Completed jobs no longer leave a misleading resume button; interrupted work remains resumable.
+
+Choose kindness, courage, curiosity, creativity or perseverance. Each new book has a stable premise, exactly two characters and eight scenes across two or three areas. **Một chuyến phiêu lưu mới với bạn ấy** reuses the same source and validated portrait, remembers the animal's name and allows a new topic. It creates a new book without replacing the old one.
 
 The main submission repository also contains [three packaged live runs](docs/RESULTS.md) with their original evidence. The current web flow has a separate [one-photo personalized pilot](docs/evidence/live-pilot/README.md).
 
@@ -99,14 +101,16 @@ python scripts/setup_worker.py
 
 This creates `.venv` if needed, installs pinned runtime/CPU YOLO packages and downloads weights into `outputs/.cache/models/`. It makes no paid API call. Doctor still reports a missing key until you set `OPENAI_API_KEY` locally. `npm run dev` remains the web launch command.
 
-New web journeys use `config/web.json`: local YOLO, reference-photo appearance review, OpenAI image editing, bounded story/translation review, and cached EN/VI page audio. The worker pauses after character generation so the child can name the animal. `/api/journeys/capabilities` checks prerequisites without paid requests.
+New web journeys use `config/web.json`: local YOLO plus reference-photo appearance review, OpenAI image editing, bounded story/translation review, four story-driven pose frames, eight two-reference scene illustrations, and cached EN/VI page audio. New portraits and scenes use soft 2.5D book art; visible nose, coat patches and ear details come from the photo. Invented main-animal accessories fail review. The worker pauses after character generation so the child can name the animal and choose a topic. `/api/journeys/capabilities` checks prerequisites without paid requests. [Identity and scene pipeline](docs/IMAGE-PIPELINE.md) explains checks, cache reuse and limits.
+
+This fuller profile makes more image calls than the earlier pilot. All jobs share the existing estimated $4 application ceiling. A failed identity/scene check stops after bounded repairs and preserves its files for review. Restart the Node server after pulling backend changes; `tsx server.ts` does not watch the server automatically.
 
 The startup log's `mode: demo` describes the prepared-book service. New photo journeys independently use the live web profile unless `FIREFLY_JOURNEY_CONFIG` selects a demo profile; check the adult setup panel for that journey capability.
 
 The full CLI uses the same pipeline without the interactive naming pause:
 
 ```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/web.json --output outputs/live
+.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/web.json --topic curiosity --output outputs/live
 ```
 
 A user-authorized one-photo live pilot completed with the animal named Bắp, four eight-page story languages and 16 EN/VI recordings. Its shared application estimate including debugging/retries was about **$0.55**; this is not an expected per-book price or a provider invoice. See [actual evidence and samples](docs/evidence/live-pilot/verification.json) and [limits](docs/FLOW-REBUILD.md). No live three-photo batch or full-bonus evaluation was run.
@@ -134,7 +138,7 @@ Then run in another terminal:
 .venv\Scripts\python.exe scripts/check_flow.py --url http://localhost:8140
 ```
 
-The script refuses live profiles. It checks desktop/mobile entry, camera capture, upload, naming, actual eSpeak playback/pause, own-book imagery, locale changes, unknown rejection and the returning profile. Screenshots/report go to the OS temp folder. Browser plugin was unavailable, so the check uses installed Edge via Playwright. Stop the review server, then remove `FIREFLY_JOURNEY_CONFIG`, `FIREFLY_OUTPUT` and `PORT` from that terminal to restore defaults.
+The script refuses live profiles. It checks desktop/mobile entry, camera capture, upload, naming/topics, actual eSpeak playback/pause, own-book imagery, locale changes, unknown rejection, the returning profile, another adventure, and recovery from transient topic/saved-job lookup failures. Screenshots/report go to the OS temp folder. Browser plugin was unavailable, so the check uses installed Edge via Playwright. Stop the review server, then remove `FIREFLY_JOURNEY_CONFIG`, `FIREFLY_OUTPUT` and `PORT` from that terminal to restore defaults.
 
 For all optional bonus paths, use `config/web-all-bonuses.json` through `FIREFLY_JOURNEY_CONFIG` (or CLI `--config`). First install `requirements-alignment.lock` and run `python -m firefly doctor --config config/web-all-bonuses.json --prepare-alignment`. This can download local alignment weights. It enables four-language audio, measured timing and reference sprites; it can spend more of the shared $4 application ceiling. Try one photo and review identity/pronunciation before any batch. A configured bonus is not proof of live quality or earned points.
 

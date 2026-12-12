@@ -31,6 +31,11 @@ def main():
     run.add_argument("--config", type=Path, default=ROOT / "config/default.json")
     run.add_argument("--output", type=Path, default=ROOT / "outputs/live")
     run.add_argument(
+        "--topic",
+        choices=["kindness", "courage", "curiosity", "creativity", "perseverance"],
+        help="Choose a theme; each input gets a stable varied situation",
+    )
+    run.add_argument(
         "--stop-after", help="Controlled interruption for resume demonstration, e.g. story or translate_vi"
     )
     serve = sub.add_parser("serve", help="Serve the web app and local API")
@@ -78,7 +83,10 @@ def main():
             paths.extend(
                 sorted(f for f in path.iterdir() if f.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"})
             ) if path.is_dir() else paths.append(path)
-        result = run_batch(paths, args.output, load_config(args.config), args.stop_after)
+        config = load_config(args.config)
+        if args.topic:
+            config["story_topic"] = args.topic
+        result = run_batch(paths, args.output, config, args.stop_after)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 2 if result["failed"] or result["interrupted"] else 0
     if args.command == "serve":

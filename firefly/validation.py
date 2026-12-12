@@ -9,6 +9,44 @@ def words(text: str) -> list[str]:
     return re.findall(r"\S+", text)
 
 
+def validate_evidence(story, review):
+    """Verify critic citations exist; their semantic meaning remains a fallible model judgment."""
+    issues = []
+
+    def cited(page, segment_id):
+        return 1 <= page <= len(story.pages) and any(
+            s.id == segment_id and s.text.strip() for s in story.pages[page - 1].segments
+        )
+
+    for cid in [story.main_id, story.supporting_id]:
+        if not any(
+            e.character_id == cid and e.effect.strip() and cited(e.page, e.segment_id)
+            for e in review.skill_evidence
+        ):
+            issues.append(
+                issue(
+                    "skill_evidence", 0, f"No verifiable prose citation for {cid}'s skill and useful effect"
+                )
+            )
+    for index, page in enumerate(story.pages):
+        if index and page.area_id != story.pages[index - 1].area_id:
+            if not any(
+                e.page == page.number
+                and 1 <= e.source_page <= page.number
+                and e.reason_is_explicit
+                and cited(e.source_page, e.segment_id)
+                for e in review.move_evidence
+            ):
+                issues.append(
+                    issue(
+                        "move_evidence",
+                        page.number,
+                        "Cite the exact prose reason for this move; metadata alone is not evidence",
+                    )
+                )
+    return issues
+
+
 def issue(code, page, detail, group="requirements") -> Issue:
     return Issue(code=code, page=page, detail=detail, group=group)
 
@@ -80,6 +118,13 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
             issues.append(issue("part", n, f"Expected {expected[idx]}"))
         if page.area_id not in areas:
             issues.append(issue("area_id", n, "Unknown area"))
+        planned = world.get("story_theme", {}).get("page_areas")
+        if planned and idx < len(planned) and page.area_id != planned[idx]:
+            issues.append(
+                issue(
+                    "story_route", n, f"Keep this page in {planned[idx]} and make the prose/props consistent"
+                )
+            )
         if idx > 0 and page.area_id != story.pages[idx - 1].area_id and not page.move_reason.strip():
             issues.append(issue("move_reason", n, "Area change needs a reason in metadata AND prose"))
         if not page.illustration_prompt.strip() or not page.pose.strip() or not page.expression.strip():
