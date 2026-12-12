@@ -1,63 +1,59 @@
 # Results and reproducibility
 
-> **Which pipeline produced these numbers.** The live scan table used the vision-API scan, the method of the current default profile (`config/submission-lite.json`), which now adds a second appearance review of the photo. The three complete books were generated on 2026-12-11 with earlier story and art prompts (flat watercolor portraits, older slogan rules); `scripts/rebuild_library.py` regenerates them with the current photo-faithful 2.5D pipeline. Update this page after that run.
-
-Latest verification: **2026-12-11, Asia/Bangkok**. Environment: Windows x64, Python 3.12, and Node/Vite with committed dependency lockfiles.
+Latest verification: **2026-12-12, Asia/Bangkok**. Environment: Windows x64, Python 3.12, Node/Vite with committed lockfiles. Paid calls went through the OpenAI-compatible gateway ShopAIKey (`OPENAI_BASE_URL=https://api.shopaikey.com/v1`, `FIREFLY_MODELS=config/models/shopaikey.json`). Paid calls are paused again (`python -m firefly paid off`).
 
 ## What has actually run
 
 | Check | Observed result | Evidence |
 |---|---|---|
-| Python suite | **43 passed**, including optional-stage failure, resume and page-context word alignment | `python -m pytest -q` |
-| Python static checks | Passed | `python -m ruff check firefly tests scripts` |
-| TypeScript + production build | Passed | `npm run build` in `frontend/` |
-| Real browser flow | Passed at 1440px desktop and 390px mobile | [ui-check.json](ui-check.json), [screenshots](screenshots/) |
-| Packaged demo | **5 authored books, 20 story JSON files, 160 decoded page audio files** | [sample-check.json](sample-check.json), `samples/demo/` |
-| Page word counts | **17-24 English words/page**, below the 40-word limit | `scripts/verify_samples.py` |
-| Demo audio length | **1357.19 seconds** across four languages and five books | Recorded eSpeak fixtures; every MP3 decoded successfully |
-| Demo word timing coverage | Minimum **83.33%**, mean **96.41%** across fixture pages | eSpeak word events mapped to original display words |
-| Free preflight | Local Whisper small and base weights available | `python -m firefly doctor --config config/submission.json --prepare-alignment` |
-| Clean checkout setup | Passed from a fresh Git archive with a new virtualenv, new frontend dependencies and no API key. All five books were ready. | [clean-check.json](clean-check.json) |
+| Python suite | **111 passed** (fake providers only, no network) | `python -m pytest -q` |
+| Python static checks | Passed | `ruff check .` |
+| TypeScript + production build | Passed | `npm run lint`, `npm run build` |
+| Node server tests | **4 passed** | `npm test` |
+| Key check (free) | Key accepted; all configured models listed by the gateway | `python -m firefly doctor --check-key` |
 
-[An earlier Whisper base diagnostic](alignment-check.json) mapped **89.47%** of English and **36%** of Vietnamese display words on one eSpeak page per locale. The submission profile uses Whisper small and publishes exact counts of words with measured intervals. Audio cache permits changing the alignment model without paying to synthesize the same speech again.
+## Part A: scan (live, 10 labeled photos)
 
-The browser check performs the user actions: skip intro, choose a friend, wait for the automatic job, listen to a real audio file, observe highlighted words, seek near the end and verify automatic page-two playback, change language and verify pause, finish page eight, see a persisted flower, check mobile overflow and open the adult inspector. It asserts no browser runtime error. Screenshots were visually inspected.
-
-Python tests cover schema requests, usage reconciliation, unknown handling, bounded/redacted retries, story structure, injected review/repair, pronunciation boundaries and measured token mapping, budget reservation, corrupted checkpoint recovery, mixed-input isolation, Realtime PCM/event handling, empty audio rejection, four eSpeak locales, validated uploads and API access/origin controls. The additional live-orchestration contract test traverses scan, character, story, all translation reviews, back-translation, reference sprites, four-language audio and resume with explicit fake providers. It caught a prompt-variable naming collision before any paid run. Shared-ledger checks prevent a separate output folder from resetting the live spending estimate. Provider tests do not prove account access or model quality.
-
-## Live scan and model switch
-
-| Real recognition metric | Result |
+| Metric | Result |
 |---|---|
 | Supported-species accuracy | **8/8** |
 | Color accuracy on known species | **8/8** |
 | Joint species/color accuracy | **8/8** |
-| Unknown rejection rate | **2/2** |
-| API errors | **0/10** |
-| Total scan request latency | **32.234 s** across 10 successful requests |
+| Unknown rejection (two horse photos) | **2/2** |
+| API errors | **0** |
 
-See the [dataset and run evidence](evidence/scan/README.md). The evaluator includes API failures in the denominator when present. The ten labeled photos cover all five colors and species. Both out-of-scope images are horses. A later scan of the same ambiguously colored tortoise returned black instead of the labeled brown, so the first run's score should be treated as a small-set observation. The 0.75 confidence threshold has not been calibrated on a separate set.
+Run on 2026-12-12 with the `config/web.json` scan (local YOLO detector, then a gateway `gpt-5.1` review of identity and color against the photo): [metrics](evidence/scan/metrics-2026-12-12-yolo.json). The earlier vision-API run from 2026-12-11 also scored 8/8, 8/8, 2/2 ([metrics](evidence/scan/metrics.json)). Ten photos is a small set; the 0.75 confidence threshold has not been calibrated on a separate set.
 
-The [alternate config](../config/alternate-text.json) changed the LLM from `gpt-5.4-mini` to `gpt-5.4-nano` without code changes. [A real scan of the rabbit](evidence/model-swap/scan.json) returned rabbit/white and was [stopped after the scan checkpoint](evidence/model-swap/status.json).
+## Three complete books from one command (Parts A, C, D, E)
 
-## Three complete live results
+`python -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg` with the default profile (`config/submission-lite.json` + gateway overlay) reported **completed=3, failed=0** (`outputs/live/run.log`, 20:05–20:45). The cat was then rerun alone after a prompt fix (below); the [batch summary](../samples/live/batch-summary.json) shows that last single-photo run.
 
-Each included output has a real scan, generated image, four-frame context sprite, an eight-page story in EN/VI/FR/ES, eight illustration prompts, three back-translation reports, and 32 genuine OpenAI Realtime page recordings. The fixed toy/main voice is `marin` and supporting dialogue uses `cedar`. The results are playable from the offline app bookshelf after setup, including without API credentials.
+| Book | English words/page | Audio | Words with measured timing | Flags left for a human |
+|---|---|---|---|---|
+| [Rabbit / white](../samples/live/rabbit-white-7183966ba3-live/result.json) | 26–39 | 32 clips, 547.3 s | 1237/1237 | `animation`: the sprite checker reported a nose-color/accessory mismatch that we did not see on the sheet |
+| [Cat / orange](../samples/live/cat-orange-9faf561ee4-live/result.json) | 28–37 | 32 clips, 491.9 s | 1143/1143 | French and Spanish review findings after the repair limit |
+| [Dog / brown](../samples/live/dog-brown-746a342ce5-live/result.json) | 25–40 | 32 clips, 498.0 s | 1100/1100 | French and Vietnamese review findings after the repair limit |
 
-| Input | Art and narration | Outstanding review |
-|---|---|---|
-| Rabbit / white | [Result](../samples/live/rabbit-white-7183966ba3-live/result.json), [sprite check](../samples/live/rabbit-white-7183966ba3-live/sprites-check.json), [log](../samples/live/rabbit-white-7183966ba3-live/events.jsonl) | [French semantic findings](../samples/live/rabbit-white-7183966ba3-live/quality/fr-FR/result.json) |
-| Cat / orange | [Result](../samples/live/cat-orange-9faf561ee4-live/result.json), [sprite check](../samples/live/cat-orange-9faf561ee4-live/sprites-check.json), [log](../samples/live/cat-orange-9faf561ee4-live/events.jsonl) | [Spanish semantic findings](../samples/live/cat-orange-9faf561ee4-live/quality/es-ES/result.json) and [one Spanish word without a measured interval](../samples/live/cat-orange-9faf561ee4-live/timing-check.json) |
-| Dog / brown | [Result](../samples/live/dog-brown-746a342ce5-live/result.json), [sprite check](../samples/live/dog-brown-746a342ce5-live/sprites-check.json), [log](../samples/live/dog-brown-746a342ce5-live/events.jsonl) | [Vietnamese semantic findings](../samples/live/dog-brown-746a342ce5-live/quality/vi/result.json) |
+Each book has a real scan, a photo-faithful portrait, a four-pose sprite sheet, an eight-page English story (beginning, problem, solution, happy ending; areas and skills from the world bible), FR/ES/VI translations with review and back-translation, and narration in all four languages. Word counts follow the validator's count (40 is the cap). The dog's remaining findings are mostly about quotation marks on dialogue lines (that run came before the review prompt stated that dialogue segments carry no quote marks), plus one French verb nuance. The cat's are small fidelity and word-choice notes (an omitted color word on French page 1, shared credit on Spanish page 8). These are left for a human reviewer, not hidden.
 
-Additional live character checks reached the image checkpoint for [yellow duck](evidence/character-coverage/duck-yellow/character-check.json) and [dark-shell turtle](evidence/character-coverage/turtle-scan/character-check.json). These supplement the three full runs. The turtle image follows the color returned by that scan.
+**Voice.** The gateway's speech routes answered 429/504 for this key, so narration uses free Microsoft Edge neural voices (`edge-tts`): one fixed toy voice per language (`en-US-AnaNeural`, `vi-VN-HoaiMyNeural`, `fr-FR-EloiseNeural`, `es-ES-XimenaNeural`) and a second voice only for the supporting character's lines (character-voice bonus). Word timings are the engine's own word-boundary events, mapped onto the displayed words; **3480/3480** lexical words across the 96 clips have a start and end. Edge is a free online service, not an OpenAI TTS model.
 
-The English revisions for Mimi and Bobo passed after [two](../samples/live/rabbit-white-7183966ba3-live/quality/en/result.json) and [one](../samples/live/dog-brown-746a342ce5-live/quality/en/result.json) rounds respectively. All nine translations ran through review and back-translation. Six passed semantic review. Three kept readable drafts with outstanding findings after the repair limit. Readability validation and automated review leave room for human evaluation of translation and pronunciation.
+**Fixes made during the run** (each has a test): the gateway's bursts of HTTP 500 errors get a longer, capped back-off; a translation repair that copied the English source is rejected; a repeated slogan line is removed from the English story; French spaced punctuation no longer lowers timing coverage; reviews run on `gpt-5.1`, because the cheaper checker flagged correct Vietnamese pronouns; the portrait prompt turns a back-view photo toward the viewer and draws exactly one animal (the first cat portrait had no face and its sprite sheet had an invented second kitten).
 
-All **96 published audio clips decoded**. Of **3,490 lexical words**, **3,489** have measured start and end intervals. The Spanish article `El` on the cat's page 5 remains unmatched. The pipeline recovered intervals by decoding the real page waveform with surrounding context when isolated segments were ambiguous. The reader skips unmatched words.
+## Part B: chosen species/color pairs
 
-The live work began with a rabbit pilot, continued with separately checkpointed cat and dog jobs, and then ran **one CLI invocation with all three inputs** from those checkpoints. The final batch reported 3 complete, 0 failed, 0 interrupted and made no new TTS requests. Original checkpoints and audio caches stay in the working output directories. The packaged MP3s are offline review copies with measured timings and decode/hash checks. See the [batch summary](../samples/live/batch-summary.json) and [submission verification](evidence/submission-check.json).
+`python -m firefly character duck:black turtle:white rabbit:orange cat:yellow dog:white --yes` produced five portraits, and all **5/5 passed** the identity check: [contact sheet](evidence/part-b/grid.png), [summary](evidence/part-b/summary.json), one folder per pair with prompt, metadata and check.
 
-The shared ledger increased by about **$1.66 estimated** during the scan, pipeline runs, retries and checks described here. It ended at about **$2.20 estimated cumulative** against the $4 application ceiling. Use the provider dashboard for actual billing.
+## Bookshelf voice, highlighting and friend chat
 
-See [STATUS.md](STATUS.md) for the status of each bonus and [ARCHITECTURE.pdf](ARCHITECTURE.pdf) for the two-page design handoff.
+Every book on the bookshelf now uses the same Edge toy voices: the three live books above, the six authored demo books (earlier voiced with the eSpeak fixture, including the 30-page festival book) and the Bông and Teo 2.5D book (earlier voiced with OpenAI Realtime `marin`/`cedar`, EN/VI only; it now has all four languages). `scripts/revoice_library.py` re-voiced them without changing any story text, wrote engine-measured word timings for every page (no page has an untimed word) and records the previous provider in `revoice-provenance.json`. The free service throttled after several hundred requests; the script waits and resumes from its cache, and swaps recordings only after a whole book succeeded. Demo books remain labeled as authored, not scored AI runs.
+
+The reader highlights the word being spoken from those timings on every animation frame (checked in the browser on the Mimi demo book: the highlighted word followed the narration word by word and was empty only in the pauses between sentences). Tapping either friend starts a two-line chat in every book: the authored demo stage as before, and in generated books both portraits on the area's scenery or round portrait buttons over a scene illustration, using the page's own dialogue lines. The bookshelf filters by animal species.
+
+Scene illustrations (main and supporting friend acting out each page) exist for the Bông and Teo book. `scripts/add_scenes.py` can add them to the three live books without changing their stories; its dry run estimates 8–9 images per book (at most $12.48 for all three with one repair per scene). That paid run has not been made.
+
+## Cost
+
+The gateway's billing endpoint reported **$8.96** used in total on this key by the end of the session (hard limit $20). That includes every development run on the gateway: two rabbit pilot runs, the three-photo batch, the cat rerun, Part B and the Part A scan. The local ledger is a deliberately conservative estimate and reads higher; the provider's billing is authoritative. Two avoidable costs: changing which review steps use the checker model changed the text configuration digest, so the rabbit portrait and sprite were regenerated in the batch; and the cat portrait had to be regenerated after the prompt fix.
+
+See [REQUIREMENTS.md](REQUIREMENTS.md) for the acceptance map of every part and bonus and [ARCHITECTURE.pdf](ARCHITECTURE.pdf) for the design handoff.

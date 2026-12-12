@@ -1,20 +1,190 @@
 {
   "mode": "live",
-  "provider": "openai_realtime",
+  "provider": "edge_tts",
   "pages": [
     {
       "page": 1,
       "language": "en",
       "text": "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
       "spoken_text": "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
-      "file": "audio/en/page-01.wav",
-      "duration": 14.872291666666667,
+      "file": "audio/en/page-01.mp3",
+      "duration": 15.984,
       "voices": [
-        "marin"
+        "en-US-AnaNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "At",
+          "start": 0.109,
+          "end": 0.403,
+          "index": 0
+        },
+        {
+          "word": "Leaf",
+          "start": 0.418,
+          "end": 0.785,
+          "index": 1
+        },
+        {
+          "word": "Gate,",
+          "start": 0.8,
+          "end": 1.212,
+          "index": 2
+        },
+        {
+          "word": "Dog",
+          "start": 1.476,
+          "end": 1.873,
+          "index": 3
+        },
+        {
+          "word": "Bông,",
+          "start": 1.888,
+          "end": 2.329,
+          "index": 4
+        },
+        {
+          "word": "a",
+          "start": 2.682,
+          "end": 2.756,
+          "index": 5
+        },
+        {
+          "word": "fluffy",
+          "start": 2.771,
+          "end": 3.285,
+          "index": 6
+        },
+        {
+          "word": "white-and-gray",
+          "start": 3.3,
+          "end": 4.212,
+          "index": 7
+        },
+        {
+          "word": "dog,",
+          "start": 4.226,
+          "end": 4.682,
+          "index": 8
+        },
+        {
+          "word": "looks",
+          "start": 5.006,
+          "end": 5.388,
+          "index": 9
+        },
+        {
+          "word": "through",
+          "start": 5.403,
+          "end": 5.668,
+          "index": 10
+        },
+        {
+          "word": "broad",
+          "start": 5.682,
+          "end": 6.168,
+          "index": 11
+        },
+        {
+          "word": "leaves.",
+          "start": 6.182,
+          "end": 6.8,
+          "index": 12
+        },
+        {
+          "word": "He",
+          "start": 7.824,
+          "end": 8.088,
+          "index": 13
+        },
+        {
+          "word": "hears",
+          "start": 8.103,
+          "end": 8.574,
+          "index": 14
+        },
+        {
+          "word": "tap-tap",
+          "start": 8.588,
+          "end": 9.368,
+          "index": 15
+        },
+        {
+          "word": "from",
+          "start": 9.382,
+          "end": 9.647,
+          "index": 16
+        },
+        {
+          "word": "the",
+          "start": 9.662,
+          "end": 9.75,
+          "index": 17
+        },
+        {
+          "word": "flower",
+          "start": 9.765,
+          "end": 10.309,
+          "index": 18
+        },
+        {
+          "word": "path,",
+          "start": 10.324,
+          "end": 10.824,
+          "index": 19
+        },
+        {
+          "word": "stops,",
+          "start": 11.162,
+          "end": 11.838,
+          "index": 20
+        },
+        {
+          "word": "and",
+          "start": 12.191,
+          "end": 12.412,
+          "index": 21
+        },
+        {
+          "word": "whispers:",
+          "start": 12.426,
+          "end": 13.206,
+          "index": 22
+        },
+        {
+          "word": "I",
+          "start": 13.574,
+          "end": 13.765,
+          "index": 23
+        },
+        {
+          "word": "am",
+          "start": 13.779,
+          "end": 13.971,
+          "index": 24
+        },
+        {
+          "word": "here",
+          "start": 13.985,
+          "end": 14.324,
+          "index": 25
+        },
+        {
+          "word": "to",
+          "start": 14.338,
+          "end": 14.456,
+          "index": 26
+        },
+        {
+          "word": "help!",
+          "start": 14.471,
+          "end": 14.971,
+          "index": 27
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -22,14 +192,244 @@
       "language": "en",
       "text": "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
       "spoken_text": "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Tay-oh arrives in his tiny vest, and Dog Bông says he still cannot see it.",
-      "file": "audio/en/page-02.wav",
-      "duration": 15.635333333333334,
+      "file": "audio/en/page-02.mp3",
+      "duration": 19.392,
       "voices": [
-        "marin"
+        "en-US-AnaNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "In",
+          "start": 0.109,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "Flower",
+          "start": 0.359,
+          "end": 0.918,
+          "index": 1
+        },
+        {
+          "word": "Meadow,",
+          "start": 0.932,
+          "end": 1.476,
+          "index": 2
+        },
+        {
+          "word": "Dog",
+          "start": 1.771,
+          "end": 2.168,
+          "index": 3
+        },
+        {
+          "word": "Bông",
+          "start": 2.182,
+          "end": 2.609,
+          "index": 4
+        },
+        {
+          "word": "turns",
+          "start": 2.624,
+          "end": 3.094,
+          "index": 5
+        },
+        {
+          "word": "one",
+          "start": 3.109,
+          "end": 3.462,
+          "index": 6
+        },
+        {
+          "word": "ear,",
+          "start": 3.476,
+          "end": 3.829,
+          "index": 7
+        },
+        {
+          "word": "then",
+          "start": 4.182,
+          "end": 4.462,
+          "index": 8
+        },
+        {
+          "word": "the",
+          "start": 4.476,
+          "end": 4.623,
+          "index": 9
+        },
+        {
+          "word": "other.",
+          "start": 4.638,
+          "end": 5.153,
+          "index": 10
+        },
+        {
+          "word": "The",
+          "start": 6.176,
+          "end": 6.368,
+          "index": 11
+        },
+        {
+          "word": "tapping",
+          "start": 6.382,
+          "end": 6.956,
+          "index": 12
+        },
+        {
+          "word": "seems",
+          "start": 6.971,
+          "end": 7.382,
+          "index": 13
+        },
+        {
+          "word": "to",
+          "start": 7.397,
+          "end": 7.544,
+          "index": 14
+        },
+        {
+          "word": "come",
+          "start": 7.559,
+          "end": 7.912,
+          "index": 15
+        },
+        {
+          "word": "from",
+          "start": 7.926,
+          "end": 8.206,
+          "index": 16
+        },
+        {
+          "word": "fallen",
+          "start": 8.221,
+          "end": 8.838,
+          "index": 17
+        },
+        {
+          "word": "leaves",
+          "start": 8.853,
+          "end": 9.309,
+          "index": 18
+        },
+        {
+          "word": "beside",
+          "start": 9.324,
+          "end": 9.897,
+          "index": 19
+        },
+        {
+          "word": "the",
+          "start": 9.912,
+          "end": 10.0,
+          "index": 20
+        },
+        {
+          "word": "stones.",
+          "start": 10.015,
+          "end": 10.779,
+          "index": 21
+        },
+        {
+          "word": "Mouse",
+          "start": 11.794,
+          "end": 12.25,
+          "index": 22
+        },
+        {
+          "word": "Teo",
+          "start": 12.265,
+          "end": 12.735,
+          "index": 23
+        },
+        {
+          "word": "arrives",
+          "start": 12.75,
+          "end": 13.309,
+          "index": 24
+        },
+        {
+          "word": "in",
+          "start": 13.324,
+          "end": 13.471,
+          "index": 25
+        },
+        {
+          "word": "his",
+          "start": 13.485,
+          "end": 13.721,
+          "index": 26
+        },
+        {
+          "word": "tiny",
+          "start": 13.735,
+          "end": 14.206,
+          "index": 27
+        },
+        {
+          "word": "vest,",
+          "start": 14.221,
+          "end": 14.794,
+          "index": 28
+        },
+        {
+          "word": "and",
+          "start": 15.162,
+          "end": 15.353,
+          "index": 29
+        },
+        {
+          "word": "Dog",
+          "start": 15.368,
+          "end": 15.809,
+          "index": 30
+        },
+        {
+          "word": "Bông",
+          "start": 15.824,
+          "end": 16.25,
+          "index": 31
+        },
+        {
+          "word": "says",
+          "start": 16.265,
+          "end": 16.676,
+          "index": 32
+        },
+        {
+          "word": "he",
+          "start": 16.691,
+          "end": 16.853,
+          "index": 33
+        },
+        {
+          "word": "still",
+          "start": 16.868,
+          "end": 17.324,
+          "index": 34
+        },
+        {
+          "word": "cannot",
+          "start": 17.338,
+          "end": 17.809,
+          "index": 35
+        },
+        {
+          "word": "see",
+          "start": 17.824,
+          "end": 18.103,
+          "index": 36
+        },
+        {
+          "word": "it.",
+          "start": 18.118,
+          "end": 18.368,
+          "index": 37
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -37,15 +437,221 @@
       "language": "en",
       "text": "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!",
       "spoken_text": "Dog Bông asks, “Do you hear it too?” Mouse Tay-oh leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Tay-oh peeks in. Small paws can help!",
-      "file": "audio/en/page-03.wav",
-      "duration": 17.683083333333332,
+      "file": "audio/en/page-03.mp3",
+      "duration": 18.576,
       "voices": [
-        "marin",
-        "cedar"
+        "en-US-AnaNeural",
+        "en-US-AndrewNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Dog",
+          "start": 0.109,
+          "end": 0.535,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.55,
+          "end": 0.888,
+          "index": 1
+        },
+        {
+          "word": "asks,",
+          "start": 0.903,
+          "end": 1.506,
+          "index": 2
+        },
+        {
+          "word": "“Do",
+          "start": 1.8,
+          "end": 1.918,
+          "index": 3
+        },
+        {
+          "word": "you",
+          "start": 1.932,
+          "end": 2.094,
+          "index": 4
+        },
+        {
+          "word": "hear",
+          "start": 2.109,
+          "end": 2.403,
+          "index": 5
+        },
+        {
+          "word": "it",
+          "start": 2.418,
+          "end": 2.609,
+          "index": 6
+        },
+        {
+          "word": "too?”",
+          "start": 2.624,
+          "end": 3.05,
+          "index": 7
+        },
+        {
+          "word": "Mouse",
+          "start": 4.074,
+          "end": 4.559,
+          "index": 8
+        },
+        {
+          "word": "Teo",
+          "start": 4.574,
+          "end": 5.029,
+          "index": 9
+        },
+        {
+          "word": "leans",
+          "start": 5.044,
+          "end": 5.574,
+          "index": 10
+        },
+        {
+          "word": "close.",
+          "start": 5.588,
+          "end": 6.25,
+          "index": 11
+        },
+        {
+          "word": "Leaves",
+          "start": 7.265,
+          "end": 7.779,
+          "index": 12
+        },
+        {
+          "word": "rustle",
+          "start": 7.794,
+          "end": 8.382,
+          "index": 13
+        },
+        {
+          "word": "over",
+          "start": 8.397,
+          "end": 8.75,
+          "index": 14
+        },
+        {
+          "word": "a",
+          "start": 8.765,
+          "end": 8.824,
+          "index": 15
+        },
+        {
+          "word": "narrow",
+          "start": 8.838,
+          "end": 9.353,
+          "index": 16
+        },
+        {
+          "word": "crack",
+          "start": 9.368,
+          "end": 9.926,
+          "index": 17
+        },
+        {
+          "word": "between",
+          "start": 9.941,
+          "end": 10.441,
+          "index": 18
+        },
+        {
+          "word": "stones,",
+          "start": 10.456,
+          "end": 11.147,
+          "index": 19
+        },
+        {
+          "word": "and",
+          "start": 11.529,
+          "end": 11.735,
+          "index": 20
+        },
+        {
+          "word": "Dog",
+          "start": 11.75,
+          "end": 12.176,
+          "index": 21
+        },
+        {
+          "word": "Bông",
+          "start": 12.191,
+          "end": 12.573,
+          "index": 22
+        },
+        {
+          "word": "keeps",
+          "start": 12.588,
+          "end": 13.0,
+          "index": 23
+        },
+        {
+          "word": "listening",
+          "start": 13.015,
+          "end": 13.706,
+          "index": 24
+        },
+        {
+          "word": "while",
+          "start": 13.721,
+          "end": 14.015,
+          "index": 25
+        },
+        {
+          "word": "Mouse",
+          "start": 14.029,
+          "end": 14.426,
+          "index": 26
+        },
+        {
+          "word": "Teo",
+          "start": 14.441,
+          "end": 14.853,
+          "index": 27
+        },
+        {
+          "word": "peeks",
+          "start": 14.868,
+          "end": 15.324,
+          "index": 28
+        },
+        {
+          "word": "in.",
+          "start": 15.338,
+          "end": 15.691,
+          "index": 29
+        },
+        {
+          "word": "Small",
+          "start": 16.804000000000002,
+          "end": 17.275000000000002,
+          "index": 30
+        },
+        {
+          "word": "paws",
+          "start": 17.289,
+          "end": 17.642,
+          "index": 31
+        },
+        {
+          "word": "can",
+          "start": 17.657,
+          "end": 17.775000000000002,
+          "index": 32
+        },
+        {
+          "word": "help!",
+          "start": 17.789,
+          "end": 18.128,
+          "index": 33
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -53,14 +659,226 @@
       "language": "en",
       "text": "Dog Bông gently pats the ground so they remember the spot. Mouse Teo circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Teo can reach the hidden place.",
       "spoken_text": "Dog Bông gently pats the ground so they remember the spot. Mouse Tay-oh circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Tay-oh can reach the hidden place.",
-      "file": "audio/en/page-04.wav",
-      "duration": 15.393083333333333,
+      "file": "audio/en/page-04.mp3",
+      "duration": 18.264,
       "voices": [
-        "marin"
+        "en-US-AnaNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Dog",
+          "start": 0.109,
+          "end": 0.55,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.565,
+          "end": 0.962,
+          "index": 1
+        },
+        {
+          "word": "gently",
+          "start": 0.976,
+          "end": 1.506,
+          "index": 2
+        },
+        {
+          "word": "pats",
+          "start": 1.521,
+          "end": 2.006,
+          "index": 3
+        },
+        {
+          "word": "the",
+          "start": 2.021,
+          "end": 2.153,
+          "index": 4
+        },
+        {
+          "word": "ground",
+          "start": 2.168,
+          "end": 2.726,
+          "index": 5
+        },
+        {
+          "word": "so",
+          "start": 2.741,
+          "end": 2.932,
+          "index": 6
+        },
+        {
+          "word": "they",
+          "start": 2.947,
+          "end": 3.123,
+          "index": 7
+        },
+        {
+          "word": "remember",
+          "start": 3.138,
+          "end": 3.727,
+          "index": 8
+        },
+        {
+          "word": "the",
+          "start": 3.741,
+          "end": 3.859,
+          "index": 9
+        },
+        {
+          "word": "spot.",
+          "start": 3.874,
+          "end": 4.432,
+          "index": 10
+        },
+        {
+          "word": "Mouse",
+          "start": 5.456,
+          "end": 5.926,
+          "index": 11
+        },
+        {
+          "word": "Teo",
+          "start": 5.941,
+          "end": 6.353,
+          "index": 12
+        },
+        {
+          "word": "circles",
+          "start": 6.368,
+          "end": 7.029,
+          "index": 13
+        },
+        {
+          "word": "the",
+          "start": 7.044,
+          "end": 7.191,
+          "index": 14
+        },
+        {
+          "word": "stones,",
+          "start": 7.206,
+          "end": 7.868,
+          "index": 15
+        },
+        {
+          "word": "studies",
+          "start": 8.206,
+          "end": 8.765,
+          "index": 16
+        },
+        {
+          "word": "the",
+          "start": 8.779,
+          "end": 8.912,
+          "index": 17
+        },
+        {
+          "word": "tiny",
+          "start": 8.926,
+          "end": 9.471,
+          "index": 18
+        },
+        {
+          "word": "opening,",
+          "start": 9.485,
+          "end": 10.074,
+          "index": 19
+        },
+        {
+          "word": "and",
+          "start": 10.441,
+          "end": 10.632,
+          "index": 20
+        },
+        {
+          "word": "Dog",
+          "start": 10.647,
+          "end": 11.059,
+          "index": 21
+        },
+        {
+          "word": "Bông",
+          "start": 11.074,
+          "end": 11.426,
+          "index": 22
+        },
+        {
+          "word": "points",
+          "start": 11.441,
+          "end": 11.882,
+          "index": 23
+        },
+        {
+          "word": "his",
+          "start": 11.897,
+          "end": 12.103,
+          "index": 24
+        },
+        {
+          "word": "nose",
+          "start": 12.118,
+          "end": 12.5,
+          "index": 25
+        },
+        {
+          "word": "again.",
+          "start": 12.515,
+          "end": 13.044,
+          "index": 26
+        },
+        {
+          "word": "Now",
+          "start": 14.059,
+          "end": 14.397,
+          "index": 27
+        },
+        {
+          "word": "Mouse",
+          "start": 14.412,
+          "end": 14.838,
+          "index": 28
+        },
+        {
+          "word": "Teo",
+          "start": 14.853,
+          "end": 15.382,
+          "index": 29
+        },
+        {
+          "word": "can",
+          "start": 15.397,
+          "end": 15.676,
+          "index": 30
+        },
+        {
+          "word": "reach",
+          "start": 15.691,
+          "end": 16.044,
+          "index": 31
+        },
+        {
+          "word": "the",
+          "start": 16.059,
+          "end": 16.176,
+          "index": 32
+        },
+        {
+          "word": "hidden",
+          "start": 16.191,
+          "end": 16.603,
+          "index": 33
+        },
+        {
+          "word": "place.",
+          "start": 16.618,
+          "end": 17.235,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -68,14 +886,226 @@
       "language": "en",
       "text": "Mouse Teo squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Teo pulls it out carefully.",
       "spoken_text": "Mouse Tay-oh squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Tay-oh pulls it out carefully.",
-      "file": "audio/en/page-05.wav",
-      "duration": 15.333333333333334,
+      "file": "audio/en/page-05.mp3",
+      "duration": 18.864,
       "voices": [
-        "marin"
+        "en-US-AnaNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Mouse",
+          "start": 0.109,
+          "end": 0.579,
+          "index": 0
+        },
+        {
+          "word": "Teo",
+          "start": 0.594,
+          "end": 1.065,
+          "index": 1
+        },
+        {
+          "word": "squeezes",
+          "start": 1.079,
+          "end": 1.859,
+          "index": 2
+        },
+        {
+          "word": "through",
+          "start": 1.874,
+          "end": 2.109,
+          "index": 3
+        },
+        {
+          "word": "the",
+          "start": 2.124,
+          "end": 2.241,
+          "index": 4
+        },
+        {
+          "word": "gap.",
+          "start": 2.256,
+          "end": 2.726,
+          "index": 5
+        },
+        {
+          "word": "Inside,",
+          "start": 3.75,
+          "end": 4.515,
+          "index": 6
+        },
+        {
+          "word": "he",
+          "start": 4.897,
+          "end": 5.059,
+          "index": 7
+        },
+        {
+          "word": "finds",
+          "start": 5.074,
+          "end": 5.544,
+          "index": 8
+        },
+        {
+          "word": "a",
+          "start": 5.559,
+          "end": 5.647,
+          "index": 9
+        },
+        {
+          "word": "little",
+          "start": 5.662,
+          "end": 6.044,
+          "index": 10
+        },
+        {
+          "word": "seed",
+          "start": 6.059,
+          "end": 6.5,
+          "index": 11
+        },
+        {
+          "word": "tin",
+          "start": 6.515,
+          "end": 6.985,
+          "index": 12
+        },
+        {
+          "word": "with",
+          "start": 7.0,
+          "end": 7.235,
+          "index": 13
+        },
+        {
+          "word": "a",
+          "start": 7.25,
+          "end": 7.324,
+          "index": 14
+        },
+        {
+          "word": "loose",
+          "start": 7.338,
+          "end": 7.794,
+          "index": 15
+        },
+        {
+          "word": "wooden",
+          "start": 7.809,
+          "end": 8.235,
+          "index": 16
+        },
+        {
+          "word": "bead.",
+          "start": 8.25,
+          "end": 8.691,
+          "index": 17
+        },
+        {
+          "word": "When",
+          "start": 9.706,
+          "end": 9.971,
+          "index": 18
+        },
+        {
+          "word": "the",
+          "start": 9.985,
+          "end": 10.118,
+          "index": 19
+        },
+        {
+          "word": "tin",
+          "start": 10.132,
+          "end": 10.559,
+          "index": 20
+        },
+        {
+          "word": "bumps",
+          "start": 10.574,
+          "end": 11.044,
+          "index": 21
+        },
+        {
+          "word": "the",
+          "start": 11.059,
+          "end": 11.206,
+          "index": 22
+        },
+        {
+          "word": "stone,",
+          "start": 11.221,
+          "end": 11.779,
+          "index": 23
+        },
+        {
+          "word": "it",
+          "start": 12.176,
+          "end": 12.309,
+          "index": 24
+        },
+        {
+          "word": "makes",
+          "start": 12.324,
+          "end": 12.721,
+          "index": 25
+        },
+        {
+          "word": "the",
+          "start": 12.735,
+          "end": 12.882,
+          "index": 26
+        },
+        {
+          "word": "soft",
+          "start": 12.897,
+          "end": 13.471,
+          "index": 27
+        },
+        {
+          "word": "tapping.",
+          "start": 13.485,
+          "end": 14.162,
+          "index": 28
+        },
+        {
+          "word": "Mouse",
+          "start": 15.176,
+          "end": 15.647,
+          "index": 29
+        },
+        {
+          "word": "Teo",
+          "start": 15.662,
+          "end": 16.132,
+          "index": 30
+        },
+        {
+          "word": "pulls",
+          "start": 16.147,
+          "end": 16.603,
+          "index": 31
+        },
+        {
+          "word": "it",
+          "start": 16.618,
+          "end": 16.75,
+          "index": 32
+        },
+        {
+          "word": "out",
+          "start": 16.765,
+          "end": 17.059,
+          "index": 33
+        },
+        {
+          "word": "carefully.",
+          "start": 17.074,
+          "end": 17.853,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -83,14 +1113,226 @@
       "language": "en",
       "text": "Dog Bông listens to the tin once more. When Mouse Teo holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs.",
       "spoken_text": "Dog Bông listens to the tin once more. When Mouse Tay-oh holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs.",
-      "file": "audio/en/page-06.wav",
-      "duration": 13.990583333333333,
+      "file": "audio/en/page-06.mp3",
+      "duration": 17.52,
       "voices": [
-        "marin"
+        "en-US-AnaNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Dog",
+          "start": 0.109,
+          "end": 0.565,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.579,
+          "end": 0.976,
+          "index": 1
+        },
+        {
+          "word": "listens",
+          "start": 0.991,
+          "end": 1.565,
+          "index": 2
+        },
+        {
+          "word": "to",
+          "start": 1.579,
+          "end": 1.726,
+          "index": 3
+        },
+        {
+          "word": "the",
+          "start": 1.741,
+          "end": 1.903,
+          "index": 4
+        },
+        {
+          "word": "tin",
+          "start": 1.918,
+          "end": 2.329,
+          "index": 5
+        },
+        {
+          "word": "once",
+          "start": 2.344,
+          "end": 2.726,
+          "index": 6
+        },
+        {
+          "word": "more.",
+          "start": 2.741,
+          "end": 3.197,
+          "index": 7
+        },
+        {
+          "word": "When",
+          "start": 4.221,
+          "end": 4.515,
+          "index": 8
+        },
+        {
+          "word": "Mouse",
+          "start": 4.529,
+          "end": 4.926,
+          "index": 9
+        },
+        {
+          "word": "Teo",
+          "start": 4.941,
+          "end": 5.441,
+          "index": 10
+        },
+        {
+          "word": "holds",
+          "start": 5.456,
+          "end": 5.897,
+          "index": 11
+        },
+        {
+          "word": "it",
+          "start": 5.912,
+          "end": 6.088,
+          "index": 12
+        },
+        {
+          "word": "still,",
+          "start": 6.103,
+          "end": 6.632,
+          "index": 13
+        },
+        {
+          "word": "the",
+          "start": 6.985,
+          "end": 7.132,
+          "index": 14
+        },
+        {
+          "word": "tapping",
+          "start": 7.147,
+          "end": 7.706,
+          "index": 15
+        },
+        {
+          "word": "stops.",
+          "start": 7.721,
+          "end": 8.456,
+          "index": 16
+        },
+        {
+          "word": "The",
+          "start": 9.471,
+          "end": 9.676,
+          "index": 17
+        },
+        {
+          "word": "loose",
+          "start": 9.691,
+          "end": 10.088,
+          "index": 18
+        },
+        {
+          "word": "bead",
+          "start": 10.103,
+          "end": 10.529,
+          "index": 19
+        },
+        {
+          "word": "made",
+          "start": 10.544,
+          "end": 10.868,
+          "index": 20
+        },
+        {
+          "word": "the",
+          "start": 10.882,
+          "end": 10.985,
+          "index": 21
+        },
+        {
+          "word": "sound,",
+          "start": 11.0,
+          "end": 11.559,
+          "index": 22
+        },
+        {
+          "word": "and",
+          "start": 11.912,
+          "end": 12.103,
+          "index": 23
+        },
+        {
+          "word": "they",
+          "start": 12.118,
+          "end": 12.294,
+          "index": 24
+        },
+        {
+          "word": "must",
+          "start": 12.309,
+          "end": 12.721,
+          "index": 25
+        },
+        {
+          "word": "take",
+          "start": 12.735,
+          "end": 13.059,
+          "index": 26
+        },
+        {
+          "word": "the",
+          "start": 13.074,
+          "end": 13.206,
+          "index": 27
+        },
+        {
+          "word": "tin",
+          "start": 13.221,
+          "end": 13.676,
+          "index": 28
+        },
+        {
+          "word": "to",
+          "start": 13.691,
+          "end": 13.853,
+          "index": 29
+        },
+        {
+          "word": "Lantern",
+          "start": 13.868,
+          "end": 14.485,
+          "index": 30
+        },
+        {
+          "word": "Tree,",
+          "start": 14.5,
+          "end": 14.956,
+          "index": 31
+        },
+        {
+          "word": "where",
+          "start": 15.309,
+          "end": 15.544,
+          "index": 32
+        },
+        {
+          "word": "it",
+          "start": 15.559,
+          "end": 15.721,
+          "index": 33
+        },
+        {
+          "word": "belongs.",
+          "start": 15.735,
+          "end": 16.515,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -98,14 +1340,238 @@
       "language": "en",
       "text": "At Lantern Tree, warm lanterns glow above the reading nook. Dog Bông and Mouse Teo place the seed tin beside the books and look at it in the light. Mouse Teo smiles; the tin is safe now.",
       "spoken_text": "At Lantern Tree, warm lanterns glow above the reading nook. Dog Bông and Mouse Tay-oh place the seed tin beside the books and look at it in the light. Mouse Tay-oh smiles; the tin is safe now.",
-      "file": "audio/en/page-07.wav",
-      "duration": 16.510791666666666,
+      "file": "audio/en/page-07.mp3",
+      "duration": 18.336,
       "voices": [
-        "marin"
+        "en-US-AnaNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "At",
+          "start": 0.107,
+          "end": 0.386,
+          "index": 0
+        },
+        {
+          "word": "Lantern",
+          "start": 0.401,
+          "end": 1.048,
+          "index": 1
+        },
+        {
+          "word": "Tree,",
+          "start": 1.062,
+          "end": 1.533,
+          "index": 2
+        },
+        {
+          "word": "warm",
+          "start": 1.886,
+          "end": 2.298,
+          "index": 3
+        },
+        {
+          "word": "lanterns",
+          "start": 2.312,
+          "end": 3.033,
+          "index": 4
+        },
+        {
+          "word": "glow",
+          "start": 3.048,
+          "end": 3.504,
+          "index": 5
+        },
+        {
+          "word": "above",
+          "start": 3.518,
+          "end": 3.974,
+          "index": 6
+        },
+        {
+          "word": "the",
+          "start": 3.989,
+          "end": 4.136,
+          "index": 7
+        },
+        {
+          "word": "reading",
+          "start": 4.151,
+          "end": 4.636,
+          "index": 8
+        },
+        {
+          "word": "nook.",
+          "start": 4.651,
+          "end": 5.062,
+          "index": 9
+        },
+        {
+          "word": "Dog",
+          "start": 6.088,
+          "end": 6.529,
+          "index": 10
+        },
+        {
+          "word": "Bông",
+          "start": 6.544,
+          "end": 6.971,
+          "index": 11
+        },
+        {
+          "word": "and",
+          "start": 6.985,
+          "end": 7.132,
+          "index": 12
+        },
+        {
+          "word": "Mouse",
+          "start": 7.147,
+          "end": 7.559,
+          "index": 13
+        },
+        {
+          "word": "Teo",
+          "start": 7.574,
+          "end": 7.971,
+          "index": 14
+        },
+        {
+          "word": "place",
+          "start": 7.985,
+          "end": 8.441,
+          "index": 15
+        },
+        {
+          "word": "the",
+          "start": 8.456,
+          "end": 8.603,
+          "index": 16
+        },
+        {
+          "word": "seed",
+          "start": 8.618,
+          "end": 9.044,
+          "index": 17
+        },
+        {
+          "word": "tin",
+          "start": 9.059,
+          "end": 9.529,
+          "index": 18
+        },
+        {
+          "word": "beside",
+          "start": 9.544,
+          "end": 10.059,
+          "index": 19
+        },
+        {
+          "word": "the",
+          "start": 10.074,
+          "end": 10.176,
+          "index": 20
+        },
+        {
+          "word": "books",
+          "start": 10.191,
+          "end": 10.662,
+          "index": 21
+        },
+        {
+          "word": "and",
+          "start": 10.676,
+          "end": 10.985,
+          "index": 22
+        },
+        {
+          "word": "look",
+          "start": 11.0,
+          "end": 11.265,
+          "index": 23
+        },
+        {
+          "word": "at",
+          "start": 11.279,
+          "end": 11.529,
+          "index": 24
+        },
+        {
+          "word": "it",
+          "start": 11.544,
+          "end": 11.706,
+          "index": 25
+        },
+        {
+          "word": "in",
+          "start": 11.721,
+          "end": 11.897,
+          "index": 26
+        },
+        {
+          "word": "the",
+          "start": 11.912,
+          "end": 12.029,
+          "index": 27
+        },
+        {
+          "word": "light.",
+          "start": 12.044,
+          "end": 12.5,
+          "index": 28
+        },
+        {
+          "word": "Mouse",
+          "start": 13.515,
+          "end": 14.0,
+          "index": 29
+        },
+        {
+          "word": "Teo",
+          "start": 14.015,
+          "end": 14.456,
+          "index": 30
+        },
+        {
+          "word": "smiles;",
+          "start": 14.471,
+          "end": 15.235,
+          "index": 31
+        },
+        {
+          "word": "the",
+          "start": 15.574,
+          "end": 15.75,
+          "index": 32
+        },
+        {
+          "word": "tin",
+          "start": 15.765,
+          "end": 16.206,
+          "index": 33
+        },
+        {
+          "word": "is",
+          "start": 16.221,
+          "end": 16.441,
+          "index": 34
+        },
+        {
+          "word": "safe",
+          "start": 16.456,
+          "end": 16.868,
+          "index": 35
+        },
+        {
+          "word": "now.",
+          "start": 16.882,
+          "end": 17.309,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -113,15 +1579,227 @@
       "language": "en",
       "text": "I am here to help! Dog Bông sits beside Mouse Teo under the lanterns and wags his tail. The mystery is solved, the garden is quiet again, and the two friends enjoy their cozy evening.",
       "spoken_text": "I am here to help! Dog Bông sits beside Mouse Tay-oh under the lanterns and wags his tail. The mystery is solved, the garden is quiet again, and the two friends enjoy their cozy evening.",
-      "file": "audio/en/page-08.wav",
-      "duration": 15.907625,
+      "file": "audio/en/page-08.mp3",
+      "duration": 18.24,
       "voices": [
-        "marin",
-        "marin"
+        "en-US-AnaNeural",
+        "en-US-AnaNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "I",
+          "start": 0.107,
+          "end": 0.357,
+          "index": 0
+        },
+        {
+          "word": "am",
+          "start": 0.371,
+          "end": 0.577,
+          "index": 1
+        },
+        {
+          "word": "here",
+          "start": 0.592,
+          "end": 0.96,
+          "index": 2
+        },
+        {
+          "word": "to",
+          "start": 0.974,
+          "end": 1.077,
+          "index": 3
+        },
+        {
+          "word": "help!",
+          "start": 1.092,
+          "end": 1.651,
+          "index": 4
+        },
+        {
+          "word": "Dog",
+          "start": 2.797,
+          "end": 3.2380000000000004,
+          "index": 5
+        },
+        {
+          "word": "Bông",
+          "start": 3.253,
+          "end": 3.6500000000000004,
+          "index": 6
+        },
+        {
+          "word": "sits",
+          "start": 3.664,
+          "end": 4.0760000000000005,
+          "index": 7
+        },
+        {
+          "word": "beside",
+          "start": 4.091,
+          "end": 4.65,
+          "index": 8
+        },
+        {
+          "word": "Mouse",
+          "start": 4.664,
+          "end": 5.091,
+          "index": 9
+        },
+        {
+          "word": "Teo",
+          "start": 5.106,
+          "end": 5.664,
+          "index": 10
+        },
+        {
+          "word": "under",
+          "start": 5.679,
+          "end": 6.032,
+          "index": 11
+        },
+        {
+          "word": "the",
+          "start": 6.047000000000001,
+          "end": 6.194,
+          "index": 12
+        },
+        {
+          "word": "lanterns",
+          "start": 6.209,
+          "end": 7.032,
+          "index": 13
+        },
+        {
+          "word": "and",
+          "start": 7.047000000000001,
+          "end": 7.297000000000001,
+          "index": 14
+        },
+        {
+          "word": "wags",
+          "start": 7.311999999999999,
+          "end": 7.7669999999999995,
+          "index": 15
+        },
+        {
+          "word": "his",
+          "start": 7.782,
+          "end": 8.003,
+          "index": 16
+        },
+        {
+          "word": "tail.",
+          "start": 8.017,
+          "end": 8.517,
+          "index": 17
+        },
+        {
+          "word": "The",
+          "start": 9.541,
+          "end": 9.717,
+          "index": 18
+        },
+        {
+          "word": "mystery",
+          "start": 9.732,
+          "end": 10.438,
+          "index": 19
+        },
+        {
+          "word": "is",
+          "start": 10.453,
+          "end": 10.644,
+          "index": 20
+        },
+        {
+          "word": "solved,",
+          "start": 10.659,
+          "end": 11.291,
+          "index": 21
+        },
+        {
+          "word": "the",
+          "start": 11.644,
+          "end": 11.776,
+          "index": 22
+        },
+        {
+          "word": "garden",
+          "start": 11.791,
+          "end": 12.350000000000001,
+          "index": 23
+        },
+        {
+          "word": "is",
+          "start": 12.364,
+          "end": 12.585,
+          "index": 24
+        },
+        {
+          "word": "quiet",
+          "start": 12.600000000000001,
+          "end": 13.129000000000001,
+          "index": 25
+        },
+        {
+          "word": "again,",
+          "start": 13.144,
+          "end": 13.659,
+          "index": 26
+        },
+        {
+          "word": "and",
+          "start": 14.012,
+          "end": 14.159,
+          "index": 27
+        },
+        {
+          "word": "the",
+          "start": 14.173,
+          "end": 14.306000000000001,
+          "index": 28
+        },
+        {
+          "word": "two",
+          "start": 14.32,
+          "end": 14.629000000000001,
+          "index": 29
+        },
+        {
+          "word": "friends",
+          "start": 14.644,
+          "end": 15.159,
+          "index": 30
+        },
+        {
+          "word": "enjoy",
+          "start": 15.173,
+          "end": 15.732000000000001,
+          "index": 31
+        },
+        {
+          "word": "their",
+          "start": 15.747,
+          "end": 15.997,
+          "index": 32
+        },
+        {
+          "word": "cozy",
+          "start": 16.012,
+          "end": 16.556,
+          "index": 33
+        },
+        {
+          "word": "evening.",
+          "start": 16.57,
+          "end": 17.217,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -129,14 +1807,178 @@
       "language": "vi",
       "text": "Ở Cổng Lá, Chó Bông nhìn qua những chiếc lá lớn. Cậu ấy nghe tap-tap từ lối hoa, dừng lại, và thì thầm: Có mình giúp đây!",
       "spoken_text": "Ở Cổng Lá, Chó Bông nhìn qua những chiếc lá lớn. Cậu ấy nghe tap-tap từ lối hoa, dừng lại, và thì thầm: Có mình giúp đây!",
-      "file": "audio/vi/page-01.wav",
-      "duration": 10.474583333333333,
+      "file": "audio/vi/page-01.mp3",
+      "duration": 11.184,
       "voices": [
-        "marin"
+        "vi-VN-HoaiMyNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Ở",
+          "start": 0.138,
+          "end": 0.329,
+          "index": 0
+        },
+        {
+          "word": "Cổng",
+          "start": 0.329,
+          "end": 0.594,
+          "index": 1
+        },
+        {
+          "word": "Lá,",
+          "start": 0.594,
+          "end": 1.065,
+          "index": 2
+        },
+        {
+          "word": "Chó",
+          "start": 1.285,
+          "end": 1.521,
+          "index": 3
+        },
+        {
+          "word": "Bông",
+          "start": 1.521,
+          "end": 1.741,
+          "index": 4
+        },
+        {
+          "word": "nhìn",
+          "start": 1.741,
+          "end": 2.021,
+          "index": 5
+        },
+        {
+          "word": "qua",
+          "start": 2.021,
+          "end": 2.285,
+          "index": 6
+        },
+        {
+          "word": "những",
+          "start": 2.285,
+          "end": 2.55,
+          "index": 7
+        },
+        {
+          "word": "chiếc",
+          "start": 2.55,
+          "end": 2.844,
+          "index": 8
+        },
+        {
+          "word": "lá",
+          "start": 2.844,
+          "end": 3.079,
+          "index": 9
+        },
+        {
+          "word": "lớn.",
+          "start": 3.079,
+          "end": 3.506,
+          "index": 10
+        },
+        {
+          "word": "Cậu",
+          "start": 4.544,
+          "end": 4.809,
+          "index": 11
+        },
+        {
+          "word": "ấy",
+          "start": 4.809,
+          "end": 5.015,
+          "index": 12
+        },
+        {
+          "word": "nghe",
+          "start": 5.015,
+          "end": 5.294,
+          "index": 13
+        },
+        {
+          "word": "tap-tap",
+          "start": 5.294,
+          "end": 5.824,
+          "index": 14
+        },
+        {
+          "word": "từ",
+          "start": 5.824,
+          "end": 6.059,
+          "index": 15
+        },
+        {
+          "word": "lối",
+          "start": 6.059,
+          "end": 6.309,
+          "index": 16
+        },
+        {
+          "word": "hoa,",
+          "start": 6.309,
+          "end": 6.779,
+          "index": 17
+        },
+        {
+          "word": "dừng",
+          "start": 7.044,
+          "end": 7.309,
+          "index": 18
+        },
+        {
+          "word": "lại,",
+          "start": 7.309,
+          "end": 7.765,
+          "index": 19
+        },
+        {
+          "word": "và",
+          "start": 8.044,
+          "end": 8.279,
+          "index": 20
+        },
+        {
+          "word": "thì",
+          "start": 8.279,
+          "end": 8.515,
+          "index": 21
+        },
+        {
+          "word": "thầm:",
+          "start": 8.515,
+          "end": 8.956,
+          "index": 22
+        },
+        {
+          "word": "Có",
+          "start": 9.162,
+          "end": 9.338,
+          "index": 23
+        },
+        {
+          "word": "mình",
+          "start": 9.338,
+          "end": 9.662,
+          "index": 24
+        },
+        {
+          "word": "giúp",
+          "start": 9.662,
+          "end": 9.868,
+          "index": 25
+        },
+        {
+          "word": "đây!",
+          "start": 9.868,
+          "end": 10.206,
+          "index": 26
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -144,14 +1986,244 @@
       "language": "vi",
       "text": "Ở Bãi Hoa, Chó Bông xoay tai bên này rồi bên kia. Tiếng gõ như đến từ đám lá khô cạnh những phiến đá. Chuột Teo tới với chiếc áo nhỏ, và Chó Bông vẫn chưa thấy gì.",
       "spoken_text": "Ở Bãi Hoa, Chó Bông xoay tai bên này rồi bên kia. Tiếng gõ như đến từ đám lá khô cạnh những phiến đá. Chuột Tê Ô tới với chiếc áo nhỏ, và Chó Bông vẫn chưa thấy gì.",
-      "file": "audio/vi/page-02.wav",
-      "duration": 14.343625,
+      "file": "audio/vi/page-02.mp3",
+      "duration": 14.472,
       "voices": [
-        "marin"
+        "vi-VN-HoaiMyNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Ở",
+          "start": 0.138,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "Bãi",
+          "start": 0.344,
+          "end": 0.609,
+          "index": 1
+        },
+        {
+          "word": "Hoa,",
+          "start": 0.609,
+          "end": 1.065,
+          "index": 2
+        },
+        {
+          "word": "Chó",
+          "start": 1.285,
+          "end": 1.506,
+          "index": 3
+        },
+        {
+          "word": "Bông",
+          "start": 1.506,
+          "end": 1.756,
+          "index": 4
+        },
+        {
+          "word": "xoay",
+          "start": 1.756,
+          "end": 2.021,
+          "index": 5
+        },
+        {
+          "word": "tai",
+          "start": 2.021,
+          "end": 2.241,
+          "index": 6
+        },
+        {
+          "word": "bên",
+          "start": 2.241,
+          "end": 2.447,
+          "index": 7
+        },
+        {
+          "word": "này",
+          "start": 2.447,
+          "end": 2.785,
+          "index": 8
+        },
+        {
+          "word": "rồi",
+          "start": 2.785,
+          "end": 3.094,
+          "index": 9
+        },
+        {
+          "word": "bên",
+          "start": 3.094,
+          "end": 3.344,
+          "index": 10
+        },
+        {
+          "word": "kia.",
+          "start": 3.344,
+          "end": 3.756,
+          "index": 11
+        },
+        {
+          "word": "Tiếng",
+          "start": 4.794,
+          "end": 5.0,
+          "index": 12
+        },
+        {
+          "word": "gõ",
+          "start": 5.0,
+          "end": 5.265,
+          "index": 13
+        },
+        {
+          "word": "như",
+          "start": 5.265,
+          "end": 5.5,
+          "index": 14
+        },
+        {
+          "word": "đến",
+          "start": 5.5,
+          "end": 5.779,
+          "index": 15
+        },
+        {
+          "word": "từ",
+          "start": 5.779,
+          "end": 6.015,
+          "index": 16
+        },
+        {
+          "word": "đám",
+          "start": 6.015,
+          "end": 6.25,
+          "index": 17
+        },
+        {
+          "word": "lá",
+          "start": 6.25,
+          "end": 6.588,
+          "index": 18
+        },
+        {
+          "word": "khô",
+          "start": 6.588,
+          "end": 6.809,
+          "index": 19
+        },
+        {
+          "word": "cạnh",
+          "start": 6.809,
+          "end": 7.103,
+          "index": 20
+        },
+        {
+          "word": "những",
+          "start": 7.103,
+          "end": 7.397,
+          "index": 21
+        },
+        {
+          "word": "phiến",
+          "start": 7.397,
+          "end": 7.676,
+          "index": 22
+        },
+        {
+          "word": "đá.",
+          "start": 7.676,
+          "end": 8.073,
+          "index": 23
+        },
+        {
+          "word": "Chuột",
+          "start": 9.088,
+          "end": 9.294,
+          "index": 24
+        },
+        {
+          "word": "Teo",
+          "start": 9.294,
+          "end": 9.838,
+          "index": 25
+        },
+        {
+          "word": "tới",
+          "start": 9.838,
+          "end": 10.147,
+          "index": 26
+        },
+        {
+          "word": "với",
+          "start": 10.147,
+          "end": 10.426,
+          "index": 27
+        },
+        {
+          "word": "chiếc",
+          "start": 10.426,
+          "end": 10.735,
+          "index": 28
+        },
+        {
+          "word": "áo",
+          "start": 10.735,
+          "end": 10.897,
+          "index": 29
+        },
+        {
+          "word": "nhỏ,",
+          "start": 10.897,
+          "end": 11.382,
+          "index": 30
+        },
+        {
+          "word": "và",
+          "start": 11.618,
+          "end": 11.838,
+          "index": 31
+        },
+        {
+          "word": "Chó",
+          "start": 11.838,
+          "end": 12.074,
+          "index": 32
+        },
+        {
+          "word": "Bông",
+          "start": 12.074,
+          "end": 12.382,
+          "index": 33
+        },
+        {
+          "word": "vẫn",
+          "start": 12.382,
+          "end": 12.632,
+          "index": 34
+        },
+        {
+          "word": "chưa",
+          "start": 12.632,
+          "end": 12.882,
+          "index": 35
+        },
+        {
+          "word": "thấy",
+          "start": 12.882,
+          "end": 13.132,
+          "index": 36
+        },
+        {
+          "word": "gì.",
+          "start": 13.132,
+          "end": 13.485,
+          "index": 37
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -159,15 +2231,263 @@
       "language": "vi",
       "text": "Chó Bông hỏi: “Cậu cũng nghe thấy à?” Chuột Teo cúi sát. Lá xào xạc trên một khe hẹp giữa các phiến đá, và Chó Bông vẫn lắng nghe trong khi Chuột Teo nhìn vào trong. Chân bé cũng giúp được!",
       "spoken_text": "Chó Bông hỏi: “Cậu cũng nghe thấy à?” Chuột Tê Ô cúi sát. Lá xào xạc trên một khe hẹp giữa các phiến đá, và Chó Bông vẫn lắng nghe trong khi Chuột Tê Ô nhìn vào trong. Chân bé cũng giúp được!",
-      "file": "audio/vi/page-03.wav",
-      "duration": 14.799833333333334,
+      "file": "audio/vi/page-03.mp3",
+      "duration": 16.752,
       "voices": [
-        "marin",
-        "cedar"
+        "vi-VN-HoaiMyNeural",
+        "vi-VN-NamMinhNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Chó",
+          "start": 0.153,
+          "end": 0.374,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.374,
+          "end": 0.638,
+          "index": 1
+        },
+        {
+          "word": "hỏi:",
+          "start": 0.638,
+          "end": 1.094,
+          "index": 2
+        },
+        {
+          "word": "“Cậu",
+          "start": 1.506,
+          "end": 1.8,
+          "index": 3
+        },
+        {
+          "word": "cũng",
+          "start": 1.8,
+          "end": 2.035,
+          "index": 4
+        },
+        {
+          "word": "nghe",
+          "start": 2.035,
+          "end": 2.315,
+          "index": 5
+        },
+        {
+          "word": "thấy",
+          "start": 2.315,
+          "end": 2.609,
+          "index": 6
+        },
+        {
+          "word": "à?”",
+          "start": 2.609,
+          "end": 2.947,
+          "index": 7
+        },
+        {
+          "word": "Chuột",
+          "start": 4.191,
+          "end": 4.426,
+          "index": 8
+        },
+        {
+          "word": "Teo",
+          "start": 4.426,
+          "end": 5.029,
+          "index": 9
+        },
+        {
+          "word": "cúi",
+          "start": 5.029,
+          "end": 5.294,
+          "index": 10
+        },
+        {
+          "word": "sát.",
+          "start": 5.294,
+          "end": 5.676,
+          "index": 11
+        },
+        {
+          "word": "Lá",
+          "start": 6.706,
+          "end": 6.897,
+          "index": 12
+        },
+        {
+          "word": "xào",
+          "start": 6.897,
+          "end": 7.132,
+          "index": 13
+        },
+        {
+          "word": "xạc",
+          "start": 7.132,
+          "end": 7.426,
+          "index": 14
+        },
+        {
+          "word": "trên",
+          "start": 7.426,
+          "end": 7.618,
+          "index": 15
+        },
+        {
+          "word": "một",
+          "start": 7.618,
+          "end": 7.838,
+          "index": 16
+        },
+        {
+          "word": "khe",
+          "start": 7.838,
+          "end": 8.029,
+          "index": 17
+        },
+        {
+          "word": "hẹp",
+          "start": 8.029,
+          "end": 8.25,
+          "index": 18
+        },
+        {
+          "word": "giữa",
+          "start": 8.25,
+          "end": 8.5,
+          "index": 19
+        },
+        {
+          "word": "các",
+          "start": 8.5,
+          "end": 8.721,
+          "index": 20
+        },
+        {
+          "word": "phiến",
+          "start": 8.721,
+          "end": 8.971,
+          "index": 21
+        },
+        {
+          "word": "đá,",
+          "start": 8.971,
+          "end": 9.397,
+          "index": 22
+        },
+        {
+          "word": "và",
+          "start": 9.676,
+          "end": 9.868,
+          "index": 23
+        },
+        {
+          "word": "Chó",
+          "start": 9.868,
+          "end": 10.088,
+          "index": 24
+        },
+        {
+          "word": "Bông",
+          "start": 10.088,
+          "end": 10.368,
+          "index": 25
+        },
+        {
+          "word": "vẫn",
+          "start": 10.368,
+          "end": 10.588,
+          "index": 26
+        },
+        {
+          "word": "lắng",
+          "start": 10.588,
+          "end": 10.794,
+          "index": 27
+        },
+        {
+          "word": "nghe",
+          "start": 10.794,
+          "end": 11.132,
+          "index": 28
+        },
+        {
+          "word": "trong",
+          "start": 11.132,
+          "end": 11.353,
+          "index": 29
+        },
+        {
+          "word": "khi",
+          "start": 11.353,
+          "end": 11.529,
+          "index": 30
+        },
+        {
+          "word": "Chuột",
+          "start": 11.529,
+          "end": 11.779,
+          "index": 31
+        },
+        {
+          "word": "Teo",
+          "start": 11.779,
+          "end": 12.265,
+          "index": 32
+        },
+        {
+          "word": "nhìn",
+          "start": 12.265,
+          "end": 12.544,
+          "index": 33
+        },
+        {
+          "word": "vào",
+          "start": 12.544,
+          "end": 12.765,
+          "index": 34
+        },
+        {
+          "word": "trong.",
+          "start": 12.765,
+          "end": 13.132,
+          "index": 35
+        },
+        {
+          "word": "Chân",
+          "start": 14.212,
+          "end": 14.609,
+          "index": 36
+        },
+        {
+          "word": "bé",
+          "start": 14.609,
+          "end": 14.903,
+          "index": 37
+        },
+        {
+          "word": "cũng",
+          "start": 14.903,
+          "end": 15.183,
+          "index": 38
+        },
+        {
+          "word": "giúp",
+          "start": 15.183,
+          "end": 15.418,
+          "index": 39
+        },
+        {
+          "word": "được!",
+          "start": 15.418,
+          "end": 15.756,
+          "index": 40
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -175,14 +2495,232 @@
       "language": "vi",
       "text": "Chó Bông khẽ ấn xuống đất để nhớ chỗ này. Chuột Teo đi quanh các phiến đá, nhìn khe nhỏ, và Chó Bông lại chỉ bằng mũi. Giờ Chuột Teo có thể chạm tới chỗ giấu.",
       "spoken_text": "Chó Bông khẽ ấn xuống đất để nhớ chỗ này. Chuột Tê Ô đi quanh các phiến đá, nhìn khe nhỏ, và Chó Bông lại chỉ bằng mũi. Giờ Chuột Tê Ô có thể chạm tới chỗ giấu.",
-      "file": "audio/vi/page-04.wav",
-      "duration": 12.988541666666666,
+      "file": "audio/vi/page-04.mp3",
+      "duration": 14.112,
       "voices": [
-        "marin"
+        "vi-VN-HoaiMyNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Chó",
+          "start": 0.153,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.344,
+          "end": 0.638,
+          "index": 1
+        },
+        {
+          "word": "khẽ",
+          "start": 0.638,
+          "end": 0.918,
+          "index": 2
+        },
+        {
+          "word": "ấn",
+          "start": 0.918,
+          "end": 1.124,
+          "index": 3
+        },
+        {
+          "word": "xuống",
+          "start": 1.124,
+          "end": 1.403,
+          "index": 4
+        },
+        {
+          "word": "đất",
+          "start": 1.403,
+          "end": 1.668,
+          "index": 5
+        },
+        {
+          "word": "để",
+          "start": 1.668,
+          "end": 1.874,
+          "index": 6
+        },
+        {
+          "word": "nhớ",
+          "start": 1.874,
+          "end": 2.182,
+          "index": 7
+        },
+        {
+          "word": "chỗ",
+          "start": 2.182,
+          "end": 2.447,
+          "index": 8
+        },
+        {
+          "word": "này.",
+          "start": 2.447,
+          "end": 2.8,
+          "index": 9
+        },
+        {
+          "word": "Chuột",
+          "start": 3.824,
+          "end": 4.029,
+          "index": 10
+        },
+        {
+          "word": "Teo",
+          "start": 4.029,
+          "end": 4.574,
+          "index": 11
+        },
+        {
+          "word": "đi",
+          "start": 4.574,
+          "end": 4.75,
+          "index": 12
+        },
+        {
+          "word": "quanh",
+          "start": 4.75,
+          "end": 5.029,
+          "index": 13
+        },
+        {
+          "word": "các",
+          "start": 5.029,
+          "end": 5.221,
+          "index": 14
+        },
+        {
+          "word": "phiến",
+          "start": 5.221,
+          "end": 5.471,
+          "index": 15
+        },
+        {
+          "word": "đá,",
+          "start": 5.471,
+          "end": 5.897,
+          "index": 16
+        },
+        {
+          "word": "nhìn",
+          "start": 6.132,
+          "end": 6.426,
+          "index": 17
+        },
+        {
+          "word": "khe",
+          "start": 6.426,
+          "end": 6.647,
+          "index": 18
+        },
+        {
+          "word": "nhỏ,",
+          "start": 6.647,
+          "end": 7.162,
+          "index": 19
+        },
+        {
+          "word": "và",
+          "start": 7.382,
+          "end": 7.603,
+          "index": 20
+        },
+        {
+          "word": "Chó",
+          "start": 7.603,
+          "end": 7.868,
+          "index": 21
+        },
+        {
+          "word": "Bông",
+          "start": 7.868,
+          "end": 8.118,
+          "index": 22
+        },
+        {
+          "word": "lại",
+          "start": 8.118,
+          "end": 8.397,
+          "index": 23
+        },
+        {
+          "word": "chỉ",
+          "start": 8.397,
+          "end": 8.647,
+          "index": 24
+        },
+        {
+          "word": "bằng",
+          "start": 8.647,
+          "end": 8.882,
+          "index": 25
+        },
+        {
+          "word": "mũi.",
+          "start": 8.882,
+          "end": 9.279,
+          "index": 26
+        },
+        {
+          "word": "Giờ",
+          "start": 10.294,
+          "end": 10.529,
+          "index": 27
+        },
+        {
+          "word": "Chuột",
+          "start": 10.529,
+          "end": 10.779,
+          "index": 28
+        },
+        {
+          "word": "Teo",
+          "start": 10.779,
+          "end": 11.353,
+          "index": 29
+        },
+        {
+          "word": "có",
+          "start": 11.353,
+          "end": 11.544,
+          "index": 30
+        },
+        {
+          "word": "thể",
+          "start": 11.544,
+          "end": 11.809,
+          "index": 31
+        },
+        {
+          "word": "chạm",
+          "start": 11.809,
+          "end": 12.132,
+          "index": 32
+        },
+        {
+          "word": "tới",
+          "start": 12.132,
+          "end": 12.471,
+          "index": 33
+        },
+        {
+          "word": "chỗ",
+          "start": 12.471,
+          "end": 12.721,
+          "index": 34
+        },
+        {
+          "word": "giấu.",
+          "start": 12.721,
+          "end": 13.118,
+          "index": 35
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -190,14 +2728,226 @@
       "language": "vi",
       "text": "Chuột Teo chui qua khe. Bên trong, cậu ấy thấy một hộp hạt nhỏ có hạt gỗ lỏng lẻo. Khi hộp chạm đá, nó phát tiếng gõ nhẹ. Chuột Teo cẩn thận kéo nó ra.",
       "spoken_text": "Chuột Tê Ô chui qua khe. Bên trong, cậu ấy thấy một hộp hạt nhỏ có hạt gỗ lỏng lẻo. Khi hộp chạm đá, nó phát tiếng gõ nhẹ. Chuột Tê Ô cẩn thận kéo nó ra.",
-      "file": "audio/vi/page-05.wav",
-      "duration": 12.624625,
+      "file": "audio/vi/page-05.mp3",
+      "duration": 15.36,
       "voices": [
-        "marin"
+        "vi-VN-HoaiMyNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Chuột",
+          "start": 0.138,
+          "end": 0.359,
+          "index": 0
+        },
+        {
+          "word": "Teo",
+          "start": 0.359,
+          "end": 0.976,
+          "index": 1
+        },
+        {
+          "word": "chui",
+          "start": 0.976,
+          "end": 1.256,
+          "index": 2
+        },
+        {
+          "word": "qua",
+          "start": 1.256,
+          "end": 1.55,
+          "index": 3
+        },
+        {
+          "word": "khe.",
+          "start": 1.55,
+          "end": 1.976,
+          "index": 4
+        },
+        {
+          "word": "Bên",
+          "start": 3.015,
+          "end": 3.221,
+          "index": 5
+        },
+        {
+          "word": "trong,",
+          "start": 3.221,
+          "end": 3.632,
+          "index": 6
+        },
+        {
+          "word": "cậu",
+          "start": 3.882,
+          "end": 4.162,
+          "index": 7
+        },
+        {
+          "word": "ấy",
+          "start": 4.162,
+          "end": 4.338,
+          "index": 8
+        },
+        {
+          "word": "thấy",
+          "start": 4.338,
+          "end": 4.632,
+          "index": 9
+        },
+        {
+          "word": "một",
+          "start": 4.632,
+          "end": 4.868,
+          "index": 10
+        },
+        {
+          "word": "hộp",
+          "start": 4.868,
+          "end": 5.088,
+          "index": 11
+        },
+        {
+          "word": "hạt",
+          "start": 5.088,
+          "end": 5.324,
+          "index": 12
+        },
+        {
+          "word": "nhỏ",
+          "start": 5.324,
+          "end": 5.662,
+          "index": 13
+        },
+        {
+          "word": "có",
+          "start": 5.662,
+          "end": 5.882,
+          "index": 14
+        },
+        {
+          "word": "hạt",
+          "start": 5.882,
+          "end": 6.147,
+          "index": 15
+        },
+        {
+          "word": "gỗ",
+          "start": 6.147,
+          "end": 6.397,
+          "index": 16
+        },
+        {
+          "word": "lỏng",
+          "start": 6.397,
+          "end": 6.691,
+          "index": 17
+        },
+        {
+          "word": "lẻo.",
+          "start": 6.691,
+          "end": 7.147,
+          "index": 18
+        },
+        {
+          "word": "Khi",
+          "start": 8.162,
+          "end": 8.323,
+          "index": 19
+        },
+        {
+          "word": "hộp",
+          "start": 8.324,
+          "end": 8.574,
+          "index": 20
+        },
+        {
+          "word": "chạm",
+          "start": 8.574,
+          "end": 8.853,
+          "index": 21
+        },
+        {
+          "word": "đá,",
+          "start": 8.853,
+          "end": 9.294,
+          "index": 22
+        },
+        {
+          "word": "nó",
+          "start": 9.515,
+          "end": 9.794,
+          "index": 23
+        },
+        {
+          "word": "phát",
+          "start": 9.794,
+          "end": 10.074,
+          "index": 24
+        },
+        {
+          "word": "tiếng",
+          "start": 10.074,
+          "end": 10.397,
+          "index": 25
+        },
+        {
+          "word": "gõ",
+          "start": 10.397,
+          "end": 10.632,
+          "index": 26
+        },
+        {
+          "word": "nhẹ.",
+          "start": 10.632,
+          "end": 11.044,
+          "index": 27
+        },
+        {
+          "word": "Chuột",
+          "start": 12.059,
+          "end": 12.265,
+          "index": 28
+        },
+        {
+          "word": "Teo",
+          "start": 12.265,
+          "end": 12.853,
+          "index": 29
+        },
+        {
+          "word": "cẩn",
+          "start": 12.853,
+          "end": 13.132,
+          "index": 30
+        },
+        {
+          "word": "thận",
+          "start": 13.132,
+          "end": 13.426,
+          "index": 31
+        },
+        {
+          "word": "kéo",
+          "start": 13.426,
+          "end": 13.706,
+          "index": 32
+        },
+        {
+          "word": "nó",
+          "start": 13.706,
+          "end": 13.971,
+          "index": 33
+        },
+        {
+          "word": "ra.",
+          "start": 13.971,
+          "end": 14.382,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -205,14 +2955,232 @@
       "language": "vi",
       "text": "Chó Bông nghe hộp thêm lần nữa. Khi Chuột Teo giữ nó yên, tiếng gõ dừng lại. Hạt gỗ lỏng lẻo là nguyên nhân, và họ phải mang hộp đến Cây Đèn, nơi nó thuộc về.",
       "spoken_text": "Chó Bông nghe hộp thêm lần nữa. Khi Chuột Tê Ô giữ nó yên, tiếng gõ dừng lại. Hạt gỗ lỏng lẻo là nguyên nhân, và họ phải mang hộp đến Cây Đèn, nơi nó thuộc về.",
-      "file": "audio/vi/page-06.wav",
-      "duration": 12.75775,
+      "file": "audio/vi/page-06.mp3",
+      "duration": 14.232,
       "voices": [
-        "marin"
+        "vi-VN-HoaiMyNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Chó",
+          "start": 0.138,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.344,
+          "end": 0.624,
+          "index": 1
+        },
+        {
+          "word": "nghe",
+          "start": 0.624,
+          "end": 0.932,
+          "index": 2
+        },
+        {
+          "word": "hộp",
+          "start": 0.932,
+          "end": 1.212,
+          "index": 3
+        },
+        {
+          "word": "thêm",
+          "start": 1.212,
+          "end": 1.506,
+          "index": 4
+        },
+        {
+          "word": "lần",
+          "start": 1.506,
+          "end": 1.771,
+          "index": 5
+        },
+        {
+          "word": "nữa.",
+          "start": 1.771,
+          "end": 2.182,
+          "index": 6
+        },
+        {
+          "word": "Khi",
+          "start": 3.206,
+          "end": 3.353,
+          "index": 7
+        },
+        {
+          "word": "Chuột",
+          "start": 3.353,
+          "end": 3.632,
+          "index": 8
+        },
+        {
+          "word": "Teo",
+          "start": 3.632,
+          "end": 4.191,
+          "index": 9
+        },
+        {
+          "word": "giữ",
+          "start": 4.191,
+          "end": 4.441,
+          "index": 10
+        },
+        {
+          "word": "nó",
+          "start": 4.441,
+          "end": 4.721,
+          "index": 11
+        },
+        {
+          "word": "yên,",
+          "start": 4.721,
+          "end": 5.118,
+          "index": 12
+        },
+        {
+          "word": "tiếng",
+          "start": 5.353,
+          "end": 5.618,
+          "index": 13
+        },
+        {
+          "word": "gõ",
+          "start": 5.618,
+          "end": 5.897,
+          "index": 14
+        },
+        {
+          "word": "dừng",
+          "start": 5.897,
+          "end": 6.162,
+          "index": 15
+        },
+        {
+          "word": "lại.",
+          "start": 6.162,
+          "end": 6.559,
+          "index": 16
+        },
+        {
+          "word": "Hạt",
+          "start": 7.559,
+          "end": 7.794,
+          "index": 17
+        },
+        {
+          "word": "gỗ",
+          "start": 7.794,
+          "end": 8.015,
+          "index": 18
+        },
+        {
+          "word": "lỏng",
+          "start": 8.015,
+          "end": 8.265,
+          "index": 19
+        },
+        {
+          "word": "lẻo",
+          "start": 8.265,
+          "end": 8.544,
+          "index": 20
+        },
+        {
+          "word": "là",
+          "start": 8.544,
+          "end": 8.794,
+          "index": 21
+        },
+        {
+          "word": "nguyên",
+          "start": 8.794,
+          "end": 9.044,
+          "index": 22
+        },
+        {
+          "word": "nhân,",
+          "start": 9.044,
+          "end": 9.456,
+          "index": 23
+        },
+        {
+          "word": "và",
+          "start": 9.765,
+          "end": 9.956,
+          "index": 24
+        },
+        {
+          "word": "họ",
+          "start": 9.956,
+          "end": 10.191,
+          "index": 25
+        },
+        {
+          "word": "phải",
+          "start": 10.191,
+          "end": 10.412,
+          "index": 26
+        },
+        {
+          "word": "mang",
+          "start": 10.412,
+          "end": 10.691,
+          "index": 27
+        },
+        {
+          "word": "hộp",
+          "start": 10.691,
+          "end": 10.912,
+          "index": 28
+        },
+        {
+          "word": "đến",
+          "start": 10.912,
+          "end": 11.191,
+          "index": 29
+        },
+        {
+          "word": "Cây",
+          "start": 11.191,
+          "end": 11.397,
+          "index": 30
+        },
+        {
+          "word": "Đèn,",
+          "start": 11.397,
+          "end": 11.838,
+          "index": 31
+        },
+        {
+          "word": "nơi",
+          "start": 12.074,
+          "end": 12.338,
+          "index": 32
+        },
+        {
+          "word": "nó",
+          "start": 12.338,
+          "end": 12.603,
+          "index": 33
+        },
+        {
+          "word": "thuộc",
+          "start": 12.603,
+          "end": 12.868,
+          "index": 34
+        },
+        {
+          "word": "về.",
+          "start": 12.868,
+          "end": 13.25,
+          "index": 35
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -220,14 +3188,238 @@
       "language": "vi",
       "text": "Ở Cây Đèn, những ngọn đèn ấm sáng bên trên góc đọc sách. Chó Bông và Chuột Teo đặt hộp hạt cạnh sách và nhìn nó dưới ánh sáng. Chuột Teo mỉm cười; hộp đã an toàn.",
       "spoken_text": "Ở Cây Đèn, những ngọn đèn ấm sáng bên trên góc đọc sách. Chó Bông và Chuột Tê Ô đặt hộp hạt cạnh sách và nhìn nó dưới ánh sáng. Chuột Tê Ô mỉm cười; hộp đã an toàn.",
-      "file": "audio/vi/page-07.wav",
-      "duration": 16.1625,
+      "file": "audio/vi/page-07.mp3",
+      "duration": 14.28,
       "voices": [
-        "marin"
+        "vi-VN-HoaiMyNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Ở",
+          "start": 0.138,
+          "end": 0.329,
+          "index": 0
+        },
+        {
+          "word": "Cây",
+          "start": 0.329,
+          "end": 0.579,
+          "index": 1
+        },
+        {
+          "word": "Đèn,",
+          "start": 0.579,
+          "end": 1.006,
+          "index": 2
+        },
+        {
+          "word": "những",
+          "start": 1.271,
+          "end": 1.506,
+          "index": 3
+        },
+        {
+          "word": "ngọn",
+          "start": 1.506,
+          "end": 1.785,
+          "index": 4
+        },
+        {
+          "word": "đèn",
+          "start": 1.785,
+          "end": 2.109,
+          "index": 5
+        },
+        {
+          "word": "ấm",
+          "start": 2.109,
+          "end": 2.3,
+          "index": 6
+        },
+        {
+          "word": "sáng",
+          "start": 2.3,
+          "end": 2.624,
+          "index": 7
+        },
+        {
+          "word": "bên",
+          "start": 2.624,
+          "end": 2.888,
+          "index": 8
+        },
+        {
+          "word": "trên",
+          "start": 2.888,
+          "end": 3.153,
+          "index": 9
+        },
+        {
+          "word": "góc",
+          "start": 3.153,
+          "end": 3.388,
+          "index": 10
+        },
+        {
+          "word": "đọc",
+          "start": 3.388,
+          "end": 3.55,
+          "index": 11
+        },
+        {
+          "word": "sách.",
+          "start": 3.55,
+          "end": 3.829,
+          "index": 12
+        },
+        {
+          "word": "Chó",
+          "start": 4.868,
+          "end": 5.044,
+          "index": 13
+        },
+        {
+          "word": "Bông",
+          "start": 5.044,
+          "end": 5.368,
+          "index": 14
+        },
+        {
+          "word": "và",
+          "start": 5.368,
+          "end": 5.588,
+          "index": 15
+        },
+        {
+          "word": "Chuột",
+          "start": 5.588,
+          "end": 5.868,
+          "index": 16
+        },
+        {
+          "word": "Teo",
+          "start": 5.868,
+          "end": 6.412,
+          "index": 17
+        },
+        {
+          "word": "đặt",
+          "start": 6.412,
+          "end": 6.632,
+          "index": 18
+        },
+        {
+          "word": "hộp",
+          "start": 6.632,
+          "end": 6.838,
+          "index": 19
+        },
+        {
+          "word": "hạt",
+          "start": 6.838,
+          "end": 7.103,
+          "index": 20
+        },
+        {
+          "word": "cạnh",
+          "start": 7.103,
+          "end": 7.324,
+          "index": 21
+        },
+        {
+          "word": "sách",
+          "start": 7.324,
+          "end": 7.632,
+          "index": 22
+        },
+        {
+          "word": "và",
+          "start": 7.632,
+          "end": 7.838,
+          "index": 23
+        },
+        {
+          "word": "nhìn",
+          "start": 7.838,
+          "end": 8.059,
+          "index": 24
+        },
+        {
+          "word": "nó",
+          "start": 8.059,
+          "end": 8.324,
+          "index": 25
+        },
+        {
+          "word": "dưới",
+          "start": 8.324,
+          "end": 8.618,
+          "index": 26
+        },
+        {
+          "word": "ánh",
+          "start": 8.618,
+          "end": 8.809,
+          "index": 27
+        },
+        {
+          "word": "sáng.",
+          "start": 8.809,
+          "end": 9.265,
+          "index": 28
+        },
+        {
+          "word": "Chuột",
+          "start": 10.279,
+          "end": 10.485,
+          "index": 29
+        },
+        {
+          "word": "Teo",
+          "start": 10.485,
+          "end": 11.059,
+          "index": 30
+        },
+        {
+          "word": "mỉm",
+          "start": 11.059,
+          "end": 11.338,
+          "index": 31
+        },
+        {
+          "word": "cười;",
+          "start": 11.338,
+          "end": 11.779,
+          "index": 32
+        },
+        {
+          "word": "hộp",
+          "start": 12.044,
+          "end": 12.294,
+          "index": 33
+        },
+        {
+          "word": "đã",
+          "start": 12.294,
+          "end": 12.588,
+          "index": 34
+        },
+        {
+          "word": "an",
+          "start": 12.588,
+          "end": 12.882,
+          "index": 35
+        },
+        {
+          "word": "toàn.",
+          "start": 12.882,
+          "end": 13.279,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     },
     {
@@ -235,15 +3427,4139 @@
       "language": "vi",
       "text": "Có mình giúp đây! Chó Bông ngồi cạnh Chuột Teo dưới ánh đèn và vẫy đuôi. Bí mật đã được giải, khu vườn lại yên ắng, và hai bạn tận hưởng buổi tối ấm cúng.",
       "spoken_text": "Có mình giúp đây! Chó Bông ngồi cạnh Chuột Tê Ô dưới ánh đèn và vẫy đuôi. Bí mật đã được giải, khu vườn lại yên ắng, và hai bạn tận hưởng buổi tối ấm cúng.",
-      "file": "audio/vi/page-08.wav",
-      "duration": 14.02525,
+      "file": "audio/vi/page-08.mp3",
+      "duration": 13.464,
       "voices": [
-        "marin",
-        "marin"
+        "vi-VN-HoaiMyNeural",
+        "vi-VN-HoaiMyNeural"
       ],
-      "words": [],
-      "timing_source": "unavailable",
-      "alignment_coverage": 0.0,
+      "words": [
+        {
+          "word": "Có",
+          "start": 0.153,
+          "end": 0.315,
+          "index": 0
+        },
+        {
+          "word": "mình",
+          "start": 0.315,
+          "end": 0.668,
+          "index": 1
+        },
+        {
+          "word": "giúp",
+          "start": 0.668,
+          "end": 0.903,
+          "index": 2
+        },
+        {
+          "word": "đây!",
+          "start": 0.903,
+          "end": 1.256,
+          "index": 3
+        },
+        {
+          "word": "Chó",
+          "start": 2.409,
+          "end": 2.5999999999999996,
+          "index": 4
+        },
+        {
+          "word": "Bông",
+          "start": 2.5999999999999996,
+          "end": 2.8499999999999996,
+          "index": 5
+        },
+        {
+          "word": "ngồi",
+          "start": 2.8499999999999996,
+          "end": 3.1149999999999998,
+          "index": 6
+        },
+        {
+          "word": "cạnh",
+          "start": 3.1149999999999998,
+          "end": 3.3939999999999997,
+          "index": 7
+        },
+        {
+          "word": "Chuột",
+          "start": 3.3939999999999997,
+          "end": 3.63,
+          "index": 8
+        },
+        {
+          "word": "Teo",
+          "start": 3.63,
+          "end": 4.1739999999999995,
+          "index": 9
+        },
+        {
+          "word": "dưới",
+          "start": 4.1739999999999995,
+          "end": 4.452999999999999,
+          "index": 10
+        },
+        {
+          "word": "ánh",
+          "start": 4.452999999999999,
+          "end": 4.688,
+          "index": 11
+        },
+        {
+          "word": "đèn",
+          "start": 4.688,
+          "end": 5.026999999999999,
+          "index": 12
+        },
+        {
+          "word": "và",
+          "start": 5.026999999999999,
+          "end": 5.305999999999999,
+          "index": 13
+        },
+        {
+          "word": "vẫy",
+          "start": 5.305999999999999,
+          "end": 5.541,
+          "index": 14
+        },
+        {
+          "word": "đuôi.",
+          "start": 5.541,
+          "end": 5.909,
+          "index": 15
+        },
+        {
+          "word": "Bí",
+          "start": 6.946999999999999,
+          "end": 7.093999999999999,
+          "index": 16
+        },
+        {
+          "word": "mật",
+          "start": 7.093999999999999,
+          "end": 7.388,
+          "index": 17
+        },
+        {
+          "word": "đã",
+          "start": 7.388,
+          "end": 7.579000000000001,
+          "index": 18
+        },
+        {
+          "word": "được",
+          "start": 7.58,
+          "end": 7.8149999999999995,
+          "index": 19
+        },
+        {
+          "word": "giải,",
+          "start": 7.8149999999999995,
+          "end": 8.315,
+          "index": 20
+        },
+        {
+          "word": "khu",
+          "start": 8.535,
+          "end": 8.741,
+          "index": 21
+        },
+        {
+          "word": "vườn",
+          "start": 8.741,
+          "end": 8.977,
+          "index": 22
+        },
+        {
+          "word": "lại",
+          "start": 8.977,
+          "end": 9.256,
+          "index": 23
+        },
+        {
+          "word": "yên",
+          "start": 9.256,
+          "end": 9.477,
+          "index": 24
+        },
+        {
+          "word": "ắng,",
+          "start": 9.477,
+          "end": 9.815,
+          "index": 25
+        },
+        {
+          "word": "và",
+          "start": 10.065,
+          "end": 10.271,
+          "index": 26
+        },
+        {
+          "word": "hai",
+          "start": 10.271,
+          "end": 10.491,
+          "index": 27
+        },
+        {
+          "word": "bạn",
+          "start": 10.491,
+          "end": 10.756,
+          "index": 28
+        },
+        {
+          "word": "tận",
+          "start": 10.756,
+          "end": 11.021,
+          "index": 29
+        },
+        {
+          "word": "hưởng",
+          "start": 11.021,
+          "end": 11.271,
+          "index": 30
+        },
+        {
+          "word": "buổi",
+          "start": 11.271,
+          "end": 11.535,
+          "index": 31
+        },
+        {
+          "word": "tối",
+          "start": 11.535,
+          "end": 11.888,
+          "index": 32
+        },
+        {
+          "word": "ấm",
+          "start": 11.888,
+          "end": 12.109,
+          "index": 33
+        },
+        {
+          "word": "cúng.",
+          "start": 12.109,
+          "end": 12.477,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "fr-FR",
+      "text": "À la Porte des Feuilles, Chien Bông, un chien blanc et gris tout doux, regarde à travers de larges feuilles. Il entend tap-tap sur le sentier des fleurs, s’arrête et chuchote : « Je suis là pour aider ! »",
+      "spoken_text": "À la Porte des Feuilles, Chien Bông, un chien blanc et gris tout doux, regarde à travers de larges feuilles. Il entend tap-tap sur le sentier des fleurs, s’arrête et chuchote : « Je suis là pour aider ! »",
+      "file": "audio/fr-FR/page-01.mp3",
+      "duration": 14.28,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "À",
+          "start": 0.109,
+          "end": 0.212,
+          "index": 0
+        },
+        {
+          "word": "la",
+          "start": 0.226,
+          "end": 0.359,
+          "index": 1
+        },
+        {
+          "word": "Porte",
+          "start": 0.374,
+          "end": 0.712,
+          "index": 2
+        },
+        {
+          "word": "des",
+          "start": 0.726,
+          "end": 0.873,
+          "index": 3
+        },
+        {
+          "word": "Feuilles,",
+          "start": 0.888,
+          "end": 1.374,
+          "index": 4
+        },
+        {
+          "word": "Chien",
+          "start": 1.609,
+          "end": 1.903,
+          "index": 5
+        },
+        {
+          "word": "Bông,",
+          "start": 1.918,
+          "end": 2.315,
+          "index": 6
+        },
+        {
+          "word": "un",
+          "start": 2.712,
+          "end": 2.785,
+          "index": 7
+        },
+        {
+          "word": "chien",
+          "start": 2.8,
+          "end": 3.138,
+          "index": 8
+        },
+        {
+          "word": "blanc",
+          "start": 3.153,
+          "end": 3.447,
+          "index": 9
+        },
+        {
+          "word": "et",
+          "start": 3.462,
+          "end": 3.535,
+          "index": 10
+        },
+        {
+          "word": "gris",
+          "start": 3.55,
+          "end": 3.815,
+          "index": 11
+        },
+        {
+          "word": "tout",
+          "start": 3.829,
+          "end": 4.021,
+          "index": 12
+        },
+        {
+          "word": "doux,",
+          "start": 4.035,
+          "end": 4.226,
+          "index": 13
+        },
+        {
+          "word": "regarde",
+          "start": 4.638,
+          "end": 5.138,
+          "index": 14
+        },
+        {
+          "word": "à",
+          "start": 5.153,
+          "end": 5.197,
+          "index": 15
+        },
+        {
+          "word": "travers",
+          "start": 5.212,
+          "end": 5.623,
+          "index": 16
+        },
+        {
+          "word": "de",
+          "start": 5.638,
+          "end": 5.741,
+          "index": 17
+        },
+        {
+          "word": "larges",
+          "start": 5.756,
+          "end": 6.065,
+          "index": 18
+        },
+        {
+          "word": "feuilles.",
+          "start": 6.079,
+          "end": 6.579,
+          "index": 19
+        },
+        {
+          "word": "Il",
+          "start": 7.603,
+          "end": 7.868,
+          "index": 20
+        },
+        {
+          "word": "entend",
+          "start": 7.882,
+          "end": 8.206,
+          "index": 21
+        },
+        {
+          "word": "tap-tap",
+          "start": 8.221,
+          "end": 8.824,
+          "index": 22
+        },
+        {
+          "word": "sur",
+          "start": 8.838,
+          "end": 9.044,
+          "index": 23
+        },
+        {
+          "word": "le",
+          "start": 9.059,
+          "end": 9.206,
+          "index": 24
+        },
+        {
+          "word": "sentier",
+          "start": 9.221,
+          "end": 9.618,
+          "index": 25
+        },
+        {
+          "word": "des",
+          "start": 9.632,
+          "end": 9.765,
+          "index": 26
+        },
+        {
+          "word": "fleurs,",
+          "start": 9.779,
+          "end": 10.279,
+          "index": 27
+        },
+        {
+          "word": "s’arrête",
+          "start": 10.574,
+          "end": 11.044,
+          "index": 28
+        },
+        {
+          "word": "et",
+          "start": 11.059,
+          "end": 11.118,
+          "index": 29
+        },
+        {
+          "word": "chuchote",
+          "start": 11.132,
+          "end": 11.75,
+          "index": 30
+        },
+        {
+          "word": "Je",
+          "start": 12.059,
+          "end": 12.221,
+          "index": 33
+        },
+        {
+          "word": "suis",
+          "start": 12.235,
+          "end": 12.426,
+          "index": 34
+        },
+        {
+          "word": "là",
+          "start": 12.441,
+          "end": 12.573,
+          "index": 35
+        },
+        {
+          "word": "pour",
+          "start": 12.588,
+          "end": 12.838,
+          "index": 36
+        },
+        {
+          "word": "aider",
+          "start": 12.853,
+          "end": 13.265,
+          "index": 37
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "fr-FR",
+      "text": "Dans la Prairie des Fleurs, Chien Bông tourne une oreille, puis l’autre. Le tapotement semble venir des feuilles tombées près des pierres. Souris Teo arrive dans son petit gilet, et Chien Bông dit qu’il ne voit toujours pas d’où ça vient.",
+      "spoken_text": "Dans la Prairie des Fleurs, Chien Bông tourne une oreille, puis l’autre. Le tapotement semble venir des feuilles tombées près des pierres. Souris Té-o arrive dans son petit gilet, et Chien Bông dit qu’il ne voit toujours pas d’où ça vient.",
+      "file": "audio/fr-FR/page-02.mp3",
+      "duration": 16.632,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Dans",
+          "start": 0.109,
+          "end": 0.388,
+          "index": 0
+        },
+        {
+          "word": "la",
+          "start": 0.403,
+          "end": 0.565,
+          "index": 1
+        },
+        {
+          "word": "Prairie",
+          "start": 0.579,
+          "end": 0.976,
+          "index": 2
+        },
+        {
+          "word": "des",
+          "start": 0.991,
+          "end": 1.153,
+          "index": 3
+        },
+        {
+          "word": "Fleurs,",
+          "start": 1.168,
+          "end": 1.712,
+          "index": 4
+        },
+        {
+          "word": "Chien",
+          "start": 1.947,
+          "end": 2.226,
+          "index": 5
+        },
+        {
+          "word": "Bông",
+          "start": 2.241,
+          "end": 2.594,
+          "index": 6
+        },
+        {
+          "word": "tourne",
+          "start": 2.609,
+          "end": 2.962,
+          "index": 7
+        },
+        {
+          "word": "une",
+          "start": 2.976,
+          "end": 3.094,
+          "index": 8
+        },
+        {
+          "word": "oreille,",
+          "start": 3.109,
+          "end": 3.609,
+          "index": 9
+        },
+        {
+          "word": "puis",
+          "start": 3.874,
+          "end": 4.065,
+          "index": 10
+        },
+        {
+          "word": "l’autre.",
+          "start": 4.079,
+          "end": 4.638,
+          "index": 11
+        },
+        {
+          "word": "Le",
+          "start": 5.662,
+          "end": 5.912,
+          "index": 12
+        },
+        {
+          "word": "tapotement",
+          "start": 5.926,
+          "end": 6.632,
+          "index": 13
+        },
+        {
+          "word": "semble",
+          "start": 6.647,
+          "end": 7.044,
+          "index": 14
+        },
+        {
+          "word": "venir",
+          "start": 7.059,
+          "end": 7.426,
+          "index": 15
+        },
+        {
+          "word": "des",
+          "start": 7.441,
+          "end": 7.588,
+          "index": 16
+        },
+        {
+          "word": "feuilles",
+          "start": 7.603,
+          "end": 7.868,
+          "index": 17
+        },
+        {
+          "word": "tombées",
+          "start": 7.882,
+          "end": 8.265,
+          "index": 18
+        },
+        {
+          "word": "près",
+          "start": 8.279,
+          "end": 8.5,
+          "index": 19
+        },
+        {
+          "word": "des",
+          "start": 8.515,
+          "end": 8.662,
+          "index": 20
+        },
+        {
+          "word": "pierres.",
+          "start": 8.676,
+          "end": 9.25,
+          "index": 21
+        },
+        {
+          "word": "Souris",
+          "start": 10.265,
+          "end": 10.721,
+          "index": 22
+        },
+        {
+          "word": "Teo",
+          "start": 10.735,
+          "end": 11.088,
+          "index": 23
+        },
+        {
+          "word": "arrive",
+          "start": 11.103,
+          "end": 11.471,
+          "index": 24
+        },
+        {
+          "word": "dans",
+          "start": 11.485,
+          "end": 11.632,
+          "index": 25
+        },
+        {
+          "word": "son",
+          "start": 11.647,
+          "end": 11.809,
+          "index": 26
+        },
+        {
+          "word": "petit",
+          "start": 11.824,
+          "end": 12.132,
+          "index": 27
+        },
+        {
+          "word": "gilet,",
+          "start": 12.147,
+          "end": 12.529,
+          "index": 28
+        },
+        {
+          "word": "et",
+          "start": 12.971,
+          "end": 13.044,
+          "index": 29
+        },
+        {
+          "word": "Chien",
+          "start": 13.059,
+          "end": 13.309,
+          "index": 30
+        },
+        {
+          "word": "Bông",
+          "start": 13.324,
+          "end": 13.603,
+          "index": 31
+        },
+        {
+          "word": "dit",
+          "start": 13.618,
+          "end": 13.853,
+          "index": 32
+        },
+        {
+          "word": "qu’il",
+          "start": 13.868,
+          "end": 14.074,
+          "index": 33
+        },
+        {
+          "word": "ne",
+          "start": 14.088,
+          "end": 14.206,
+          "index": 34
+        },
+        {
+          "word": "voit",
+          "start": 14.221,
+          "end": 14.382,
+          "index": 35
+        },
+        {
+          "word": "toujours",
+          "start": 14.397,
+          "end": 14.75,
+          "index": 36
+        },
+        {
+          "word": "pas",
+          "start": 14.765,
+          "end": 14.897,
+          "index": 37
+        },
+        {
+          "word": "d’où",
+          "start": 14.912,
+          "end": 15.044,
+          "index": 38
+        },
+        {
+          "word": "ça",
+          "start": 15.059,
+          "end": 15.235,
+          "index": 39
+        },
+        {
+          "word": "vient.",
+          "start": 15.25,
+          "end": 15.603,
+          "index": 40
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "fr-FR",
+      "text": "Chien Bông demande : « Tu l’entends aussi ? » Souris Teo se penche tout près. Les feuilles bruissent au-dessus d’une fine fente entre les pierres, et Chien Bông continue d’écouter pendant que Souris Teo regarde à l’intérieur. Les petites pattes aident !",
+      "spoken_text": "Chien Bông demande : « Tu l’entends aussi ? » Souris Té-o se penche tout près. Les feuilles bruissent au-dessus d’une fine fente entre les pierres, et Chien Bông continue d’écouter pendant que Souris Té-o regarde à l’intérieur. Les petites pattes aident !",
+      "file": "audio/fr-FR/page-03.mp3",
+      "duration": 17.904,
+      "voices": [
+        "fr-FR-EloiseNeural",
+        "fr-FR-HenriNeural"
+      ],
+      "words": [
+        {
+          "word": "Chien",
+          "start": 0.109,
+          "end": 0.447,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.462,
+          "end": 0.756,
+          "index": 1
+        },
+        {
+          "word": "demande",
+          "start": 0.771,
+          "end": 1.315,
+          "index": 2
+        },
+        {
+          "word": "Tu",
+          "start": 1.682,
+          "end": 1.829,
+          "index": 5
+        },
+        {
+          "word": "l’entends",
+          "start": 1.844,
+          "end": 2.241,
+          "index": 6
+        },
+        {
+          "word": "aussi",
+          "start": 2.256,
+          "end": 2.771,
+          "index": 7
+        },
+        {
+          "word": "Souris",
+          "start": 3.794,
+          "end": 4.324,
+          "index": 10
+        },
+        {
+          "word": "Teo",
+          "start": 4.338,
+          "end": 4.676,
+          "index": 11
+        },
+        {
+          "word": "se",
+          "start": 4.691,
+          "end": 4.868,
+          "index": 12
+        },
+        {
+          "word": "penche",
+          "start": 4.882,
+          "end": 5.206,
+          "index": 13
+        },
+        {
+          "word": "tout",
+          "start": 5.221,
+          "end": 5.397,
+          "index": 14
+        },
+        {
+          "word": "près.",
+          "start": 5.412,
+          "end": 5.779,
+          "index": 15
+        },
+        {
+          "word": "Les",
+          "start": 6.794,
+          "end": 7.015,
+          "index": 16
+        },
+        {
+          "word": "feuilles",
+          "start": 7.029,
+          "end": 7.294,
+          "index": 17
+        },
+        {
+          "word": "bruissent",
+          "start": 7.309,
+          "end": 7.721,
+          "index": 18
+        },
+        {
+          "word": "au-dessus",
+          "start": 7.735,
+          "end": 8.162,
+          "index": 19
+        },
+        {
+          "word": "d’une",
+          "start": 8.176,
+          "end": 8.412,
+          "index": 20
+        },
+        {
+          "word": "fine",
+          "start": 8.426,
+          "end": 8.75,
+          "index": 21
+        },
+        {
+          "word": "fente",
+          "start": 8.765,
+          "end": 9.059,
+          "index": 22
+        },
+        {
+          "word": "entre",
+          "start": 9.074,
+          "end": 9.294,
+          "index": 23
+        },
+        {
+          "word": "les",
+          "start": 9.309,
+          "end": 9.441,
+          "index": 24
+        },
+        {
+          "word": "pierres,",
+          "start": 9.456,
+          "end": 9.897,
+          "index": 25
+        },
+        {
+          "word": "et",
+          "start": 10.353,
+          "end": 10.426,
+          "index": 26
+        },
+        {
+          "word": "Chien",
+          "start": 10.441,
+          "end": 10.691,
+          "index": 27
+        },
+        {
+          "word": "Bông",
+          "start": 10.706,
+          "end": 10.956,
+          "index": 28
+        },
+        {
+          "word": "continue",
+          "start": 10.971,
+          "end": 11.441,
+          "index": 29
+        },
+        {
+          "word": "d’écouter",
+          "start": 11.456,
+          "end": 11.985,
+          "index": 30
+        },
+        {
+          "word": "pendant",
+          "start": 12.0,
+          "end": 12.294,
+          "index": 31
+        },
+        {
+          "word": "que",
+          "start": 12.309,
+          "end": 12.485,
+          "index": 32
+        },
+        {
+          "word": "Souris",
+          "start": 12.5,
+          "end": 12.853,
+          "index": 33
+        },
+        {
+          "word": "Teo",
+          "start": 12.868,
+          "end": 13.147,
+          "index": 34
+        },
+        {
+          "word": "regarde",
+          "start": 13.162,
+          "end": 13.618,
+          "index": 35
+        },
+        {
+          "word": "à",
+          "start": 13.632,
+          "end": 13.676,
+          "index": 36
+        },
+        {
+          "word": "l’intérieur.",
+          "start": 13.691,
+          "end": 14.456,
+          "index": 37
+        },
+        {
+          "word": "Les",
+          "start": 15.589,
+          "end": 15.795,
+          "index": 38
+        },
+        {
+          "word": "petites",
+          "start": 15.809000000000001,
+          "end": 16.206,
+          "index": 39
+        },
+        {
+          "word": "pattes",
+          "start": 16.221,
+          "end": 16.501,
+          "index": 40
+        },
+        {
+          "word": "aident",
+          "start": 16.515,
+          "end": 16.883,
+          "index": 41
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "fr-FR",
+      "text": "Chien Bông tapote doucement le sol pour bien se souvenir de l’endroit. Souris Teo contourne les pierres, observe la toute petite ouverture, et Chien Bông pointe encore son nez. Maintenant, Souris Teo peut atteindre l’endroit caché.",
+      "spoken_text": "Chien Bông tapote doucement le sol pour bien se souvenir de l’endroit. Souris Té-o contourne les pierres, observe la toute petite ouverture, et Chien Bông pointe encore son nez. Maintenant, Souris Té-o peut atteindre l’endroit caché.",
+      "file": "audio/fr-FR/page-04.mp3",
+      "duration": 16.944,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Chien",
+          "start": 0.109,
+          "end": 0.418,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.432,
+          "end": 0.741,
+          "index": 1
+        },
+        {
+          "word": "tapote",
+          "start": 0.756,
+          "end": 1.241,
+          "index": 2
+        },
+        {
+          "word": "doucement",
+          "start": 1.256,
+          "end": 1.741,
+          "index": 3
+        },
+        {
+          "word": "le",
+          "start": 1.756,
+          "end": 1.903,
+          "index": 4
+        },
+        {
+          "word": "sol",
+          "start": 1.918,
+          "end": 2.241,
+          "index": 5
+        },
+        {
+          "word": "pour",
+          "start": 2.256,
+          "end": 2.447,
+          "index": 6
+        },
+        {
+          "word": "bien",
+          "start": 2.462,
+          "end": 2.712,
+          "index": 7
+        },
+        {
+          "word": "se",
+          "start": 2.726,
+          "end": 2.859,
+          "index": 8
+        },
+        {
+          "word": "souvenir",
+          "start": 2.874,
+          "end": 3.285,
+          "index": 9
+        },
+        {
+          "word": "de",
+          "start": 3.3,
+          "end": 3.418,
+          "index": 10
+        },
+        {
+          "word": "l’endroit.",
+          "start": 3.432,
+          "end": 4.006,
+          "index": 11
+        },
+        {
+          "word": "Souris",
+          "start": 5.044,
+          "end": 5.485,
+          "index": 12
+        },
+        {
+          "word": "Teo",
+          "start": 5.5,
+          "end": 5.779,
+          "index": 13
+        },
+        {
+          "word": "contourne",
+          "start": 5.794,
+          "end": 6.338,
+          "index": 14
+        },
+        {
+          "word": "les",
+          "start": 6.353,
+          "end": 6.485,
+          "index": 15
+        },
+        {
+          "word": "pierres,",
+          "start": 6.5,
+          "end": 6.971,
+          "index": 16
+        },
+        {
+          "word": "observe",
+          "start": 7.309,
+          "end": 7.765,
+          "index": 17
+        },
+        {
+          "word": "la",
+          "start": 7.779,
+          "end": 7.912,
+          "index": 18
+        },
+        {
+          "word": "toute",
+          "start": 7.926,
+          "end": 8.147,
+          "index": 19
+        },
+        {
+          "word": "petite",
+          "start": 8.162,
+          "end": 8.5,
+          "index": 20
+        },
+        {
+          "word": "ouverture,",
+          "start": 8.515,
+          "end": 9.147,
+          "index": 21
+        },
+        {
+          "word": "et",
+          "start": 9.559,
+          "end": 9.632,
+          "index": 22
+        },
+        {
+          "word": "Chien",
+          "start": 9.647,
+          "end": 9.912,
+          "index": 23
+        },
+        {
+          "word": "Bông",
+          "start": 9.926,
+          "end": 10.235,
+          "index": 24
+        },
+        {
+          "word": "pointe",
+          "start": 10.25,
+          "end": 10.574,
+          "index": 25
+        },
+        {
+          "word": "encore",
+          "start": 10.588,
+          "end": 10.897,
+          "index": 26
+        },
+        {
+          "word": "son",
+          "start": 10.912,
+          "end": 11.088,
+          "index": 27
+        },
+        {
+          "word": "nez.",
+          "start": 11.103,
+          "end": 11.441,
+          "index": 28
+        },
+        {
+          "word": "Maintenant,",
+          "start": 12.471,
+          "end": 13.118,
+          "index": 29
+        },
+        {
+          "word": "Souris",
+          "start": 13.485,
+          "end": 13.912,
+          "index": 30
+        },
+        {
+          "word": "Teo",
+          "start": 13.926,
+          "end": 14.265,
+          "index": 31
+        },
+        {
+          "word": "peut",
+          "start": 14.279,
+          "end": 14.456,
+          "index": 32
+        },
+        {
+          "word": "atteindre",
+          "start": 14.471,
+          "end": 15.015,
+          "index": 33
+        },
+        {
+          "word": "l’endroit",
+          "start": 15.029,
+          "end": 15.397,
+          "index": 34
+        },
+        {
+          "word": "caché.",
+          "start": 15.412,
+          "end": 15.926,
+          "index": 35
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "fr-FR",
+      "text": "Souris Teo se glisse par la fente. À l’intérieur, il trouve une petite boîte à graines avec une perle en bois mal fixée. Quand la boîte heurte la pierre, elle fait le doux tapotement. Souris Teo la tire dehors avec soin.",
+      "spoken_text": "Souris Té-o se glisse par la fente. À l’intérieur, il trouve une petite boîte à graines avec une perle en bois mal fixée. Quand la boîte heurte la pierre, elle fait le doux tapotement. Souris Té-o la tire dehors avec soin.",
+      "file": "audio/fr-FR/page-05.mp3",
+      "duration": 17.184,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Souris",
+          "start": 0.109,
+          "end": 0.594,
+          "index": 0
+        },
+        {
+          "word": "Teo",
+          "start": 0.609,
+          "end": 0.947,
+          "index": 1
+        },
+        {
+          "word": "se",
+          "start": 0.962,
+          "end": 1.138,
+          "index": 2
+        },
+        {
+          "word": "glisse",
+          "start": 1.153,
+          "end": 1.491,
+          "index": 3
+        },
+        {
+          "word": "par",
+          "start": 1.506,
+          "end": 1.697,
+          "index": 4
+        },
+        {
+          "word": "la",
+          "start": 1.712,
+          "end": 1.829,
+          "index": 5
+        },
+        {
+          "word": "fente.",
+          "start": 1.844,
+          "end": 2.432,
+          "index": 6
+        },
+        {
+          "word": "À",
+          "start": 3.471,
+          "end": 3.588,
+          "index": 7
+        },
+        {
+          "word": "l’intérieur,",
+          "start": 3.603,
+          "end": 4.382,
+          "index": 8
+        },
+        {
+          "word": "il",
+          "start": 4.765,
+          "end": 4.868,
+          "index": 9
+        },
+        {
+          "word": "trouve",
+          "start": 4.882,
+          "end": 5.162,
+          "index": 10
+        },
+        {
+          "word": "une",
+          "start": 5.176,
+          "end": 5.309,
+          "index": 11
+        },
+        {
+          "word": "petite",
+          "start": 5.324,
+          "end": 5.676,
+          "index": 12
+        },
+        {
+          "word": "boîte",
+          "start": 5.691,
+          "end": 5.985,
+          "index": 13
+        },
+        {
+          "word": "à",
+          "start": 6.0,
+          "end": 6.074,
+          "index": 14
+        },
+        {
+          "word": "graines",
+          "start": 6.088,
+          "end": 6.574,
+          "index": 15
+        },
+        {
+          "word": "avec",
+          "start": 6.588,
+          "end": 6.882,
+          "index": 16
+        },
+        {
+          "word": "une",
+          "start": 6.897,
+          "end": 7.059,
+          "index": 17
+        },
+        {
+          "word": "perle",
+          "start": 7.074,
+          "end": 7.353,
+          "index": 18
+        },
+        {
+          "word": "en",
+          "start": 7.368,
+          "end": 7.456,
+          "index": 19
+        },
+        {
+          "word": "bois",
+          "start": 7.471,
+          "end": 7.647,
+          "index": 20
+        },
+        {
+          "word": "mal",
+          "start": 7.662,
+          "end": 7.897,
+          "index": 21
+        },
+        {
+          "word": "fixée.",
+          "start": 7.912,
+          "end": 8.515,
+          "index": 22
+        },
+        {
+          "word": "Quand",
+          "start": 9.529,
+          "end": 9.706,
+          "index": 23
+        },
+        {
+          "word": "la",
+          "start": 9.721,
+          "end": 9.838,
+          "index": 24
+        },
+        {
+          "word": "boîte",
+          "start": 9.853,
+          "end": 10.162,
+          "index": 25
+        },
+        {
+          "word": "heurte",
+          "start": 10.176,
+          "end": 10.485,
+          "index": 26
+        },
+        {
+          "word": "la",
+          "start": 10.5,
+          "end": 10.632,
+          "index": 27
+        },
+        {
+          "word": "pierre,",
+          "start": 10.647,
+          "end": 11.162,
+          "index": 28
+        },
+        {
+          "word": "elle",
+          "start": 11.5,
+          "end": 11.618,
+          "index": 29
+        },
+        {
+          "word": "fait",
+          "start": 11.632,
+          "end": 11.809,
+          "index": 30
+        },
+        {
+          "word": "le",
+          "start": 11.824,
+          "end": 11.956,
+          "index": 31
+        },
+        {
+          "word": "doux",
+          "start": 11.971,
+          "end": 12.118,
+          "index": 32
+        },
+        {
+          "word": "tapotement.",
+          "start": 12.132,
+          "end": 12.853,
+          "index": 33
+        },
+        {
+          "word": "Souris",
+          "start": 13.868,
+          "end": 14.353,
+          "index": 34
+        },
+        {
+          "word": "Teo",
+          "start": 14.368,
+          "end": 14.603,
+          "index": 35
+        },
+        {
+          "word": "la",
+          "start": 14.618,
+          "end": 14.765,
+          "index": 36
+        },
+        {
+          "word": "tire",
+          "start": 14.779,
+          "end": 15.059,
+          "index": 37
+        },
+        {
+          "word": "dehors",
+          "start": 15.074,
+          "end": 15.456,
+          "index": 38
+        },
+        {
+          "word": "avec",
+          "start": 15.471,
+          "end": 15.735,
+          "index": 39
+        },
+        {
+          "word": "soin.",
+          "start": 15.75,
+          "end": 16.176,
+          "index": 40
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "fr-FR",
+      "text": "Chien Bông écoute encore la boîte. Quand Souris Teo la tient immobile, le tapotement s’arrête. La perle mal fixée faisait le bruit, et ils doivent porter la boîte à l’Arbre aux Lanternes, là où elle doit aller.",
+      "spoken_text": "Chien Bông écoute encore la boîte. Quand Souris Té-o la tient immobile, le tapotement s’arrête. La perle mal fixée faisait le bruit, et ils doivent porter la boîte à l’Arbre aux Lanternes, là où elle doit aller.",
+      "file": "audio/fr-FR/page-06.mp3",
+      "duration": 15.6,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Chien",
+          "start": 0.109,
+          "end": 0.432,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.447,
+          "end": 0.712,
+          "index": 1
+        },
+        {
+          "word": "écoute",
+          "start": 0.726,
+          "end": 1.109,
+          "index": 2
+        },
+        {
+          "word": "encore",
+          "start": 1.124,
+          "end": 1.432,
+          "index": 3
+        },
+        {
+          "word": "la",
+          "start": 1.447,
+          "end": 1.55,
+          "index": 4
+        },
+        {
+          "word": "boîte.",
+          "start": 1.565,
+          "end": 2.109,
+          "index": 5
+        },
+        {
+          "word": "Quand",
+          "start": 3.147,
+          "end": 3.338,
+          "index": 6
+        },
+        {
+          "word": "Souris",
+          "start": 3.353,
+          "end": 3.779,
+          "index": 7
+        },
+        {
+          "word": "Teo",
+          "start": 3.794,
+          "end": 4.059,
+          "index": 8
+        },
+        {
+          "word": "la",
+          "start": 4.074,
+          "end": 4.235,
+          "index": 9
+        },
+        {
+          "word": "tient",
+          "start": 4.25,
+          "end": 4.515,
+          "index": 10
+        },
+        {
+          "word": "immobile,",
+          "start": 4.529,
+          "end": 5.147,
+          "index": 11
+        },
+        {
+          "word": "le",
+          "start": 5.441,
+          "end": 5.559,
+          "index": 12
+        },
+        {
+          "word": "tapotement",
+          "start": 5.574,
+          "end": 6.132,
+          "index": 13
+        },
+        {
+          "word": "s’arrête.",
+          "start": 6.147,
+          "end": 6.882,
+          "index": 14
+        },
+        {
+          "word": "La",
+          "start": 7.897,
+          "end": 8.088,
+          "index": 15
+        },
+        {
+          "word": "perle",
+          "start": 8.103,
+          "end": 8.456,
+          "index": 16
+        },
+        {
+          "word": "mal",
+          "start": 8.471,
+          "end": 8.735,
+          "index": 17
+        },
+        {
+          "word": "fixée",
+          "start": 8.75,
+          "end": 9.162,
+          "index": 18
+        },
+        {
+          "word": "faisait",
+          "start": 9.176,
+          "end": 9.485,
+          "index": 19
+        },
+        {
+          "word": "le",
+          "start": 9.5,
+          "end": 9.632,
+          "index": 20
+        },
+        {
+          "word": "bruit,",
+          "start": 9.647,
+          "end": 10.044,
+          "index": 21
+        },
+        {
+          "word": "et",
+          "start": 10.456,
+          "end": 10.544,
+          "index": 22
+        },
+        {
+          "word": "ils",
+          "start": 10.559,
+          "end": 10.706,
+          "index": 23
+        },
+        {
+          "word": "doivent",
+          "start": 10.721,
+          "end": 11.029,
+          "index": 24
+        },
+        {
+          "word": "porter",
+          "start": 11.044,
+          "end": 11.397,
+          "index": 25
+        },
+        {
+          "word": "la",
+          "start": 11.412,
+          "end": 11.544,
+          "index": 26
+        },
+        {
+          "word": "boîte",
+          "start": 11.559,
+          "end": 11.824,
+          "index": 27
+        },
+        {
+          "word": "à",
+          "start": 11.838,
+          "end": 11.897,
+          "index": 28
+        },
+        {
+          "word": "l’Arbre",
+          "start": 11.912,
+          "end": 12.309,
+          "index": 29
+        },
+        {
+          "word": "aux",
+          "start": 12.324,
+          "end": 12.368,
+          "index": 30
+        },
+        {
+          "word": "Lanternes,",
+          "start": 12.382,
+          "end": 13.0,
+          "index": 31
+        },
+        {
+          "word": "là",
+          "start": 13.382,
+          "end": 13.588,
+          "index": 32
+        },
+        {
+          "word": "où",
+          "start": 13.603,
+          "end": 13.721,
+          "index": 33
+        },
+        {
+          "word": "elle",
+          "start": 13.735,
+          "end": 13.853,
+          "index": 34
+        },
+        {
+          "word": "doit",
+          "start": 13.868,
+          "end": 14.044,
+          "index": 35
+        },
+        {
+          "word": "aller.",
+          "start": 14.059,
+          "end": 14.559,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "fr-FR",
+      "text": "À l’Arbre aux Lanternes, des lanternes chaudes brillent au-dessus du coin lecture. Chien Bông et Souris Teo posent la boîte à graines près des livres et la regardent à la lumière. Souris Teo sourit ; la boîte est en sécurité maintenant.",
+      "spoken_text": "À l’Arbre aux Lanternes, des lanternes chaudes brillent au-dessus du coin lecture. Chien Bông et Souris Té-o posent la boîte à graines près des livres et la regardent à la lumière. Souris Té-o sourit ; la boîte est en sécurité maintenant.",
+      "file": "audio/fr-FR/page-07.mp3",
+      "duration": 16.416,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "À",
+          "start": 0.109,
+          "end": 0.241,
+          "index": 0
+        },
+        {
+          "word": "l’Arbre",
+          "start": 0.256,
+          "end": 0.682,
+          "index": 1
+        },
+        {
+          "word": "aux",
+          "start": 0.697,
+          "end": 0.756,
+          "index": 2
+        },
+        {
+          "word": "Lanternes,",
+          "start": 0.771,
+          "end": 1.447,
+          "index": 3
+        },
+        {
+          "word": "des",
+          "start": 1.888,
+          "end": 2.035,
+          "index": 4
+        },
+        {
+          "word": "lanternes",
+          "start": 2.05,
+          "end": 2.594,
+          "index": 5
+        },
+        {
+          "word": "chaudes",
+          "start": 2.609,
+          "end": 2.932,
+          "index": 6
+        },
+        {
+          "word": "brillent",
+          "start": 2.947,
+          "end": 3.285,
+          "index": 7
+        },
+        {
+          "word": "au-dessus",
+          "start": 3.3,
+          "end": 3.697,
+          "index": 8
+        },
+        {
+          "word": "du",
+          "start": 3.712,
+          "end": 3.844,
+          "index": 9
+        },
+        {
+          "word": "coin",
+          "start": 3.859,
+          "end": 4.065,
+          "index": 10
+        },
+        {
+          "word": "lecture.",
+          "start": 4.079,
+          "end": 4.726,
+          "index": 11
+        },
+        {
+          "word": "Chien",
+          "start": 5.75,
+          "end": 6.074,
+          "index": 12
+        },
+        {
+          "word": "Bông",
+          "start": 6.088,
+          "end": 6.426,
+          "index": 13
+        },
+        {
+          "word": "et",
+          "start": 6.441,
+          "end": 6.529,
+          "index": 14
+        },
+        {
+          "word": "Souris",
+          "start": 6.544,
+          "end": 6.956,
+          "index": 15
+        },
+        {
+          "word": "Teo",
+          "start": 6.971,
+          "end": 7.265,
+          "index": 16
+        },
+        {
+          "word": "posent",
+          "start": 7.279,
+          "end": 7.574,
+          "index": 17
+        },
+        {
+          "word": "la",
+          "start": 7.588,
+          "end": 7.706,
+          "index": 18
+        },
+        {
+          "word": "boîte",
+          "start": 7.721,
+          "end": 8.0,
+          "index": 19
+        },
+        {
+          "word": "à",
+          "start": 8.015,
+          "end": 8.088,
+          "index": 20
+        },
+        {
+          "word": "graines",
+          "start": 8.103,
+          "end": 8.544,
+          "index": 21
+        },
+        {
+          "word": "près",
+          "start": 8.559,
+          "end": 8.794,
+          "index": 22
+        },
+        {
+          "word": "des",
+          "start": 8.809,
+          "end": 8.956,
+          "index": 23
+        },
+        {
+          "word": "livres",
+          "start": 8.971,
+          "end": 9.309,
+          "index": 24
+        },
+        {
+          "word": "et",
+          "start": 9.324,
+          "end": 9.353,
+          "index": 25
+        },
+        {
+          "word": "la",
+          "start": 9.368,
+          "end": 9.5,
+          "index": 26
+        },
+        {
+          "word": "regardent",
+          "start": 9.515,
+          "end": 9.985,
+          "index": 27
+        },
+        {
+          "word": "à",
+          "start": 10.0,
+          "end": 10.029,
+          "index": 28
+        },
+        {
+          "word": "la",
+          "start": 10.044,
+          "end": 10.162,
+          "index": 29
+        },
+        {
+          "word": "lumière.",
+          "start": 10.176,
+          "end": 10.823,
+          "index": 30
+        },
+        {
+          "word": "Souris",
+          "start": 11.853,
+          "end": 12.338,
+          "index": 31
+        },
+        {
+          "word": "Teo",
+          "start": 12.353,
+          "end": 12.618,
+          "index": 32
+        },
+        {
+          "word": "sourit",
+          "start": 12.632,
+          "end": 13.088,
+          "index": 33
+        },
+        {
+          "word": "la",
+          "start": 13.485,
+          "end": 13.618,
+          "index": 35
+        },
+        {
+          "word": "boîte",
+          "start": 13.632,
+          "end": 13.941,
+          "index": 36
+        },
+        {
+          "word": "est",
+          "start": 13.956,
+          "end": 14.0,
+          "index": 37
+        },
+        {
+          "word": "en",
+          "start": 14.015,
+          "end": 14.176,
+          "index": 38
+        },
+        {
+          "word": "sécurité",
+          "start": 14.191,
+          "end": 14.779,
+          "index": 39
+        },
+        {
+          "word": "maintenant.",
+          "start": 14.794,
+          "end": 15.397,
+          "index": 40
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "fr-FR",
+      "text": "Je suis là pour aider ! Chien Bông s’assoit près de Souris Teo sous les lanternes et remue la queue. Le mystère est résolu, le jardin redevient calme, et les deux amis profitent de leur douce soirée.",
+      "spoken_text": "Je suis là pour aider ! Chien Bông s’assoit près de Souris Té-o sous les lanternes et remue la queue. Le mystère est résolu, le jardin redevient calme, et les deux amis profitent de leur douce soirée.",
+      "file": "audio/fr-FR/page-08.mp3",
+      "duration": 15.048,
+      "voices": [
+        "fr-FR-EloiseNeural",
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Je",
+          "start": 0.109,
+          "end": 0.359,
+          "index": 0
+        },
+        {
+          "word": "suis",
+          "start": 0.374,
+          "end": 0.55,
+          "index": 1
+        },
+        {
+          "word": "là",
+          "start": 0.565,
+          "end": 0.712,
+          "index": 2
+        },
+        {
+          "word": "pour",
+          "start": 0.726,
+          "end": 0.962,
+          "index": 3
+        },
+        {
+          "word": "aider",
+          "start": 0.976,
+          "end": 1.403,
+          "index": 4
+        },
+        {
+          "word": "Chien",
+          "start": 2.557,
+          "end": 2.88,
+          "index": 6
+        },
+        {
+          "word": "Bông",
+          "start": 2.895,
+          "end": 3.2039999999999997,
+          "index": 7
+        },
+        {
+          "word": "s’assoit",
+          "start": 3.219,
+          "end": 3.689,
+          "index": 8
+        },
+        {
+          "word": "près",
+          "start": 3.7039999999999997,
+          "end": 3.895,
+          "index": 9
+        },
+        {
+          "word": "de",
+          "start": 3.91,
+          "end": 4.057,
+          "index": 10
+        },
+        {
+          "word": "Souris",
+          "start": 4.072,
+          "end": 4.454,
+          "index": 11
+        },
+        {
+          "word": "Teo",
+          "start": 4.468999999999999,
+          "end": 4.851,
+          "index": 12
+        },
+        {
+          "word": "sous",
+          "start": 4.866,
+          "end": 5.057,
+          "index": 13
+        },
+        {
+          "word": "les",
+          "start": 5.072,
+          "end": 5.204,
+          "index": 14
+        },
+        {
+          "word": "lanternes",
+          "start": 5.218999999999999,
+          "end": 5.807,
+          "index": 15
+        },
+        {
+          "word": "et",
+          "start": 5.822,
+          "end": 5.88,
+          "index": 16
+        },
+        {
+          "word": "remue",
+          "start": 5.895,
+          "end": 6.1739999999999995,
+          "index": 17
+        },
+        {
+          "word": "la",
+          "start": 6.189,
+          "end": 6.321,
+          "index": 18
+        },
+        {
+          "word": "queue.",
+          "start": 6.336,
+          "end": 6.6739999999999995,
+          "index": 19
+        },
+        {
+          "word": "Le",
+          "start": 7.712999999999999,
+          "end": 7.904,
+          "index": 20
+        },
+        {
+          "word": "mystère",
+          "start": 7.9190000000000005,
+          "end": 8.448,
+          "index": 21
+        },
+        {
+          "word": "est",
+          "start": 8.463,
+          "end": 8.522,
+          "index": 22
+        },
+        {
+          "word": "résolu,",
+          "start": 8.536,
+          "end": 9.066,
+          "index": 23
+        },
+        {
+          "word": "le",
+          "start": 9.463,
+          "end": 9.58,
+          "index": 24
+        },
+        {
+          "word": "jardin",
+          "start": 9.595,
+          "end": 10.036,
+          "index": 25
+        },
+        {
+          "word": "redevient",
+          "start": 10.051,
+          "end": 10.566,
+          "index": 26
+        },
+        {
+          "word": "calme,",
+          "start": 10.58,
+          "end": 11.051,
+          "index": 27
+        },
+        {
+          "word": "et",
+          "start": 11.492,
+          "end": 11.536,
+          "index": 28
+        },
+        {
+          "word": "les",
+          "start": 11.551,
+          "end": 11.713000000000001,
+          "index": 29
+        },
+        {
+          "word": "deux",
+          "start": 11.727,
+          "end": 11.889000000000001,
+          "index": 30
+        },
+        {
+          "word": "amis",
+          "start": 11.904,
+          "end": 12.272,
+          "index": 31
+        },
+        {
+          "word": "profitent",
+          "start": 12.286,
+          "end": 12.875,
+          "index": 32
+        },
+        {
+          "word": "de",
+          "start": 12.889000000000001,
+          "end": 13.007,
+          "index": 33
+        },
+        {
+          "word": "leur",
+          "start": 13.022,
+          "end": 13.213000000000001,
+          "index": 34
+        },
+        {
+          "word": "douce",
+          "start": 13.227,
+          "end": 13.477,
+          "index": 35
+        },
+        {
+          "word": "soirée.",
+          "start": 13.492,
+          "end": 14.036,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "es-ES",
+      "text": "En la Puerta de las Hojas, Perrito Bông, un perro esponjoso blanco y gris, mira entre hojas grandes. Oye tap-tap desde el sendero de flores, se detiene y susurra: ¡Aquí estoy para ayudar!",
+      "spoken_text": "En la Puerta de las Hojas, Perrito Bông, un perro esponjoso blanco y gris, mira entre hojas grandes. Oye tap-tap desde el sendero de flores, se detiene y susurra: ¡Aquí estoy para ayudar!",
+      "file": "audio/es-ES/page-01.mp3",
+      "duration": 15.024,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "En",
+          "start": 0.1,
+          "end": 0.365,
+          "index": 0
+        },
+        {
+          "word": "la",
+          "start": 0.379,
+          "end": 0.497,
+          "index": 1
+        },
+        {
+          "word": "Puerta",
+          "start": 0.512,
+          "end": 0.865,
+          "index": 2
+        },
+        {
+          "word": "de",
+          "start": 0.879,
+          "end": 0.968,
+          "index": 3
+        },
+        {
+          "word": "las",
+          "start": 0.982,
+          "end": 1.218,
+          "index": 4
+        },
+        {
+          "word": "Hojas,",
+          "start": 1.232,
+          "end": 1.747,
+          "index": 5
+        },
+        {
+          "word": "Perrito",
+          "start": 1.879,
+          "end": 2.35,
+          "index": 6
+        },
+        {
+          "word": "Bông,",
+          "start": 2.365,
+          "end": 2.688,
+          "index": 7
+        },
+        {
+          "word": "un",
+          "start": 2.879,
+          "end": 3.041,
+          "index": 8
+        },
+        {
+          "word": "perro",
+          "start": 3.056,
+          "end": 3.394,
+          "index": 9
+        },
+        {
+          "word": "esponjoso",
+          "start": 3.409,
+          "end": 4.115,
+          "index": 10
+        },
+        {
+          "word": "blanco",
+          "start": 4.129,
+          "end": 4.6,
+          "index": 11
+        },
+        {
+          "word": "y",
+          "start": 4.615,
+          "end": 4.674,
+          "index": 12
+        },
+        {
+          "word": "gris,",
+          "start": 4.688,
+          "end": 5.115,
+          "index": 13
+        },
+        {
+          "word": "mira",
+          "start": 5.262,
+          "end": 5.615,
+          "index": 14
+        },
+        {
+          "word": "entre",
+          "start": 5.629,
+          "end": 5.982,
+          "index": 15
+        },
+        {
+          "word": "hojas",
+          "start": 5.997,
+          "end": 6.321,
+          "index": 16
+        },
+        {
+          "word": "grandes.",
+          "start": 6.335,
+          "end": 7.071,
+          "index": 17
+        },
+        {
+          "word": "Oye",
+          "start": 8.094,
+          "end": 8.476,
+          "index": 18
+        },
+        {
+          "word": "tap-tap",
+          "start": 8.491,
+          "end": 8.976,
+          "index": 19
+        },
+        {
+          "word": "desde",
+          "start": 8.991,
+          "end": 9.271,
+          "index": 20
+        },
+        {
+          "word": "el",
+          "start": 9.285,
+          "end": 9.388,
+          "index": 21
+        },
+        {
+          "word": "sendero",
+          "start": 9.403,
+          "end": 9.874,
+          "index": 22
+        },
+        {
+          "word": "de",
+          "start": 9.888,
+          "end": 10.006,
+          "index": 23
+        },
+        {
+          "word": "flores,",
+          "start": 10.021,
+          "end": 10.579,
+          "index": 24
+        },
+        {
+          "word": "se",
+          "start": 10.741,
+          "end": 10.932,
+          "index": 25
+        },
+        {
+          "word": "detiene",
+          "start": 10.947,
+          "end": 11.403,
+          "index": 26
+        },
+        {
+          "word": "y",
+          "start": 11.418,
+          "end": 11.491,
+          "index": 27
+        },
+        {
+          "word": "susurra:",
+          "start": 11.506,
+          "end": 12.138,
+          "index": 28
+        },
+        {
+          "word": "¡Aquí",
+          "start": 12.418,
+          "end": 12.771,
+          "index": 29
+        },
+        {
+          "word": "estoy",
+          "start": 12.785,
+          "end": 13.153,
+          "index": 30
+        },
+        {
+          "word": "para",
+          "start": 13.168,
+          "end": 13.388,
+          "index": 31
+        },
+        {
+          "word": "ayudar!",
+          "start": 13.403,
+          "end": 14.006,
+          "index": 32
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "es-ES",
+      "text": "En el Prado de las Flores, Perrito Bông mueve una oreja y luego la otra. El golpeteo parece venir de unas hojas caídas junto a las piedras. Llega Ratón Teo con su chaleco pequeñito, y Perrito Bông dice que aún no puede verlo.",
+      "spoken_text": "En el Prado de las Flores, Perrito Bông mueve una oreja y luego la otra. El golpeteo parece venir de unas hojas caídas junto a las piedras. Llega Ratón Te-o con su chaleco pequeñito, y Perrito Bông dice que aún no puede verlo.",
+      "file": "audio/es-ES/page-02.mp3",
+      "duration": 17.808,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "En",
+          "start": 0.1,
+          "end": 0.379,
+          "index": 0
+        },
+        {
+          "word": "el",
+          "start": 0.394,
+          "end": 0.512,
+          "index": 1
+        },
+        {
+          "word": "Prado",
+          "start": 0.526,
+          "end": 0.865,
+          "index": 2
+        },
+        {
+          "word": "de",
+          "start": 0.879,
+          "end": 0.968,
+          "index": 3
+        },
+        {
+          "word": "las",
+          "start": 0.982,
+          "end": 1.203,
+          "index": 4
+        },
+        {
+          "word": "Flores,",
+          "start": 1.218,
+          "end": 1.776,
+          "index": 5
+        },
+        {
+          "word": "Perrito",
+          "start": 1.953,
+          "end": 2.409,
+          "index": 6
+        },
+        {
+          "word": "Bông",
+          "start": 2.424,
+          "end": 2.644,
+          "index": 7
+        },
+        {
+          "word": "mueve",
+          "start": 2.659,
+          "end": 2.997,
+          "index": 8
+        },
+        {
+          "word": "una",
+          "start": 3.012,
+          "end": 3.276,
+          "index": 9
+        },
+        {
+          "word": "oreja",
+          "start": 3.291,
+          "end": 3.835,
+          "index": 10
+        },
+        {
+          "word": "y",
+          "start": 3.85,
+          "end": 3.924,
+          "index": 11
+        },
+        {
+          "word": "luego",
+          "start": 3.938,
+          "end": 4.277,
+          "index": 12
+        },
+        {
+          "word": "la",
+          "start": 4.291,
+          "end": 4.468,
+          "index": 13
+        },
+        {
+          "word": "otra.",
+          "start": 4.482,
+          "end": 4.968,
+          "index": 14
+        },
+        {
+          "word": "El",
+          "start": 5.991,
+          "end": 6.285,
+          "index": 15
+        },
+        {
+          "word": "golpeteo",
+          "start": 6.3,
+          "end": 6.932,
+          "index": 16
+        },
+        {
+          "word": "parece",
+          "start": 6.947,
+          "end": 7.344,
+          "index": 17
+        },
+        {
+          "word": "venir",
+          "start": 7.359,
+          "end": 7.726,
+          "index": 18
+        },
+        {
+          "word": "de",
+          "start": 7.741,
+          "end": 7.873,
+          "index": 19
+        },
+        {
+          "word": "unas",
+          "start": 7.888,
+          "end": 8.226,
+          "index": 20
+        },
+        {
+          "word": "hojas",
+          "start": 8.241,
+          "end": 8.579,
+          "index": 21
+        },
+        {
+          "word": "caídas",
+          "start": 8.594,
+          "end": 9.109,
+          "index": 22
+        },
+        {
+          "word": "junto",
+          "start": 9.124,
+          "end": 9.462,
+          "index": 23
+        },
+        {
+          "word": "a",
+          "start": 9.476,
+          "end": 9.521,
+          "index": 24
+        },
+        {
+          "word": "las",
+          "start": 9.535,
+          "end": 9.741,
+          "index": 25
+        },
+        {
+          "word": "piedras.",
+          "start": 9.756,
+          "end": 10.403,
+          "index": 26
+        },
+        {
+          "word": "Llega",
+          "start": 11.418,
+          "end": 11.859,
+          "index": 27
+        },
+        {
+          "word": "Ratón",
+          "start": 11.874,
+          "end": 12.285,
+          "index": 28
+        },
+        {
+          "word": "Teo",
+          "start": 12.3,
+          "end": 12.565,
+          "index": 29
+        },
+        {
+          "word": "con",
+          "start": 12.579,
+          "end": 12.8,
+          "index": 30
+        },
+        {
+          "word": "su",
+          "start": 12.815,
+          "end": 12.947,
+          "index": 31
+        },
+        {
+          "word": "chaleco",
+          "start": 12.962,
+          "end": 13.447,
+          "index": 32
+        },
+        {
+          "word": "pequeñito,",
+          "start": 13.462,
+          "end": 14.168,
+          "index": 33
+        },
+        {
+          "word": "y",
+          "start": 14.344,
+          "end": 14.388,
+          "index": 34
+        },
+        {
+          "word": "Perrito",
+          "start": 14.403,
+          "end": 14.844,
+          "index": 35
+        },
+        {
+          "word": "Bông",
+          "start": 14.859,
+          "end": 15.094,
+          "index": 36
+        },
+        {
+          "word": "dice",
+          "start": 15.109,
+          "end": 15.432,
+          "index": 37
+        },
+        {
+          "word": "que",
+          "start": 15.447,
+          "end": 15.579,
+          "index": 38
+        },
+        {
+          "word": "aún",
+          "start": 15.594,
+          "end": 15.785,
+          "index": 39
+        },
+        {
+          "word": "no",
+          "start": 15.8,
+          "end": 15.932,
+          "index": 40
+        },
+        {
+          "word": "puede",
+          "start": 15.947,
+          "end": 16.226,
+          "index": 41
+        },
+        {
+          "word": "verlo.",
+          "start": 16.241,
+          "end": 16.771,
+          "index": 42
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "es-ES",
+      "text": "Perrito Bông pregunta: “¿Tú también lo oyes?” Ratón Teo se acerca mucho. Las hojas se mueven sobre una grieta estrecha entre las piedras, y Perrito Bông sigue escuchando mientras Ratón Teo mira dentro. ¡Las patitas ayudan!",
+      "spoken_text": "Perrito Bông pregunta: “¿Tú también lo oyes?” Ratón Te-o se acerca mucho. Las hojas se mueven sobre una grieta estrecha entre las piedras, y Perrito Bông sigue escuchando mientras Ratón Te-o mira dentro. ¡Las patitas ayudan!",
+      "file": "audio/es-ES/page-03.mp3",
+      "duration": 19.08,
+      "voices": [
+        "es-ES-XimenaNeural",
+        "es-ES-AlvaroNeural"
+      ],
+      "words": [
+        {
+          "word": "Perrito",
+          "start": 0.1,
+          "end": 0.629,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.644,
+          "end": 0.879,
+          "index": 1
+        },
+        {
+          "word": "pregunta:",
+          "start": 0.894,
+          "end": 1.541,
+          "index": 2
+        },
+        {
+          "word": "“¿Tú",
+          "start": 1.703,
+          "end": 1.821,
+          "index": 3
+        },
+        {
+          "word": "también",
+          "start": 1.835,
+          "end": 2.306,
+          "index": 4
+        },
+        {
+          "word": "lo",
+          "start": 2.321,
+          "end": 2.468,
+          "index": 5
+        },
+        {
+          "word": "oyes?”",
+          "start": 2.482,
+          "end": 3.056,
+          "index": 6
+        },
+        {
+          "word": "Ratón",
+          "start": 4.079,
+          "end": 4.668,
+          "index": 7
+        },
+        {
+          "word": "Teo",
+          "start": 4.682,
+          "end": 4.947,
+          "index": 8
+        },
+        {
+          "word": "se",
+          "start": 4.962,
+          "end": 5.123,
+          "index": 9
+        },
+        {
+          "word": "acerca",
+          "start": 5.138,
+          "end": 5.535,
+          "index": 10
+        },
+        {
+          "word": "mucho.",
+          "start": 5.55,
+          "end": 6.065,
+          "index": 11
+        },
+        {
+          "word": "Las",
+          "start": 7.079,
+          "end": 7.462,
+          "index": 12
+        },
+        {
+          "word": "hojas",
+          "start": 7.476,
+          "end": 7.771,
+          "index": 13
+        },
+        {
+          "word": "se",
+          "start": 7.785,
+          "end": 7.903,
+          "index": 14
+        },
+        {
+          "word": "mueven",
+          "start": 7.918,
+          "end": 8.285,
+          "index": 15
+        },
+        {
+          "word": "sobre",
+          "start": 8.3,
+          "end": 8.624,
+          "index": 16
+        },
+        {
+          "word": "una",
+          "start": 8.638,
+          "end": 8.844,
+          "index": 17
+        },
+        {
+          "word": "grieta",
+          "start": 8.859,
+          "end": 9.271,
+          "index": 18
+        },
+        {
+          "word": "estrecha",
+          "start": 9.285,
+          "end": 9.874,
+          "index": 19
+        },
+        {
+          "word": "entre",
+          "start": 9.888,
+          "end": 10.168,
+          "index": 20
+        },
+        {
+          "word": "las",
+          "start": 10.182,
+          "end": 10.388,
+          "index": 21
+        },
+        {
+          "word": "piedras,",
+          "start": 10.403,
+          "end": 11.021,
+          "index": 22
+        },
+        {
+          "word": "y",
+          "start": 11.271,
+          "end": 11.447,
+          "index": 23
+        },
+        {
+          "word": "Perrito",
+          "start": 11.462,
+          "end": 11.962,
+          "index": 24
+        },
+        {
+          "word": "Bông",
+          "start": 11.976,
+          "end": 12.271,
+          "index": 25
+        },
+        {
+          "word": "sigue",
+          "start": 12.285,
+          "end": 12.594,
+          "index": 26
+        },
+        {
+          "word": "escuchando",
+          "start": 12.609,
+          "end": 13.344,
+          "index": 27
+        },
+        {
+          "word": "mientras",
+          "start": 13.359,
+          "end": 13.829,
+          "index": 28
+        },
+        {
+          "word": "Ratón",
+          "start": 13.844,
+          "end": 14.256,
+          "index": 29
+        },
+        {
+          "word": "Teo",
+          "start": 14.271,
+          "end": 14.521,
+          "index": 30
+        },
+        {
+          "word": "mira",
+          "start": 14.535,
+          "end": 14.829,
+          "index": 31
+        },
+        {
+          "word": "dentro.",
+          "start": 14.844,
+          "end": 15.418,
+          "index": 32
+        },
+        {
+          "word": "¡Las",
+          "start": 16.608,
+          "end": 16.828000000000003,
+          "index": 33
+        },
+        {
+          "word": "patitas",
+          "start": 16.843,
+          "end": 17.358,
+          "index": 34
+        },
+        {
+          "word": "ayudan!",
+          "start": 17.372,
+          "end": 18.049,
+          "index": 35
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "es-ES",
+      "text": "Perrito Bông toca suavemente el suelo para recordar el lugar. Ratón Teo rodea las piedras, mira la abertura pequeñita, y Perrito Bông vuelve a señalar con su nariz. Ahora Ratón Teo puede llegar al escondite.",
+      "spoken_text": "Perrito Bông toca suavemente el suelo para recordar el lugar. Ratón Te-o rodea las piedras, mira la abertura pequeñita, y Perrito Bông vuelve a señalar con su nariz. Ahora Ratón Te-o puede llegar al escondite.",
+      "file": "audio/es-ES/page-04.mp3",
+      "duration": 16.776,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Perrito",
+          "start": 0.1,
+          "end": 0.674,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.688,
+          "end": 0.938,
+          "index": 1
+        },
+        {
+          "word": "toca",
+          "start": 0.953,
+          "end": 1.247,
+          "index": 2
+        },
+        {
+          "word": "suavemente",
+          "start": 1.262,
+          "end": 1.982,
+          "index": 3
+        },
+        {
+          "word": "el",
+          "start": 1.997,
+          "end": 2.129,
+          "index": 4
+        },
+        {
+          "word": "suelo",
+          "start": 2.144,
+          "end": 2.482,
+          "index": 5
+        },
+        {
+          "word": "para",
+          "start": 2.497,
+          "end": 2.732,
+          "index": 6
+        },
+        {
+          "word": "recordar",
+          "start": 2.747,
+          "end": 3.321,
+          "index": 7
+        },
+        {
+          "word": "el",
+          "start": 3.335,
+          "end": 3.438,
+          "index": 8
+        },
+        {
+          "word": "lugar.",
+          "start": 3.453,
+          "end": 3.924,
+          "index": 9
+        },
+        {
+          "word": "Ratón",
+          "start": 4.962,
+          "end": 5.55,
+          "index": 10
+        },
+        {
+          "word": "Teo",
+          "start": 5.565,
+          "end": 5.829,
+          "index": 11
+        },
+        {
+          "word": "rodea",
+          "start": 5.844,
+          "end": 6.226,
+          "index": 12
+        },
+        {
+          "word": "las",
+          "start": 6.241,
+          "end": 6.447,
+          "index": 13
+        },
+        {
+          "word": "piedras,",
+          "start": 6.462,
+          "end": 7.035,
+          "index": 14
+        },
+        {
+          "word": "mira",
+          "start": 7.256,
+          "end": 7.535,
+          "index": 15
+        },
+        {
+          "word": "la",
+          "start": 7.55,
+          "end": 7.668,
+          "index": 16
+        },
+        {
+          "word": "abertura",
+          "start": 7.682,
+          "end": 8.182,
+          "index": 17
+        },
+        {
+          "word": "pequeñita,",
+          "start": 8.197,
+          "end": 8.918,
+          "index": 18
+        },
+        {
+          "word": "y",
+          "start": 9.124,
+          "end": 9.168,
+          "index": 19
+        },
+        {
+          "word": "Perrito",
+          "start": 9.182,
+          "end": 9.609,
+          "index": 20
+        },
+        {
+          "word": "Bông",
+          "start": 9.624,
+          "end": 9.874,
+          "index": 21
+        },
+        {
+          "word": "vuelve",
+          "start": 9.888,
+          "end": 10.271,
+          "index": 22
+        },
+        {
+          "word": "a",
+          "start": 10.285,
+          "end": 10.344,
+          "index": 23
+        },
+        {
+          "word": "señalar",
+          "start": 10.359,
+          "end": 10.903,
+          "index": 24
+        },
+        {
+          "word": "con",
+          "start": 10.918,
+          "end": 11.124,
+          "index": 25
+        },
+        {
+          "word": "su",
+          "start": 11.138,
+          "end": 11.271,
+          "index": 26
+        },
+        {
+          "word": "nariz.",
+          "start": 11.285,
+          "end": 11.8,
+          "index": 27
+        },
+        {
+          "word": "Ahora",
+          "start": 12.844,
+          "end": 13.359,
+          "index": 28
+        },
+        {
+          "word": "Ratón",
+          "start": 13.374,
+          "end": 13.785,
+          "index": 29
+        },
+        {
+          "word": "Teo",
+          "start": 13.8,
+          "end": 14.065,
+          "index": 30
+        },
+        {
+          "word": "puede",
+          "start": 14.079,
+          "end": 14.374,
+          "index": 31
+        },
+        {
+          "word": "llegar",
+          "start": 14.388,
+          "end": 14.741,
+          "index": 32
+        },
+        {
+          "word": "al",
+          "start": 14.756,
+          "end": 14.859,
+          "index": 33
+        },
+        {
+          "word": "escondite.",
+          "start": 14.874,
+          "end": 15.726,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "es-ES",
+      "text": "Ratón Teo se cuela por la grieta. Dentro encuentra una cajita de semillas con una bolita de madera suelta. Cuando la cajita golpea la piedra, hace el suave tap-tap. Ratón Teo la saca con cuidado.",
+      "spoken_text": "Ratón Te-o se cuela por la grieta. Dentro encuentra una cajita de semillas con una bolita de madera suelta. Cuando la cajita golpea la piedra, hace el suave tap-tap. Ratón Te-o la saca con cuidado.",
+      "file": "audio/es-ES/page-05.mp3",
+      "duration": 17.088,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Ratón",
+          "start": 0.1,
+          "end": 0.688,
+          "index": 0
+        },
+        {
+          "word": "Teo",
+          "start": 0.703,
+          "end": 0.953,
+          "index": 1
+        },
+        {
+          "word": "se",
+          "start": 0.968,
+          "end": 1.129,
+          "index": 2
+        },
+        {
+          "word": "cuela",
+          "start": 1.144,
+          "end": 1.453,
+          "index": 3
+        },
+        {
+          "word": "por",
+          "start": 1.468,
+          "end": 1.659,
+          "index": 4
+        },
+        {
+          "word": "la",
+          "start": 1.674,
+          "end": 1.776,
+          "index": 5
+        },
+        {
+          "word": "grieta.",
+          "start": 1.791,
+          "end": 2.394,
+          "index": 6
+        },
+        {
+          "word": "Dentro",
+          "start": 3.418,
+          "end": 3.991,
+          "index": 7
+        },
+        {
+          "word": "encuentra",
+          "start": 4.006,
+          "end": 4.579,
+          "index": 8
+        },
+        {
+          "word": "una",
+          "start": 4.594,
+          "end": 4.844,
+          "index": 9
+        },
+        {
+          "word": "cajita",
+          "start": 4.859,
+          "end": 5.315,
+          "index": 10
+        },
+        {
+          "word": "de",
+          "start": 5.329,
+          "end": 5.432,
+          "index": 11
+        },
+        {
+          "word": "semillas",
+          "start": 5.447,
+          "end": 6.065,
+          "index": 12
+        },
+        {
+          "word": "con",
+          "start": 6.079,
+          "end": 6.285,
+          "index": 13
+        },
+        {
+          "word": "una",
+          "start": 6.3,
+          "end": 6.462,
+          "index": 14
+        },
+        {
+          "word": "bolita",
+          "start": 6.476,
+          "end": 6.888,
+          "index": 15
+        },
+        {
+          "word": "de",
+          "start": 6.903,
+          "end": 7.021,
+          "index": 16
+        },
+        {
+          "word": "madera",
+          "start": 7.035,
+          "end": 7.418,
+          "index": 17
+        },
+        {
+          "word": "suelta.",
+          "start": 7.432,
+          "end": 8.05,
+          "index": 18
+        },
+        {
+          "word": "Cuando",
+          "start": 9.079,
+          "end": 9.462,
+          "index": 19
+        },
+        {
+          "word": "la",
+          "start": 9.476,
+          "end": 9.579,
+          "index": 20
+        },
+        {
+          "word": "cajita",
+          "start": 9.594,
+          "end": 10.079,
+          "index": 21
+        },
+        {
+          "word": "golpea",
+          "start": 10.094,
+          "end": 10.55,
+          "index": 22
+        },
+        {
+          "word": "la",
+          "start": 10.565,
+          "end": 10.682,
+          "index": 23
+        },
+        {
+          "word": "piedra,",
+          "start": 10.697,
+          "end": 11.212,
+          "index": 24
+        },
+        {
+          "word": "hace",
+          "start": 11.359,
+          "end": 11.682,
+          "index": 25
+        },
+        {
+          "word": "el",
+          "start": 11.697,
+          "end": 11.815,
+          "index": 26
+        },
+        {
+          "word": "suave",
+          "start": 11.829,
+          "end": 12.226,
+          "index": 27
+        },
+        {
+          "word": "tap-tap.",
+          "start": 12.241,
+          "end": 12.8,
+          "index": 28
+        },
+        {
+          "word": "Ratón",
+          "start": 13.815,
+          "end": 14.403,
+          "index": 29
+        },
+        {
+          "word": "Teo",
+          "start": 14.418,
+          "end": 14.668,
+          "index": 30
+        },
+        {
+          "word": "la",
+          "start": 14.682,
+          "end": 14.829,
+          "index": 31
+        },
+        {
+          "word": "saca",
+          "start": 14.844,
+          "end": 15.197,
+          "index": 32
+        },
+        {
+          "word": "con",
+          "start": 15.212,
+          "end": 15.418,
+          "index": 33
+        },
+        {
+          "word": "cuidado.",
+          "start": 15.432,
+          "end": 16.065,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "es-ES",
+      "text": "Perrito Bông escucha la cajita una vez más. Cuando Ratón Teo la sostiene quieta, el golpeteo se detiene. La bolita suelta hacía el sonido, y deben llevar la cajita al Árbol de los Farolillos, donde pertenece.",
+      "spoken_text": "Perrito Bông escucha la cajita una vez más. Cuando Ratón Te-o la sostiene quieta, el golpeteo se detiene. La bolita suelta hacía el sonido, y deben llevar la cajita al Árbol de los Farolillos, donde pertenece.",
+      "file": "audio/es-ES/page-06.mp3",
+      "duration": 16.92,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Perrito",
+          "start": 0.1,
+          "end": 0.629,
+          "index": 0
+        },
+        {
+          "word": "Bông",
+          "start": 0.644,
+          "end": 0.865,
+          "index": 1
+        },
+        {
+          "word": "escucha",
+          "start": 0.879,
+          "end": 1.35,
+          "index": 2
+        },
+        {
+          "word": "la",
+          "start": 1.365,
+          "end": 1.468,
+          "index": 3
+        },
+        {
+          "word": "cajita",
+          "start": 1.482,
+          "end": 1.968,
+          "index": 4
+        },
+        {
+          "word": "una",
+          "start": 1.982,
+          "end": 2.218,
+          "index": 5
+        },
+        {
+          "word": "vez",
+          "start": 2.232,
+          "end": 2.423,
+          "index": 6
+        },
+        {
+          "word": "más.",
+          "start": 2.438,
+          "end": 2.938,
+          "index": 7
+        },
+        {
+          "word": "Cuando",
+          "start": 4.065,
+          "end": 4.506,
+          "index": 8
+        },
+        {
+          "word": "Ratón",
+          "start": 4.521,
+          "end": 4.918,
+          "index": 9
+        },
+        {
+          "word": "Teo",
+          "start": 4.932,
+          "end": 5.182,
+          "index": 10
+        },
+        {
+          "word": "la",
+          "start": 5.197,
+          "end": 5.344,
+          "index": 11
+        },
+        {
+          "word": "sostiene",
+          "start": 5.359,
+          "end": 5.932,
+          "index": 12
+        },
+        {
+          "word": "quieta,",
+          "start": 5.947,
+          "end": 6.418,
+          "index": 13
+        },
+        {
+          "word": "el",
+          "start": 6.579,
+          "end": 6.741,
+          "index": 14
+        },
+        {
+          "word": "golpeteo",
+          "start": 6.756,
+          "end": 7.374,
+          "index": 15
+        },
+        {
+          "word": "se",
+          "start": 7.388,
+          "end": 7.55,
+          "index": 16
+        },
+        {
+          "word": "detiene.",
+          "start": 7.565,
+          "end": 8.212,
+          "index": 17
+        },
+        {
+          "word": "La",
+          "start": 9.241,
+          "end": 9.535,
+          "index": 18
+        },
+        {
+          "word": "bolita",
+          "start": 9.55,
+          "end": 9.976,
+          "index": 19
+        },
+        {
+          "word": "suelta",
+          "start": 9.991,
+          "end": 10.403,
+          "index": 20
+        },
+        {
+          "word": "hacía",
+          "start": 10.418,
+          "end": 10.8,
+          "index": 21
+        },
+        {
+          "word": "el",
+          "start": 10.815,
+          "end": 10.932,
+          "index": 22
+        },
+        {
+          "word": "sonido,",
+          "start": 10.947,
+          "end": 11.476,
+          "index": 23
+        },
+        {
+          "word": "y",
+          "start": 11.697,
+          "end": 11.756,
+          "index": 24
+        },
+        {
+          "word": "deben",
+          "start": 11.771,
+          "end": 12.065,
+          "index": 25
+        },
+        {
+          "word": "llevar",
+          "start": 12.079,
+          "end": 12.418,
+          "index": 26
+        },
+        {
+          "word": "la",
+          "start": 12.432,
+          "end": 12.535,
+          "index": 27
+        },
+        {
+          "word": "cajita",
+          "start": 12.55,
+          "end": 13.065,
+          "index": 28
+        },
+        {
+          "word": "al",
+          "start": 13.079,
+          "end": 13.226,
+          "index": 29
+        },
+        {
+          "word": "Árbol",
+          "start": 13.241,
+          "end": 13.609,
+          "index": 30
+        },
+        {
+          "word": "de",
+          "start": 13.624,
+          "end": 13.712,
+          "index": 31
+        },
+        {
+          "word": "los",
+          "start": 13.726,
+          "end": 13.903,
+          "index": 32
+        },
+        {
+          "word": "Farolillos,",
+          "start": 13.918,
+          "end": 14.624,
+          "index": 33
+        },
+        {
+          "word": "donde",
+          "start": 14.756,
+          "end": 15.05,
+          "index": 34
+        },
+        {
+          "word": "pertenece.",
+          "start": 15.065,
+          "end": 15.888,
+          "index": 35
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "es-ES",
+      "text": "En el Árbol de los Farolillos, unos faroles cálidos brillan sobre el rincón de lectura. Perrito Bông y Ratón Teo dejan la cajita de semillas junto a los libros y la miran con la luz. Ratón Teo sonríe; ahora la cajita está a salvo.",
+      "spoken_text": "En el Árbol de los Farolillos, unos faroles cálidos brillan sobre el rincón de lectura. Perrito Bông y Ratón Te-o dejan la cajita de semillas junto a los libros y la miran con la luz. Ratón Te-o sonríe; ahora la cajita está a salvo.",
+      "file": "audio/es-ES/page-07.mp3",
+      "duration": 18.288,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "En",
+          "start": 0.1,
+          "end": 0.394,
+          "index": 0
+        },
+        {
+          "word": "el",
+          "start": 0.409,
+          "end": 0.541,
+          "index": 1
+        },
+        {
+          "word": "Árbol",
+          "start": 0.556,
+          "end": 0.894,
+          "index": 2
+        },
+        {
+          "word": "de",
+          "start": 0.909,
+          "end": 0.997,
+          "index": 3
+        },
+        {
+          "word": "los",
+          "start": 1.012,
+          "end": 1.188,
+          "index": 4
+        },
+        {
+          "word": "Farolillos,",
+          "start": 1.203,
+          "end": 1.938,
+          "index": 5
+        },
+        {
+          "word": "unos",
+          "start": 2.188,
+          "end": 2.497,
+          "index": 6
+        },
+        {
+          "word": "faroles",
+          "start": 2.512,
+          "end": 3.026,
+          "index": 7
+        },
+        {
+          "word": "cálidos",
+          "start": 3.041,
+          "end": 3.541,
+          "index": 8
+        },
+        {
+          "word": "brillan",
+          "start": 3.556,
+          "end": 4.041,
+          "index": 9
+        },
+        {
+          "word": "sobre",
+          "start": 4.056,
+          "end": 4.365,
+          "index": 10
+        },
+        {
+          "word": "el",
+          "start": 4.379,
+          "end": 4.482,
+          "index": 11
+        },
+        {
+          "word": "rincón",
+          "start": 4.497,
+          "end": 4.938,
+          "index": 12
+        },
+        {
+          "word": "de",
+          "start": 4.953,
+          "end": 5.041,
+          "index": 13
+        },
+        {
+          "word": "lectura.",
+          "start": 5.056,
+          "end": 5.688,
+          "index": 14
+        },
+        {
+          "word": "Perrito",
+          "start": 6.712,
+          "end": 7.271,
+          "index": 15
+        },
+        {
+          "word": "Bông",
+          "start": 7.285,
+          "end": 7.565,
+          "index": 16
+        },
+        {
+          "word": "y",
+          "start": 7.579,
+          "end": 7.638,
+          "index": 17
+        },
+        {
+          "word": "Ratón",
+          "start": 7.653,
+          "end": 8.138,
+          "index": 18
+        },
+        {
+          "word": "Teo",
+          "start": 8.153,
+          "end": 8.418,
+          "index": 19
+        },
+        {
+          "word": "dejan",
+          "start": 8.432,
+          "end": 8.8,
+          "index": 20
+        },
+        {
+          "word": "la",
+          "start": 8.815,
+          "end": 8.918,
+          "index": 21
+        },
+        {
+          "word": "cajita",
+          "start": 8.932,
+          "end": 9.373,
+          "index": 22
+        },
+        {
+          "word": "de",
+          "start": 9.388,
+          "end": 9.491,
+          "index": 23
+        },
+        {
+          "word": "semillas",
+          "start": 9.506,
+          "end": 10.094,
+          "index": 24
+        },
+        {
+          "word": "junto",
+          "start": 10.109,
+          "end": 10.447,
+          "index": 25
+        },
+        {
+          "word": "a",
+          "start": 10.462,
+          "end": 10.506,
+          "index": 26
+        },
+        {
+          "word": "los",
+          "start": 10.521,
+          "end": 10.712,
+          "index": 27
+        },
+        {
+          "word": "libros",
+          "start": 10.726,
+          "end": 11.226,
+          "index": 28
+        },
+        {
+          "word": "y",
+          "start": 11.241,
+          "end": 11.315,
+          "index": 29
+        },
+        {
+          "word": "la",
+          "start": 11.329,
+          "end": 11.462,
+          "index": 30
+        },
+        {
+          "word": "miran",
+          "start": 11.476,
+          "end": 11.859,
+          "index": 31
+        },
+        {
+          "word": "con",
+          "start": 11.874,
+          "end": 12.05,
+          "index": 32
+        },
+        {
+          "word": "la",
+          "start": 12.065,
+          "end": 12.153,
+          "index": 33
+        },
+        {
+          "word": "luz.",
+          "start": 12.168,
+          "end": 12.55,
+          "index": 34
+        },
+        {
+          "word": "Ratón",
+          "start": 13.594,
+          "end": 14.182,
+          "index": 35
+        },
+        {
+          "word": "Teo",
+          "start": 14.197,
+          "end": 14.462,
+          "index": 36
+        },
+        {
+          "word": "sonríe;",
+          "start": 14.476,
+          "end": 15.094,
+          "index": 37
+        },
+        {
+          "word": "ahora",
+          "start": 15.3,
+          "end": 15.624,
+          "index": 38
+        },
+        {
+          "word": "la",
+          "start": 15.638,
+          "end": 15.741,
+          "index": 39
+        },
+        {
+          "word": "cajita",
+          "start": 15.756,
+          "end": 16.271,
+          "index": 40
+        },
+        {
+          "word": "está",
+          "start": 16.285,
+          "end": 16.579,
+          "index": 41
+        },
+        {
+          "word": "a",
+          "start": 16.594,
+          "end": 16.668,
+          "index": 42
+        },
+        {
+          "word": "salvo.",
+          "start": 16.682,
+          "end": 17.271,
+          "index": 43
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "es-ES",
+      "text": "¡Aquí estoy para ayudar! Perrito Bông se sienta junto a Ratón Teo bajo los faroles y mueve la cola. El misterio está resuelto, el jardín vuelve a estar en calma, y los dos amigos disfrutan de su noche acogedora.",
+      "spoken_text": "¡Aquí estoy para ayudar! Perrito Bông se sienta junto a Ratón Te-o bajo los faroles y mueve la cola. El misterio está resuelto, el jardín vuelve a estar en calma, y los dos amigos disfrutan de su noche acogedora.",
+      "file": "audio/es-ES/page-08.mp3",
+      "duration": 17.328,
+      "voices": [
+        "es-ES-XimenaNeural",
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "¡Aquí",
+          "start": 0.1,
+          "end": 0.512,
+          "index": 0
+        },
+        {
+          "word": "estoy",
+          "start": 0.526,
+          "end": 0.865,
+          "index": 1
+        },
+        {
+          "word": "para",
+          "start": 0.879,
+          "end": 1.1,
+          "index": 2
+        },
+        {
+          "word": "ayudar!",
+          "start": 1.115,
+          "end": 1.718,
+          "index": 3
+        },
+        {
+          "word": "Perrito",
+          "start": 2.86,
+          "end": 3.4339999999999997,
+          "index": 4
+        },
+        {
+          "word": "Bông",
+          "start": 3.4479999999999995,
+          "end": 3.6689999999999996,
+          "index": 5
+        },
+        {
+          "word": "se",
+          "start": 3.6839999999999997,
+          "end": 3.816,
+          "index": 6
+        },
+        {
+          "word": "sienta",
+          "start": 3.8309999999999995,
+          "end": 4.257,
+          "index": 7
+        },
+        {
+          "word": "junto",
+          "start": 4.272,
+          "end": 4.669,
+          "index": 8
+        },
+        {
+          "word": "a",
+          "start": 4.683999999999999,
+          "end": 4.728,
+          "index": 9
+        },
+        {
+          "word": "Ratón",
+          "start": 4.742,
+          "end": 5.183,
+          "index": 10
+        },
+        {
+          "word": "Teo",
+          "start": 5.198,
+          "end": 5.462999999999999,
+          "index": 11
+        },
+        {
+          "word": "bajo",
+          "start": 5.478,
+          "end": 5.816,
+          "index": 12
+        },
+        {
+          "word": "los",
+          "start": 5.8309999999999995,
+          "end": 6.022,
+          "index": 13
+        },
+        {
+          "word": "faroles",
+          "start": 6.036,
+          "end": 6.5809999999999995,
+          "index": 14
+        },
+        {
+          "word": "y",
+          "start": 6.595,
+          "end": 6.669,
+          "index": 15
+        },
+        {
+          "word": "mueve",
+          "start": 6.683999999999999,
+          "end": 6.992,
+          "index": 16
+        },
+        {
+          "word": "la",
+          "start": 7.007,
+          "end": 7.138999999999999,
+          "index": 17
+        },
+        {
+          "word": "cola.",
+          "start": 7.154,
+          "end": 7.654,
+          "index": 18
+        },
+        {
+          "word": "El",
+          "start": 8.692,
+          "end": 8.986,
+          "index": 19
+        },
+        {
+          "word": "misterio",
+          "start": 9.001,
+          "end": 9.559999999999999,
+          "index": 20
+        },
+        {
+          "word": "está",
+          "start": 9.575,
+          "end": 9.854,
+          "index": 21
+        },
+        {
+          "word": "resuelto,",
+          "start": 9.869,
+          "end": 10.530999999999999,
+          "index": 22
+        },
+        {
+          "word": "el",
+          "start": 10.692,
+          "end": 10.898,
+          "index": 23
+        },
+        {
+          "word": "jardín",
+          "start": 10.913,
+          "end": 11.369,
+          "index": 24
+        },
+        {
+          "word": "vuelve",
+          "start": 11.384,
+          "end": 11.751,
+          "index": 25
+        },
+        {
+          "word": "a",
+          "start": 11.766,
+          "end": 11.825,
+          "index": 26
+        },
+        {
+          "word": "estar",
+          "start": 11.839,
+          "end": 12.177999999999999,
+          "index": 27
+        },
+        {
+          "word": "en",
+          "start": 12.192,
+          "end": 12.325,
+          "index": 28
+        },
+        {
+          "word": "calma,",
+          "start": 12.339,
+          "end": 12.81,
+          "index": 29
+        },
+        {
+          "word": "y",
+          "start": 13.089,
+          "end": 13.134,
+          "index": 30
+        },
+        {
+          "word": "los",
+          "start": 13.148,
+          "end": 13.369,
+          "index": 31
+        },
+        {
+          "word": "dos",
+          "start": 13.384,
+          "end": 13.648,
+          "index": 32
+        },
+        {
+          "word": "amigos",
+          "start": 13.663,
+          "end": 14.134,
+          "index": 33
+        },
+        {
+          "word": "disfrutan",
+          "start": 14.148,
+          "end": 14.766,
+          "index": 34
+        },
+        {
+          "word": "de",
+          "start": 14.781,
+          "end": 14.898,
+          "index": 35
+        },
+        {
+          "word": "su",
+          "start": 14.913,
+          "end": 15.075,
+          "index": 36
+        },
+        {
+          "word": "noche",
+          "start": 15.089,
+          "end": 15.456999999999999,
+          "index": 37
+        },
+        {
+          "word": "acogedora.",
+          "start": 15.472,
+          "end": 16.310000000000002,
+          "index": 38
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
       "valid": true
     }
   ]

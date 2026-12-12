@@ -24,7 +24,7 @@ if (!(Test-Path .env)) { Copy-Item .env.example .env }   # then put your key in 
 python -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg
 ```
 
-A key from an OpenAI-compatible gateway also needs its base URL in `.env`, for example `OPENAI_BASE_URL=https://api.shopaikey.com/v1`; every client (text, images, realtime voice, web speech, doctor) uses it. Gateways name and price models differently, so also set `FIREFLY_MODELS=config/models/shopaikey.json` (model ids, per-call image price and a cheaper checker model for reviews, applied on top of every profile; speech then uses `tts-1-hd` through the gateway's own `/tts/openai/speech` route, because that gateway has no Realtime model and its `/v1/audio/speech` answers 429 for this key; voices are mapped so narrator, supporting character and main character stay distinct). `FIREFLY_MAX_COST_USD=8` in `.env` raises or lowers the local spending ceiling without editing a profile. `python scripts/smoke_gateway.py` makes one small paid call per capability before a whole book. `python -m firefly doctor --check-key` makes one free `GET /models` request, prints the effective API base, and lists which configured models the key can call (the key itself is never printed).
+A key from an OpenAI-compatible gateway also needs its base URL in `.env`, for example `OPENAI_BASE_URL=https://api.shopaikey.com/v1`; every client (text, images, realtime voice, web speech, doctor) uses it. Gateways name and price models differently, so also set `FIREFLY_MODELS=config/models/shopaikey.json` (model ids, per-call image price, and which review steps may use the cheaper checker model, applied on top of every profile). That gateway's speech routes answered 429/504 for this key, so the overlay narrates with free Microsoft Edge neural voices through `edge-tts` (no key, no cost): one fixed toy voice per language (`en-US-AnaNeural`, `vi-VN-HoaiMyNeural`, `fr-FR-EloiseNeural`, `es-ES-XimenaNeural`) and a second voice only for the supporting character's lines. The engine reports when each word is spoken, so the reader highlights words from measured timings without a Whisper download. `FIREFLY_MAX_COST_USD=8` in `.env` raises or lowers the local spending ceiling without editing a profile. `python scripts/smoke_gateway.py` makes one small paid call per capability before a whole book. `python -m firefly doctor --check-key` makes one free `GET /models` request, prints the effective API base, and lists which configured models the key can call (the key itself is never printed).
 
 You can also pass a folder: `python -m firefly run data/photos`. The command first checks the key, packages and settings and stops before any paid request if something is missing. It prints progress for each photo and step, writes `outputs/live/run.log`, and exits with a summary.
 
@@ -34,7 +34,7 @@ You can also pass a folder: `python -m firefly run data/photos`. The command fir
 | `character.png`, `character.gif`, `sprites.png` | Photo-faithful 2.5D portrait and a four-pose sheet driven by the story |
 | `stories/{en,fr-FR,es-ES,vi}.json` | Eight pages each; segments mark narration vs. character lines |
 | `quality/`, `back-translation/` | Every draft, review and repair round; back-translation differences |
-| `audio/{en,vi}/page-NN.wav`, `audio-manifest.json` | One file per page, linked to its text and duration |
+| `audio/<language>/page-NN.mp3` or `.wav`, `audio-manifest.json` | One file per page and language, linked to its text, duration and measured word timings |
 | `events.jsonl`, `status.json`, `result.json` | Timestamped step log (every API and TTS call), status and flags |
 | `viewer.html` | Standalone story viewer: language switch and per-page audio |
 
@@ -53,6 +53,8 @@ python -m firefly doctor                                  # check setup, no paid
 python -m firefly character duck:black turtle:white      # Part B: portraits for chosen pairs, no photo
 python -m firefly character --all                        # all 25 species x color pairs + grid.png
 python -m firefly evaluate                                # Part A accuracy on data/photos/manifest.json
+python -m firefly run data/photos --config config/submission-scenes.json   # also draw a 2.5D scene per page (main + supporting friend)
+python scripts/add_scenes.py outputs/live/<book> --dry-run  # add those scenes to a finished book; prints the image cost first
 python -m pytest -q                                       # offline tests with fake providers
 ```
 
@@ -86,7 +88,7 @@ The main submission repository also contains [three packaged live runs](docs/RES
 
 For a free preview, leave keys empty and choose **Xem thử truyện mẫu**. Prepared books are authored fixtures with recorded audio, not live AI recognition or generation evidence. The optional `demo-journey.json` profile exercises the complete name-gate UX with clearly labeled authored content and no paid requests.
 
-The reader plays a recording only when its manifest text matches the displayed page. Authored eSpeak recordings are labeled. A missing recording may use an installed browser voice; this is not provider TTS or timing evidence. Reading never auto-generates paid segment speech. New web books include recorded EN/VI audio; the full bonus profile also creates FR/ES recordings and measured word timings.
+In every book a child can tap either friend on the stage and the two of them chat in speech bubbles: authored demo books use their animated stage, generated books show both friends' portraits (or round portrait buttons over a scene illustration) and use the page's own dialogue lines. The reader plays a recording only when its manifest text matches the displayed page, and highlights the word being spoken from the manifest's measured timings. Every bookshelf book, including the authored demo books, now uses the same Edge toy voice per language (`python scripts/revoice_library.py <book folders>` re-voices a book without changing its text); the earlier eSpeak fixture voice was removed. Demo books stay labeled as authored, not scored AI runs. A missing recording may use an installed browser voice; this is not provider TTS or timing evidence. Reading never auto-generates paid segment speech. New web books include recorded EN/VI audio; the full bonus profile also creates FR/ES recordings and measured word timings.
 
 ## Run a production build locally
 
@@ -238,7 +240,7 @@ journeys.ts        Queued web journeys and the character-name continuation
 frontend/          React/TypeScript garden, reader, adult area and Voice Studio
 config/            World, languages, voices and provider profiles
 prompts/           Retained generation/review prompts
-samples/demo/      Prepared story JSON, artwork and recorded audio
+samples/demo/      Authored demo story JSON and artwork, voiced with the Edge toy voices
 public/            Additional imported assets
 data/photos/       Labeled source photos and provenance
 tests/             Node startup and demo API smoke tests

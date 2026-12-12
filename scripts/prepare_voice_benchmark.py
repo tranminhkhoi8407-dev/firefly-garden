@@ -129,10 +129,11 @@ def build_catalog():
             samples.append({
                 "id": f"offline-{language}-{page['number']}",
                 "owner": "bobo" if page["number"] == 2 else "pip", "language": language,
-                "provider": manifest["provider"], "model": "eSpeak NG fixture",
+                "provider": manifest["provider"],
+                "model": "Edge neural voice (edge-tts)" if manifest["provider"] == "edge_tts" else "eSpeak NG fixture",
                 "voice": " + ".join(audio["voices"]), "file": "/voice-studio/" + target,
                 "text": audio["text"], "transcript": None, "transcript_matches_text": None,
-                "emotion": "reference", "scope": "Complete existing story page with dialogue AND narration. Offline control, not a neural character audition.",
+                "emotion": "reference", "scope": "Complete existing story page with dialogue AND narration: the bookshelf's toy voice, not a character audition.",
                 "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
                 "sha256": sha(source), "metrics": inspect_audio(source),
                 "timing_source": audio["timing_source"], "words": audio["words"],

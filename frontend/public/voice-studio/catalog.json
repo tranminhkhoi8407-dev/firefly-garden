@@ -60,13 +60,6 @@
       },
       "candidates": [
         {
-          "id": "openai-sage",
-          "provider": "openai_realtime",
-          "model": "gpt-realtime-2.1-mini",
-          "voice": "sage",
-          "label": "OpenAI · sage"
-        },
-        {
           "id": "openai-shimmer",
           "provider": "openai_realtime",
           "model": "gpt-realtime-2.1-mini",
@@ -109,13 +102,6 @@
       },
       "candidates": [
         {
-          "id": "openai-sage",
-          "provider": "openai_realtime",
-          "model": "gpt-realtime-2.1-mini",
-          "voice": "sage",
-          "label": "OpenAI · sage"
-        },
-        {
           "id": "openai-coral",
           "provider": "openai_realtime",
           "model": "gpt-realtime-2.1-mini",
@@ -157,13 +143,6 @@
         "en": "I am Duck Lulu. What could we make with this leaf? Ah, a tiny boat! Would you like to try this little idea with me?"
       },
       "candidates": [
-        {
-          "id": "openai-sage",
-          "provider": "openai_realtime",
-          "model": "gpt-realtime-2.1-mini",
-          "voice": "sage",
-          "label": "OpenAI · sage"
-        },
         {
           "id": "openai-verse",
           "provider": "openai_realtime",
@@ -248,13 +227,6 @@
         "en": "I am Squirrel Pip. Is the ribbon about to slip? I have an idea! One little loop can hold it safely in place."
       },
       "candidates": [
-        {
-          "id": "openai-sage",
-          "provider": "openai_realtime",
-          "model": "gpt-realtime-2.1-mini",
-          "voice": "sage",
-          "label": "OpenAI · sage"
-        },
         {
           "id": "openai-cedar",
           "provider": "openai_realtime",
@@ -531,9 +503,979 @@
         "peak_dbfs": -6.89,
         "rms_dbfs": -23.44,
         "full_scale_sample_fraction": 0.0,
-        "note": "Saved narrator voice reference."
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
       },
       "timing_source": "unavailable"
+    },
+    {
+      "id": "offline-vi-2",
+      "owner": "bobo",
+      "language": "vi",
+      "provider": "edge_tts",
+      "model": "Edge neural voice (edge-tts)",
+      "voice": "vi-VN-NamMinhNeural + vi-VN-HoaiMyNeural",
+      "file": "/voice-studio/bobo-p2-vi.mp3",
+      "text": "Tuyệt quá Bobo ơi! Nhưng gió nhẹ vừa thổi dải ruy băng san hô bay về phía Cầu Suối rồi kìa! Hai người bạn rảo bước theo làn gió dịu, đôi tai dài của Bobo khẽ lắng nghe tiếng ruy băng phấp phới.",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration: the bookshelf's toy voice, not a character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "5910fa4827409ec008b9bf55c93e80a664d1914e8b437e91d7831dcbc0b65261",
+      "metrics": {
+        "duration": 15.288,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -4.41,
+        "rms_dbfs": -19.73,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "tts_word_boundary",
+      "words": [
+        {
+          "word": "Tuyệt",
+          "start": 0.1,
+          "end": 0.438,
+          "index": 0
+        },
+        {
+          "word": "quá",
+          "start": 0.438,
+          "end": 0.718,
+          "index": 1
+        },
+        {
+          "word": "Bobo",
+          "start": 0.718,
+          "end": 1.262,
+          "index": 2
+        },
+        {
+          "word": "ơi!",
+          "start": 1.262,
+          "end": 1.585,
+          "index": 3
+        },
+        {
+          "word": "Nhưng",
+          "start": 2.579,
+          "end": 2.962,
+          "index": 4
+        },
+        {
+          "word": "gió",
+          "start": 2.962,
+          "end": 3.182,
+          "index": 5
+        },
+        {
+          "word": "nhẹ",
+          "start": 3.182,
+          "end": 3.462,
+          "index": 6
+        },
+        {
+          "word": "vừa",
+          "start": 3.462,
+          "end": 3.668,
+          "index": 7
+        },
+        {
+          "word": "thổi",
+          "start": 3.668,
+          "end": 3.903,
+          "index": 8
+        },
+        {
+          "word": "dải",
+          "start": 3.903,
+          "end": 4.212,
+          "index": 9
+        },
+        {
+          "word": "ruy",
+          "start": 4.212,
+          "end": 4.388,
+          "index": 10
+        },
+        {
+          "word": "băng",
+          "start": 4.388,
+          "end": 4.624,
+          "index": 11
+        },
+        {
+          "word": "san",
+          "start": 4.624,
+          "end": 4.962,
+          "index": 12
+        },
+        {
+          "word": "hô",
+          "start": 4.962,
+          "end": 5.109,
+          "index": 13
+        },
+        {
+          "word": "bay",
+          "start": 5.109,
+          "end": 5.403,
+          "index": 14
+        },
+        {
+          "word": "về",
+          "start": 5.403,
+          "end": 5.594,
+          "index": 15
+        },
+        {
+          "word": "phía",
+          "start": 5.594,
+          "end": 5.829,
+          "index": 16
+        },
+        {
+          "word": "Cầu",
+          "start": 5.829,
+          "end": 6.079,
+          "index": 17
+        },
+        {
+          "word": "Suối",
+          "start": 6.079,
+          "end": 6.388,
+          "index": 18
+        },
+        {
+          "word": "rồi",
+          "start": 6.388,
+          "end": 6.565,
+          "index": 19
+        },
+        {
+          "word": "kìa!",
+          "start": 6.565,
+          "end": 6.976,
+          "index": 20
+        },
+        {
+          "word": "Hai",
+          "start": 8.106,
+          "end": 8.268,
+          "index": 21
+        },
+        {
+          "word": "người",
+          "start": 8.268,
+          "end": 8.503,
+          "index": 22
+        },
+        {
+          "word": "bạn",
+          "start": 8.503,
+          "end": 8.797,
+          "index": 23
+        },
+        {
+          "word": "rảo",
+          "start": 8.797,
+          "end": 9.077,
+          "index": 24
+        },
+        {
+          "word": "bước",
+          "start": 9.077,
+          "end": 9.327,
+          "index": 25
+        },
+        {
+          "word": "theo",
+          "start": 9.327,
+          "end": 9.533,
+          "index": 26
+        },
+        {
+          "word": "làn",
+          "start": 9.533,
+          "end": 9.783,
+          "index": 27
+        },
+        {
+          "word": "gió",
+          "start": 9.783,
+          "end": 10.018,
+          "index": 28
+        },
+        {
+          "word": "dịu,",
+          "start": 10.018,
+          "end": 10.415,
+          "index": 29
+        },
+        {
+          "word": "đôi",
+          "start": 10.724,
+          "end": 10.93,
+          "index": 30
+        },
+        {
+          "word": "tai",
+          "start": 10.93,
+          "end": 11.136,
+          "index": 31
+        },
+        {
+          "word": "dài",
+          "start": 11.136,
+          "end": 11.43,
+          "index": 32
+        },
+        {
+          "word": "của",
+          "start": 11.43,
+          "end": 11.636,
+          "index": 33
+        },
+        {
+          "word": "Bobo",
+          "start": 11.636,
+          "end": 12.120999999999999,
+          "index": 34
+        },
+        {
+          "word": "khẽ",
+          "start": 12.120999999999999,
+          "end": 12.341999999999999,
+          "index": 35
+        },
+        {
+          "word": "lắng",
+          "start": 12.341999999999999,
+          "end": 12.577,
+          "index": 36
+        },
+        {
+          "word": "nghe",
+          "start": 12.577,
+          "end": 12.856,
+          "index": 37
+        },
+        {
+          "word": "tiếng",
+          "start": 12.856,
+          "end": 13.165,
+          "index": 38
+        },
+        {
+          "word": "ruy",
+          "start": 13.165,
+          "end": 13.386,
+          "index": 39
+        },
+        {
+          "word": "băng",
+          "start": 13.386,
+          "end": 13.65,
+          "index": 40
+        },
+        {
+          "word": "phấp",
+          "start": 13.65,
+          "end": 13.841000000000001,
+          "index": 41
+        },
+        {
+          "word": "phới.",
+          "start": 13.841999999999999,
+          "end": 14.283000000000001,
+          "index": 42
+        }
+      ]
+    },
+    {
+      "id": "offline-vi-6",
+      "owner": "pip",
+      "language": "vi",
+      "provider": "edge_tts",
+      "model": "Edge neural voice (edge-tts)",
+      "voice": "vi-VN-HoaiMyNeural + vi-VN-NamMinhNeural",
+      "file": "/voice-studio/bobo-p6-vi.mp3",
+      "text": "Chó Bobo giữ vững đầu dây với nụ cười hiền, còn Sóc Pip khéo léo thắt một vòng dây leo tròn chắc chắn. Một nút thắt nhỏ giúp việc to! Kéo nhẹ nhàng cùng nhau nào Bobo ơi!",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration: the bookshelf's toy voice, not a character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "d560c88aa35e633063248187af51edfba7daa15d664528dc7ef9544d16048b86",
+      "metrics": {
+        "duration": 14.304,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -3.59,
+        "rms_dbfs": -19.27,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "tts_word_boundary",
+      "words": [
+        {
+          "word": "Chó",
+          "start": 0.153,
+          "end": 0.329,
+          "index": 0
+        },
+        {
+          "word": "Bobo",
+          "start": 0.329,
+          "end": 0.844,
+          "index": 1
+        },
+        {
+          "word": "giữ",
+          "start": 0.844,
+          "end": 1.124,
+          "index": 2
+        },
+        {
+          "word": "vững",
+          "start": 1.124,
+          "end": 1.344,
+          "index": 3
+        },
+        {
+          "word": "đầu",
+          "start": 1.344,
+          "end": 1.579,
+          "index": 4
+        },
+        {
+          "word": "dây",
+          "start": 1.579,
+          "end": 1.859,
+          "index": 5
+        },
+        {
+          "word": "với",
+          "start": 1.859,
+          "end": 2.109,
+          "index": 6
+        },
+        {
+          "word": "nụ",
+          "start": 2.109,
+          "end": 2.388,
+          "index": 7
+        },
+        {
+          "word": "cười",
+          "start": 2.388,
+          "end": 2.682,
+          "index": 8
+        },
+        {
+          "word": "hiền,",
+          "start": 2.682,
+          "end": 3.079,
+          "index": 9
+        },
+        {
+          "word": "còn",
+          "start": 3.374,
+          "end": 3.579,
+          "index": 10
+        },
+        {
+          "word": "Sóc",
+          "start": 3.579,
+          "end": 3.8,
+          "index": 11
+        },
+        {
+          "word": "Pip",
+          "start": 3.8,
+          "end": 4.05,
+          "index": 12
+        },
+        {
+          "word": "khéo",
+          "start": 4.05,
+          "end": 4.3,
+          "index": 13
+        },
+        {
+          "word": "léo",
+          "start": 4.3,
+          "end": 4.579,
+          "index": 14
+        },
+        {
+          "word": "thắt",
+          "start": 4.579,
+          "end": 4.8,
+          "index": 15
+        },
+        {
+          "word": "một",
+          "start": 4.8,
+          "end": 4.991,
+          "index": 16
+        },
+        {
+          "word": "vòng",
+          "start": 4.991,
+          "end": 5.226,
+          "index": 17
+        },
+        {
+          "word": "dây",
+          "start": 5.226,
+          "end": 5.403,
+          "index": 18
+        },
+        {
+          "word": "leo",
+          "start": 5.403,
+          "end": 5.712,
+          "index": 19
+        },
+        {
+          "word": "tròn",
+          "start": 5.712,
+          "end": 6.006,
+          "index": 20
+        },
+        {
+          "word": "chắc",
+          "start": 6.006,
+          "end": 6.256,
+          "index": 21
+        },
+        {
+          "word": "chắn.",
+          "start": 6.256,
+          "end": 6.638,
+          "index": 22
+        },
+        {
+          "word": "Một",
+          "start": 7.731999999999999,
+          "end": 8.232,
+          "index": 23
+        },
+        {
+          "word": "nút",
+          "start": 8.232,
+          "end": 8.453,
+          "index": 24
+        },
+        {
+          "word": "thắt",
+          "start": 8.453,
+          "end": 8.687999999999999,
+          "index": 25
+        },
+        {
+          "word": "nhỏ",
+          "start": 8.687999999999999,
+          "end": 9.011,
+          "index": 26
+        },
+        {
+          "word": "giúp",
+          "start": 9.011,
+          "end": 9.247,
+          "index": 27
+        },
+        {
+          "word": "việc",
+          "start": 9.247,
+          "end": 9.497,
+          "index": 28
+        },
+        {
+          "word": "to!",
+          "start": 9.497,
+          "end": 9.894,
+          "index": 29
+        },
+        {
+          "word": "Kéo",
+          "start": 10.888,
+          "end": 11.167,
+          "index": 30
+        },
+        {
+          "word": "nhẹ",
+          "start": 11.167,
+          "end": 11.388,
+          "index": 31
+        },
+        {
+          "word": "nhàng",
+          "start": 11.388,
+          "end": 11.741,
+          "index": 32
+        },
+        {
+          "word": "cùng",
+          "start": 11.741,
+          "end": 12.006,
+          "index": 33
+        },
+        {
+          "word": "nhau",
+          "start": 12.006,
+          "end": 12.27,
+          "index": 34
+        },
+        {
+          "word": "nào",
+          "start": 12.27,
+          "end": 12.506,
+          "index": 35
+        },
+        {
+          "word": "Bobo",
+          "start": 12.506,
+          "end": 13.006,
+          "index": 36
+        },
+        {
+          "word": "ơi!",
+          "start": 13.006,
+          "end": 13.314,
+          "index": 37
+        }
+      ]
+    },
+    {
+      "id": "offline-en-2",
+      "owner": "bobo",
+      "language": "en",
+      "provider": "edge_tts",
+      "model": "Edge neural voice (edge-tts)",
+      "voice": "en-US-AndrewNeural + en-US-AnaNeural",
+      "file": "/voice-studio/bobo-p2-en.mp3",
+      "text": "Yes, Bobo! Oh look—a playful breeze just carried my coral ribbon toward Brook Bridge! Both friends hurried gently after the breeze while Bobo tilted his floppy ears to listen for where it landed.",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration: the bookshelf's toy voice, not a character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "dd112db4061ddff68b5b174eae1595a5b3c9f68eebf4cafab1f7421cd0198956",
+      "metrics": {
+        "duration": 16.104,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -4.33,
+        "rms_dbfs": -21.42,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "tts_word_boundary",
+      "words": [
+        {
+          "word": "Yes,",
+          "start": 0.1,
+          "end": 0.688,
+          "index": 0
+        },
+        {
+          "word": "Bobo!",
+          "start": 0.968,
+          "end": 1.512,
+          "index": 1
+        },
+        {
+          "word": "Oh",
+          "start": 1.947,
+          "end": 2.197,
+          "index": 2
+        },
+        {
+          "word": "look—a",
+          "start": 2.212,
+          "end": 3.05,
+          "index": 3
+        },
+        {
+          "word": "playful",
+          "start": 3.065,
+          "end": 3.579,
+          "index": 4
+        },
+        {
+          "word": "breeze",
+          "start": 3.594,
+          "end": 3.918,
+          "index": 5
+        },
+        {
+          "word": "just",
+          "start": 3.932,
+          "end": 4.182,
+          "index": 6
+        },
+        {
+          "word": "carried",
+          "start": 4.197,
+          "end": 4.594,
+          "index": 7
+        },
+        {
+          "word": "my",
+          "start": 4.609,
+          "end": 4.756,
+          "index": 8
+        },
+        {
+          "word": "coral",
+          "start": 4.771,
+          "end": 5.241,
+          "index": 9
+        },
+        {
+          "word": "ribbon",
+          "start": 5.256,
+          "end": 5.55,
+          "index": 10
+        },
+        {
+          "word": "toward",
+          "start": 5.565,
+          "end": 5.903,
+          "index": 11
+        },
+        {
+          "word": "Brook",
+          "start": 5.932,
+          "end": 6.182,
+          "index": 12
+        },
+        {
+          "word": "Bridge!",
+          "start": 6.197,
+          "end": 6.638,
+          "index": 13
+        },
+        {
+          "word": "Both",
+          "start": 7.189,
+          "end": 7.542,
+          "index": 14
+        },
+        {
+          "word": "friends",
+          "start": 7.556,
+          "end": 8.056000000000001,
+          "index": 15
+        },
+        {
+          "word": "hurried",
+          "start": 8.071,
+          "end": 8.542,
+          "index": 16
+        },
+        {
+          "word": "gently",
+          "start": 8.556000000000001,
+          "end": 9.129999999999999,
+          "index": 17
+        },
+        {
+          "word": "after",
+          "start": 9.145,
+          "end": 9.556000000000001,
+          "index": 18
+        },
+        {
+          "word": "the",
+          "start": 9.571,
+          "end": 9.703,
+          "index": 19
+        },
+        {
+          "word": "breeze",
+          "start": 9.718,
+          "end": 10.248000000000001,
+          "index": 20
+        },
+        {
+          "word": "while",
+          "start": 10.262,
+          "end": 10.600999999999999,
+          "index": 21
+        },
+        {
+          "word": "Bobo",
+          "start": 10.615,
+          "end": 11.145,
+          "index": 22
+        },
+        {
+          "word": "tilted",
+          "start": 11.158999999999999,
+          "end": 11.674,
+          "index": 23
+        },
+        {
+          "word": "his",
+          "start": 11.689,
+          "end": 11.954,
+          "index": 24
+        },
+        {
+          "word": "floppy",
+          "start": 11.968,
+          "end": 12.586,
+          "index": 25
+        },
+        {
+          "word": "ears",
+          "start": 12.600999999999999,
+          "end": 12.968,
+          "index": 26
+        },
+        {
+          "word": "to",
+          "start": 12.983,
+          "end": 13.145,
+          "index": 27
+        },
+        {
+          "word": "listen",
+          "start": 13.158999999999999,
+          "end": 13.704,
+          "index": 28
+        },
+        {
+          "word": "for",
+          "start": 13.718,
+          "end": 13.998000000000001,
+          "index": 29
+        },
+        {
+          "word": "where",
+          "start": 14.012,
+          "end": 14.248000000000001,
+          "index": 30
+        },
+        {
+          "word": "it",
+          "start": 14.262,
+          "end": 14.424,
+          "index": 31
+        },
+        {
+          "word": "landed.",
+          "start": 14.439,
+          "end": 15.086,
+          "index": 32
+        }
+      ]
+    },
+    {
+      "id": "offline-en-6",
+      "owner": "pip",
+      "language": "en",
+      "provider": "edge_tts",
+      "model": "Edge neural voice (edge-tts)",
+      "voice": "en-US-AnaNeural + en-US-AndrewNeural",
+      "file": "/voice-studio/bobo-p6-en.mp3",
+      "text": "Dog Bobo anchored one end firmly while Squirrel Pip tied a secure, nimble loop with the fallen vine. A little knot helps a lot! Pull gently together now, Bobo!",
+      "transcript": null,
+      "transcript_matches_text": null,
+      "emotion": "reference",
+      "scope": "Complete existing story page with dialogue AND narration: the bookshelf's toy voice, not a character audition.",
+      "source": "samples/demo/dog-brown-746a342ce5-demo/audio-manifest.json",
+      "sha256": "17c8215a4c92bee38a356ef0589fa89fc895684b0d61a33503968f20d5ae8022",
+      "metrics": {
+        "duration": 13.512,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -3.81,
+        "rms_dbfs": -20.82,
+        "full_scale_sample_fraction": 0.0,
+        "note": "Decoded sample metrics, not LUFS, perceived quality, lexical-tone scores or listening judgments."
+      },
+      "timing_source": "tts_word_boundary",
+      "words": [
+        {
+          "word": "Dog",
+          "start": 0.109,
+          "end": 0.565,
+          "index": 0
+        },
+        {
+          "word": "Bobo",
+          "start": 0.579,
+          "end": 1.094,
+          "index": 1
+        },
+        {
+          "word": "anchored",
+          "start": 1.109,
+          "end": 1.697,
+          "index": 2
+        },
+        {
+          "word": "one",
+          "start": 1.712,
+          "end": 2.138,
+          "index": 3
+        },
+        {
+          "word": "end",
+          "start": 2.153,
+          "end": 2.462,
+          "index": 4
+        },
+        {
+          "word": "firmly",
+          "start": 2.476,
+          "end": 3.123,
+          "index": 5
+        },
+        {
+          "word": "while",
+          "start": 3.138,
+          "end": 3.432,
+          "index": 6
+        },
+        {
+          "word": "Squirrel",
+          "start": 3.447,
+          "end": 4.05,
+          "index": 7
+        },
+        {
+          "word": "Pip",
+          "start": 4.065,
+          "end": 4.432,
+          "index": 8
+        },
+        {
+          "word": "tied",
+          "start": 4.447,
+          "end": 4.8,
+          "index": 9
+        },
+        {
+          "word": "a",
+          "start": 4.815,
+          "end": 4.874,
+          "index": 10
+        },
+        {
+          "word": "secure,",
+          "start": 4.888,
+          "end": 5.535,
+          "index": 11
+        },
+        {
+          "word": "nimble",
+          "start": 5.888,
+          "end": 6.344,
+          "index": 12
+        },
+        {
+          "word": "loop",
+          "start": 6.359,
+          "end": 6.726,
+          "index": 13
+        },
+        {
+          "word": "with",
+          "start": 6.741,
+          "end": 6.918,
+          "index": 14
+        },
+        {
+          "word": "the",
+          "start": 6.932,
+          "end": 7.05,
+          "index": 15
+        },
+        {
+          "word": "fallen",
+          "start": 7.065,
+          "end": 7.609,
+          "index": 16
+        },
+        {
+          "word": "vine.",
+          "start": 7.624,
+          "end": 8.153,
+          "index": 17
+        },
+        {
+          "word": "A",
+          "start": 9.267999999999999,
+          "end": 9.43,
+          "index": 18
+        },
+        {
+          "word": "little",
+          "start": 9.443999999999999,
+          "end": 9.724,
+          "index": 19
+        },
+        {
+          "word": "knot",
+          "start": 9.738999999999999,
+          "end": 9.93,
+          "index": 20
+        },
+        {
+          "word": "helps",
+          "start": 9.943999999999999,
+          "end": 10.224,
+          "index": 21
+        },
+        {
+          "word": "a",
+          "start": 10.238999999999999,
+          "end": 10.283,
+          "index": 22
+        },
+        {
+          "word": "lot!",
+          "start": 10.296999999999999,
+          "end": 10.738999999999999,
+          "index": 23
+        },
+        {
+          "word": "Pull",
+          "start": 11.174,
+          "end": 11.482999999999999,
+          "index": 24
+        },
+        {
+          "word": "gently",
+          "start": 11.497,
+          "end": 11.821,
+          "index": 25
+        },
+        {
+          "word": "together",
+          "start": 11.835999999999999,
+          "end": 12.247,
+          "index": 26
+        },
+        {
+          "word": "now,",
+          "start": 12.261999999999999,
+          "end": 12.542,
+          "index": 27
+        },
+        {
+          "word": "Bobo!",
+          "start": 12.614999999999998,
+          "end": 13.085999999999999,
+          "index": 28
+        }
+      ]
     }
   ],
   "context": {
@@ -544,17 +1486,17 @@
         "segments": [
           {
             "id": "p2s1",
-            "speaker": "bobo",
-            "text": "Có mình giúp đây!"
+            "speaker": "pip",
+            "text": "Tuyệt quá Bobo ơi! Nhưng gió nhẹ vừa thổi dải ruy băng san hô bay về phía Cầu Suối rồi kìa!"
           },
           {
             "id": "p2s2",
             "speaker": "narrator",
-            "text": "Chó Bobo và Sóc Pip muốn treo chuông lên dải ruy băng."
+            "text": "Hai người bạn rảo bước theo làn gió dịu, đôi tai dài của Bobo khẽ lắng nghe tiếng ruy băng phấp phới."
           }
         ],
-        "pose": "smiling",
-        "expression": "hopeful"
+        "pose": "looking",
+        "expression": "curious"
       },
       {
         "page": 4,
@@ -563,11 +1505,16 @@
           {
             "id": "p4s1",
             "speaker": "narrator",
-            "text": "Ở Cầu Suối, dải ruy băng nằm ngoài tầm với. Sóc Pip tìm được một sợi dây leo đã rụng. Hai bạn cùng nghĩ cách lấy lại dải ruy băng."
+            "text": "Dải ruy băng màu san hô vắt ngang phiến đá bên kia dòng suối, hơi xa tầm với của đôi tay nhỏ."
+          },
+          {
+            "id": "p4s2",
+            "speaker": "pip",
+            "text": "Ôi không, dòng nước lạnh quá mà mình thì cần giữ chiếc chuông vàng khô ráo!"
           }
         ],
         "pose": "looking",
-        "expression": "thoughtful"
+        "expression": "worried"
       },
       {
         "page": 6,
@@ -575,17 +1522,17 @@
         "segments": [
           {
             "id": "p6s1",
-            "speaker": "pip",
-            "text": "Thắt nút nhỏ, giúp việc to!"
+            "speaker": "narrator",
+            "text": "Chó Bobo giữ vững đầu dây với nụ cười hiền, còn Sóc Pip khéo léo thắt một vòng dây leo tròn chắc chắn."
           },
           {
             "id": "p6s2",
-            "speaker": "narrator",
-            "text": "Sóc Pip dùng dây leo thắt một vòng chắc chắn quanh dải ruy băng và chiếc chuông. Chúng sẽ không tuột nữa."
+            "speaker": "pip",
+            "text": "Một nút thắt nhỏ giúp việc to! Kéo nhẹ nhàng cùng nhau nào Bobo ơi!"
           }
         ],
         "pose": "helping",
-        "expression": "pleased"
+        "expression": "focused"
       }
     ],
     "en": [
@@ -595,17 +1542,17 @@
         "segments": [
           {
             "id": "p2s1",
-            "speaker": "bobo",
-            "text": "I am here to help!"
+            "speaker": "pip",
+            "text": "Yes, Bobo! Oh look—a playful breeze just carried my coral ribbon toward Brook Bridge!"
           },
           {
             "id": "p2s2",
             "speaker": "narrator",
-            "text": "Dog Bobo and Squirrel Pip wanted to hang the bell from the ribbon."
+            "text": "Both friends hurried gently after the breeze while Bobo tilted his floppy ears to listen for where it landed."
           }
         ],
-        "pose": "smiling",
-        "expression": "hopeful"
+        "pose": "looking",
+        "expression": "curious"
       },
       {
         "page": 4,
@@ -614,11 +1561,16 @@
           {
             "id": "p4s1",
             "speaker": "narrator",
-            "text": "At Brook Bridge, the ribbon lay just out of reach. Squirrel Pip found a fallen vine. Together, they thought of a gentle plan."
+            "text": "The coral ribbon rested across a smooth stone on the far bank—just a little too far to reach without splashing."
+          },
+          {
+            "id": "p4s2",
+            "speaker": "pip",
+            "text": "Oh dear, my paws can't reach that far, and I must keep the golden bell dry!"
           }
         ],
         "pose": "looking",
-        "expression": "thoughtful"
+        "expression": "worried"
       },
       {
         "page": 6,
@@ -626,17 +1578,17 @@
         "segments": [
           {
             "id": "p6s1",
-            "speaker": "pip",
-            "text": "A little knot helps a lot!"
+            "speaker": "narrator",
+            "text": "Dog Bobo anchored one end firmly while Squirrel Pip tied a secure, nimble loop with the fallen vine."
           },
           {
             "id": "p6s2",
-            "speaker": "narrator",
-            "text": "Squirrel Pip tied a secure vine loop around the ribbon and bell. Nothing could slip away now."
+            "speaker": "pip",
+            "text": "A little knot helps a lot! Pull gently together now, Bobo!"
           }
         ],
         "pose": "helping",
-        "expression": "pleased"
+        "expression": "focused"
       }
     ]
   },
@@ -1083,52 +2035,52 @@
       "azure_usd_if_16_per_million_assumption": 0.0485
     },
     "existing_story_dialogue_2voices_2languages": {
-      "clips": 8,
-      "characters": 176,
+      "clips": 12,
+      "characters": 902,
       "duration_seconds_scenario": [
-        16.0,
-        30.7
+        53.0,
+        99.2
       ],
       "openai_usd_scenario": [
-        0.0184,
-        0.0552
+        0.0567,
+        0.1379
       ],
-      "one_attempt_reservation_usd": 0.8,
-      "eleven_v4_or_v3_usd_text_only": 0.0141,
-      "eleven_v4_turbo_or_flash_usd_text_only": 0.007,
-      "azure_usd_if_16_per_million_assumption": 0.0028
+      "one_attempt_reservation_usd": 1.2,
+      "eleven_v4_or_v3_usd_text_only": 0.0722,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.0361,
+      "azure_usd_if_16_per_million_assumption": 0.0144
     },
     "full_bobo_story_EN_VI": {
-      "clips": 20,
-      "characters": 1789,
-      "duration_seconds_scenario": [
-        101.3,
-        189.1
-      ],
-      "openai_usd_scenario": [
-        0.1076,
-        0.2545
-      ],
-      "one_attempt_reservation_usd": 2.0,
-      "eleven_v4_or_v3_usd_text_only": 0.1431,
-      "eleven_v4_turbo_or_flash_usd_text_only": 0.0716,
-      "azure_usd_if_16_per_million_assumption": 0.0286
-    },
-    "full_bobo_story_4languages": {
       "clips": 40,
-      "characters": 3781,
+      "characters": 3853,
       "duration_seconds_scenario": [
-        211.9,
-        395.1
+        215.1,
+        401.1
       ],
       "openai_usd_scenario": [
-        0.2244,
-        0.5264
+        0.2277,
+        0.5326
       ],
       "one_attempt_reservation_usd": 4.0,
-      "eleven_v4_or_v3_usd_text_only": 0.3025,
-      "eleven_v4_turbo_or_flash_usd_text_only": 0.1512,
-      "azure_usd_if_16_per_million_assumption": 0.0605
+      "eleven_v4_or_v3_usd_text_only": 0.3082,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.1541,
+      "azure_usd_if_16_per_million_assumption": 0.0616
+    },
+    "full_bobo_story_4languages": {
+      "clips": 80,
+      "characters": 7567,
+      "duration_seconds_scenario": [
+        424.0,
+        790.6
+      ],
+      "openai_usd_scenario": [
+        0.4491,
+        1.0533
+      ],
+      "one_attempt_reservation_usd": 8.0,
+      "eleven_v4_or_v3_usd_text_only": 0.6054,
+      "eleven_v4_turbo_or_flash_usd_text_only": 0.3027,
+      "azure_usd_if_16_per_million_assumption": 0.1211
     },
     "full_story_output_page_files": {
       "EN_VI": 16,

@@ -24,7 +24,7 @@
   },
   "character_file": "character.png",
   "animation_file": "character.gif",
-  "timing_file": null,
+  "timing_file": "timing-check.json",
   "bonus_failures": {},
   "illustrations": {
     "1": "illustrations/page-1.png",
@@ -84,5 +84,7 @@
   },
   "scene_plan_file": "scene-plan.json",
   "supporting_character_file": "cast/teo/character.png",
-  "provenance": "live API outputs"
+  "provenance": "live API outputs",
+  "companion_audio_file": null,
+  "revoice_provenance_file": "revoice-provenance.json"
 }
