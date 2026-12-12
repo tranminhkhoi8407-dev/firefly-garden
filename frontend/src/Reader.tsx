@@ -442,6 +442,22 @@ export default function Reader({
     save("firefly-highlight-words", highlightWords);
   }, [highlightWords]);
 
+  // The browser's timeupdate event fires only about four times a second, which lags or skips short
+  // words. While a page recording plays, follow the measured word timings on every animation frame.
+  useEffect(() => {
+    const words = clip?.words;
+    if (!playing || !words?.length) return;
+    let frame = 0;
+    const tick = () => {
+      const t = audio.current?.currentTime ?? 0;
+      const spoken = words.find((w) => w.start <= t && t < w.end)?.index ?? -1;
+      setWord((prev) => (prev === spoken ? prev : spoken));
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [playing, clip?.file, clip?.words]);
+
   useEffect(() => {
     onPageSaved?.(book.id, page);
     setActiveHotspot(null);

@@ -56,6 +56,15 @@ const INTRO_GUIDANCE_CLIPS = [
   "Một bức ảnh nhỏ sẽ mở ra chuyến phiêu lưu mới. Mình cùng chọn một người bạn nhé!",
 ];
 
+const SHELF_SPECIES = ["rabbit", "cat", "dog", "duck", "turtle"] as const;
+const SPECIES_BY_FRIEND: Record<string, string> = {
+  mimi: "rabbit",
+  nori: "cat",
+  bobo: "dog",
+  lulu: "duck",
+  tilo: "turtle",
+};
+
 export default function App() {
   const [chosenFriend, setChosenFriend] = useState("bobo");
   const [readinessCheck, setReadinessCheck] = useState(false);
@@ -592,9 +601,11 @@ export default function App() {
 
   const filteredLibrary = useMemo(() => {
     return library.filter((item) => {
+      // Filter by the animal species read from the photo (Chó Bông is a dog, whatever its name).
+      const species = item.species || SPECIES_BY_FRIEND[item.main_id] || "";
       if (
         shelfFriendFilter !== "all" &&
-        item.main_id !== shelfFriendFilter &&
+        species !== shelfFriendFilter &&
         !item.id.includes("festival-all-stars")
       ) {
         return false;
@@ -886,26 +897,23 @@ export default function App() {
                 >
                   {ui.shelfFilterAll}
                 </button>
-                {FRIENDS.map((f) => {
-                  const fm = friendMeta(f.id, locale);
-                  return (
-                    <button
-                      type="button"
-                      key={f.id}
-                      className={
-                        "filter-chip " +
-                        (shelfFriendFilter === f.id ? "active" : "")
-                      }
-                      onClick={() =>
-                        setShelfFriendFilter((cur) =>
-                          cur === f.id ? "all" : f.id,
-                        )
-                      }
-                    >
-                      {fm.name}
-                    </button>
-                  );
-                })}
+                {SHELF_SPECIES.map((species) => (
+                  <button
+                    type="button"
+                    key={species}
+                    className={
+                      "filter-chip " +
+                      (shelfFriendFilter === species ? "active" : "")
+                    }
+                    onClick={() =>
+                      setShelfFriendFilter((cur) =>
+                        cur === species ? "all" : species,
+                      )
+                    }
+                  >
+                    {ui.shelfSpecies[species]}
+                  </button>
+                ))}
                 <button
                   type="button"
                   className={"filter-chip " + (shelfFavOnly ? "active" : "")}

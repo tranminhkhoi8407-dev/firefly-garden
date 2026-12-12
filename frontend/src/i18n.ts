@@ -54,6 +54,7 @@ export type TranslationBundle = {
   shelfMemoryHint: (count: number) => string;
   shelfFilterAll: string;
   shelfFavoritesOnly: string;
+  shelfSpecies: Record<"rabbit" | "cat" | "dog" | "duck" | "turtle", string>;
   shelfEmptyTitle: string;
   shelfEmptyCta: string;
   shelfPagesMeta: (pages: number, langs: number) => string;
@@ -321,6 +322,7 @@ const VI: TranslationBundle = {
   shelfMemoryHint: (count) => `Đã nở ${count} bông hoa kỷ niệm từ những cuốn sách bé đã xem hết.`,
   shelfFilterAll: "Tất cả bạn nhỏ",
   shelfFavoritesOnly: "Sách yêu thích",
+  shelfSpecies: { rabbit: "Thỏ", cat: "Mèo", dog: "Chó", duck: "Vịt", turtle: "Rùa" },
   shelfEmptyTitle: "Mình cùng mở cuốn sách đầu tiên nhé!",
   shelfEmptyCta: "Chọn một người bạn",
   shelfPagesMeta: (pages, langs) => `${pages} cảnh truyện · ${langs} ngôn ngữ`,
@@ -618,6 +620,7 @@ const EN: TranslationBundle = {
   shelfMemoryHint: (count) => `${count} memory ${count === 1 ? "flower" : "flowers"} planted from finished stories.`,
   shelfFilterAll: "All friends",
   shelfFavoritesOnly: "Favorites",
+  shelfSpecies: { rabbit: "Rabbit", cat: "Cat", dog: "Dog", duck: "Duck", turtle: "Turtle" },
   shelfEmptyTitle: "Let's open your first storybook!",
   shelfEmptyCta: "Choose a friend",
   shelfPagesMeta: (pages, langs) => `${pages} scenes · ${langs} languages`,
@@ -911,6 +914,7 @@ const FR: TranslationBundle = {
   shelfMemoryEmpty: "Termine une histoire pour planter ta première fleur.",
   shelfFilterAll: "Tous les amis",
   shelfFavoritesOnly: "Favoris",
+  shelfSpecies: { rabbit: "Lapin", cat: "Chat", dog: "Chien", duck: "Canard", turtle: "Tortue" },
   shelfPagesMeta: (pages, langs) => `${pages} scènes · ${langs} langues`,
   shelfResumePage: (page) => `Reprendre scène ${page}`,
   shelfCompletedBadge: "Terminé",
@@ -1080,6 +1084,7 @@ const ES: TranslationBundle = {
   shelfMemoryEmpty: "Mira o escucha un cuento completo para plantar tu primera flor.",
   shelfFilterAll: "Todos",
   shelfFavoritesOnly: "Favoritos",
+  shelfSpecies: { rabbit: "Conejo", cat: "Gato", dog: "Perro", duck: "Pato", turtle: "Tortuga" },
   shelfPagesMeta: (pages, langs) => `${pages} escenas · ${langs} idiomas`,
   shelfResumePage: (page) => `Seguir en escena ${page}`,
   shelfCompletedBadge: "Completado",
