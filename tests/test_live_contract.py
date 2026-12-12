@@ -114,12 +114,16 @@ def test_live_branches_and_resume_with_fake_providers(tmp_path, monkeypatch):
     assert first["completed"] == 1, first
     folder = output / first["photos"][0]["id"]
     assert calls["images"] == [None, "character.png"]
-    assert set(calls["voices"]) == {"marin", "cedar", "coral"}
+    assert set(calls["voices"]) == {"marin", "cedar", "coral", "sage"}
     assert len(list((folder / "back-translation").glob("*.json"))) == 3
     assert len(list((folder / "quality").glob("*/result.json"))) == 4
     assert Image.open(folder / "character.gif").n_frames == 4
     manifest = json.loads((folder / "audio-manifest.json").read_text(encoding="utf-8"))
     assert len(manifest["pages"]) == 32
+    vi_voices = {voice for page in manifest["pages"] if page["language"] == "vi" for voice in page["voices"]}
+    en_voices = {voice for page in manifest["pages"] if page["language"] == "en" for voice in page["voices"]}
+    assert "sage" in vi_voices and "marin" not in vi_voices
+    assert "marin" in en_voices and "sage" not in en_voices
     assert all("\\" not in p["file"] and (folder / p["file"]).exists() for p in manifest["pages"])
     companion = json.loads((folder / "audio-manifest-character.json").read_text(encoding="utf-8"))
     assert len(companion["pages"]) == 32
