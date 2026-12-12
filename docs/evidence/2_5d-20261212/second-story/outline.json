@@ -1,0 +1,93 @@
+{
+  "title": "Dog Bông and the Two Cozy Spots",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bông arrives through the Leaf Gate and hears Uma nearby, so he follows the welcome path into Firefly Garden to meet her.",
+      "beat": "Under the broad leaves, Dog Bông trots in with a bright look. Hedgehog Uma is already there with a tiny basket of smooth pebbles and leaf bits for a quiet rest. Bông waves his fluffy paw and says, \"I am here to help!\" Uma smiles and says, \"Every piece has a place!\"",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "They walk along the safe stepping stones to the Flower Meadow because Uma wants to rest there while she sorts her little pieces.",
+      "beat": "In the sunny meadow, they find one soft mossy cushion under a clump of flowers, but only one good resting spot. Bông sits beside it and listens carefully to locate a sound: a gentle rustle from one side of the meadow. Uma sets down her basket and says, \"Every piece has a place!\"",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "The one cozy spot is not enough for both friends, so they stay in the meadow and look for a way to make a second rest place nearby.",
+      "beat": "Bông tilts his head and listens again. The soft rustle comes from a patch of dry leaves hiding under a flower stem. He points with his nose. Uma opens her basket and sorts the tiny things by shape: round pebbles in one little pile, flat pebbles in another, and leaf pieces in a neat stack. The meadow still has only one soft spot, but now they know what can help make another.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "They do not need to go anywhere else yet; the safest next step is to build both resting places right where the clues are.",
+      "beat": "Bông carefully listens for the quietest place in the flowers and finds a smooth patch beside the mossy cushion. Uma sorts the pieces again, choosing the flat pebbles for the base and the round ones for the edges. She places the leaf bits into two tiny piles, one for each resting place. The two friends compare the shapes and make sure each little bed has its own tidy form.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "Now that they know where the materials go, they can finish building two small resting places side by side.",
+      "beat": "Bông presses his ear close to the ground and listens for the softest hollow under the grass, then guides Uma to the best spots. Uma sorts the remaining small objects by shape once more and fits them into the two places like puzzle pieces. At last there are two cozy rests in the meadow: one round and one long, both soft with leaves on top.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "They test the two finished spots right there to make sure both are comfortable before leaving.",
+      "beat": "Bông lies down in one resting place and sighs happily. Uma curls into the other and taps the edge with a happy paw. Bông listens to the quiet meadow sounds and notices there is no wobble or crinkle. Uma looks at the shapes she sorted and sees that both spots are just right. They smile at their matching little rests.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "With their two cozy resting places finished, they walk the safe path to the Lantern Tree because they have enough energy now to enjoy a reading nook there.",
+      "beat": "Bông and Uma trot from the Flower Meadow to the Lantern Tree. They follow the stepping stones and warm lantern glow to a peaceful nook. Bông says, \"I am here to help!\" Uma says, \"Every piece has a place!\" They sit near the tree and admire how the lantern light shines on the garden path.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They stay at the Lantern Tree to rest a little longer after their shared work, enjoying the calm end of the day.",
+      "beat": "In the lantern light, Bông leans against the tree and listens to the soft night sounds. Uma settles beside him, pleased that both resting places were made with care and shared kindly. The two friends relax together in the reading nook, happy with their cozy day in Firefly Garden.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ]
+    }
+  ]
+}

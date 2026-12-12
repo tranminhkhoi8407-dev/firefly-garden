@@ -1,0 +1,257 @@
+{"at": "2026-12-12T04:49:51.807000+00:00", "photo": "input.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-12T04:49:54.233721+00:00", "photo": "input.jpg", "step": "scan", "event": "end", "duration_seconds": 2.437}
+{"at": "2026-12-12T04:49:54.236504+00:00", "photo": "input.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-12T04:49:54.246944+00:00", "photo": "input.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:49:56.252493+00:00", "photo": "input.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_6788b69c7caf49b387b4afd3ced6227c"}
+{"at": "2026-12-12T04:49:56.253497+00:00", "photo": "input.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 2.0, "attempt": 1}
+{"at": "2026-12-12T04:49:56.263070+00:00", "photo": "input.jpg", "step": "appearance", "event": "end", "duration_seconds": 2.031}
+{"at": "2026-12-12T04:49:56.266269+00:00", "photo": "input.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-12T04:49:56.272539+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:50:06.316694+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_b554a4dc9c26468e953d9a375f99c9de"}
+{"at": "2026-12-12T04:50:06.316694+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 10.047, "attempt": 1}
+{"at": "2026-12-12T04:50:06.353056+00:00", "photo": "input.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:50:10.396987+00:00", "photo": "input.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_0fabeb0cefde450cab49dc8185d27de5"}
+{"at": "2026-12-12T04:50:10.396987+00:00", "photo": "input.jpg", "step": "character_identity", "event": "end", "duration_seconds": 4.046, "attempt": 1}
+{"at": "2026-12-12T04:50:10.414273+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:50:20.795828+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_d3a1ffa1d5334231858a899aba9b5bb8"}
+{"at": "2026-12-12T04:50:20.795828+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 10.391, "attempt": 1}
+{"at": "2026-12-12T04:50:20.835797+00:00", "photo": "input.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:50:24.178683+00:00", "photo": "input.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_74f7cde623d84fb6ac5e5bcdcce8faf8"}
+{"at": "2026-12-12T04:50:24.178683+00:00", "photo": "input.jpg", "step": "character_identity", "event": "end", "duration_seconds": 3.344, "attempt": 1}
+{"at": "2026-12-12T04:50:24.190363+00:00", "photo": "input.jpg", "step": "character", "event": "error", "duration_seconds": 27.922, "error_type": "ValueError"}
+{"at": "2026-12-12T04:50:24.190363+00:00", "photo": "input.jpg", "step": "character", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-12T04:53:53.583176+00:00", "photo": "input.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-12T04:53:53.585190+00:00", "photo": "input.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-12T04:53:53.587787+00:00", "photo": "input.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-12T04:53:53.594230+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:54:04.548984+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_e7e12d2155f6438095bb7d70e1570b85"}
+{"at": "2026-12-12T04:54:04.548984+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 10.968, "attempt": 1}
+{"at": "2026-12-12T04:54:04.589354+00:00", "photo": "input.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:54:08.133128+00:00", "photo": "input.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_647ec9cc470f4a0aae9f80a844a3d138"}
+{"at": "2026-12-12T04:54:08.134190+00:00", "photo": "input.jpg", "step": "character_identity", "event": "end", "duration_seconds": 3.546, "attempt": 1}
+{"at": "2026-12-12T04:54:08.147925+00:00", "photo": "input.jpg", "step": "character", "event": "end", "duration_seconds": 14.562}
+{"at": "2026-12-12T04:58:40.698307+00:00", "photo": "input.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-12T04:58:40.700812+00:00", "photo": "input.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-12T04:58:40.704820+00:00", "photo": "input.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-12T04:58:40.740851+00:00", "photo": "input.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:58:44.510974+00:00", "photo": "input.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_6d1658a3625e45858130026b63724c74"}
+{"at": "2026-12-12T04:58:44.512422+00:00", "photo": "input.jpg", "step": "character_identity", "event": "end", "duration_seconds": 3.766, "attempt": 1}
+{"at": "2026-12-12T04:58:44.530031+00:00", "photo": "input.jpg", "step": "character", "event": "end", "duration_seconds": 3.828}
+{"at": "2026-12-12T05:01:31.291264+00:00", "photo": "input.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-12T05:01:31.296028+00:00", "photo": "input.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-12T05:01:31.303153+00:00", "photo": "input.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-12T05:01:31.309683+00:00", "photo": "input.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-12T05:01:31.324055+00:00", "photo": "input.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:01:41.261500+00:00", "photo": "input.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_3646c9dbdde149fa89b1fd080c24ebb4"}
+{"at": "2026-12-12T05:01:41.267724+00:00", "photo": "input.jpg", "step": "outline_api", "event": "end", "duration_seconds": 9.953, "attempt": 1}
+{"at": "2026-12-12T05:01:41.289258+00:00", "photo": "input.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:01:48.742976+00:00", "photo": "input.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_42e208ac89f148889e8d7836cd6c35f9"}
+{"at": "2026-12-12T05:01:48.742976+00:00", "photo": "input.jpg", "step": "story_api", "event": "end", "duration_seconds": 7.453, "attempt": 1}
+{"at": "2026-12-12T05:01:48.764660+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:01:53.976236+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_d7ffbdabfb0e4719a9382a6d1655fe26"}
+{"at": "2026-12-12T05:01:53.976236+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 5.203, "attempt": 1}
+{"at": "2026-12-12T05:01:53.998947+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:02:02.517708+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_9c6e3dfebc844521bbe2c1bdce77feee"}
+{"at": "2026-12-12T05:02:02.517708+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 8.516, "attempt": 1}
+{"at": "2026-12-12T05:02:02.538683+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:02:12.598501+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_c6270fc042f74931be3a2dab7e7349a4"}
+{"at": "2026-12-12T05:02:12.598501+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 10.063, "attempt": 1}
+{"at": "2026-12-12T05:02:12.617916+00:00", "photo": "input.jpg", "step": "repair_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:02:19.905338+00:00", "photo": "input.jpg", "step": "repair_en_2", "event": "http", "status": 200, "request_id": "req_50c30c1baaf84aec9b45f7481ad53bf7"}
+{"at": "2026-12-12T05:02:19.905338+00:00", "photo": "input.jpg", "step": "repair_en_2", "event": "end", "duration_seconds": 7.297, "attempt": 1}
+{"at": "2026-12-12T05:02:19.927633+00:00", "photo": "input.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:02:26.671896+00:00", "photo": "input.jpg", "step": "review_en_2", "event": "http", "status": 200, "request_id": "req_fae90ef5cde041fe9f0dfa5a1f1b49b1"}
+{"at": "2026-12-12T05:02:26.671896+00:00", "photo": "input.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 6.75, "attempt": 1}
+{"at": "2026-12-12T05:02:26.684063+00:00", "photo": "input.jpg", "step": "story", "event": "error", "duration_seconds": 55.375, "error_type": "ValueError"}
+{"at": "2026-12-12T05:02:26.684063+00:00", "photo": "input.jpg", "step": "story", "event": "photo_failed", "error_type": "ValueError"}
+{"at": "2026-12-12T05:07:50.321117+00:00", "photo": "input.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-12T05:07:50.324788+00:00", "photo": "input.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-12T05:07:50.333505+00:00", "photo": "input.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-12T05:07:50.339881+00:00", "photo": "input.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-12T05:07:50.349329+00:00", "photo": "input.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:08:00.554612+00:00", "photo": "input.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_0c23117ea8f44276b58f2487a9060089"}
+{"at": "2026-12-12T05:08:00.554612+00:00", "photo": "input.jpg", "step": "outline_api", "event": "end", "duration_seconds": 10.204, "attempt": 1}
+{"at": "2026-12-12T05:08:00.573681+00:00", "photo": "input.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:08:10.811689+00:00", "photo": "input.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_d8b7718467604140bff989781c626feb"}
+{"at": "2026-12-12T05:08:10.811689+00:00", "photo": "input.jpg", "step": "story_api", "event": "end", "duration_seconds": 10.235, "attempt": 1}
+{"at": "2026-12-12T05:08:10.848374+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:08:19.125293+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_2ec13fa2b4c848759e09d8058986b6ff"}
+{"at": "2026-12-12T05:08:19.126292+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 8.266, "attempt": 1}
+{"at": "2026-12-12T05:08:19.143933+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:08:25.928547+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_8c72ffd661584f348cc2fb8111854299"}
+{"at": "2026-12-12T05:08:25.928547+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 6.782, "attempt": 1}
+{"at": "2026-12-12T05:08:25.945619+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:08:30.394333+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_56fb027f57154b14be449dacaa84f12a"}
+{"at": "2026-12-12T05:08:30.394333+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 4.453, "attempt": 1}
+{"at": "2026-12-12T05:08:30.413868+00:00", "photo": "input.jpg", "step": "story", "event": "end", "duration_seconds": 40.078}
+{"at": "2026-12-12T05:08:57.501105+00:00", "photo": "input.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-12T05:08:57.505355+00:00", "photo": "input.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-12T05:08:57.514441+00:00", "photo": "input.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-12T05:08:57.522716+00:00", "photo": "input.jpg", "step": "story", "event": "resume_hit"}
+{"at": "2026-12-12T05:08:57.526352+00:00", "photo": "input.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-12T05:08:57.538293+00:00", "photo": "input.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:07.325194+00:00", "photo": "input.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "request_id": "req_346c83d029ee4afdb3377984274de1c1"}
+{"at": "2026-12-12T05:09:07.326193+00:00", "photo": "input.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 9.781, "attempt": 1}
+{"at": "2026-12-12T05:09:07.351821+00:00", "photo": "input.jpg", "step": "review_fr-FR_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:10.110655+00:00", "photo": "input.jpg", "step": "review_fr-FR_0", "event": "http", "status": 200, "request_id": "req_6d7d0728782748709c5a999b390d3484"}
+{"at": "2026-12-12T05:09:10.111655+00:00", "photo": "input.jpg", "step": "review_fr-FR_0", "event": "end", "duration_seconds": 2.766, "attempt": 1}
+{"at": "2026-12-12T05:09:10.134542+00:00", "photo": "input.jpg", "step": "back_translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:16.391584+00:00", "photo": "input.jpg", "step": "back_translate_fr-FR", "event": "http", "status": 200, "request_id": "req_b37df1b37c3741ccba342da6b1b57836"}
+{"at": "2026-12-12T05:09:16.391584+00:00", "photo": "input.jpg", "step": "back_translate_fr-FR", "event": "end", "duration_seconds": 6.265, "attempt": 1}
+{"at": "2026-12-12T05:09:16.407761+00:00", "photo": "input.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 18.891}
+{"at": "2026-12-12T05:09:16.410939+00:00", "photo": "input.jpg", "step": "translate_es-ES", "event": "start"}
+{"at": "2026-12-12T05:09:16.426754+00:00", "photo": "input.jpg", "step": "translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:25.530641+00:00", "photo": "input.jpg", "step": "translate_es-ES", "event": "http", "status": 200, "request_id": "req_fcebf4d5b6a44e7b8683bab7ee21a16a"}
+{"at": "2026-12-12T05:09:25.530641+00:00", "photo": "input.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 9.093, "attempt": 1}
+{"at": "2026-12-12T05:09:25.555832+00:00", "photo": "input.jpg", "step": "review_es-ES_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:27.840148+00:00", "photo": "input.jpg", "step": "review_es-ES_0", "event": "http", "status": 200, "request_id": "req_9973b1ded0d844759976f58ba76de73b"}
+{"at": "2026-12-12T05:09:27.840792+00:00", "photo": "input.jpg", "step": "review_es-ES_0", "event": "end", "duration_seconds": 2.281, "attempt": 1}
+{"at": "2026-12-12T05:09:27.859683+00:00", "photo": "input.jpg", "step": "back_translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:32.731042+00:00", "photo": "input.jpg", "step": "back_translate_es-ES", "event": "http", "status": 200, "request_id": "req_8a2b92bb6f6c42a5b44fc6c4aff52b47"}
+{"at": "2026-12-12T05:09:32.731042+00:00", "photo": "input.jpg", "step": "back_translate_es-ES", "event": "end", "duration_seconds": 4.859, "attempt": 1}
+{"at": "2026-12-12T05:09:32.744854+00:00", "photo": "input.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 16.328}
+{"at": "2026-12-12T05:09:32.749112+00:00", "photo": "input.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-12T05:09:32.758876+00:00", "photo": "input.jpg", "step": "translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:42.858691+00:00", "photo": "input.jpg", "step": "translate_vi", "event": "http", "status": 200, "request_id": "req_79316c860a1e430f8edadf8fa0926781"}
+{"at": "2026-12-12T05:09:42.864937+00:00", "photo": "input.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 10.109, "attempt": 1}
+{"at": "2026-12-12T05:09:42.887474+00:00", "photo": "input.jpg", "step": "review_vi_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:48.006365+00:00", "photo": "input.jpg", "step": "review_vi_0", "event": "http", "status": 200, "request_id": "req_4e8ad11a7b634858895bc79ff22c92cd"}
+{"at": "2026-12-12T05:09:48.007371+00:00", "photo": "input.jpg", "step": "review_vi_0", "event": "end", "duration_seconds": 5.125, "attempt": 1}
+{"at": "2026-12-12T05:09:48.029025+00:00", "photo": "input.jpg", "step": "repair_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:54.536752+00:00", "photo": "input.jpg", "step": "repair_vi_1", "event": "http", "status": 200, "request_id": "req_a3338b12ed9b4db0b00766e658c2dfe6"}
+{"at": "2026-12-12T05:09:54.537292+00:00", "photo": "input.jpg", "step": "repair_vi_1", "event": "end", "duration_seconds": 6.516, "attempt": 1}
+{"at": "2026-12-12T05:09:54.568625+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:09:56.108172+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_130b8e04e96d40f7b8e756d88fb176c3"}
+{"at": "2026-12-12T05:09:56.108502+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 1.547, "attempt": 1}
+{"at": "2026-12-12T05:09:56.126314+00:00", "photo": "input.jpg", "step": "repair_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:04.283616+00:00", "photo": "input.jpg", "step": "repair_en_2", "event": "http", "status": 200, "request_id": "req_4bcf524d074d4fa981de24a2fe363cbe"}
+{"at": "2026-12-12T05:10:04.284141+00:00", "photo": "input.jpg", "step": "repair_en_2", "event": "end", "duration_seconds": 8.156, "attempt": 1}
+{"at": "2026-12-12T05:10:04.311415+00:00", "photo": "input.jpg", "step": "review_vi_2", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:07.649922+00:00", "photo": "input.jpg", "step": "review_vi_2", "event": "http", "status": 200, "request_id": "req_740cb72d06944e328f4d8b0b520d71d4"}
+{"at": "2026-12-12T05:10:07.656420+00:00", "photo": "input.jpg", "step": "review_vi_2", "event": "end", "duration_seconds": 3.344, "attempt": 1}
+{"at": "2026-12-12T05:10:07.678549+00:00", "photo": "input.jpg", "step": "back_translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:13.205300+00:00", "photo": "input.jpg", "step": "back_translate_vi", "event": "http", "status": 200, "request_id": "req_dd694596b9c047cfba24368883673355"}
+{"at": "2026-12-12T05:10:13.205300+00:00", "photo": "input.jpg", "step": "back_translate_vi", "event": "end", "duration_seconds": 5.531, "attempt": 1}
+{"at": "2026-12-12T05:10:13.225268+00:00", "photo": "input.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 40.484}
+{"at": "2026-12-12T05:10:13.229537+00:00", "photo": "input.jpg", "step": "animation", "event": "start"}
+{"at": "2026-12-12T05:10:13.238828+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:25.533838+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_26001ddbb5f24156a5bb55ec985adaad"}
+{"at": "2026-12-12T05:10:25.533838+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 12.297, "attempt": 1}
+{"at": "2026-12-12T05:10:25.624777+00:00", "photo": "input.jpg", "step": "sprite_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:28.849387+00:00", "photo": "input.jpg", "step": "sprite_identity", "event": "http", "status": 200, "request_id": "req_7e46c4bcb31f487484e9a840921f370c"}
+{"at": "2026-12-12T05:10:28.849387+00:00", "photo": "input.jpg", "step": "sprite_identity", "event": "end", "duration_seconds": 3.218, "attempt": 1}
+{"at": "2026-12-12T05:10:29.140869+00:00", "photo": "input.jpg", "step": "animation", "event": "end", "duration_seconds": 15.922}
+{"at": "2026-12-12T05:10:29.149856+00:00", "photo": "input.jpg", "step": "supporting_character", "event": "start"}
+{"at": "2026-12-12T05:10:29.172047+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:39.270485+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_f6363cacd31d4ce8963abe8e529e3231"}
+{"at": "2026-12-12T05:10:39.271411+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 10.093, "attempt": 1}
+{"at": "2026-12-12T05:10:39.311328+00:00", "photo": "input.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:42.548202+00:00", "photo": "input.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_a9b3b27fd4a54445a9d6aaac28632173"}
+{"at": "2026-12-12T05:10:42.548576+00:00", "photo": "input.jpg", "step": "character_identity", "event": "end", "duration_seconds": 3.235, "attempt": 1}
+{"at": "2026-12-12T05:10:42.568855+00:00", "photo": "input.jpg", "step": "supporting_character", "event": "end", "duration_seconds": 13.422}
+{"at": "2026-12-12T05:10:42.573032+00:00", "photo": "input.jpg", "step": "illustration_1", "event": "start"}
+{"at": "2026-12-12T05:10:42.585605+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:10:58.752799+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_0339340c4b7f4ba5abcb46e478ffafb5"}
+{"at": "2026-12-12T05:10:58.753804+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 16.172, "attempt": 1}
+{"at": "2026-12-12T05:10:58.861115+00:00", "photo": "input.jpg", "step": "scene_identity_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:11:02.730772+00:00", "photo": "input.jpg", "step": "scene_identity_1", "event": "http", "status": 200, "request_id": "req_76187cb561fd43ab9db07a8b4ba5827b"}
+{"at": "2026-12-12T05:11:02.730772+00:00", "photo": "input.jpg", "step": "scene_identity_1", "event": "end", "duration_seconds": 3.859, "attempt": 1}
+{"at": "2026-12-12T05:11:02.745616+00:00", "photo": "input.jpg", "step": "illustration_1", "event": "end", "duration_seconds": 20.172}
+{"at": "2026-12-12T05:11:02.751138+00:00", "photo": "input.jpg", "step": "illustration_2", "event": "start"}
+{"at": "2026-12-12T05:11:02.766196+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:11:22.739717+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_fbbb4776ad4849ca80d5fe729c941467"}
+{"at": "2026-12-12T05:11:22.740879+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 19.969, "attempt": 1}
+{"at": "2026-12-12T05:11:22.848886+00:00", "photo": "input.jpg", "step": "scene_identity_2", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:11:26.016150+00:00", "photo": "input.jpg", "step": "scene_identity_2", "event": "http", "status": 200, "request_id": "req_728f373263864ed6afcb488343eaa363"}
+{"at": "2026-12-12T05:11:26.016150+00:00", "photo": "input.jpg", "step": "scene_identity_2", "event": "end", "duration_seconds": 3.172, "attempt": 1}
+{"at": "2026-12-12T05:11:26.034543+00:00", "photo": "input.jpg", "step": "illustration_2", "event": "end", "duration_seconds": 23.281}
+{"at": "2026-12-12T05:11:26.041855+00:00", "photo": "input.jpg", "step": "illustration_3", "event": "start"}
+{"at": "2026-12-12T05:11:26.063538+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:11:42.103698+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_9ef0a87b04e6494ba1295fa7a796d564"}
+{"at": "2026-12-12T05:11:42.103698+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 16.031, "attempt": 1}
+{"at": "2026-12-12T05:11:42.210738+00:00", "photo": "input.jpg", "step": "scene_identity_3", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:11:45.231221+00:00", "photo": "input.jpg", "step": "scene_identity_3", "event": "http", "status": 200, "request_id": "req_c08cb1e496b343c6b6c05082d57fbc8e"}
+{"at": "2026-12-12T05:11:45.232224+00:00", "photo": "input.jpg", "step": "scene_identity_3", "event": "end", "duration_seconds": 3.031, "attempt": 1}
+{"at": "2026-12-12T05:11:45.244745+00:00", "photo": "input.jpg", "step": "illustration_3", "event": "end", "duration_seconds": 19.203}
+{"at": "2026-12-12T05:11:45.251617+00:00", "photo": "input.jpg", "step": "illustration_4", "event": "start"}
+{"at": "2026-12-12T05:11:45.262161+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:02.246545+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_7e05b6ab2f20465b9e9dc4e3a86cbe6b"}
+{"at": "2026-12-12T05:12:02.247545+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 16.985, "attempt": 1}
+{"at": "2026-12-12T05:12:02.348534+00:00", "photo": "input.jpg", "step": "scene_identity_4", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:05.070733+00:00", "photo": "input.jpg", "step": "scene_identity_4", "event": "http", "status": 200, "request_id": "req_cdf8a8f513254593aca4553acd980bb9"}
+{"at": "2026-12-12T05:12:05.070733+00:00", "photo": "input.jpg", "step": "scene_identity_4", "event": "end", "duration_seconds": 2.719, "attempt": 1}
+{"at": "2026-12-12T05:12:05.089328+00:00", "photo": "input.jpg", "step": "illustration_4", "event": "end", "duration_seconds": 19.843}
+{"at": "2026-12-12T05:12:05.095101+00:00", "photo": "input.jpg", "step": "illustration_5", "event": "start"}
+{"at": "2026-12-12T05:12:05.110573+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:19.756459+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_c46b6f5e57174558b4ed88bc0437b774"}
+{"at": "2026-12-12T05:12:19.756459+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 14.641, "attempt": 1}
+{"at": "2026-12-12T05:12:19.865726+00:00", "photo": "input.jpg", "step": "scene_identity_5", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:22.920133+00:00", "photo": "input.jpg", "step": "scene_identity_5", "event": "http", "status": 200, "request_id": "req_22f31040fac84c889f42b328e03ab687"}
+{"at": "2026-12-12T05:12:22.921140+00:00", "photo": "input.jpg", "step": "scene_identity_5", "event": "end", "duration_seconds": 3.063, "attempt": 1}
+{"at": "2026-12-12T05:12:22.939273+00:00", "photo": "input.jpg", "step": "illustration_5", "event": "end", "duration_seconds": 17.844}
+{"at": "2026-12-12T05:12:22.944239+00:00", "photo": "input.jpg", "step": "illustration_6", "event": "start"}
+{"at": "2026-12-12T05:12:22.967523+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:45.711309+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_bd48c26d6a6546dd938259f72aaed0b1"}
+{"at": "2026-12-12T05:12:45.711309+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 22.735, "attempt": 1}
+{"at": "2026-12-12T05:12:45.819491+00:00", "photo": "input.jpg", "step": "scene_identity_6", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:49.170200+00:00", "photo": "input.jpg", "step": "scene_identity_6", "event": "http", "status": 200, "request_id": "req_810b1ca4e71b4aab99b4771babf5f272"}
+{"at": "2026-12-12T05:12:49.170200+00:00", "photo": "input.jpg", "step": "scene_identity_6", "event": "end", "duration_seconds": 3.36, "attempt": 1}
+{"at": "2026-12-12T05:12:49.191067+00:00", "photo": "input.jpg", "step": "illustration_6", "event": "end", "duration_seconds": 26.25}
+{"at": "2026-12-12T05:12:49.195824+00:00", "photo": "input.jpg", "step": "illustration_7", "event": "start"}
+{"at": "2026-12-12T05:12:49.208148+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:13:04.247245+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_8da0712eefe440019a4d895a3afaa418"}
+{"at": "2026-12-12T05:13:04.247245+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 15.047, "attempt": 1}
+{"at": "2026-12-12T05:13:04.362257+00:00", "photo": "input.jpg", "step": "scene_identity_7", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:13:08.051789+00:00", "photo": "input.jpg", "step": "scene_identity_7", "event": "http", "status": 200, "request_id": "req_37b25627da3146c3bdccfe605790ee87"}
+{"at": "2026-12-12T05:13:08.051789+00:00", "photo": "input.jpg", "step": "scene_identity_7", "event": "end", "duration_seconds": 3.688, "attempt": 1}
+{"at": "2026-12-12T05:13:08.069547+00:00", "photo": "input.jpg", "step": "illustration_7", "event": "end", "duration_seconds": 18.875}
+{"at": "2026-12-12T05:13:08.076029+00:00", "photo": "input.jpg", "step": "illustration_8", "event": "start"}
+{"at": "2026-12-12T05:13:08.087394+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:13:23.290513+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_6108b891b1a44cf38e1afbbe82567504"}
+{"at": "2026-12-12T05:13:23.290513+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 15.204, "attempt": 1}
+{"at": "2026-12-12T05:13:23.399348+00:00", "photo": "input.jpg", "step": "scene_identity_8", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:13:26.676504+00:00", "photo": "input.jpg", "step": "scene_identity_8", "event": "http", "status": 200, "request_id": "req_ef947b1f4ced499fa09137131215666c"}
+{"at": "2026-12-12T05:13:26.676504+00:00", "photo": "input.jpg", "step": "scene_identity_8", "event": "end", "duration_seconds": 3.266, "attempt": 1}
+{"at": "2026-12-12T05:13:26.697434+00:00", "photo": "input.jpg", "step": "illustration_8", "event": "end", "duration_seconds": 18.625}
+{"at": "2026-12-12T05:13:26.700686+00:00", "photo": "input.jpg", "step": "audio", "event": "start"}
+{"at": "2026-12-12T05:13:26.727502+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:33.322038+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.594, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:33.411652+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:39.015885+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.609, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:39.079622+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:44.984483+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.906, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:45.038526+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-12T05:13:49.704569+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.672, "language": "en", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-12T05:13:49.754587+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:55.690897+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.937, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:13:55.752040+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:01.114044+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.359, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:01.175172+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:06.503521+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.328, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:06.564850+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:11.956065+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.391, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:12.016895+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:16.337821+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.328, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:16.387498+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:22.314756+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.922, "language": "en", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:22.393965+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:27.600934+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.219, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:27.661402+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:33.137276+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.484, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:33.199809+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:38.388360+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.187, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:38.446685+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-12T05:14:42.736576+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.281, "language": "vi", "voice": "cedar", "attempt": 1}
+{"at": "2026-12-12T05:14:42.789056+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:48.120968+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.328, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:48.174254+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:53.594857+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.421, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:53.661606+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:59.231373+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.578, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:14:59.300942+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:15:04.843977+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.546, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:15:04.903236+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:15:09.181181+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.281, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:15:09.224402+00:00", "photo": "input.jpg", "step": "tts_api", "event": "start", "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:15:14.669531+00:00", "photo": "input.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.438, "language": "vi", "voice": "marin", "attempt": 1}
+{"at": "2026-12-12T05:15:14.726421+00:00", "photo": "input.jpg", "step": "audio", "event": "end", "duration_seconds": 108.031}

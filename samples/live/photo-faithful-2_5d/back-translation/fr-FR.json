@@ -1,0 +1,63 @@
+{
+  "language": "fr-FR",
+  "pages": [
+    "At Leaf Gate, Bông the white-and-gray dog peers through the broad leaves. He catches a faint tap-tap from the flower path, pauses, and whispers that he is ready to help.",
+    "In Flower Meadow, Dog Bông swivels first one ear and then the other. The tapping seems to rise from the fallen leaves beside the stones. Mouse Teo comes over in his little vest, and Bông says he still can’t tell where it is coming from.",
+    "Dog Bông asks whether Teo hears it too. Mouse Teo bends down close. Leaves rustle above a thin crack between the stones, and Bông keeps listening while Teo looks inside. “Little paws help!” he says.",
+    "Bông stays beside the leaf pile to keep track of the spot, while Teo goes around the stones and gets ready to reach the tiny opening without disturbing any clues. Bông gently taps the ground, Teo studies the narrow gap, and then Bông points his nose again so Teo can reach the hidden place.",
+    "Teo slips through the crack. Inside, he discovers a small seed tin with a loose wooden bead attached. When the tin bumps against the stone, it makes the soft tapping sound. Teo carefully draws it back out.",
+    "Now that the tin is out, Bông and Teo inspect it together in the meadow so they can understand the clue before taking it home. Bông listens to the tin again, and when Teo holds it still, the tapping stops. The loose bead was making the noise, and they need to carry the tin to Lantern Tree, where it belongs.",
+    "They bring the found tin to Lantern Tree, since that is where it should go, and the warm lantern light helps them examine it carefully. Under the glowing lanterns above the reading nook, Bông and Teo set the seed tin beside the books and look at it in the light. Teo smiles; the tin is safe now.",
+    "With the tin returned, the friends linger a little longer to enjoy the peaceful lantern light and celebrate what they found before heading home. “I am here to help!” says Bông. Then he sits beside Teo under the lanterns, wagging his tail. The mystery is solved, the garden is calm again, and the two friends enjoy their gentle evening."
+  ],
+  "differences": [
+    {
+      "code": "NONE",
+      "page": 1,
+      "detail": "No meaningful differences. The French text preserves the same setting, agent, action, and spoken line, with only natural wording shifts.",
+      "group": "equivalence"
+    },
+    {
+      "code": "NONE",
+      "page": 2,
+      "detail": "No meaningful differences. Same actions and location; only paraphrased phrasing differs.",
+      "group": "equivalence"
+    },
+    {
+      "code": "NONE",
+      "page": 3,
+      "detail": "No meaningful differences. Same investigation, same speakers, same conclusion.",
+      "group": "equivalence"
+    },
+    {
+      "code": "NONE",
+      "page": 4,
+      "detail": "No meaningful differences. The sequence of marking the spot and Teo circling to the opening is preserved.",
+      "group": "equivalence"
+    },
+    {
+      "code": "NONE",
+      "page": 5,
+      "detail": "No meaningful differences. Same discovery of the seed tin and loose bead, same agent and action.",
+      "group": "equivalence"
+    },
+    {
+      "code": "NONE",
+      "page": 6,
+      "detail": "No meaningful differences. Same verification step and same instruction to take the tin to Lantern Tree.",
+      "group": "equivalence"
+    },
+    {
+      "code": "NONE",
+      "page": 7,
+      "detail": "No meaningful differences. Same destination, objects, and emotional tone.",
+      "group": "equivalence"
+    },
+    {
+      "code": "NONE",
+      "page": 8,
+      "detail": "No meaningful differences. Same closing pose, same resolution, and same shared calm.",
+      "group": "equivalence"
+    }
+  ]
+}

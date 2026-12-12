@@ -1,0 +1,10 @@
+{
+  "id": "book-c7058d59ff14ba174c593143",
+  "mode": "live",
+  "input_name": "input.jpg",
+  "input_sha256": "c6782939afd7baec958f246f1af8cae273a38047119e1273e3acf08222105775",
+  "status": "complete",
+  "step": "complete",
+  "started_at": "2026-12-12T05:08:57.493294+00:00",
+  "finished_at": "2026-12-12T05:15:14.740404+00:00"
+}

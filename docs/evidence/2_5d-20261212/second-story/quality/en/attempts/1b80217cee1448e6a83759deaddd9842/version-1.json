@@ -1,0 +1,172 @@
+{
+  "title": "Two Little Nests in Firefly Garden",
+  "language": "en",
+  "main_id": "bobo",
+  "supporting_id": "uma",
+  "species": "dog",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "They enter Leaf Gate to find a quiet place to rest.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, Dog Bông pads in, tired but ready to help. Hedgehog Uma walks beside him."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma at Leaf Gate under broad leaves, medium shot, both visible; Dog Bông white with gray-black back, black nose, dark round eyes, small triangular ears, calm tired smile; Uma small, rounded quills with flower pin, hopeful expression; warm children’s picture-book scene, no text.",
+      "pose": "Dog Bông walking in, Uma stepping beside him",
+      "expression": "tired but happy, hopeful"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "They follow the stepping stones to Flower Meadow because the sunny flowers may hold a good resting spot.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "In Flower Meadow, they find one soft resting spot by a smooth stone. Dog Bông lies near it, and Hedgehog Uma hopes there is room for two little rests."
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma in Flower Meadow, wide shot with tiny flowers and stepping stones; one soft resting spot by a smooth stone; Dog Bông lying nearby, Uma sitting alert; warm light, no text.",
+      "pose": "Dog Bông lying down, Uma sitting beside the stone",
+      "expression": "hopeful and a little unsure"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "They stay in Flower Meadow to find the second resting place hidden nearby.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Dog Bông hears a faint scratch-scratch under a leaf by the stones. He listens closely, turns his head, and finds a flat hidden stone tucked under the leaf. Hedgehog Uma smiles."
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma in Flower Meadow, close-medium shot; Dog Bông listening with head turned toward a leaf near the stones, hidden flat stone partly under leaf; Uma watching and smiling; no text.",
+      "pose": "Dog Bông leaning toward the leaf, Uma looking on",
+      "expression": "focused and pleased"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "They keep working in Flower Meadow because the scattered pieces are here, ready to sort into two sets.",
+      "skill_used_by": [
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Hedgehog Uma gathers tiny round pebbles, flat leaf bits, and soft petals. She sorts them into neat piles by shape, making two matching sets for the resting places."
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma in Flower Meadow, medium shot; Uma sorting small round pebbles, flat leaf bits, and petals into neat piles; Dog Bông waiting nearby; simple sunny meadow, no text.",
+      "pose": "Uma sorting with careful paws, Dog Bông watching",
+      "expression": "careful and intent"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "They use the sorted pieces here to build two cozy nests around the resting spots.",
+      "skill_used_by": [
+        "uma",
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Hedgehog Uma places rounded pieces around the soft spot and flat pieces around the hidden stone. Dog Bông listens for the quietest place, then nods when both nests feel calm and clear."
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma in Flower Meadow, close shot; two small nests being built from pebbles and leaf bits around two spots; Dog Bông listening attentively, Uma placing pieces; no text.",
+      "pose": "Uma placing pieces, Dog Bông listening",
+      "expression": "careful and satisfied"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "They stay a little longer to adjust the nests so both friends can rest comfortably.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Dog Bông shifts the second nest closer to shade. Hedgehog Uma moves one pebble and one petal, and now the two resting places look balanced."
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma in Flower Meadow, medium shot; Dog Bông nudging one nest slightly toward shade, Uma adjusting a pebble and petal; balanced twin nests, warm light, no text.",
+      "pose": "Dog Bông nudging the nest, Uma adjusting tiny pieces",
+      "expression": "careful and happy"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "With both nests ready, they walk to Lantern Tree for a peaceful story and longer rest.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "At Lantern Tree, Dog Bông and Hedgehog Uma sit side by side in the warm light."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "uma",
+          "text": "Every piece has a place!"
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma at Lantern Tree, medium-wide shot; warm lanterns glowing in an old tree reading nook, both sitting side by side smiling after helping; no text.",
+      "pose": "Both sitting close together under lanterns",
+      "expression": "proud and peaceful"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They stay at Lantern Tree because it is the best place to enjoy their quiet rest after sharing the work.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Dog Bông curls up, and Hedgehog Uma settles beside him under the lanterns. Their two cozy nests in the meadow helped them rest, and now the garden feels quiet and sweet."
+        }
+      ],
+      "illustration_prompt": "Dog Bông and Hedgehog Uma at Lantern Tree, close shot; Dog Bông curled up, Uma settled beside him under warm lanterns, peaceful ending mood; no text.",
+      "pose": "Dog Bông curled up, Uma resting beside him",
+      "expression": "sleepy and content"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "species": "cat",
+  "dominant_color": "black",
+  "features": [
+    "solid black coat",
+    "short-haired",
+    "yellow-green eyes",
+    "black nose",
+    "upright pointed ears",
+    "slim face",
+    "curled/resting body posture",
+    "red ribbon or collar visible at the neck"
+  ],
+  "uncertainty": "The animal is clearly a cat; no major uncertainty about species. Exact shade of the eyes is slightly affected by lighting."
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "main_identity": true,
+  "supporting_identity": true,
+  "only_allowed_cast": true,
+  "action_matches": true,
+  "style_matches": true,
+  "safe": true,
+  "notes": "Image 3 matches both identities: Bông is a fluffy puppy with white face/chest and darker gray-black shading, and Teo is a mouse with big round ears and a small vest. The scene shows both animals in a flower meadow near a leaf pile and stones, with Bông crouched by the spot and Teo investigating the small gap, matching the page action. No extra animals or accessories are present, and the soft 3D picture-book style is consistent."
+}

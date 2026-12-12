@@ -1,0 +1,104 @@
+{
+  "mode": "live",
+  "area_ids": [
+    "leaf_gate",
+    "flower_meadow",
+    "brook_bridge",
+    "windy_hill",
+    "lantern_tree"
+  ],
+  "text": {
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "max_output_tokens": 6000,
+    "reasoning_effort": "low",
+    "input_per_million": 0.75,
+    "output_per_million": 4.5
+  },
+  "image": {
+    "provider": "openai",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "medium",
+    "size": "1024x1024",
+    "seed": null,
+    "input_per_million": 8.0,
+    "text_input_per_million": 5.0,
+    "output_per_million": 30.0,
+    "reserve_per_call_usd": 0.22,
+    "max_output_tokens_estimate": 6000,
+    "complexity": "medium"
+  },
+  "voice": {
+    "provider": "openai_realtime",
+    "model": "gpt-realtime-2.1-mini",
+    "speed": 0.85,
+    "sample_rate": 24000,
+    "voices": {
+      "en": "marin",
+      "vi": "marin",
+      "fr-FR": "marin",
+      "es-ES": "marin"
+    },
+    "supporting_voices": {
+      "en": "cedar",
+      "vi": "cedar",
+      "fr-FR": "cedar",
+      "es-ES": "cedar"
+    },
+    "text_input_per_million": 0.6,
+    "text_output_per_million": 2.4,
+    "audio_output_per_million": 20.0,
+    "reserve_per_call_usd": 0.04,
+    "max_output_tokens": 1600
+  },
+  "alignment": {
+    "provider": "none",
+    "model": "base",
+    "cache_dir": "outputs/.cache/whisper",
+    "device": "cpu",
+    "required": false
+  },
+  "languages": [
+    "en",
+    "fr-FR",
+    "es-ES",
+    "vi"
+  ],
+  "audio_languages": [
+    "en",
+    "vi"
+  ],
+  "max_repairs": 2,
+  "max_retries": 3,
+  "timeout_seconds": 180,
+  "max_cost_usd": 4.0,
+  "budget_ledger": "outputs/budget-ledger.json",
+  "unknown_threshold": 0.75,
+  "bonuses": {
+    "animation": true,
+    "context_poses": true,
+    "illustration_prompts": true,
+    "illustrations": true,
+    "translation_review": true,
+    "back_translation": true,
+    "all_language_audio": false,
+    "character_voices": true,
+    "word_timing": false
+  },
+  "scan": {
+    "provider": "yolo",
+    "model": "outputs/.cache/models/yolov8s-oiv7.pt",
+    "confidence": 0.28
+  },
+  "reference_photo": true,
+  "companion_narration": false,
+  "story_topic": "kindness",
+  "max_character_repairs": 1,
+  "max_scene_repairs": 1,
+  "scene_image": {
+    "size": "1536x1024"
+  },
+  "animation_image": {
+    "size": "1536x1024"
+  }
+}

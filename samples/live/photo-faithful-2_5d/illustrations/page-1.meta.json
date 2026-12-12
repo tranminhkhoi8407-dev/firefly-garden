@@ -1,0 +1,31 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "seed": null,
+  "seed_supported": false,
+  "reference": "character.png",
+  "references": [
+    "character.png",
+    "character.png"
+  ],
+  "complexity": "medium",
+  "usage": {
+    "input_tokens": 3425,
+    "input_tokens_details": {
+      "image_tokens": 2048,
+      "text_tokens": 1377
+    },
+    "output_tokens": 1132,
+    "output_tokens_details": {
+      "image_tokens": 1132,
+      "text_tokens": 0
+    },
+    "total_tokens": 4557
+  },
+  "generation_key": "726a82bc4c3ee2fafc41c385dc6fa042a3d18ee79bfd3ca0ae3ec049aaa410a3",
+  "repair_round": 0,
+  "sha256": "1ee6a9493f4e3c8aab1c87087ab7a2c240245131cff557bcd4e3b5e6195f5cde",
+  "art_version": "photo-faithful-2.5d-v2"
+}

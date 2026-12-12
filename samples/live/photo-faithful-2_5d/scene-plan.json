@@ -1,0 +1,191 @@
+{
+  "art_version": "photo-faithful-2.5d-v2",
+  "topic": {
+    "id": "curiosity",
+    "labels": {
+      "vi": "Tò mò và khám phá",
+      "en": "Curiosity and discovery",
+      "fr-FR": "Curiosité et découverte",
+      "es-ES": "Curiosidad y descubrimiento"
+    },
+    "supporting_id": "teo",
+    "purpose": "Follow observable clues, ask a simple question and discover a concrete answer.",
+    "situation_id": "curiosity-1",
+    "premise": "Discover the source of a soft tapping sound among fallen leaves.",
+    "page_areas": [
+      "leaf_gate",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "cast": [
+    "bobo",
+    "teo"
+  ],
+  "pages": [
+    {
+      "scene_id": "scene-1",
+      "page": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bông enters Firefly Garden through the welcome gate and hears a faint tap from the flower path, so he pauses to listen before moving on.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "text": "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+      "pose": "Head tipped, one paw lifted.",
+      "expression": "Thoughtful and alert.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. At Leaf Gate beneath broad leaves, a fluffy white-and-gray dog with white face and chest, darker gray-black shading over head and back, black nose, dark round eyes, small triangular ears with darker outer edges, and pink tongue visible pauses by a wooden gate and listens toward the garden path; warm sunlight, gentle curiosity, no text, close-medium composition, expression thoughtful, pose head tipped and one paw lifted.",
+      "prior_events": []
+    },
+    {
+      "scene_id": "scene-2",
+      "page": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông wants the sound’s exact place, so he follows it into Flower Meadow where the stepping stones make a safe search path and Mouse Teo can join him.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "text": "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+      "pose": "Bông leaning down; Teo standing by the stones.",
+      "expression": "Focused and curious.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow with tiny flowers and smooth stepping stones, Dog Bông listens beside a small leaf pile while Mouse Teo in a tiny cloth vest looks up at him; warm sunny light, no text, medium composition, expression focused for Bông and curious for Teo, pose Bông leaning down, Teo standing near stones.",
+      "prior_events": [
+        "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!"
+      ]
+    },
+    {
+      "scene_id": "scene-3",
+      "page": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "The tapping hides under the leaves, so Bông asks Teo to help investigate the small crack where the sound seems strongest.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "text": "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!",
+      "pose": "Bông points his nose at the crack; Teo leans in.",
+      "expression": "Intent and hopeful.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông and Mouse Teo investigate a narrow crack between stepping stones beside rustling leaves; Bông listens carefully while Teo leans toward the opening, warm sunlight, no text, medium close composition, expression intent and hopeful, pose Bông pointing nose toward crack, Teo peering in.",
+      "prior_events": [
+        "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+        "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it."
+      ]
+    },
+    {
+      "scene_id": "scene-4",
+      "page": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông stays by the leaf pile to mark the spot, while Teo circles the stones and gets ready to reach into the small gap without moving the clues.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "text": "Dog Bông gently pats the ground so they remember the spot. Mouse Teo circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Teo can reach the hidden place.",
+      "pose": "Bông crouched and pointing; Teo circling the stones.",
+      "expression": "Careful and concentrated.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông marks the leaf pile with a gentle paw while Mouse Teo studies a tiny gap between stones, both near the same spot, warm daylight, no text, close-medium composition, expression careful and concentrated, pose Bông crouched and pointing; Teo circling the stones.",
+      "prior_events": [
+        "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+        "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+        "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!"
+      ]
+    },
+    {
+      "scene_id": "scene-5",
+      "page": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông has found the sound, and Teo uses the narrow opening to reach the lost object without disturbing the leaves.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "text": "Mouse Teo squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Teo pulls it out carefully.",
+      "pose": "Teo reaching forward with the tin; Bông watching closely.",
+      "expression": "Careful and relieved.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Close view in Flower Meadow: Mouse Teo squeezes between stepping stones and lifts out a small seed tin; Dog Bông watches nearby beside the leaf pile, warm light, no text, close composition, expression careful and relieved, pose Teo reaching forward with the tin, Bông watching closely.",
+      "prior_events": [
+        "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+        "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+        "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!",
+        "Dog Bông gently pats the ground so they remember the spot. Mouse Teo circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Teo can reach the hidden place."
+      ]
+    },
+    {
+      "scene_id": "scene-6",
+      "page": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "Now that the tin is out, Bông and Teo check it together in the meadow so they understand the clue before carrying it back home.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "text": "Dog Bông listens to the tin once more. When Mouse Teo holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs.",
+      "pose": "Bông nodding beside Teo holding the tin still.",
+      "expression": "Satisfied and calm.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông and Mouse Teo examine the seed tin together near tidied leaves and stepping stones; warm calm light, no text, medium composition, expression satisfied and calm, pose Bông nodding beside Teo holding the tin still.",
+      "prior_events": [
+        "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+        "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+        "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!",
+        "Dog Bông gently pats the ground so they remember the spot. Mouse Teo circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Teo can reach the hidden place.",
+        "Mouse Teo squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Teo pulls it out carefully."
+      ]
+    },
+    {
+      "scene_id": "scene-7",
+      "page": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They carry the found tin to Lantern Tree because that is where it belongs, and the warm lantern light helps them check it carefully.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "text": "At Lantern Tree, warm lanterns glow above the reading nook. Dog Bông and Mouse Teo place the seed tin beside the books and look at it in the light. Mouse Teo smiles; the tin is safe now.",
+      "pose": "Both looking down at the tin.",
+      "expression": "Peaceful and pleased.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Under Lantern Tree with warm glowing lanterns, Dog Bông and Mouse Teo place a small seed tin beside books in a cozy reading nook, no text, medium composition, expression peaceful and pleased, pose both looking down at the tin.",
+      "prior_events": [
+        "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+        "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+        "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!",
+        "Dog Bông gently pats the ground so they remember the spot. Mouse Teo circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Teo can reach the hidden place.",
+        "Mouse Teo squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Teo pulls it out carefully.",
+        "Dog Bông listens to the tin once more. When Mouse Teo holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs."
+      ]
+    },
+    {
+      "scene_id": "scene-8",
+      "page": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "With the tin returned, the friends stay a little longer to enjoy the calm lantern light and celebrate their discovery before heading home.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "text": "I am here to help! Dog Bông sits beside Mouse Teo under the lanterns and wags his tail. The mystery is solved, the garden is quiet again, and the two friends enjoy their cozy evening.",
+      "pose": "Bông sitting with wagging tail; Teo beside him smiling.",
+      "expression": "Happy and restful.",
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Under Lantern Tree, Dog Bông sits beside Mouse Teo in the warm lantern glow after returning the seed tin; cozy reading nook, no text, wide-medium composition, expression happy and restful, pose Bông sitting with wagging tail, Teo beside him smiling.",
+      "prior_events": [
+        "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+        "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+        "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!",
+        "Dog Bông gently pats the ground so they remember the spot. Mouse Teo circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Teo can reach the hidden place.",
+        "Mouse Teo squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Teo pulls it out carefully.",
+        "Dog Bông listens to the tin once more. When Mouse Teo holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs.",
+        "At Lantern Tree, warm lanterns glow above the reading nook. Dog Bông and Mouse Teo place the seed tin beside the books and look at it in the light. Mouse Teo smiles; the tin is safe now."
+      ]
+    }
+  ]
+}

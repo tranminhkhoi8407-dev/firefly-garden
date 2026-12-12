@@ -1,0 +1,18 @@
+{
+  "round": 0,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "natural",
+        "page": 2,
+        "detail": "Cụm “các hòn đá bước chân” không tự nhiên với trẻ nhỏ; nên dùng cách nói quen hơn cho stepping stones.",
+        "group": "natural"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

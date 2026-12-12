@@ -1,0 +1,12 @@
+{
+  "species": "cat",
+  "dominant_color": "orange",
+  "features": [
+    "long-haired fluffy orange coat",
+    "large bushy tail curled on sofa",
+    "pointed upright ears",
+    "seen mostly from the back; face not visible",
+    "no visible accessories"
+  ],
+  "uncertainty": "Species is verified as a cat, but the face and most markings are obscured by the rear-facing pose, so finer pattern details and eye/nose color cannot be confirmed."
+}

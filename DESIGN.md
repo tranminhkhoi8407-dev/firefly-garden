@@ -178,6 +178,8 @@ components:
 
 ## Overview
 
+The [2026-12-12 execution record](docs/evidence/2_5d-20261212/README.md) now provides one complete live eight-scene book and actual desktop/mobile captures. This is one checked example, not general identity or narrative quality certification. Paid generation is currently paused after the user's provider-balance report; reading these saved artifacts remains available.
+
 **Creative North Star: "A small living story stage"**
 
 Original animal friends inhabit a warm, dimensional picture-book world. Soft sculpted volumes, expressive faces and source-faithful identity carry the magic; quiet paper surfaces, woodland ink and generous reading text make the experience approachable for children aged 5–7. The approved matte-clay R2 direction became the integrated R3 foundation on 11 December 2026. The photo-to-book entry extends that world with a golden main action. New generated portraits and scenes follow the 12 December photo-faithful 2.5D contract, while the existing garden, authored reader artwork and their established tokens remain intact.

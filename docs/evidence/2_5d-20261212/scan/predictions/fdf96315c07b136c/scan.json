@@ -1,0 +1,8 @@
+{
+  "species": "duck",
+  "color": "yellow",
+  "confidence": 0.0,
+  "reason": "No target animal detected above confidence threshold.; identity/color reviewed against photo reference",
+  "ambiguous_color": false,
+  "bbox": []
+}

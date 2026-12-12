@@ -1,0 +1,27 @@
+{
+  "kind": "human-guided spot-check issues supplied by Codex; not a metric or automatic critic success",
+  "issues": [
+    {
+      "code": "editorial_physical_cause",
+      "page": 3,
+      "detail": "Make the wind move the dry leaves so the rustling has a cause. Dog hears and locates this actual sound; it reveals useful leaf material."
+    },
+    {
+      "code": "editorial_skill_limits",
+      "page": 4,
+      "detail": "Hearing cannot determine softness. Replace this action with bringing the leaves located by sound while Uma sorts material for the two nests; keep <=40 words."
+    },
+    {
+      "code": "editorial_skill_limits",
+      "page": 5,
+      "detail": "Hearing cannot measure the softest hollow. Instead dog notices one nest crinkle when tried; Uma replaces the noisy leaf with soft petals so BOTH skills solve the comfort problem. Align pose, illustration and skill flags."
+    },
+    {
+      "code": "editorial_repetition",
+      "page": 1,
+      "detail": "Keep the exact slogan in its own speaker segment once; remove its duplicate narrator quote. Remove needless repeated Uma slogans at ending while keeping one Uma slogan in her own dialogue. Keep every move purpose and all identity fields."
+    }
+  ],
+  "before": "stories/en-before-editorial.json",
+  "after": "stories/en.json"
+}

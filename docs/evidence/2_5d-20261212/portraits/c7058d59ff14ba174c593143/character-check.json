@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The candidate preserves the single fluffy puppy/dog character with a mainly white coat and darker gray-black shading over the head and back, plus a black nose, dark round eyes, small darker-edged ears, and a visible pink tongue. The figure is rendered as softly dimensional 2.5D storybook art with matte-looking fur tufts and soft shadows, not as a photo. No accessories are visible. Slight simplification of fur texture is acceptable, and the pose is a friendly neutral stance.",
+  "accessories_match": true,
+  "style_matches": true
+}

@@ -1,0 +1,11 @@
+{
+  "species": "unknown",
+  "dominant_color": null,
+  "features": [
+    "large white-coated animal in foreground",
+    "short curved horns visible",
+    "pale muzzle with pinkish nose",
+    "no visible accessories"
+  ],
+  "uncertainty": "The photo contains cattle and a horse, but the allowed species list does not include them, so the animal cannot be verified as rabbit, cat, dog, duck, or turtle. Main body color appears white on the foreground animal; background colors are ignored."
+}

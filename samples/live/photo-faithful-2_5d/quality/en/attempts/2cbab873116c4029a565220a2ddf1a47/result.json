@@ -1,0 +1,31 @@
+{
+  "passed": false,
+  "repairs": 2,
+  "issues": [
+    {
+      "code": "missing_move_reason",
+      "page": 6,
+      "detail": "The story returns from Brook Bridge to Flower Meadow, but the prose on the prior page does not explain why they go back. Page 6 starts with \"Back by the leaf pile in Flower Meadow,\" yet there is no prose reason for that move in the story text before it.",
+      "group": "movement"
+    },
+    {
+      "code": "move_evidence",
+      "page": 4,
+      "detail": "Cite the exact prose reason for this move; metadata alone is not evidence",
+      "group": "requirements"
+    },
+    {
+      "code": "move_evidence",
+      "page": 6,
+      "detail": "Cite the exact prose reason for this move; metadata alone is not evidence",
+      "group": "requirements"
+    },
+    {
+      "code": "move_evidence",
+      "page": 7,
+      "detail": "Cite the exact prose reason for this move; metadata alone is not evidence",
+      "group": "requirements"
+    }
+  ],
+  "review_passed": false
+}

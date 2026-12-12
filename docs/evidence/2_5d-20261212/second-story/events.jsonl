@@ -1,0 +1,89 @@
+{"at": "2026-12-12T05:11:38.374430+00:00", "photo": "input.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-12T05:11:41.050920+00:00", "photo": "input.jpg", "step": "scan", "event": "end", "duration_seconds": 2.672}
+{"at": "2026-12-12T05:11:41.055386+00:00", "photo": "input.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-12T05:11:41.058056+00:00", "photo": "input.jpg", "step": "appearance", "event": "shared_cache_hit"}
+{"at": "2026-12-12T05:11:41.060688+00:00", "photo": "input.jpg", "step": "appearance", "event": "end", "duration_seconds": 0.015}
+{"at": "2026-12-12T05:11:41.064434+00:00", "photo": "input.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-12T05:11:41.070336+00:00", "photo": "input.jpg", "step": "character", "event": "shared_cache_hit"}
+{"at": "2026-12-12T05:11:41.078133+00:00", "photo": "input.jpg", "step": "character", "event": "end", "duration_seconds": 0.016}
+{"at": "2026-12-12T05:11:41.084223+00:00", "photo": "input.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-12T05:11:41.096003+00:00", "photo": "input.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:11:51.647996+00:00", "photo": "input.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_dbe2faf6346646a6ad3b11f98866d0f2"}
+{"at": "2026-12-12T05:11:51.647996+00:00", "photo": "input.jpg", "step": "outline_api", "event": "end", "duration_seconds": 10.547, "attempt": 1}
+{"at": "2026-12-12T05:11:51.670052+00:00", "photo": "input.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:00.372941+00:00", "photo": "input.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_53cfee9e5a624c4bb33575df37f83699"}
+{"at": "2026-12-12T05:12:00.372941+00:00", "photo": "input.jpg", "step": "story_api", "event": "end", "duration_seconds": 8.703, "attempt": 1}
+{"at": "2026-12-12T05:12:00.398956+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:03.789445+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_e97e613103ea45c3b76fd90d90717943"}
+{"at": "2026-12-12T05:12:03.789949+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 3.391, "attempt": 1}
+{"at": "2026-12-12T05:12:03.810761+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:11.040556+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_e449d8971b9243a4a5bebf765a04fe7f"}
+{"at": "2026-12-12T05:12:11.040556+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 7.219, "attempt": 1}
+{"at": "2026-12-12T05:12:11.062876+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:12:15.014713+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_45d01eefafb54e3d893c977197184369"}
+{"at": "2026-12-12T05:12:15.014713+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 3.953, "attempt": 1}
+{"at": "2026-12-12T05:12:15.032057+00:00", "photo": "input.jpg", "step": "story", "event": "end", "duration_seconds": 33.953}
+{"at": "2026-12-12T05:13:55.467520+00:00", "photo": "input.jpg", "step": "scan", "event": "resume_hit"}
+{"at": "2026-12-12T05:13:55.473167+00:00", "photo": "input.jpg", "step": "appearance", "event": "resume_hit"}
+{"at": "2026-12-12T05:13:55.478914+00:00", "photo": "input.jpg", "step": "character", "event": "resume_hit"}
+{"at": "2026-12-12T05:13:55.484617+00:00", "photo": "input.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-12T05:13:55.497853+00:00", "photo": "input.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:14:04.194904+00:00", "photo": "input.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_e688745703e34e53a70d7992bcb1399c"}
+{"at": "2026-12-12T05:14:04.194904+00:00", "photo": "input.jpg", "step": "outline_api", "event": "end", "duration_seconds": 8.703, "attempt": 1}
+{"at": "2026-12-12T05:14:04.217372+00:00", "photo": "input.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:14:12.154272+00:00", "photo": "input.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_89d29c9cf4ac4dddad11970f98cd6451"}
+{"at": "2026-12-12T05:14:12.154272+00:00", "photo": "input.jpg", "step": "story_api", "event": "end", "duration_seconds": 7.938, "attempt": 1}
+{"at": "2026-12-12T05:14:12.190553+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:14:16.947192+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_f91b7bc571024fcc9dd8002ee83a5583"}
+{"at": "2026-12-12T05:14:16.947192+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 4.766, "attempt": 1}
+{"at": "2026-12-12T05:14:16.971245+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:14:22.309193+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_79abf78ae9014397bba8a132c57164f8"}
+{"at": "2026-12-12T05:14:22.309193+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 5.344, "attempt": 1}
+{"at": "2026-12-12T05:14:22.336587+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:14:27.169500+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_156e9beec9f542ab92410f0c3710f6b8"}
+{"at": "2026-12-12T05:14:27.169500+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 4.829, "attempt": 1}
+{"at": "2026-12-12T05:14:27.192075+00:00", "photo": "input.jpg", "step": "story", "event": "end", "duration_seconds": 31.703}
+{"at": "2026-12-12T05:15:56.954170+00:00", "photo": "input.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-12T05:15:59.236814+00:00", "photo": "input.jpg", "step": "scan", "event": "end", "duration_seconds": 2.281}
+{"at": "2026-12-12T05:15:59.241275+00:00", "photo": "input.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-12T05:15:59.257117+00:00", "photo": "input.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:16:01.609009+00:00", "photo": "input.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_259ef4c92d894b9c9d52a29f25fff339"}
+{"at": "2026-12-12T05:16:01.609009+00:00", "photo": "input.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 2.344, "attempt": 1}
+{"at": "2026-12-12T05:16:01.625528+00:00", "photo": "input.jpg", "step": "appearance", "event": "end", "duration_seconds": 2.375}
+{"at": "2026-12-12T05:16:01.629831+00:00", "photo": "input.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-12T05:16:01.646291+00:00", "photo": "input.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:16:12.520254+00:00", "photo": "input.jpg", "step": "image_api", "event": "http", "status": 200, "request_id": "req_aeaf59238c284f0aadc10cffb7ddd518"}
+{"at": "2026-12-12T05:16:12.520254+00:00", "photo": "input.jpg", "step": "image_api", "event": "end", "duration_seconds": 10.875, "attempt": 1}
+{"at": "2026-12-12T05:16:12.570336+00:00", "photo": "input.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:16:15.892645+00:00", "photo": "input.jpg", "step": "character_identity", "event": "http", "status": 200, "request_id": "req_8deaf2e956b743fa8c61316cd8548298"}
+{"at": "2026-12-12T05:16:15.893160+00:00", "photo": "input.jpg", "step": "character_identity", "event": "end", "duration_seconds": 3.312, "attempt": 1}
+{"at": "2026-12-12T05:16:15.913769+00:00", "photo": "input.jpg", "step": "character", "event": "end", "duration_seconds": 14.282}
+{"at": "2026-12-12T05:16:15.920495+00:00", "photo": "input.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-12T05:16:15.928695+00:00", "photo": "input.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:16:22.629817+00:00", "photo": "input.jpg", "step": "outline_api", "event": "http", "status": 200, "request_id": "req_70d855d226a04c9f9bacfd690cbe0b04"}
+{"at": "2026-12-12T05:16:22.629817+00:00", "photo": "input.jpg", "step": "outline_api", "event": "end", "duration_seconds": 6.703, "attempt": 1}
+{"at": "2026-12-12T05:16:22.651340+00:00", "photo": "input.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:16:32.981922+00:00", "photo": "input.jpg", "step": "story_api", "event": "http", "status": 200, "request_id": "req_3998317737fa4ac19fdb07ef524ae87d"}
+{"at": "2026-12-12T05:16:32.982922+00:00", "photo": "input.jpg", "step": "story_api", "event": "end", "duration_seconds": 10.328, "attempt": 1}
+{"at": "2026-12-12T05:16:33.016842+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:16:46.506120+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_61adbadbaf874a89b89e722590a43767"}
+{"at": "2026-12-12T05:16:46.506120+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 13.5, "attempt": 1}
+{"at": "2026-12-12T05:16:46.530599+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:16:56.667840+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_dfafbebbefd3497a98c09778da2dd83c"}
+{"at": "2026-12-12T05:16:56.668522+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 10.141, "attempt": 1}
+{"at": "2026-12-12T05:16:56.691424+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:17:11.781116+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_56a0973b7ac54c55871b91e9d373e261"}
+{"at": "2026-12-12T05:17:11.782620+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 15.078, "attempt": 1}
+{"at": "2026-12-12T05:17:11.805651+00:00", "photo": "input.jpg", "step": "story", "event": "end", "duration_seconds": 55.89}
+{"at": "2026-12-12T05:19:27.179867+00:00", "photo": "input.jpg", "step": "editorial_repair_en", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:19:45.307605+00:00", "photo": "input.jpg", "step": "editorial_repair_en", "event": "http", "status": 200, "request_id": "req_5b9abe4cc564493d9ac073bab0c029c7"}
+{"at": "2026-12-12T05:19:45.308686+00:00", "photo": "input.jpg", "step": "editorial_repair_en", "event": "end", "duration_seconds": 18.125, "attempt": 1}
+{"at": "2026-12-12T05:19:45.347789+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:19:59.474841+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "http", "status": 200, "request_id": "req_a8f65a4d2c384609be39402f66fe0774"}
+{"at": "2026-12-12T05:19:59.475852+00:00", "photo": "input.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 14.125, "attempt": 1}
+{"at": "2026-12-12T05:19:59.494114+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:20:12.708390+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "http", "status": 200, "request_id": "req_26c7d3f07ff849f1900a6eb54cf25f2e"}
+{"at": "2026-12-12T05:20:12.708390+00:00", "photo": "input.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 13.218, "attempt": 1}
+{"at": "2026-12-12T05:20:12.732083+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-12T05:20:27.053057+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "http", "status": 200, "request_id": "req_e22694476c0e47babdf3bfc404e02478"}
+{"at": "2026-12-12T05:20:27.053057+00:00", "photo": "input.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 14.312, "attempt": 1}

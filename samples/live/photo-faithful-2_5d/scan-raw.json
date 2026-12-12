@@ -1,0 +1,13 @@
+{
+  "species": "dog",
+  "color": "orange",
+  "confidence": 0.8599,
+  "reason": "YOLO detected 'dog' (conf=0.86) with dominant orange coat/shell.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.0013,
+    0.0011,
+    0.9988,
+    0.8487
+  ]
+}

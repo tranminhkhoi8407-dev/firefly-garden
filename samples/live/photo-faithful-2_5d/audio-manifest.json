@@ -1,0 +1,250 @@
+{
+  "mode": "live",
+  "provider": "openai_realtime",
+  "pages": [
+    {
+      "page": 1,
+      "language": "en",
+      "text": "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+      "spoken_text": "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!",
+      "file": "audio/en/page-01.wav",
+      "duration": 14.872291666666667,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "en",
+      "text": "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Teo arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+      "spoken_text": "In Flower Meadow, Dog Bông turns one ear, then the other. The tapping seems to come from fallen leaves beside the stones. Mouse Tay-oh arrives in his tiny vest, and Dog Bông says he still cannot see it.",
+      "file": "audio/en/page-02.wav",
+      "duration": 15.635333333333334,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "en",
+      "text": "Dog Bông asks, “Do you hear it too?” Mouse Teo leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Teo peeks in. Small paws can help!",
+      "spoken_text": "Dog Bông asks, “Do you hear it too?” Mouse Tay-oh leans close. Leaves rustle over a narrow crack between stones, and Dog Bông keeps listening while Mouse Tay-oh peeks in. Small paws can help!",
+      "file": "audio/en/page-03.wav",
+      "duration": 17.683083333333332,
+      "voices": [
+        "marin",
+        "cedar"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "en",
+      "text": "Dog Bông gently pats the ground so they remember the spot. Mouse Teo circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Teo can reach the hidden place.",
+      "spoken_text": "Dog Bông gently pats the ground so they remember the spot. Mouse Tay-oh circles the stones, studies the tiny opening, and Dog Bông points his nose again. Now Mouse Tay-oh can reach the hidden place.",
+      "file": "audio/en/page-04.wav",
+      "duration": 15.393083333333333,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "en",
+      "text": "Mouse Teo squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Teo pulls it out carefully.",
+      "spoken_text": "Mouse Tay-oh squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Tay-oh pulls it out carefully.",
+      "file": "audio/en/page-05.wav",
+      "duration": 15.333333333333334,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "en",
+      "text": "Dog Bông listens to the tin once more. When Mouse Teo holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs.",
+      "spoken_text": "Dog Bông listens to the tin once more. When Mouse Tay-oh holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs.",
+      "file": "audio/en/page-06.wav",
+      "duration": 13.990583333333333,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "en",
+      "text": "At Lantern Tree, warm lanterns glow above the reading nook. Dog Bông and Mouse Teo place the seed tin beside the books and look at it in the light. Mouse Teo smiles; the tin is safe now.",
+      "spoken_text": "At Lantern Tree, warm lanterns glow above the reading nook. Dog Bông and Mouse Tay-oh place the seed tin beside the books and look at it in the light. Mouse Tay-oh smiles; the tin is safe now.",
+      "file": "audio/en/page-07.wav",
+      "duration": 16.510791666666666,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "en",
+      "text": "I am here to help! Dog Bông sits beside Mouse Teo under the lanterns and wags his tail. The mystery is solved, the garden is quiet again, and the two friends enjoy their cozy evening.",
+      "spoken_text": "I am here to help! Dog Bông sits beside Mouse Tay-oh under the lanterns and wags his tail. The mystery is solved, the garden is quiet again, and the two friends enjoy their cozy evening.",
+      "file": "audio/en/page-08.wav",
+      "duration": 15.907625,
+      "voices": [
+        "marin",
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "vi",
+      "text": "Ở Cổng Lá, Chó Bông nhìn qua những chiếc lá lớn. Cậu ấy nghe tap-tap từ lối hoa, dừng lại, và thì thầm: Có mình giúp đây!",
+      "spoken_text": "Ở Cổng Lá, Chó Bông nhìn qua những chiếc lá lớn. Cậu ấy nghe tap-tap từ lối hoa, dừng lại, và thì thầm: Có mình giúp đây!",
+      "file": "audio/vi/page-01.wav",
+      "duration": 10.474583333333333,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "vi",
+      "text": "Ở Bãi Hoa, Chó Bông xoay tai bên này rồi bên kia. Tiếng gõ như đến từ đám lá khô cạnh những phiến đá. Chuột Teo tới với chiếc áo nhỏ, và Chó Bông vẫn chưa thấy gì.",
+      "spoken_text": "Ở Bãi Hoa, Chó Bông xoay tai bên này rồi bên kia. Tiếng gõ như đến từ đám lá khô cạnh những phiến đá. Chuột Tê Ô tới với chiếc áo nhỏ, và Chó Bông vẫn chưa thấy gì.",
+      "file": "audio/vi/page-02.wav",
+      "duration": 14.343625,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "vi",
+      "text": "Chó Bông hỏi: “Cậu cũng nghe thấy à?” Chuột Teo cúi sát. Lá xào xạc trên một khe hẹp giữa các phiến đá, và Chó Bông vẫn lắng nghe trong khi Chuột Teo nhìn vào trong. Chân bé cũng giúp được!",
+      "spoken_text": "Chó Bông hỏi: “Cậu cũng nghe thấy à?” Chuột Tê Ô cúi sát. Lá xào xạc trên một khe hẹp giữa các phiến đá, và Chó Bông vẫn lắng nghe trong khi Chuột Tê Ô nhìn vào trong. Chân bé cũng giúp được!",
+      "file": "audio/vi/page-03.wav",
+      "duration": 14.799833333333334,
+      "voices": [
+        "marin",
+        "cedar"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "vi",
+      "text": "Chó Bông khẽ ấn xuống đất để nhớ chỗ này. Chuột Teo đi quanh các phiến đá, nhìn khe nhỏ, và Chó Bông lại chỉ bằng mũi. Giờ Chuột Teo có thể chạm tới chỗ giấu.",
+      "spoken_text": "Chó Bông khẽ ấn xuống đất để nhớ chỗ này. Chuột Tê Ô đi quanh các phiến đá, nhìn khe nhỏ, và Chó Bông lại chỉ bằng mũi. Giờ Chuột Tê Ô có thể chạm tới chỗ giấu.",
+      "file": "audio/vi/page-04.wav",
+      "duration": 12.988541666666666,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "vi",
+      "text": "Chuột Teo chui qua khe. Bên trong, cậu ấy thấy một hộp hạt nhỏ có hạt gỗ lỏng lẻo. Khi hộp chạm đá, nó phát tiếng gõ nhẹ. Chuột Teo cẩn thận kéo nó ra.",
+      "spoken_text": "Chuột Tê Ô chui qua khe. Bên trong, cậu ấy thấy một hộp hạt nhỏ có hạt gỗ lỏng lẻo. Khi hộp chạm đá, nó phát tiếng gõ nhẹ. Chuột Tê Ô cẩn thận kéo nó ra.",
+      "file": "audio/vi/page-05.wav",
+      "duration": 12.624625,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "vi",
+      "text": "Chó Bông nghe hộp thêm lần nữa. Khi Chuột Teo giữ nó yên, tiếng gõ dừng lại. Hạt gỗ lỏng lẻo là nguyên nhân, và họ phải mang hộp đến Cây Đèn, nơi nó thuộc về.",
+      "spoken_text": "Chó Bông nghe hộp thêm lần nữa. Khi Chuột Tê Ô giữ nó yên, tiếng gõ dừng lại. Hạt gỗ lỏng lẻo là nguyên nhân, và họ phải mang hộp đến Cây Đèn, nơi nó thuộc về.",
+      "file": "audio/vi/page-06.wav",
+      "duration": 12.75775,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "vi",
+      "text": "Ở Cây Đèn, những ngọn đèn ấm sáng bên trên góc đọc sách. Chó Bông và Chuột Teo đặt hộp hạt cạnh sách và nhìn nó dưới ánh sáng. Chuột Teo mỉm cười; hộp đã an toàn.",
+      "spoken_text": "Ở Cây Đèn, những ngọn đèn ấm sáng bên trên góc đọc sách. Chó Bông và Chuột Tê Ô đặt hộp hạt cạnh sách và nhìn nó dưới ánh sáng. Chuột Tê Ô mỉm cười; hộp đã an toàn.",
+      "file": "audio/vi/page-07.wav",
+      "duration": 16.1625,
+      "voices": [
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "vi",
+      "text": "Có mình giúp đây! Chó Bông ngồi cạnh Chuột Teo dưới ánh đèn và vẫy đuôi. Bí mật đã được giải, khu vườn lại yên ắng, và hai bạn tận hưởng buổi tối ấm cúng.",
+      "spoken_text": "Có mình giúp đây! Chó Bông ngồi cạnh Chuột Tê Ô dưới ánh đèn và vẫy đuôi. Bí mật đã được giải, khu vườn lại yên ắng, và hai bạn tận hưởng buổi tối ấm cúng.",
+      "file": "audio/vi/page-08.wav",
+      "duration": 14.02525,
+      "voices": [
+        "marin",
+        "marin"
+      ],
+      "words": [],
+      "timing_source": "unavailable",
+      "alignment_coverage": 0.0,
+      "valid": true
+    }
+  ]
+}

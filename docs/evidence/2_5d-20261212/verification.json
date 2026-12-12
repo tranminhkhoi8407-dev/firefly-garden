@@ -1,0 +1,80 @@
+{
+  "kind": "Observed artifact/contract checks, not an earned score or hidden-set accuracy",
+  "date": "2026-12-12",
+  "implementation_milestone": "f176ef8",
+  "first_book": {
+    "id": "book-c7058d59ff14ba174c593143",
+    "topic": "curiosity",
+    "status": "complete",
+    "pages": 8,
+    "english_word_counts": [
+      28,
+      38,
+      34,
+      35,
+      35,
+      35,
+      37,
+      35
+    ],
+    "areas": [
+      "flower_meadow",
+      "lantern_tree",
+      "leaf_gate"
+    ],
+    "cast": [
+      "bobo",
+      "teo"
+    ],
+    "languages": [
+      "en",
+      "fr-FR",
+      "es-ES",
+      "vi"
+    ],
+    "illustrations_checked": 8,
+    "gif_frames": 4,
+    "audio_pages": 16,
+    "measured_word_timings": 0,
+    "structural_checks_pass": true,
+    "package_hashes_match": true
+  },
+  "second_story": {
+    "topic": "kindness",
+    "pages": 8,
+    "english_word_counts": [
+      25,
+      33,
+      24,
+      22,
+      23,
+      24,
+      22,
+      28
+    ],
+    "cast": [
+      "bobo",
+      "uma"
+    ],
+    "scope": "English-only story with human-guided editorial repair; not a second complete illustrated/audio book",
+    "structural_checks_pass": true
+  },
+  "checks": {
+    "python_tests_passed": 70,
+    "node_tests_passed": 4,
+    "typescript": "pass",
+    "frontend_build": "pass",
+    "fixture_browser": "pass",
+    "live_readonly_browser": "pass",
+    "ui_finish_review": "ship",
+    "paid_pause": "pass, zero new reservations"
+  },
+  "limits": [
+    "Ten-photo scan sample is small; its only unknown animals are horses.",
+    "Five eventually accepted portrait cases are not all 25 species/color pairs.",
+    "Vision identity/semantic reviews are fallible; editorial spot checks found missed causal issues in the second story.",
+    "Four contextual still frames are not smooth motion or 3D geometry.",
+    "No live FR/ES audio or measured word alignment was run for this book."
+  ],
+  "review_and_pause_milestone": "3a279cc"
+}

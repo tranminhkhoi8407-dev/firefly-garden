@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The candidate shows a single white rabbit with the expected compact rounded body, upright ears, pink/red eyes, and a small pink nose. The light gray shading on the ears and around the face is present, and there are no visible accessories. The rendered style is appropriately soft, dimensional 2.5D picture-book art rather than a photograph. Minor simplification of fur and a slightly cleaner studio pose are acceptable.",
+  "accessories_match": true,
+  "style_matches": true
+}

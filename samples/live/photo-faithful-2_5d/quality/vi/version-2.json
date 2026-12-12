@@ -1,0 +1,176 @@
+{
+  "title": "Chó Bông và Chuột Teo khám phá tiếng gõ nhẹ",
+  "language": "vi",
+  "main_id": "bobo",
+  "supporting_id": "teo",
+  "species": "dog",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bông vào Khu vườn Đom Đóm qua cổng chào và nghe tiếng gõ nhẹ từ lối hoa, nên cậu ấy dừng lại để lắng nghe.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Ở Cổng Lá, Chó Bông nhìn qua những chiếc lá lớn. Cậu ấy nghe tap-tap từ lối hoa, dừng lại, và thì thầm: Có mình giúp đây!"
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. At Leaf Gate beneath broad leaves, a fluffy white-and-gray dog with white face and chest, darker gray-black shading over head and back, black nose, dark round eyes, small triangular ears with darker outer edges, and pink tongue visible pauses by a wooden gate and listens toward the garden path; warm sunlight, gentle curiosity, no text, close-medium composition, expression thoughtful, pose head tipped and one paw lifted.",
+      "pose": "Head tipped, one paw lifted.",
+      "expression": "Thoughtful and alert."
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông muốn biết chính xác tiếng động ở đâu, nên cậu ấy đi theo nó vào Bãi Hoa, nơi những phiến đá giúp tìm đường an toàn và Teo có thể đến cùng.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Ở Bãi Hoa, Chó Bông xoay tai bên này rồi bên kia. Tiếng gõ như đến từ đám lá khô cạnh những phiến đá. Chuột Teo tới với chiếc áo nhỏ, và Chó Bông vẫn chưa thấy gì."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow with tiny flowers and smooth stepping stones, Dog Bông listens beside a small leaf pile while Mouse Teo in a tiny cloth vest looks up at him; warm sunny light, no text, medium composition, expression focused for Bông and curious for Teo, pose Bông leaning down, Teo standing near stones.",
+      "pose": "Bông leaning down; Teo standing by the stones.",
+      "expression": "Focused and curious."
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Tiếng động nấp dưới lá, nên Bông nhờ Teo giúp kiểm tra khe nhỏ nơi âm thanh có vẻ rõ nhất.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Chó Bông hỏi: “Cậu cũng nghe thấy à?” Chuột Teo cúi sát. Lá xào xạc trên một khe hẹp giữa các phiến đá, và Chó Bông vẫn lắng nghe trong khi Teo nhìn vào trong."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "teo",
+          "text": "Chân bé cũng giúp được!"
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông and Mouse Teo investigate a narrow crack between stepping stones beside rustling leaves; Bông listens carefully while Teo leans toward the opening, warm sunlight, no text, medium close composition, expression intent and hopeful, pose Bông pointing nose toward crack, Teo peering in.",
+      "pose": "Bông points his nose at the crack; Teo leans in.",
+      "expression": "Intent and hopeful."
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông ở lại cạnh đám lá để đánh dấu chỗ đó, còn Teo vòng quanh các phiến đá và sẵn sàng chạm vào khe nhỏ mà không làm xê dịch dấu vết.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Chó Bông khẽ ấn xuống đất để nhớ chỗ này. Chuột Teo đi quanh các phiến đá, nhìn khe nhỏ, và Chó Bông lại chỉ bằng mũi. Giờ Teo có thể chạm tới chỗ giấu."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông marks the leaf pile with a gentle paw while Mouse Teo studies a tiny gap between stones, both near the same spot, warm daylight, no text, close-medium composition, expression careful and concentrated, pose Bông crouched and pointing; Teo circling the stones.",
+      "pose": "Bông crouched and pointing; Teo circling the stones.",
+      "expression": "Careful and concentrated."
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông đã tìm ra âm thanh, và Teo dùng khe hẹp để lấy món đồ bị lạc mà không làm xáo trộn lá khô.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Chuột Teo chui qua khe. Bên trong, cậu ấy thấy một hộp hạt nhỏ có hạt gỗ lỏng lẻo. Khi hộp chạm đá, nó phát tiếng gõ nhẹ. Teo cẩn thận kéo nó ra."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Close view in Flower Meadow: Mouse Teo squeezes between stepping stones and lifts out a small seed tin; Dog Bông watches nearby beside the leaf pile, warm light, no text, close composition, expression careful and relieved, pose Teo reaching forward with the tin, Bông watching closely.",
+      "pose": "Teo reaching forward with the tin; Bông watching closely.",
+      "expression": "Careful and relieved."
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "Khi hộp đã ra ngoài, Bông và Teo kiểm tra nó cùng nhau ở bãi cỏ để hiểu manh mối trước khi mang về nhà.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Chó Bông nghe hộp thêm lần nữa. Khi Chuột Teo giữ nó yên, tiếng gõ dừng lại. Hạt gỗ lỏng lẻo là nguyên nhân, và họ phải mang hộp đến Cây Đèn, nơi nó thuộc về."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông and Mouse Teo examine the seed tin together near tidied leaves and stepping stones; warm calm light, no text, medium composition, expression satisfied and calm, pose Bông nodding beside Teo holding the tin still.",
+      "pose": "Bông nodding beside Teo holding the tin still.",
+      "expression": "Satisfied and calm."
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Họ mang hộp đã tìm thấy đến Cây Đèn vì đó là nơi nó thuộc về, và ánh đèn ấm giúp họ kiểm tra nó cẩn thận.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Ở Cây Đèn, những ngọn đèn ấm sáng bên trên góc đọc sách. Chó Bông và Chuột Teo đặt hộp hạt cạnh sách và nhìn nó dưới ánh sáng. Chuột Teo mỉm cười; hộp đã an toàn."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Under Lantern Tree with warm glowing lanterns, Dog Bông and Mouse Teo place a small seed tin beside books in a cozy reading nook, no text, medium composition, expression peaceful and pleased, pose both looking down at the tin.",
+      "pose": "Both looking down at the tin.",
+      "expression": "Peaceful and pleased."
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Khi hộp đã được trả lại, hai bạn ở lại thêm chút nữa để tận hưởng ánh đèn êm và mừng khám phá trước khi về nhà.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "bobo",
+          "text": "Có mình giúp đây!"
+        },
+        {
+          "id": "p8s2",
+          "speaker": "narrator",
+          "text": "Chó Bông ngồi cạnh Chuột Teo dưới ánh đèn và vẫy đuôi. Bí mật đã được giải, khu vườn lại yên ắng, và hai bạn tận hưởng buổi tối ấm cúng."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Under Lantern Tree, Dog Bông sits beside Mouse Teo in the warm lantern glow after returning the seed tin; cozy reading nook, no text, wide-medium composition, expression happy and restful, pose Bông sitting with wagging tail, Teo beside him smiling.",
+      "pose": "Bông sitting with wagging tail; Teo beside him smiling.",
+      "expression": "Happy and restful."
+    }
+  ]
+}

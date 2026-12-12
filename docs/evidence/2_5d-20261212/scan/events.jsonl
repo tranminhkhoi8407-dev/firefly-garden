@@ -1,0 +1,50 @@
+{"at": "2026-12-12T04:44:57.157116+00:00", "photo": "rabbit-white.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:00.750244+00:00", "photo": "rabbit-white.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 3.594}
+{"at": "2026-12-12T04:45:00.788489+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:05.465788+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_1677d03ca23a414484e02b6ea8bd704e"}
+{"at": "2026-12-12T04:45:05.465788+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 4.688, "attempt": 1}
+{"at": "2026-12-12T04:45:05.472887+00:00", "photo": "rabbit-brown.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:05.874858+00:00", "photo": "rabbit-brown.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.406}
+{"at": "2026-12-12T04:45:05.905025+00:00", "photo": "rabbit-brown.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:07.884927+00:00", "photo": "rabbit-brown.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_adae4e4e14954410b00830de1682dad0"}
+{"at": "2026-12-12T04:45:07.884927+00:00", "photo": "rabbit-brown.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 1.985, "attempt": 1}
+{"at": "2026-12-12T04:45:07.893148+00:00", "photo": "cat-orange.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:08.346051+00:00", "photo": "cat-orange.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.453}
+{"at": "2026-12-12T04:45:08.384944+00:00", "photo": "cat-orange.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:13.097799+00:00", "photo": "cat-orange.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_638338af795b4cc7a571b31cf13cac7a"}
+{"at": "2026-12-12T04:45:13.097799+00:00", "photo": "cat-orange.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 4.703, "attempt": 1}
+{"at": "2026-12-12T04:45:13.107857+00:00", "photo": "cat-black.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:13.395986+00:00", "photo": "cat-black.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.281}
+{"at": "2026-12-12T04:45:13.411507+00:00", "photo": "cat-black.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:16.655454+00:00", "photo": "cat-black.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_45b6d859890c4fe382e7ada1b09b03b0"}
+{"at": "2026-12-12T04:45:16.655454+00:00", "photo": "cat-black.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 3.25, "attempt": 1}
+{"at": "2026-12-12T04:45:16.663124+00:00", "photo": "dog-brown.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:16.943652+00:00", "photo": "dog-brown.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.282}
+{"at": "2026-12-12T04:45:16.955780+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:19.280175+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_1515e435e65f47df845c5060613b9656"}
+{"at": "2026-12-12T04:45:19.281167+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 2.328, "attempt": 1}
+{"at": "2026-12-12T04:45:19.289299+00:00", "photo": "duck-yellow.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:19.355986+00:00", "photo": "duck-yellow.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.079}
+{"at": "2026-12-12T04:45:19.364202+00:00", "photo": "duck-yellow.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:21.881725+00:00", "photo": "duck-yellow.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_91a8a77468ad41e6aa5600ecfdc20140"}
+{"at": "2026-12-12T04:45:21.882726+00:00", "photo": "duck-yellow.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 2.515, "attempt": 1}
+{"at": "2026-12-12T04:45:21.891242+00:00", "photo": "duck-yellow-2.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:21.968494+00:00", "photo": "duck-yellow-2.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.078}
+{"at": "2026-12-12T04:45:21.980481+00:00", "photo": "duck-yellow-2.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:24.079656+00:00", "photo": "duck-yellow-2.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_35d15a86a19541c09ad45b0152d4dc43"}
+{"at": "2026-12-12T04:45:24.080788+00:00", "photo": "duck-yellow-2.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 2.093, "attempt": 1}
+{"at": "2026-12-12T04:45:24.090978+00:00", "photo": "turtle-brown.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:24.174616+00:00", "photo": "turtle-brown.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.078}
+{"at": "2026-12-12T04:45:24.188203+00:00", "photo": "turtle-brown.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:26.986066+00:00", "photo": "turtle-brown.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_96021b4d0f0f44ecb8f6d647f725a631"}
+{"at": "2026-12-12T04:45:26.986066+00:00", "photo": "turtle-brown.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 2.797, "attempt": 1}
+{"at": "2026-12-12T04:45:26.992648+00:00", "photo": "unknown-horse.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:27.057312+00:00", "photo": "unknown-horse.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.078}
+{"at": "2026-12-12T04:45:27.069649+00:00", "photo": "unknown-horse.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:29.744858+00:00", "photo": "unknown-horse.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_1ea85709f91840f1a61695cc2152bcca"}
+{"at": "2026-12-12T04:45:29.744858+00:00", "photo": "unknown-horse.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 2.687, "attempt": 1}
+{"at": "2026-12-12T04:45:29.750539+00:00", "photo": "unknown-horse-2.jpg", "step": "scan_yolo", "event": "start"}
+{"at": "2026-12-12T04:45:29.819719+00:00", "photo": "unknown-horse-2.jpg", "step": "scan_yolo", "event": "end", "duration_seconds": 0.063}
+{"at": "2026-12-12T04:45:29.832428+00:00", "photo": "unknown-horse-2.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-12T04:45:34.037549+00:00", "photo": "unknown-horse-2.jpg", "step": "appearance_api", "event": "http", "status": 200, "request_id": "req_12b79fff73a742ed8358b106388a0e1d"}
+{"at": "2026-12-12T04:45:34.037549+00:00", "photo": "unknown-horse-2.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 4.203, "attempt": 1}

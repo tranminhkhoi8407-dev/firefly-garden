@@ -1,0 +1,10 @@
+{
+  "id": "book-f7ef8059c2686daaa7774cd2",
+  "mode": "live",
+  "input_name": "input.jpg",
+  "input_sha256": "c6782939afd7baec958f246f1af8cae273a38047119e1273e3acf08222105775",
+  "status": "interrupted",
+  "step": "story",
+  "started_at": "2026-12-12T05:15:56.952120+00:00",
+  "reason": "Intentional interruption after story; run the same command to resume"
+}

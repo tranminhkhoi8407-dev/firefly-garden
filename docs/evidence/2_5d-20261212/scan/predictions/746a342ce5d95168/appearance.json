@@ -1,0 +1,15 @@
+{
+  "species": "dog",
+  "dominant_color": "brown",
+  "features": [
+    "tan/light brown short coat",
+    "black facial mask and darker muzzle",
+    "upright triangular ears with darker edges",
+    "amber eyes",
+    "black nose",
+    "tail curled upward",
+    "tongue visible",
+    "no visible accessories"
+  ],
+  "uncertainty": "Species is clearly visible as a dog. Breed is unclear; warm lighting may make the coat look slightly more orange than it is."
+}

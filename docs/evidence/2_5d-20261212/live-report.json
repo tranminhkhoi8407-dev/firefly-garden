@@ -1,0 +1,28 @@
+{
+  "result": "pass",
+  "scope": "Read-only actual live book, two-reference eight scenes, real EN/VI playback; no new generation",
+  "browser": "Edge via Playwright",
+  "viewports": [
+    "1440x1000",
+    "390x844"
+  ],
+  "pages_checked": 8,
+  "locales_checked": [
+    "en",
+    "vi",
+    "fr-FR",
+    "es-ES"
+  ],
+  "playback_checked": [
+    "en",
+    "vi"
+  ],
+  "screenshots": [
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-live-2_5d\\page-1-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-live-2_5d\\page-5-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-live-2_5d\\page-1-mobile.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-live-2_5d\\page-5-mobile.png"
+  ],
+  "page_errors": [],
+  "mutation_requests": []
+}

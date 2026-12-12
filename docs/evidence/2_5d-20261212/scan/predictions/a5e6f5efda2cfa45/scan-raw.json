@@ -1,0 +1,13 @@
+{
+  "species": "cat",
+  "color": "black",
+  "confidence": 0.8427,
+  "reason": "YOLO detected 'cat' (conf=0.84) with dominant black coat/shell.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.1923,
+    0.1134,
+    0.8623,
+    0.9994
+  ]
+}

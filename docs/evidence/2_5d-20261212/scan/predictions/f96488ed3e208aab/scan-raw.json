@@ -1,0 +1,13 @@
+{
+  "species": "turtle",
+  "color": "black",
+  "confidence": 0.8128,
+  "reason": "YOLO detected 'tortoise' (conf=0.81) with dominant black coat/shell.",
+  "ambiguous_color": true,
+  "bbox": [
+    0.1884,
+    0.5448,
+    0.4203,
+    0.8592
+  ]
+}

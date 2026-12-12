@@ -18,4 +18,8 @@ Shared appearance, main portrait and supporting portrait caches live under the o
 
 The web profile enables actual page illustrations and sprites by default. Optional FR/ES audio and measured word timing still require the separate all-bonuses profile. Merely enabling code paths does not establish bonus quality or points.
 
+Story/translation reviews use the configured `review_reasoning_effort` separately from generation. Visual and semantic critics remain fallible: editorial spot checks of the second English example found unjustified moves and hearing treated as a softness detector. Those failures and the human-guided repair are retained in the dated evidence. Prompts now require a physical clue, a useful response and the purpose of each move.
+
+The user's latest balance report takes priority over the application ledger. New provider calls are currently paused through ignored `outputs/paid-api-paused.flag`. Python checks before credential access and before each paid retry, including Realtime audio; Express blocks paid scan/voice endpoints and live journey capability. Offline fixtures and completed artifacts remain available. Do not remove the pause without renewed user authorization.
+
 Tests cover five parameterized species/color pairs, unknown/conflict handling, runtime/evaluation agreement, rejecting invented bows, bounded repairs and ordered byte-based multi-reference requests. These fake-provider tests do not measure image or scan accuracy. Actual checked outputs belong in dated evidence records.

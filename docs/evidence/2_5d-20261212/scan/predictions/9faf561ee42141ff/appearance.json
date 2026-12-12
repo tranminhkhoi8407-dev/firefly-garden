@@ -1,0 +1,12 @@
+{
+  "species": "cat",
+  "dominant_color": "orange",
+  "features": [
+    "long fluffy orange coat",
+    "large bushy curled tail",
+    "back facing camera",
+    "triangular ears visible in profile",
+    "no visible accessories"
+  ],
+  "uncertainty": "The cat is mostly shown from behind, so facial features, eye color, nose color, and any finer coat markings are not visible. A second gray-and-white cat is also present in the photo, but the prominent inspected animal is the orange cat."
+}

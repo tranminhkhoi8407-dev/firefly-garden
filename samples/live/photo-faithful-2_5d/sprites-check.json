@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 4,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The sheet shows four equal-width panels in one horizontal row. The character is consistently a fluffy puppy/dog with a thick coat, white face and chest, darker gray-black shading over the head and back, black nose, dark round eyes, small triangular ears with darker outer edges, and a visible pink tongue. No accessories are present. Panel 1 matches a thoughtful alert pose with one paw lifted. Panel 2 shows a lowered, intent sniffing/leaning posture consistent with the nose-to-crack context. Panel 3 shows a forward-reaching paw consistent with reaching. Panel 4 shows a seated, relaxed happy pose with a visible wagging tail. Rendering style remains consistent with the reference.",
+  "accessories_match": true,
+  "style_matches": true,
+  "single_row": true
+}

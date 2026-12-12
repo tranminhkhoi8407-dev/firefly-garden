@@ -2,6 +2,8 @@
 
 The authorized product flow is: standalone landing (child name and age 5–7, camera/upload) → animal detection → reference-based character → child names animal → story → four translations → page audio → reader/bookshelf. Returning users see the landing with their remembered profile and a read-again action.
 
+**Current extension:** naming now includes five topics; a new adventure reuses the same photo/portrait. Each new book has eight scenes along a two- or three-area route, a supporting portrait, two-reference 2.5D illustrations and four contextual pose frames. [Dated verification](evidence/2_5d-20261212/README.md) records the actual completed book, second English story and checked limits. Paid calls are paused after the user's $0.06 balance report; existing artifacts remain available without API credit. Earlier milestones below retain their historical counts and costs.
+
 ## Worker milestone
 
 The original Python pipeline was recovered from commit `04a8fc2`, preserving its prompts, provider adapters, budget ledger, hash checkpoints, audio cache, reviews, bounded repairs and CLI. Express queues web work through a private filesystem bridge, with a distinct book instance per journey. Naming resumes the character checkpoint. A per-book world file carries custom localized names; canonical batch runs retain the configured name list.

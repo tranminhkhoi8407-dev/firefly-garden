@@ -1,0 +1,11 @@
+{
+  "species": "unknown",
+  "dominant_color": null,
+  "features": [
+    "dark brown coat",
+    "black mane and tail",
+    "head down grazing",
+    "no visible accessories"
+  ],
+  "uncertainty": "The animal appears to be a horse, but horse is not one of the allowed species labels here, so species is recorded as unknown. Body color is visible as very dark brown, but lighting/shadow makes exact shade somewhat uncertain."
+}

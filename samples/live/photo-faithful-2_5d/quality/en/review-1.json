@@ -1,0 +1,73 @@
+{
+  "round": 1,
+  "passed": true,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": true,
+    "issues": [],
+    "notes": "The story uses the allowed main and supporting characters consistently, gives clear reasons for the area changes, and shows both characters’ skills with observable effects in the prose.",
+    "skill_evidence": [
+      {
+        "character_id": "bobo",
+        "page": 1,
+        "segment_id": "p1s1",
+        "effect": "Bông hears the faint tapping from the flower path and stops to listen, which starts the search for the sound’s source."
+      },
+      {
+        "character_id": "teo",
+        "page": 5,
+        "segment_id": "p5s1",
+        "effect": "Teo squeezes through the gap, finds the seed tin, and pulls it out carefully, which resolves the hidden-object problem."
+      }
+    ],
+    "move_evidence": [
+      {
+        "page": 2,
+        "source_page": 1,
+        "segment_id": "p1s1",
+        "reason_is_explicit": true
+      },
+      {
+        "page": 7,
+        "source_page": 6,
+        "segment_id": "p6s1",
+        "reason_is_explicit": true
+      }
+    ]
+  },
+  "kind": "live_review",
+  "prose_citations": {
+    "skills": [
+      {
+        "character_id": "bobo",
+        "page": 1,
+        "segment_id": "p1s1",
+        "effect": "Bông hears the faint tapping from the flower path and stops to listen, which starts the search for the sound’s source.",
+        "source_text": "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!"
+      },
+      {
+        "character_id": "teo",
+        "page": 5,
+        "segment_id": "p5s1",
+        "effect": "Teo squeezes through the gap, finds the seed tin, and pulls it out carefully, which resolves the hidden-object problem.",
+        "source_text": "Mouse Teo squeezes through the gap. Inside, he finds a little seed tin with a loose wooden bead. When the tin bumps the stone, it makes the soft tapping. Mouse Teo pulls it out carefully."
+      }
+    ],
+    "moves": [
+      {
+        "page": 2,
+        "source_page": 1,
+        "segment_id": "p1s1",
+        "reason_is_explicit": true,
+        "source_text": "At Leaf Gate, Dog Bông, a fluffy white-and-gray dog, looks through broad leaves. He hears tap-tap from the flower path, stops, and whispers: I am here to help!"
+      },
+      {
+        "page": 7,
+        "source_page": 6,
+        "segment_id": "p6s1",
+        "reason_is_explicit": true,
+        "source_text": "Dog Bông listens to the tin once more. When Mouse Teo holds it still, the tapping stops. The loose bead made the sound, and they must take the tin to Lantern Tree, where it belongs."
+      }
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "title": "Dog Bông and the Two Cozy Spots",
+  "language": "en",
+  "main_id": "bobo",
+  "supporting_id": "uma",
+  "species": "dog",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Dog Bông follows the welcome path through Leaf Gate to meet Hedgehog Uma and help with her quiet rest.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "White Dog Bông trots under broad leaves. Hedgehog Uma waits with pebbles and leaf bits. He waves, ready to help."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene at Leaf Gate, warm soft lighting, wide composition. White Dog Bông with cream-white face, chest, and legs, dark brown-gray back and head, black nose, round dark eyes, small triangular ears, fluffy puppy body trots in beside Hedgehog Uma with soft rounded quills and a flower pin. Both smile, simple welcoming gate under broad leaves, no text, natural pose and expression.",
+      "pose": "trotting in, waving paw",
+      "expression": "bright and welcoming"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "They go to Flower Meadow to find a place for Uma to rest while she sorts her little pieces.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "On the stepping stones, Dog Bông and Hedgehog Uma reach Flower Meadow. One mossy cushion sits under the flowers, but there is only one cozy spot."
+        },
+        {
+          "id": "p2s2",
+          "speaker": "uma",
+          "text": "Every piece has a place!"
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene in Flower Meadow, medium composition. White Dog Bông and Hedgehog Uma stand by one mossy cushion among tiny flowers and smooth stepping stones. Uma’s basket of pebbles and leaf bits is open, both looking around kindly, simple sunny meadow, no text.",
+      "pose": "paused beside one cushion, looking for space",
+      "expression": "thoughtful and hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "They stay in Flower Meadow because they need to find where a second resting place can be made nearby.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Wind stirs dry leaves under one flower stem. Dog Bông hears the rustle and finds the leaf pile. Hedgehog Uma sorts her pieces nearby."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene in Flower Meadow, close-medium composition. White Dog Bông lowers his head, listening near a flower stem while wind moves dry leaves. Hedgehog Uma sorts small round pebbles, flat pebbles, and leaf bits into neat piles. One mossy cushion remains nearby, no text.",
+      "pose": "listening low to the ground",
+      "expression": "focused and curious"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "They keep working here because the clues are in this meadow and the safest next step is to build both rests where they can see them.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Dog Bông brings the found leaves while Hedgehog Uma sorts pebble and leaf shapes for two nests. They build side by side."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene in Flower Meadow, medium composition. White Dog Bông carries a small bundle of leaves to Hedgehog Uma, who sorts flat pebbles, round pebbles, and leaf bits into two neat nest piles. Both are building side by side, no text.",
+      "pose": "bringing leaves while helping sort piles",
+      "expression": "careful and alert"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "They stay here to finish the two resting places once the best spots and materials are clear.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Dog Bông tries one nest and hears it crinkle. Hedgehog Uma swaps the noisy leaf for soft petals. Both nests feel cozy now."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene in Flower Meadow, medium-wide composition. White Dog Bông tests one nest with a paw and ears perked, while Hedgehog Uma replaces a crinkly leaf with soft petals in the other. Two cozy nests sit side by side, flowers swaying gently, no text.",
+      "pose": "testing one nest, helping with petals",
+      "expression": "alert then relieved"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "They test the two finished spots here to make sure both are comfortable before they move on.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Dog Bông lies in one resting place and sighs happily. Hedgehog Uma curls into the other and taps the edge. No wobble, no crinkle."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene in Flower Meadow, medium composition. White Dog Bông lies calmly in one leaf-topped rest while Hedgehog Uma curls into the other and taps the edge with a paw. Both look relaxed and satisfied, flowers and stepping stones nearby, no text.",
+      "pose": "resting in the new cozy spots",
+      "expression": "relaxed and happy"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "After their work, Dog Bông and Hedgehog Uma follow the stepping stones to Lantern Tree for a calm reading nook.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Dog Bông and Hedgehog Uma follow the stepping stones to Lantern Tree for a calm reading nook."
+        },
+        {
+          "id": "p7s2",
+          "speaker": "uma",
+          "text": "Every piece has a place!"
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene at Lantern Tree, wide composition. White Dog Bông and Hedgehog Uma arrive by warm lantern light and sit near a peaceful reading nook under an old tree. Stepping stones lead in from the garden path, both smiling softly, no text.",
+      "pose": "sitting side by side under lantern glow",
+      "expression": "peaceful and proud"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They stay at Lantern Tree a little longer to rest and enjoy the calm end of the day.",
+      "skill_used_by": [
+        "bobo",
+        "uma"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "In the lantern light, Dog Bông leans against the tree. Hedgehog Uma settles beside him, glad their careful work helped. The two friends rest together, cozy and quiet."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book scene at Lantern Tree, medium composition. White Dog Bông leans against the tree while Hedgehog Uma rests beside him in the lantern-lit reading nook. Warm light glows on the path and tree bark, both calm and content, no text.",
+      "pose": "leaning and resting quietly",
+      "expression": "sleepy, calm, content"
+    }
+  ]
+}

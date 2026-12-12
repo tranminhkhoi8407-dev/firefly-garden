@@ -105,6 +105,10 @@ New web journeys use `config/web.json`: local YOLO plus reference-photo appearan
 
 This fuller profile makes more image calls than the earlier pilot. All jobs share the existing estimated $4 application ceiling. A failed identity/scene check stops after bounded repairs and preserves its files for review. Restart the Node server after pulling backend changes; `tsx server.ts` does not watch the server automatically.
 
+**Local paid generation is currently paused at the user's request (2026-12-12, provider balance shown: $0.06).** The ignored `outputs/paid-api-paused.flag` blocks new provider calls; `FIREFLY_PAID_API_PAUSED=1` also enables the pause. Keep the flag while credit is unavailable. Existing books, image files and recorded page audio still work. The ledger is an estimate, not the provider balance or invoice. A paused Doctor result is expected and makes no paid request.
+
+The new [photo-faithful 2.5D evidence](docs/evidence/2_5d-20261212/README.md) includes a complete live book already packaged for reading without API credit. Open **Xem thử truyện mẫu**, then **Tủ sách của bé**, and choose **Chó Bông và Chuột Teo khám phá tiếng gõ nhẹ**. It has eight scene images, four text languages and recorded EN/VI audio.
+
 The startup log's `mode: demo` describes the prepared-book service. New photo journeys independently use the live web profile unless `FIREFLY_JOURNEY_CONFIG` selects a demo profile; check the adult setup panel for that journey capability.
 
 The full CLI uses the same pipeline without the interactive naming pause:
@@ -139,6 +143,8 @@ Then run in another terminal:
 ```
 
 The script refuses live profiles. It checks desktop/mobile entry, camera capture, upload, naming/topics, actual eSpeak playback/pause, own-book imagery, locale changes, unknown rejection, the returning profile, another adventure, and recovery from transient topic/saved-job lookup failures. Screenshots/report go to the OS temp folder. Browser plugin was unavailable, so the check uses installed Edge via Playwright. Stop the review server, then remove `FIREFLY_JOURNEY_CONFIG`, `FIREFLY_OUTPUT` and `PORT` from that terminal to restore defaults.
+
+To check the packaged live book without generating anything, run `.venv\Scripts\python.exe scripts/check_live_book.py --url http://localhost:3000`. It blocks browser mutations and checks the eight existing images, language changes, EN/VI playback and mobile layout. It does not assess new AI accuracy or charge a provider.
 
 For all optional bonus paths, use `config/web-all-bonuses.json` through `FIREFLY_JOURNEY_CONFIG` (or CLI `--config`). First install `requirements-alignment.lock` and run `python -m firefly doctor --config config/web-all-bonuses.json --prepare-alignment`. This can download local alignment weights. It enables four-language audio, measured timing and reference sprites; it can spend more of the shared $4 application ceiling. Try one photo and review identity/pronunciation before any batch. A configured bonus is not proof of live quality or earned points.
 

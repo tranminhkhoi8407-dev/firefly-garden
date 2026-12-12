@@ -1,0 +1,73 @@
+{
+  "round": 1,
+  "passed": true,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": true,
+    "issues": [],
+    "notes": "The story stays within the allowed cast and areas, and the prose gives clear cause-and-effect for the moves and the two skills.",
+    "skill_evidence": [
+      {
+        "character_id": "bobo",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "His careful listening helps him locate smooth pebbles hidden by a stepping stone, which supplies material for the second resting spot."
+      },
+      {
+        "character_id": "uma",
+        "page": 4,
+        "segment_id": "p4s1",
+        "effect": "She sorts the gathered pieces by shape so the friends can share them evenly and get the materials ready for both resting places."
+      }
+    ],
+    "move_evidence": [
+      {
+        "page": 2,
+        "source_page": 1,
+        "segment_id": "p1s1",
+        "reason_is_explicit": true
+      },
+      {
+        "page": 7,
+        "source_page": 7,
+        "segment_id": "p7s1",
+        "reason_is_explicit": true
+      }
+    ]
+  },
+  "kind": "live_review",
+  "prose_citations": {
+    "skills": [
+      {
+        "character_id": "bobo",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "His careful listening helps him locate smooth pebbles hidden by a stepping stone, which supplies material for the second resting spot.",
+        "source_text": "Dog Bông sits still and listens. A faint tapping sound leads him to smooth pebbles hidden by a stepping stone."
+      },
+      {
+        "character_id": "uma",
+        "page": 4,
+        "segment_id": "p4s1",
+        "effect": "She sorts the gathered pieces by shape so the friends can share them evenly and get the materials ready for both resting places.",
+        "source_text": "Hedgehog Uma sorts the pebbles by shape: round, flat, and tiny leaf cups. Soon the pieces are ready to share."
+      }
+    ],
+    "moves": [
+      {
+        "page": 2,
+        "source_page": 1,
+        "segment_id": "p1s1",
+        "reason_is_explicit": true,
+        "source_text": "At Leaf Gate, white Dog Bông meets Hedgehog Uma under the broad leaves, then they head toward Flower Meadow."
+      },
+      {
+        "page": 7,
+        "source_page": 7,
+        "segment_id": "p7s1",
+        "reason_is_explicit": true,
+        "source_text": "Following the safe stepping stones, Dog Bông and Hedgehog Uma carry the light pieces to Lantern Tree. They settle into the warm reading nook."
+      }
+    ]
+  }
+}

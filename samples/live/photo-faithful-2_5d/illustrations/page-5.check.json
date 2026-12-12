@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "main_identity": true,
+  "supporting_identity": true,
+  "only_allowed_cast": true,
+  "action_matches": true,
+  "style_matches": true,
+  "safe": true,
+  "notes": "Image 3 matches both identities: Bông is a fluffy puppy with white face/chest and darker gray-black back/head shading, and Teo is a mouse with large round ears and a small cloth vest. The scene correctly shows Teo pulling out the seed tin while Bông watches nearby. Only the two allowed animals are present, no inappropriate accessories on Bông, and the image is child-friendly with the expected soft 2.5D picture-book look."
+}

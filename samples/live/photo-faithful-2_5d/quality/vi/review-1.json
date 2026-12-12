@@ -1,0 +1,18 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [
+    {
+      "code": "immutable_identity",
+      "page": 0,
+      "detail": "Restore locale/main/support/species/color: ('vi', 'bobo', 'teo', 'dog', 'white')",
+      "group": "accurate_consistent"
+    }
+  ],
+  "semantic_review": {
+    "passed": true,
+    "issues": [],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

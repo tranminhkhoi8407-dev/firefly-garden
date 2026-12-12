@@ -1,0 +1,13 @@
+{
+  "species": "rabbit",
+  "color": "brown",
+  "confidence": 0.6898,
+  "reason": "YOLO detected 'rabbit' (conf=0.69) with dominant yellow coat/shell.; identity/color reviewed against photo reference",
+  "ambiguous_color": true,
+  "bbox": [
+    0.0839,
+    0.1131,
+    0.8219,
+    0.8918
+  ]
+}

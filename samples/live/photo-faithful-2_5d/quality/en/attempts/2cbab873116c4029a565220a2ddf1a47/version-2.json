@@ -1,0 +1,176 @@
+{
+  "title": "Dog Bông and Mouse Teo and the Tapping in the Leaves",
+  "language": "en",
+  "main_id": "bobo",
+  "supporting_id": "teo",
+  "species": "dog",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "They start at the gate and follow the soft tap-tap under the leaves.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "At Leaf Gate, white Dog Bông lifts his nose. Mouse Teo listens. They hear tap-tap under the leaves and go to Flower Meadow to follow it."
+        },
+        {
+          "id": "p1s2",
+          "speaker": "bobo",
+          "text": "I am here to help!"
+        }
+      ],
+      "illustration_prompt": "Leaf Gate, simple medium scene: Dog Bông, a white fluffy dog with gray-black shading over head and back, black nose, dark round eyes, small triangular ears, stands alert beside Mouse Teo in a tiny cloth vest under broad leaves and a wooden gate; both look curious, soft warm lighting, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Bông stands alert with lifted nose; Teo leans toward the leaves.",
+      "expression": "curious and friendly"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "The tapping drifts along the leaf trail, so they follow it onto the stepping stones in Flower Meadow.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "In Flower Meadow, Dog Bông listens from stone to stone. The tapping grows softer, then louder near a curled leaf by a smooth rock."
+        },
+        {
+          "id": "p2s2",
+          "speaker": "teo",
+          "text": "Small paws can help!"
+        }
+      ],
+      "illustration_prompt": "Flower Meadow, medium scene: Dog Bông, white with gray-black back and head shading, carefully listens on stepping stones; Mouse Teo in a tiny vest crouches near a curled leaf and smooth stone, sunny flowers around them, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Bông pauses on a stone; Teo bends low to inspect the ground.",
+      "expression": "focused and hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "The tapping is strongest by the leaf pile in Flower Meadow, so they stay there to check the clue.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Beside the dry leaves, Dog Bông points at a narrow crack. The tapping rises from below, but the opening is too small for him."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "narrator",
+          "text": "Mouse Teo spots a blue bead inside and says the small gap needs small paws."
+        }
+      ],
+      "illustration_prompt": "Flower Meadow close scene: Dog Bông, white fluffy dog with gray-black head and back shading, lowers his nose to a leaf pile near a tiny crack; Mouse Teo in vest spots a blue bead shining inside the gap, bright meadow, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Bông leans down to sniff the crack; Teo points at the glint.",
+      "expression": "careful and surprised"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "The crack leads toward Brook Bridge, so they cross there to reach the stones beside the sound.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "The crack leads them to Brook Bridge. There, the tap-tap comes from a tiny space between two stones, and Mouse Teo sees the blue bead bumping inside."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "narrator",
+          "text": "Dog Bông waits close, keeping the path calm and safe."
+        }
+      ],
+      "illustration_prompt": "Brook Bridge, medium scene: Dog Bông, white fluffy dog with gray-black shading, waits on a wooden bridge while Mouse Teo in a tiny vest studies a small gap between stones; a blue bead is visible, brook below, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Bông waits beside the bridge edge; Teo peers into the gap.",
+      "expression": "watchful and thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "Teo needs the bridge stones because the bead is trapped there, and Bông stays close to help him reach it.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Mouse Teo wriggles between the stones, while Dog Bông listens to guide him. Mouse Teo reaches in and pulls out the tiny blue bead from his vest thread."
+        }
+      ],
+      "illustration_prompt": "Brook Bridge close scene: Mouse Teo in a tiny vest squeezes between two bridge stones and pulls free a tiny blue bead; Dog Bông, white with gray-black shading, watches close by, calm brook underneath, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Teo stretches into the gap with both paws; Bông watches near his shoulder.",
+      "expression": "determined and relieved"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "The bead solved the tapping in Flower Meadow, so they return to test it where the sound began.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Back by the leaf pile in Flower Meadow, Dog Bông and Mouse Teo place the bead on the stone. The tapping stops at once. Wind had made it bump the leaves and rock."
+        }
+      ],
+      "illustration_prompt": "Flower Meadow medium scene: Dog Bông, white fluffy dog with gray-black shading, and Mouse Teo in vest place a tiny blue bead beside a leaf pile on a smooth stone; flowers sway, the mystery solved, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Both kneel by the bead and leaf pile.",
+      "expression": "calm and pleased"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "After solving the clue, they walk to Lantern Tree to rest and keep the bead safe in a dry place.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "They walk to Lantern Tree to rest. Under warm lanterns, Mouse Teo tucks the blue bead into his vest. Dog Bông settles by the nook, proud they found the answer together."
+        }
+      ],
+      "illustration_prompt": "Lantern Tree, cozy medium scene: Dog Bông, white fluffy dog with gray-black shading, rests by a reading nook under warm lanterns while Mouse Teo in a tiny vest tucks a blue bead safely away; soft evening glow, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Bông lies relaxed near the nook; Teo pats his vest.",
+      "expression": "peaceful and proud"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "leaf_gate",
+      "move_reason": "They head back to Leaf Gate along the familiar path, so the walk ends where it began.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "They head back to Leaf Gate along the familiar path. The leaves are still. Dog Bông smiles, Mouse Teo pats his vest, and both friends wave goodbye."
+        }
+      ],
+      "illustration_prompt": "Leaf Gate wide scene: Dog Bông, white fluffy dog with gray-black shading, and Mouse Teo in a tiny vest wave goodbye beneath broad leaves and the wooden gate at dusk; calm path, no text, stylized 2.5D children's picture-book art.",
+      "pose": "Both wave toward the path.",
+      "expression": "happy and content"
+    }
+  ]
+}

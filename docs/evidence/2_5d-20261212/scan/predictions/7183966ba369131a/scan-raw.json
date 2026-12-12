@@ -1,0 +1,13 @@
+{
+  "species": "rabbit",
+  "color": "white",
+  "confidence": 0.8491,
+  "reason": "YOLO detected 'rabbit' (conf=0.85) with dominant white coat/shell.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.486,
+    0.3926,
+    0.9998,
+    1.0
+  ]
+}

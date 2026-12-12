@@ -1,0 +1,101 @@
+{
+  "scope": "Five actual photo-reference portrait cases; not hidden-set accuracy or all 25 combinations.",
+  "cases": [
+    {
+      "photo": "outputs\\demo\\books\\book-9ad69fede43fb7d31cc7fed1\\input.jpg",
+      "id": "c7058d59ff14ba174c593143",
+      "status": "failed",
+      "step": "character",
+      "error": "Generated character failed identity check (including accessories/style) after bounded repairs; see character-check.json",
+      "check": {
+        "passed": false,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "The animal matches the requested young dog/puppy type and shows the expected fluffy white face and chest with darker gray-black shading over the head and back, plus a black nose, dark round eyes, and no visible accessories. However, the image is a realistic photo-like render rather than the required original 2.5D children’s picture-book illustration with softly sculpted volume and matte storybook materials. The pose is acceptable and neutral, but the style requirement is not met.",
+        "accessories_match": true,
+        "style_matches": false
+      }
+    },
+    {
+      "photo": "data\\photos\\rabbit-white.jpg",
+      "id": "41f886a61ac800a6905ecfae",
+      "status": "failed",
+      "step": "character",
+      "error": "Generated character failed identity check (including accessories/style) after bounded repairs; see character-check.json",
+      "check": {
+        "passed": false,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "The rabbit species is clearly consistent, and the overall white coat with light gray ear/face shading matches the reference well. The main mismatch is the nose: the illustration shows a darker gray-brown nose rather than the expected small pink nose. Eyes, ear outlines, compact rounded body, and lack of accessories are otherwise consistent. The 2.5D storybook style is appropriate.",
+        "accessories_match": true,
+        "style_matches": true
+      }
+    },
+    {
+      "photo": "data\\photos\\cat-orange.jpg",
+      "id": "2d946658376cb1c1f9fe726d",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "The character matches the source orange long-haired cat well: seen from the back, fluffy coat, and large bushy tail curled on the sofa-like surface. Pointed upright ears are visible and the face is intentionally obscured, which fits the reference uncertainty. No invented accessories are present. The rendering is a softly dimensional children’s storybook style rather than flat watercolor or a glossy photo.",
+        "accessories_match": true,
+        "style_matches": true
+      }
+    },
+    {
+      "photo": "data\\photos\\duck-yellow.jpg",
+      "id": "bad48976f64e8611f8a3e2fd",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "Matches the source duckling well: one yellow duck, pale yellow downy plumage, pink bill with a small darker nostril spot, dark eye, rounded fluffy baby proportions, and pale pink feet visible. No accessories are present. The rendering is a softly dimensional 2.5D children’s illustration rather than a photo, which is acceptable here. No specific visible mismatches noted.",
+        "accessories_match": true,
+        "style_matches": true
+      }
+    },
+    {
+      "photo": "data\\photos\\turtle-brown.jpg",
+      "id": "f166dbcd1666a72bb9341c02",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "Matches the source tortoise well: one animal only, brown domed shell with dark scutes and lighter tan seams, short thick legs, and a small forward head. No visible accessories. The render is a softly dimensional 2.5D children’s book style rather than a photograph, which is acceptable. No major visible mismatches beyond the expected change in rendering style.",
+        "accessories_match": true,
+        "style_matches": true
+      }
+    }
+  ],
+  "budget": {
+    "limit_usd": 4,
+    "estimated_committed_usd": 1.43992995,
+    "calls": 164,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  }
+}

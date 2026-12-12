@@ -1,0 +1,106 @@
+{
+  "scope": "Five actual photo-reference portrait cases; not hidden-set accuracy or all 25 combinations.",
+  "cases": [
+    {
+      "photo": "outputs\\demo\\books\\book-9ad69fede43fb7d31cc7fed1\\input.jpg",
+      "id": "c7058d59ff14ba174c593143",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "The candidate preserves the single fluffy puppy/dog character with a mainly white coat and darker gray-black shading over the head and back, plus a black nose, dark round eyes, small darker-edged ears, and a visible pink tongue. The figure is rendered as softly dimensional 2.5D storybook art with matte-looking fur tufts and soft shadows, not as a photo. No accessories are visible. Slight simplification of fur texture is acceptable, and the pose is a friendly neutral stance.",
+        "accessories_match": true,
+        "style_matches": true
+      },
+      "packaged_portrait": "samples/live/photo-faithful-2_5d/character.png"
+    },
+    {
+      "photo": "data\\photos\\rabbit-white.jpg",
+      "id": "41f886a61ac800a6905ecfae",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "The candidate shows a single white rabbit with the expected compact rounded body, upright ears, pink/red eyes, and a small pink nose. The light gray shading on the ears and around the face is present, and there are no visible accessories. The rendered style is appropriately soft, dimensional 2.5D picture-book art rather than a photograph. Minor simplification of fur and a slightly cleaner studio pose are acceptable.",
+        "accessories_match": true,
+        "style_matches": true
+      },
+      "packaged_portrait": "docs/evidence/2_5d-20261212/portraits/41f886a61ac800a6905ecfae/character.png"
+    },
+    {
+      "photo": "data\\photos\\cat-orange.jpg",
+      "id": "2d946658376cb1c1f9fe726d",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "The candidate shows exactly one orange cat from the back, with a long fluffy coat, pointed upright ears, and a large bushy tail curled on the right side. No accessories are visible. The face is obscured as expected, so eye, nose, and facial patch details cannot be verified; that is consistent with the source context. The rendering style is softly dimensional 2.5D storybook art rather than a photo.",
+        "accessories_match": true,
+        "style_matches": true
+      },
+      "packaged_portrait": "docs/evidence/2_5d-20261212/portraits/2d946658376cb1c1f9fe726d/character.png"
+    },
+    {
+      "photo": "data\\photos\\duck-yellow.jpg",
+      "id": "bad48976f64e8611f8a3e2fd",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "Candidate matches the source duckling well: yellow fluffy plumage, pale pink bill with small darker nostril spot, dark eye placement, rounded compact body, and pink feet. No invented accessories are visible. The requested softly sculpted 2.5D storybook rendering is present, with dimensional shading and soft matte surfaces. Minor simplification of feather texture is acceptable; exact breed remains uncertain, as in the source.",
+        "accessories_match": true,
+        "style_matches": true
+      },
+      "packaged_portrait": "docs/evidence/2_5d-20261212/portraits/bad48976f64e8611f8a3e2fd/character.png"
+    },
+    {
+      "photo": "data\\photos\\turtle-brown.jpg",
+      "id": "f166dbcd1666a72bb9341c02",
+      "status": "interrupted",
+      "step": "character",
+      "error": null,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "frame_count": 1,
+        "consistent_features": true,
+        "poses_match_context": true,
+        "notes": "The candidate shows a single brown tortoise/turtle with a domed shell, dark brown-to-black scutes, lighter tan seams and scute edges, short thick legs, and a small head extended forward. No accessories are visible. The rendering is softly dimensional 2.5D storybook art with matte surfaces and gentle shading, matching the requested style. The exact species is still somewhat uncertain, but the visible silhouette and markings are consistent with the source.",
+        "accessories_match": true,
+        "style_matches": true
+      },
+      "packaged_portrait": "docs/evidence/2_5d-20261212/portraits/f166dbcd1666a72bb9341c02/character.png"
+    }
+  ],
+  "budget": {
+    "limit_usd": 4,
+    "estimated_committed_usd": 1.79098845,
+    "calls": 181,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  }
+}

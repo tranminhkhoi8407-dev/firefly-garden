@@ -1,0 +1,8 @@
+{
+  "species": "unknown",
+  "color": null,
+  "confidence": 0.8652,
+  "reason": "Photo identity could not be verified; unsupported or conflicting species.",
+  "ambiguous_color": true,
+  "bbox": []
+}

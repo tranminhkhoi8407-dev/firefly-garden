@@ -1,0 +1,13 @@
+{
+  "species": "duck",
+  "dominant_color": "yellow",
+  "features": [
+    "pale yellow downy plumage",
+    "pink bill with a small darker spot near the nostril",
+    "dark eye",
+    "rounded duckling head and compact fluffy body",
+    "pale pink feet visible",
+    "no visible accessories"
+  ],
+  "uncertainty": "Species appears to be a duckling, but exact breed cannot be determined from the image."
+}

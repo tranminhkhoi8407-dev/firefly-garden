@@ -1,0 +1,88 @@
+{
+  "id": "book-c7058d59ff14ba174c593143",
+  "mode": "live",
+  "input_name": "input.jpg",
+  "input_sha256": "c6782939afd7baec958f246f1af8cae273a38047119e1273e3acf08222105775",
+  "status": "complete",
+  "step": "audio",
+  "started_at": "2026-12-12T05:08:57.493294+00:00",
+  "finished_at": "2026-12-12T05:15:14.726938+00:00",
+  "main_id": "bobo",
+  "supporting_id": "teo",
+  "scan": {
+    "species": "dog",
+    "color": "white",
+    "confidence": 0.8599,
+    "reason": "YOLO detected 'dog' (conf=0.86) with dominant orange coat/shell.; identity/color reviewed against photo reference",
+    "ambiguous_color": false,
+    "bbox": [
+      0.0013,
+      0.0011,
+      0.9988,
+      0.8487
+    ]
+  },
+  "character_file": "character.png",
+  "animation_file": "character.gif",
+  "timing_file": null,
+  "bonus_failures": {},
+  "illustrations": {
+    "1": "illustrations/page-1.png",
+    "2": "illustrations/page-2.png",
+    "3": "illustrations/page-3.png",
+    "4": "illustrations/page-4.png",
+    "5": "illustrations/page-5.png",
+    "6": "illustrations/page-6.png",
+    "7": "illustrations/page-7.png",
+    "8": "illustrations/page-8.png"
+  },
+  "story_files": {
+    "en": "stories/en.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json",
+    "vi": "stories/vi.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 2.7998493,
+    "calls": 256,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "personalization": {
+    "character_name": "Bông",
+    "child": {
+      "name": "Pilot",
+      "age": 6
+    },
+    "topic_id": "curiosity"
+  },
+  "world_file": "world.used.json",
+  "topic": {
+    "id": "curiosity",
+    "labels": {
+      "vi": "Tò mò và khám phá",
+      "en": "Curiosity and discovery",
+      "fr-FR": "Curiosité et découverte",
+      "es-ES": "Curiosidad y descubrimiento"
+    },
+    "supporting_id": "teo",
+    "purpose": "Follow observable clues, ask a simple question and discover a concrete answer.",
+    "situation_id": "curiosity-1",
+    "premise": "Discover the source of a soft tapping sound among fallen leaves.",
+    "page_areas": [
+      "leaf_gate",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "scene_plan_file": "scene-plan.json",
+  "supporting_character_file": "cast/teo/character.png",
+  "provenance": "live API outputs"
+}

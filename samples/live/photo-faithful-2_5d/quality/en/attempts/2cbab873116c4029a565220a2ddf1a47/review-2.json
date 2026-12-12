@@ -1,0 +1,58 @@
+{
+  "round": 2,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "missing_move_reason",
+        "page": 6,
+        "detail": "The story returns from Brook Bridge to Flower Meadow, but the prose on the prior page does not explain why they go back. Page 6 starts with \"Back by the leaf pile in Flower Meadow,\" yet there is no prose reason for that move in the story text before it.",
+        "group": "movement"
+      }
+    ],
+    "notes": "The rest of the story is consistent with the allowed cast and the problem-solving sequence. The only substantive rule violation is the missing prose reason for the move back to Flower Meadow on page 6.",
+    "skill_evidence": [
+      {
+        "character_id": "bobo",
+        "page": 2,
+        "quote": "Dog Bông listens from stone to stone.",
+        "effect": "His listening helps narrow the tapping to a spot near a curled leaf and smooth rock, guiding the search."
+      },
+      {
+        "character_id": "teo",
+        "page": 5,
+        "quote": "Mouse Teo wriggles between the stones, while Dog Bông listens to guide him. Mouse Teo reaches in and pulls out the tiny blue bead from his vest thread.",
+        "effect": "By squeezing through the small gap, Teo retrieves the trapped bead, which solves the clue."
+      }
+    ],
+    "move_evidence": [
+      {
+        "page": 2,
+        "source_page": 1,
+        "quote": "They hear tap-tap under the leaves and go to Flower Meadow to follow it.",
+        "reason_is_explicit": true
+      },
+      {
+        "page": 4,
+        "source_page": 3,
+        "quote": "The crack leads them to Brook Bridge.",
+        "reason_is_explicit": true
+      },
+      {
+        "page": 7,
+        "source_page": 7,
+        "quote": "After solving the clue, they walk to Lantern Tree to rest and keep the bead safe in a dry place.",
+        "reason_is_explicit": true
+      },
+      {
+        "page": 8,
+        "source_page": 8,
+        "quote": "They head back to Leaf Gate along the familiar path.",
+        "reason_is_explicit": true
+      }
+    ]
+  },
+  "kind": "live_review"
+}

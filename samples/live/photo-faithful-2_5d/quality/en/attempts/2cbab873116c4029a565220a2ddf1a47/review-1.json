@@ -1,0 +1,88 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "MOVE_REASON_MISSING",
+        "page": 2,
+        "detail": "The story moves from Leaf Gate to Flower Meadow, but the prose does not actually say why they go there. Page 1 only says they hear tapping, and page 2 starts in the new area without explaining the move in the story text.",
+        "group": "movement"
+      },
+      {
+        "code": "MOVE_REASON_MISSING",
+        "page": 4,
+        "detail": "The story moves to Brook Bridge, but no prose explains why they go there. The bridge appears as the new setting, but the reason is only in metadata, not in the story text.",
+        "group": "movement"
+      },
+      {
+        "code": "MOVE_REASON_MISSING",
+        "page": 6,
+        "detail": "The story returns to Flower Meadow, but the prose does not state why they go back. Page 6 begins there with no textual explanation for the return.",
+        "group": "movement"
+      },
+      {
+        "code": "MOVE_REASON_MISSING",
+        "page": 7,
+        "detail": "The story moves to Lantern Tree, but the prose does not explain why they walk there. The rest spot is shown, but the reason is not stated in the story text.",
+        "group": "movement"
+      },
+      {
+        "code": "MOVE_REASON_MISSING",
+        "page": 8,
+        "detail": "The story returns to Leaf Gate, but the prose does not say why they head back there. The ending location appears without a textual reason for the move.",
+        "group": "movement"
+      }
+    ],
+    "notes": "The character set is consistent and there is no third named character. The main and supporting animals both appear. The main remaining problem is that several area changes rely on metadata rather than explicit story prose.",
+    "skill_evidence": [
+      {
+        "character_id": "bobo",
+        "page": 2,
+        "quote": "Dog Bông listens from stone to stone.",
+        "effect": "Bông's careful listening helps him track where the tapping is coming from as they search the meadow."
+      },
+      {
+        "character_id": "teo",
+        "page": 5,
+        "quote": "Mouse Teo wriggles between the stones, and Dog Bông keeps listening to guide him. Mouse Teo reaches in and gently pulls out a tiny blue bead from his vest thread.",
+        "effect": "Teo uses his small size to get into the narrow space and retrieve the bead that is causing the tapping."
+      }
+    ],
+    "move_evidence": [
+      {
+        "page": 2,
+        "source_page": 1,
+        "quote": "Both hear tap-tap in the fallen leaves by the wooden posts.",
+        "reason_is_explicit": false
+      },
+      {
+        "page": 4,
+        "source_page": 3,
+        "quote": "The tapping rises from below, but the opening is too small for him.",
+        "reason_is_explicit": false
+      },
+      {
+        "page": 6,
+        "source_page": 5,
+        "quote": "Mouse Teo reaches in and gently pulls out a tiny blue bead from his vest thread.",
+        "reason_is_explicit": false
+      },
+      {
+        "page": 7,
+        "source_page": 6,
+        "quote": "The tapping stops at once.",
+        "reason_is_explicit": false
+      },
+      {
+        "page": 8,
+        "source_page": 7,
+        "quote": "Dog Bông settles by the reading nook, proud that they listened, looked, and found the answer together.",
+        "reason_is_explicit": false
+      }
+    ]
+  },
+  "kind": "live_review"
+}

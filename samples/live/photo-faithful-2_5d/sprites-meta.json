@@ -1,0 +1,52 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "seed": null,
+  "seed_supported": false,
+  "reference": "character.png",
+  "references": [
+    "character.png"
+  ],
+  "complexity": "medium",
+  "usage": {
+    "input_tokens": 1589,
+    "input_tokens_details": {
+      "image_tokens": 1024,
+      "text_tokens": 565
+    },
+    "output_tokens": 1132,
+    "output_tokens_details": {
+      "image_tokens": 1132,
+      "text_tokens": 0
+    },
+    "total_tokens": 2721
+  },
+  "generation_key": "bb5ce54d8306b621af965cb821d6fd92ccf53d0d3d6369f564195b302c7cb133",
+  "sha256": "802f22b8dc790a0d6c0672b77d9c481a1da95cee4a0cdd5c573a86bac745ccca",
+  "repair_round": 0,
+  "contexts": [
+    {
+      "page": 1,
+      "pose": "Head tipped, one paw lifted.",
+      "expression": "Thoughtful and alert."
+    },
+    {
+      "page": 3,
+      "pose": "Bông points his nose at the crack; Teo leans in.",
+      "expression": "Intent and hopeful."
+    },
+    {
+      "page": 5,
+      "pose": "Teo reaching forward with the tin; Bông watching closely.",
+      "expression": "Careful and relieved."
+    },
+    {
+      "page": 8,
+      "pose": "Bông sitting with wagging tail; Teo beside him smiling.",
+      "expression": "Happy and restful."
+    }
+  ],
+  "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."
+}

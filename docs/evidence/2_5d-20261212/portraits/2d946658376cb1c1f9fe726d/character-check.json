@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The candidate shows exactly one orange cat from the back, with a long fluffy coat, pointed upright ears, and a large bushy tail curled on the right side. No accessories are visible. The face is obscured as expected, so eye, nose, and facial patch details cannot be verified; that is consistent with the source context. The rendering style is softly dimensional 2.5D storybook art rather than a photo.",
+  "accessories_match": true,
+  "style_matches": true
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The candidate shows a single brown tortoise/turtle with a domed shell, dark brown-to-black scutes, lighter tan seams and scute edges, short thick legs, and a small head extended forward. No accessories are visible. The rendering is softly dimensional 2.5D storybook art with matte surfaces and gentle shading, matching the requested style. The exact species is still somewhat uncertain, but the visible silhouette and markings are consistent with the source.",
+  "accessories_match": true,
+  "style_matches": true
+}

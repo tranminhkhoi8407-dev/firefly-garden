@@ -1,0 +1,99 @@
+{
+  "round": 0,
+  "passed": false,
+  "deterministic_issues": [
+    {
+      "code": "word_limit",
+      "page": 4,
+      "detail": "42 words; maximum 40",
+      "group": "requirements"
+    },
+    {
+      "code": "word_limit",
+      "page": 7,
+      "detail": "43 words; maximum 40",
+      "group": "requirements"
+    }
+  ],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "MOVE_REASON_MISSING",
+        "page": 2,
+        "detail": "The story changes from Leaf Gate to Flower Meadow, but the prose does not actually say why they go there. Page 2 only says, 'On the stepping stones, they reach Flower Meadow.' A concrete in-text reason for the move is missing.",
+        "group": "movement"
+      },
+      {
+        "code": "MOVE_REASON_MISSING",
+        "page": 7,
+        "detail": "The move from Flower Meadow to Lantern Tree is not explained in the prose. Page 7 says, 'Dog Bông and Hedgehog Uma follow the stepping stones to Lantern Tree,' but it does not say why they go there. The reason appears only in metadata, which does not count.",
+        "group": "movement"
+      }
+    ],
+    "notes": "The cast is consistent and the two-character story otherwise works; the substantive issue is that both area changes need explicit reasons in the story text.",
+    "skill_evidence": [
+      {
+        "character_id": "bobo",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "Dog Bông listens carefully and hears a soft rustle from the dry leaves, which helps the friends locate the problem area and decide what can help."
+      },
+      {
+        "character_id": "uma",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "Uma sorts the pieces into round pebbles, flat pebbles, and leaf bits, which makes the needed building materials clear for the two resting places."
+      }
+    ],
+    "move_evidence": [
+      {
+        "page": 2,
+        "source_page": 2,
+        "segment_id": "p2s1",
+        "reason_is_explicit": false
+      },
+      {
+        "page": 7,
+        "source_page": 7,
+        "segment_id": "p7s1",
+        "reason_is_explicit": false
+      }
+    ]
+  },
+  "kind": "live_review",
+  "prose_citations": {
+    "skills": [
+      {
+        "character_id": "bobo",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "Dog Bông listens carefully and hears a soft rustle from the dry leaves, which helps the friends locate the problem area and decide what can help.",
+        "source_text": "Dog Bông listens carefully. A soft rustle comes from dry leaves hiding under one flower stem. Hedgehog Uma sorts her pieces into round pebbles, flat pebbles, and leaf bits. Now they know what can help."
+      },
+      {
+        "character_id": "uma",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "Uma sorts the pieces into round pebbles, flat pebbles, and leaf bits, which makes the needed building materials clear for the two resting places.",
+        "source_text": "Dog Bông listens carefully. A soft rustle comes from dry leaves hiding under one flower stem. Hedgehog Uma sorts her pieces into round pebbles, flat pebbles, and leaf bits. Now they know what can help."
+      }
+    ],
+    "moves": [
+      {
+        "page": 2,
+        "source_page": 2,
+        "segment_id": "p2s1",
+        "reason_is_explicit": false,
+        "source_text": "On the stepping stones, they reach Flower Meadow. One mossy cushion sits under the flowers, but there is only one cozy spot. Hedgehog Uma sets down her basket and says, Every piece has a place!"
+      },
+      {
+        "page": 7,
+        "source_page": 7,
+        "segment_id": "p7s1",
+        "reason_is_explicit": false,
+        "source_text": "Dog Bông and Hedgehog Uma follow the stepping stones to Lantern Tree. In the warm glow, they sit near the reading nook. Dog Bông says, I am here to help! Hedgehog Uma says, Every piece has a place!"
+      }
+    ]
+  }
+}

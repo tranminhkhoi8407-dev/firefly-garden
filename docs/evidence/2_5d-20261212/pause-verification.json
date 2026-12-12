@@ -1,0 +1,23 @@
+{
+  "result": "pass",
+  "scope": "Local HTTP checks only; no provider requests",
+  "provider_balance_reported_usd": 0.06,
+  "paid_api_paused": true,
+  "blocked_routes": {
+    "/api/tts/speak": 503,
+    "/api/voices/audition": 503,
+    "/api/scan": 503,
+    "/api/journeys": 503
+  },
+  "live_capability": {
+    "ok": false,
+    "mode": "live",
+    "errors": [
+      "Paid API requests are paused locally. Read existing books; no credit is required for playback."
+    ],
+    "paid_requests": 0,
+    "reference_photo": true
+  },
+  "existing_book_readable": true,
+  "ledger_unchanged": true
+}

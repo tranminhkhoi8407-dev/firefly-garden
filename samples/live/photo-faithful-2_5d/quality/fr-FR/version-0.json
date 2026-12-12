@@ -1,0 +1,176 @@
+{
+  "title": "Chien Bông et la découverte du doux tapotement de Souris Teo",
+  "language": "fr-FR",
+  "main_id": "bobo",
+  "supporting_id": "teo",
+  "species": "dog",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "Bông entre dans le Jardin des Lucioles par la porte d’accueil et entend un faible tap-tap depuis le sentier des fleurs, alors il s’arrête pour écouter avant d’avancer.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "À la Porte des Feuilles, Chien Bông, un chien blanc et gris tout doux, regarde à travers de larges feuilles. Il entend tap-tap sur le sentier des fleurs, s’arrête et chuchote : « Je suis là pour aider ! »"
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. At Leaf Gate beneath broad leaves, a fluffy white-and-gray dog with white face and chest, darker gray-black shading over head and back, black nose, dark round eyes, small triangular ears with darker outer edges, and pink tongue visible pauses by a wooden gate and listens toward the garden path; warm sunlight, gentle curiosity, no text, close-medium composition, expression thoughtful, pose head tipped and one paw lifted.",
+      "pose": "Head tipped, one paw lifted.",
+      "expression": "Thoughtful and alert."
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông veut trouver l’endroit exact du bruit, alors il le suit jusqu’à la Prairie des Fleurs, où les pierres du chemin aident à chercher en sécurité et où Souris Teo peut l’accompagner.",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Dans la Prairie des Fleurs, Chien Bông tourne une oreille, puis l’autre. Le tapotement semble venir des feuilles tombées près des pierres. Souris Teo arrive dans son petit gilet, et Chien Bông dit qu’il ne voit toujours pas d’où ça vient."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow with tiny flowers and smooth stepping stones, Dog Bông listens beside a small leaf pile while Mouse Teo in a tiny cloth vest looks up at him; warm sunny light, no text, medium composition, expression focused for Bông and curious for Teo, pose Bông leaning down, Teo standing near stones.",
+      "pose": "Bông leaning down; Teo standing by the stones.",
+      "expression": "Focused and curious."
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Le tapotement se cache sous les feuilles, alors Bông demande à Teo d’aider à examiner la petite fente où le bruit semble le plus fort.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Chien Bông demande : « Tu l’entends aussi ? » Souris Teo se penche tout près. Les feuilles bruissent au-dessus d’une fine fente entre les pierres, et Chien Bông continue d’écouter pendant que Souris Teo regarde à l’intérieur."
+        },
+        {
+          "id": "p3s2",
+          "speaker": "teo",
+          "text": "Les petites pattes aident !"
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông and Mouse Teo investigate a narrow crack between stepping stones beside rustling leaves; Bông listens carefully while Teo leans toward the opening, warm sunlight, no text, medium close composition, expression intent and hopeful, pose Bông pointing nose toward crack, Teo peering in.",
+      "pose": "Bông points his nose at the crack; Teo leans in.",
+      "expression": "Intent and hopeful."
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông reste près du tas de feuilles pour marquer l’endroit, tandis que Teo fait le tour des pierres et se prépare à atteindre la petite ouverture sans déplacer les indices.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Chien Bông tapote doucement le sol pour bien se souvenir de l’endroit. Souris Teo contourne les pierres, observe la toute petite ouverture, et Chien Bông pointe encore son nez. Maintenant, Souris Teo peut atteindre l’endroit caché."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông marks the leaf pile with a gentle paw while Mouse Teo studies a tiny gap between stones, both near the same spot, warm daylight, no text, close-medium composition, expression careful and concentrated, pose Bông crouched and pointing; Teo circling the stones.",
+      "pose": "Bông crouched and pointing; Teo circling the stones.",
+      "expression": "Careful and concentrated."
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "Bông a trouvé le bruit, et Teo utilise l’ouverture étroite pour récupérer l’objet perdu sans déranger les feuilles.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Souris Teo se glisse par la fente. À l’intérieur, il trouve une petite boîte à graines avec une perle en bois mal fixée. Quand la boîte heurte la pierre, elle fait le doux tapotement. Souris Teo la tire dehors avec soin."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Close view in Flower Meadow: Mouse Teo squeezes between stepping stones and lifts out a small seed tin; Dog Bông watches nearby beside the leaf pile, warm light, no text, close composition, expression careful and relieved, pose Teo reaching forward with the tin, Bông watching closely.",
+      "pose": "Teo reaching forward with the tin; Bông watching closely.",
+      "expression": "Careful and relieved."
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "Maintenant que la boîte est sortie, Bông et Teo la vérifient ensemble dans la prairie pour comprendre l’indice avant de la rapporter à la maison.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Chien Bông écoute encore la boîte. Quand Souris Teo la tient immobile, le tapotement s’arrête. La perle mal fixée faisait le bruit, et ils doivent porter la boîte à l’Arbre aux Lanternes, là où elle doit aller."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. In Flower Meadow, Dog Bông and Mouse Teo examine the seed tin together near tidied leaves and stepping stones; warm calm light, no text, medium composition, expression satisfied and calm, pose Bông nodding beside Teo holding the tin still.",
+      "pose": "Bông nodding beside Teo holding the tin still.",
+      "expression": "Satisfied and calm."
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Ils portent la boîte retrouvée à l’Arbre aux Lanternes, car c’est là qu’elle doit aller, et la lumière chaude des lanternes les aide à l’examiner avec soin.",
+      "skill_used_by": [
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "À l’Arbre aux Lanternes, des lanternes chaudes brillent au-dessus du coin lecture. Chien Bông et Souris Teo posent la boîte à graines près des livres et la regardent à la lumière. Souris Teo sourit ; la boîte est en sécurité maintenant."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Under Lantern Tree with warm glowing lanterns, Dog Bông and Mouse Teo place a small seed tin beside books in a cozy reading nook, no text, medium composition, expression peaceful and pleased, pose both looking down at the tin.",
+      "pose": "Both looking down at the tin.",
+      "expression": "Peaceful and pleased."
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "La boîte rendue, les amis restent encore un peu pour profiter du calme de la lumière des lanternes et célébrer leur découverte avant de rentrer.",
+      "skill_used_by": [
+        "bobo",
+        "teo"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        },
+        {
+          "id": "p8s2",
+          "speaker": "narrator",
+          "text": "Chien Bông s’assoit près de Souris Teo sous les lanternes et remue la queue. Le mystère est résolu, le jardin redevient calme, et les deux amis profitent de leur douce soirée."
+        }
+      ],
+      "illustration_prompt": "Original stylized 2.5D children's picture-book illustration, softly sculpted miniature. Under Lantern Tree, Dog Bông sits beside Mouse Teo in the warm lantern glow after returning the seed tin; cozy reading nook, no text, wide-medium composition, expression happy and restful, pose Bông sitting with wagging tail, Teo beside him smiling.",
+      "pose": "Bông sitting with wagging tail; Teo beside him smiling.",
+      "expression": "Happy and restful."
+    }
+  ]
+}

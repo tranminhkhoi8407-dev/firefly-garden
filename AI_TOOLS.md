@@ -12,3 +12,5 @@
 The photo-to-book rebuild also used Codex for the Node-to-Python bridge, reference-photo identity, personalized naming, standalone entry, reader artifact isolation, bounded page repairs and automated checks. Entry presentation artwork was generated with the built-in image tool; its provenance is in `frontend/public/art/entry/provenance.json`. The authorized one-photo live pilot uses the locally configured provider key and preserves usage/checkpoints separately from fixture tests.
 
 Do not claim an unexecuted API call or unmeasured model accuracy. Current restoration evidence is in `docs/FLOW-REBUILD.md`; `docs/STATUS.md`, `docs/COMPATIBILITY-AUDIT.md`, and `docs/REQUIREMENTS-TRACEABILITY.md` retain dated earlier records.
+
+The 2026-12-12 2.5D extension used Codex for topic/scene contracts, photo-identity prompts, bounded sprite/scene checks, shared portrait reuse, recovery tests and budget pause controls. `docs/evidence/2_5d-20261212/README.md` distinguishes actual API outputs, authored UX tests and the second story's human-guided editorial repair. After the user reported $0.06 credit, paid verification stopped; subsequent checks were local only.

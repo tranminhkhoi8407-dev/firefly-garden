@@ -1,0 +1,46 @@
+{
+  "result": "pass",
+  "url": "http://localhost:8140",
+  "browser": "Edge via Playwright; Browser plugin not available",
+  "viewports": [
+    "1440x1000",
+    "390x844"
+  ],
+  "evidence_kind": "authored fixtures and local eSpeak, no live AI quality claim",
+  "checks": [
+    "standalone landing",
+    "camera capture",
+    "file upload",
+    "age/profile",
+    "character/name gate",
+    "own-character rendering",
+    "real recorded playback and pause",
+    "page navigation",
+    "four locales",
+    "completion own identity",
+    "immediate bookshelf and reopen",
+    "opening recovery",
+    "returning reader",
+    "topic catalog transient failure recovery",
+    "saved job transient failure recovery without new creation",
+    "another adventure with remembered source and name",
+    "unknown rejection",
+    "no horizontal overflow",
+    "no runtime/console errors"
+  ],
+  "screenshots": [
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\landing-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\naming-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\ready-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\reader-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\completion-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\unknown-desktop.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\landing-mobile.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\naming-mobile.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\ready-mobile.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\reader-mobile.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\completion-mobile.png",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\firefly-2_5d-flow\\unknown-mobile.png"
+  ],
+  "console_errors": []
+}

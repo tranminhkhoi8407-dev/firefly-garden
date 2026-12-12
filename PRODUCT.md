@@ -24,6 +24,8 @@ Success requires both a reproducible automated pipeline and a child-friendly pro
 
 The confidential original test is the acceptance authority; [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) is the repository's acceptance map for every core requirement and bonus. Implementing a path does not establish earned points or successful live execution.
 
+Current dated evidence: [2026-12-12 2.5D verification](docs/evidence/2_5d-20261212/README.md) records one complete illustrated live book and a second English story with disclosed editorial repair. The user subsequently reported $0.06 provider credit; paid generation is paused locally. Existing books and audio remain readable. Do not resume paid verification without renewed user instruction.
+
 ## Positioning
 
 A personal animal photo becomes the hero of a gentle adventure in one original, coherent world: the Firefly Garden. Each friend has a recognizable identity, a positive value and a useful skill that contributes to solving the story's problem. The same adventure can be read and heard in four languages.
