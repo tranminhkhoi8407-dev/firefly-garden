@@ -8,6 +8,28 @@ from firefly.providers import ImageProvider, ProviderError, TextProvider
 from firefly.storage import Budget, EventLog
 
 
+@pytest.fixture(autouse=True)
+def fake_provider_tests_ignore_the_workstations_pause(monkeypatch):
+    # These tests use fake keys and intercepted transports; never remove the real pause file.
+    monkeypatch.setattr("firefly.config.paid_api_paused", lambda: False)
+
+
+def test_pause_blocks_text_image_and_voice_before_network_or_reservation(tmp_path, monkeypatch):
+    from firefly.audio import VoiceProvider
+
+    monkeypatch.setattr("firefly.config.paid_api_paused", lambda: True)
+    cfg = load_config()
+    budget = Budget(tmp_path / "ledger.json", 4)
+    log = EventLog(tmp_path / "events.jsonl", "TEST")
+    with pytest.raises(RuntimeError, match="paused locally"):
+        TextProvider(cfg, log, budget).generate("TEST", Scan, "scan")
+    with pytest.raises(RuntimeError, match="paused locally"):
+        ImageProvider(cfg, log, budget).generate("TEST", tmp_path / "image.png")
+    with pytest.raises(RuntimeError, match="paused locally"):
+        VoiceProvider(cfg, log, budget).synthesize("Hello", "en", "marin", tmp_path / "voice.wav")
+    assert budget.summary()["calls"] == 0
+
+
 def test_unfilled_prompt_fails_before_a_paid_request():
     from firefly.providers import prompt
 
@@ -15,9 +37,11 @@ def test_unfilled_prompt_fails_before_a_paid_request():
         prompt("review", story={})
 
 
-def test_schema_request_and_usage_reconciliation(tmp_path, monkeypatch):
+@pytest.mark.parametrize("step,effort", [("scan", "low"), ("review_en_0", "medium")])
+def test_schema_request_and_usage_reconciliation(tmp_path, monkeypatch, step, effort):
     monkeypatch.setenv("OPENAI_API_KEY", "test-only-not-a-real-key")
     cfg = load_config()
+    cfg["text"].update(reasoning_effort="low", review_reasoning_effort="medium")
     p = TextProvider(cfg, EventLog(tmp_path / "log.jsonl", "test"), Budget(tmp_path / "budget.json", 4))
     scan = Scan(
         species="rabbit",
@@ -32,6 +56,7 @@ def test_schema_request_and_usage_reconciliation(tmp_path, monkeypatch):
         assert kwargs["json"]["text"]["format"]["strict"] is True
         assert kwargs["json"]["store"] is False
         assert kwargs["json"]["model"] == cfg["text"]["model"]
+        assert kwargs["json"]["reasoning"]["effort"] == effort
         receipt = p.budget.reserve(0.02, "mock")
         data = {
             "status": "completed",
@@ -43,7 +68,7 @@ def test_schema_request_and_usage_reconciliation(tmp_path, monkeypatch):
         return httpx.Response(200, json=data), receipt
 
     monkeypatch.setattr(p, "request", request)
-    assert p.generate("instructions", Scan, "scan") == scan
+    assert p.generate("instructions", Scan, step) == scan
     assert p.budget.summary()["estimated_committed_usd"] < 0.02
 
 

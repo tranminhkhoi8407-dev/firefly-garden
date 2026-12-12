@@ -9,6 +9,7 @@ from firefly.storage import Budget, EventLog
 
 
 def provider(tmp_path, monkeypatch, raw):
+    monkeypatch.setattr("firefly.config.paid_api_paused", lambda: False)
     monkeypatch.setenv("OPENAI_API_KEY", "test-secret")
     cfg = load_config()
     cfg["voice"]["speed"] = 1

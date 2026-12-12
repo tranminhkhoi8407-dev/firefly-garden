@@ -27,6 +27,7 @@ for (const mode of ["development", "production"]) {
         GEMINI_API_KEY: "",
         AZURE_SPEECH_KEY: "",
         ELEVENLABS_API_KEY: "",
+        FIREFLY_PAID_API_PAUSED: "1",
       },
       stdio: ["ignore", "pipe", "pipe"],
     });
@@ -62,6 +63,12 @@ for (const mode of ["development", "production"]) {
     assert.equal(health.mode, "demo");
     assert.equal(health.openai_configured, false);
     assert.equal(health.gemini_configured, false);
+    assert.equal(health.paid_api_paused, true);
+    const blocked = await fetch(`${base}/api/tts/speak`, {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: "Do not synthesize" }),
+    });
+    assert.equal(blocked.status, 503);
+    assert.equal((await blocked.json()).paid_api_paused, true);
     const html = await (await get("/")).text();
     assert.match(html, /id="root"/);
     assert.equal(html.includes("/src/main.tsx"), mode === "development");

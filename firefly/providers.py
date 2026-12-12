@@ -15,7 +15,7 @@ import httpx
 from PIL import Image, ImageOps
 from pydantic import BaseModel
 
-from .config import ROOT, key_for
+from .config import ROOT, key_for, require_paid_api
 from .storage import Budget, EventLog
 
 T = TypeVar("T", bound=BaseModel)
@@ -51,6 +51,8 @@ class HTTPProvider:
 
     def request(self, method: str, url: str, *, step: str, reserve: float, headers=None, **kwargs):
         for attempt in range(self.config["max_retries"]):
+            if reserve:
+                require_paid_api()
             receipt = self.budget.reserve(reserve, step) if reserve else None
             try:
                 with self.log.span(step, attempt=attempt + 1):
@@ -118,8 +120,11 @@ class TextProvider(HTTPProvider):
             },
             "store": False,
         }
-        if cfg.get("reasoning_effort") is not None:
-            payload["reasoning"] = {"effort": cfg["reasoning_effort"]}
+        effort = cfg.get("reasoning_effort")
+        if step.startswith("review_"):
+            effort = cfg.get("review_reasoning_effort", effort)
+        if effort is not None:
+            payload["reasoning"] = {"effort": effort}
         input_bound = (
             len(instruction.encode()) + len(json.dumps(schema).encode()) + 6000 * len(images or []) + 1000
         )

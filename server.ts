@@ -8,6 +8,7 @@ import dotenv from "dotenv";
 import express, { type NextFunction, type Request, type Response } from "express";
 import multer from "multer";
 import { registerJourneys } from "./journeys.js";
+import { paidApiPaused, paidPauseMessage } from "./paidApi.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = __dirname;
@@ -494,6 +495,13 @@ async function startServer() {
   }
 
   function authorize(req: Request, res: Response): boolean {
+    if (paidApiPaused(ROOT) && (
+      ["/api/scan", "/api/voices/audition", "/api/tts/speak"].includes(req.path) ||
+      (config.mode === "live" && req.path === "/api/jobs")
+    )) {
+      res.status(503).json({ detail: paidPauseMessage, paid_api_paused: true });
+      return false;
+    }
     const origin = req.headers.origin;
     if (origin) {
       try {
@@ -631,6 +639,7 @@ async function startServer() {
       ok: true,
       mode: config.mode,
       openai_configured: Boolean(process.env.OPENAI_API_KEY),
+      paid_api_paused: paidApiPaused(ROOT),
       gemini_configured: Boolean(process.env.GEMINI_API_KEY),
       azure_configured: Boolean(process.env.AZURE_SPEECH_KEY),
       admin_token_required: Boolean(process.env.FIREFLY_ADMIN_TOKEN),

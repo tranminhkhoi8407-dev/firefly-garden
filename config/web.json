@@ -37,7 +37,8 @@
   "companion_narration": false,
   "story_topic": "kindness",
   "text": {
-    "reasoning_effort": "low"
+    "reasoning_effort": "low",
+    "review_reasoning_effort": "medium"
   },
   "max_character_repairs": 1,
   "max_scene_repairs": 1,

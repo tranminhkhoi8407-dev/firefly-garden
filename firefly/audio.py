@@ -9,7 +9,7 @@ import wave
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from .config import ROOT, key_for
+from .config import ROOT, key_for, require_paid_api
 from .media import ffmpeg_executable
 from .models import AudioManifest, AudioPage, Story, WordTiming
 from .pronunciation import map_measured_words, prepare
@@ -85,6 +85,7 @@ class VoiceProvider(HTTPProvider):
         if cfg.get("delivery"):
             instruction += "\nPerformance direction (do not read it aloud): " + cfg["delivery"]
         for attempt in range(self.config["max_retries"]):
+            require_paid_api()
             receipt = self.budget.reserve(cfg["reserve_per_call_usd"], f"tts_{language}")
             try:
                 with self.log.span("tts_api", language=language, voice=voice, attempt=attempt + 1):

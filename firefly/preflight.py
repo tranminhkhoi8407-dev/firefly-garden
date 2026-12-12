@@ -1,12 +1,15 @@
 import importlib.util
 import os
 
+from .config import paid_api_paused
 from .media import ffmpeg_executable
 
 
 def preflight(config: dict) -> dict:
     errors = []
     if config["mode"] == "live":
+        if paid_api_paused():
+            errors.append("Paid API requests are paused locally. Read existing books; no credit is required for playback.")
         if config.get("scan", {}).get("provider") == "yolo":
             from pathlib import Path
 

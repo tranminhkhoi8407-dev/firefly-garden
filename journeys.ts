@@ -3,6 +3,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import type { Express, Request, Response } from "express";
+import { paidApiPaused, paidPauseMessage } from "./paidApi.js";
 
 type Photo = { id: string; path: string; url: string };
 type Options = {
@@ -144,7 +145,12 @@ export function registerJourneys(app: Express, options: Options) {
   }
 
   async function doctor() {
-    if (capabilities) return capabilities;
+    if (capabilities) {
+      if (capabilities.mode === "live" && paidApiPaused(root)) {
+        return { ...capabilities, ok: false, errors: [paidPauseMessage] };
+      }
+      return capabilities;
+    }
     const id = `doctor-${crypto.randomBytes(6).toString("hex")}`;
     const request = path.join(jobs, `${id}.json`);
     const status = path.join(jobs, `${id}.state.json`);
@@ -346,6 +352,10 @@ export function registerJourneys(app: Express, options: Options) {
   });
   app.post("/api/journeys/:id/continue", (req, res) => {
     if (!options.authorize(req, res) || !options.rateLimit(req, res)) return;
+    if (paidApiPaused(root) && capabilities?.mode !== "demo") {
+      res.status(503).json({ detail: paidPauseMessage, paid_api_paused: true });
+      return;
+    }
     const id = req.params.id;
     if (!exists(id)) {
       res.status(404).json({ detail: "Journey not found" });

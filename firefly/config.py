@@ -59,7 +59,22 @@ def character(cid: str, data: dict | None = None) -> dict:
     return next(c for c in (data or world())["characters"] if c["id"] == cid)
 
 
+def paid_api_paused() -> bool:
+    return (
+        os.getenv("FIREFLY_PAID_API_PAUSED", "").lower() in {"1", "true"}
+        or (ROOT / "outputs/paid-api-paused.flag").exists()
+    )
+
+
+def require_paid_api() -> None:
+    if paid_api_paused():
+        raise RuntimeError(
+            "Paid API requests are paused locally. Existing books and cached audio remain available."
+        )
+
+
 def key_for(provider: str) -> str:
+    require_paid_api()
     name = (
         "COMPATIBLE_API_KEY"
         if provider == "compatible"
