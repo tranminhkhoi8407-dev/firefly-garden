@@ -22,9 +22,24 @@
     "reserve_per_call_usd": 0.26
   },
   "voice": {
-    "provider": "gateway_tts",
-    "route": "openai",
-    "model": "tts-1-hd",
+    "provider": "edge_tts",
+    "model": "edge-neural",
+    "speed": 0.85,
+    "voices": {
+      "en": "en-US-AnaNeural",
+      "vi": "vi-VN-HoaiMyNeural",
+      "fr-FR": "fr-FR-EloiseNeural",
+      "es-ES": "es-ES-XimenaNeural"
+    },
+    "supporting_voices": {
+      "en": "en-US-AndrewNeural",
+      "vi": "vi-VN-NamMinhNeural",
+      "fr-FR": "fr-FR-HenriNeural",
+      "es-ES": "es-ES-AlvaroNeural"
+    },
+    "usd_per_call_estimate": 0,
+    "reserve_per_call_usd": 0,
+    "min_transcript_similarity": 0,
     "voice_maps": {
       "openai": {
         "marin": "nova",
@@ -45,11 +60,22 @@
         "sage": "Gacrux"
       }
     },
-    "usd_per_million_chars": 36.0,
-    "usd_per_minute": 0,
-    "usd_per_call_estimate": 0.01,
-    "reserve_per_call_usd": 0.05,
-    "min_transcript_similarity": 0
+    "route": "openai"
   },
-  "_choices": "gpt-5.1 writes, translates, repairs and reads the photo (scan/appearance: Part A accuracy); gpt-4.1-mini runs the quality gates (reviews, back-translation, identity checks) at about 1/6 of the price; gpt-image-2.6-sunburst-1k is the image model the 2.5D art direction was tuned for (flat per-call price, so quality high costs the same); speech uses the gateway's own /tts routes (its /v1/audio/speech answers 429 for this key); voice_maps keep narrator, supporting and main character voices distinct."
+  "_choices": "gpt-5.1 writes, translates, repairs and reads the photo (scan/appearance: Part A accuracy); gpt-4.1-mini runs the quality gates (reviews, back-translation, identity checks) at about 1/6 of the price; gpt-image-2.6-sunburst-1k is the image model the 2.5D art direction was tuned for (flat per-call price, so quality high costs the same); speech: see _voice.",
+  "audio_languages": [
+    "en",
+    "vi",
+    "fr-FR",
+    "es-ES"
+  ],
+  "alignment": {
+    "provider": "tts_events",
+    "required": true
+  },
+  "bonuses": {
+    "all_language_audio": true,
+    "word_timing": true
+  },
+  "_voice": "Speech: this gateway's speech routes (/v1/audio/speech, /tts/openai/speech, /tts/google/generations) answered 429/504 for this key on every attempt (2026-12-12, outputs/smoke/report.json), so the toy voice uses free Microsoft Edge neural voices (edge-tts, no key). One fixed toy voice per language at 0.85 speed (-15%), a different voice for the supporting character, and the engine's own WordBoundary events give measured word timing, so FR/ES audio and word timing cost nothing extra. To retry the gateway's own speech route later, set voice.provider to gateway_tts and voice.model to tts-1-hd; voice_maps then map the cast onto that route's voices."
 }

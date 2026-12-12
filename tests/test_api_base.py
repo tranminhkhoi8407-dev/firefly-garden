@@ -190,10 +190,11 @@ def test_model_overlay_applies_to_every_profile(monkeypatch):
     monkeypatch.setenv("FIREFLY_MODELS", "config/models/shopaikey.json")
     for profile in ["default.json", "web.json", "submission-lite.json"]:
         config = load_config(ROOT / "config" / profile)
-        assert config["text"]["model"] == "gpt-5.1" and config["voice"]["provider"] == "gateway_tts"
+        assert config["text"]["model"] == "gpt-5.1" and config["voice"]["provider"] == "edge_tts"
         assert config["image"]["model"] == "gpt-image-2.6-sunburst-1k" and config["image"]["usd_per_image"] == 0.24
         assert config["model_overlay"] == "config/models/shopaikey.json"
-        assert config["languages"] and config["voice"]["voices"]["vi"] == "marin"  # Profile values survive.
+        assert config["languages"] and config["voice"]["sample_rate"] == 24000  # Profile values survive.
+        assert config["voice"]["voices"]["vi"] == "vi-VN-HoaiMyNeural"
     monkeypatch.setenv("FIREFLY_MODELS", "config/models/missing.json")
     with pytest.raises(ValueError, match="missing file"):
         load_config()

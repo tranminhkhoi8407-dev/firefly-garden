@@ -29,8 +29,13 @@ def preflight(config: dict) -> dict:
             os.getenv(k) for k in ["AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION"]
         ):
             errors.append("Set AZURE_SPEECH_KEY and AZURE_SPEECH_REGION")
-        if config["alignment"]["required"] and not importlib.util.find_spec("faster_whisper"):
+        if (config["alignment"]["required"] and config["alignment"]["provider"] == "whisper"
+                and not importlib.util.find_spec("faster_whisper")):
             errors.append("Install alignment extra: pip install -e .[alignment]")
+        if config["voice"]["provider"] == "edge_tts" and not importlib.util.find_spec("edge_tts"):
+            errors.append("Install the free voice: pip install -r requirements.lock (edge-tts)")
+        if config["alignment"]["provider"] == "tts_events" and config["voice"]["provider"] != "edge_tts":
+            errors.append("alignment.provider tts_events needs a voice that reports word boundaries (edge_tts)")
         try:
             ffmpeg_executable()
         except RuntimeError:

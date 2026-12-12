@@ -95,9 +95,12 @@ class VoiceProvider(HTTPProvider):
             metadata = self._speech(text, language, voice, destination)
         elif cfg["provider"] == "gateway_tts":
             metadata = self._gateway_tts(text, language, voice, destination)
+        elif cfg["provider"] == "edge_tts":
+            metadata = self._edge(text, language, voice, destination)
         else:
             raise ProviderError(f"Unknown voice provider {cfg['provider']}")
-        if cfg["speed"] != 1:
+        # Edge applies the reading speed itself (its word boundaries then stay in step with the audio).
+        if cfg["speed"] != 1 and cfg["provider"] != "edge_tts":
             if not ffmpeg_executable():
                 raise RuntimeError("ffmpeg required for controlled reading speed")
             temp = destination.with_name(destination.stem + "-speed.wav")
@@ -400,6 +403,62 @@ class VoiceProvider(HTTPProvider):
                     "verbatim_check": None, "usage": {"characters": len(text), "seconds": round(seconds, 2)}}
         raise AssertionError("unreachable")
 
+    def _edge(self, text: str, language: str, voice: str, destination: Path) -> dict:
+        """Microsoft Edge neural voices through the edge-tts package: free, no key, no paid ledger entry.
+
+        The engine reports a WordBoundary event (offset and duration in 100 ns ticks) for every word it
+        speaks; those measured times are kept in the metadata and become the page word timing. The rate
+        comes from voice.speed (0.85 -> "-15%"), so the boundaries match the saved audio exactly.
+        """
+        import asyncio
+
+        try:
+            import edge_tts
+        except ImportError:
+            raise RuntimeError("Install the free voice: pip install edge-tts (listed in requirements.lock)") from None
+        cfg = self.config["voice"]
+        rate = f"{round((cfg['speed'] - 1) * 100):+d}%"
+        pitch = cfg.get("pitch", {}).get(language, "+0Hz") if isinstance(cfg.get("pitch"), dict) else "+0Hz"
+        words_expected = max(1, len(text.split()))
+
+        async def collect() -> tuple[bytes, list[dict]]:
+            try:
+                talk = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
+            except TypeError:  # edge-tts < 7 always reports word boundaries and has no boundary argument.
+                talk = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
+            audio, words = bytearray(), []
+            async for chunk in talk.stream():
+                if chunk["type"] == "audio":
+                    audio.extend(chunk["data"])
+                elif chunk["type"] == "WordBoundary":
+                    start, end = chunk["offset"] / 1e7, (chunk["offset"] + chunk["duration"]) / 1e7
+                    words.append({"word": chunk["text"], "start": round(start, 3), "end": round(end, 3)})
+            return bytes(audio), words
+
+        last_error = ""
+        for attempt in range(self.config["max_retries"]):
+            try:
+                with self.log.span("tts_api", attempt=attempt + 1, provider="edge_tts", voice=voice,
+                                   language=language, characters=len(text)):
+                    encoded, words = asyncio.run(collect())
+                    raw = decode_to_pcm(encoded)
+                    seconds = len(raw) / (24000 * 2)
+                    if len(raw) < 2 or pcm_rms(raw) < cfg.get("min_rms", 20) or seconds < min(0.3, words_expected * 0.1):
+                        raise ProviderError("tts_api: edge voice returned empty or silent audio")
+            except Exception as exc:  # Network drops, service refusals and silence are all retried.
+                last_error = f"{type(exc).__name__}: {str(exc)[:200]}"
+                self.log.event("tts_api", "retry", attempt=attempt + 1, outcome="free_provider", error=last_error)
+                if attempt + 1 == self.config["max_retries"]:
+                    raise ProviderError(f"tts_api: edge voice failed after {attempt + 1} attempts ({last_error})") from None
+                time.sleep(min(8, 2**attempt))
+                continue
+            write_wav(destination, raw)
+            return {"provider": "edge_tts", "model": "edge-neural", "voice": voice, "rate": rate,
+                    "transcript": None, "transcript_similarity": None, "verbatim_check": None,
+                    "words": words, "timing_source": "tts_word_boundary",
+                    "usage": {"characters": len(text), "seconds": round(seconds, 2)}}
+        raise AssertionError("unreachable")
+
     def _azure(self, text: str, language: str, voice: str, destination: Path) -> dict:
         region = os.getenv("AZURE_SPEECH_REGION", "")
         if not region or not all(c.isalnum() or c == "-" for c in region):
@@ -449,6 +508,15 @@ class Aligner:
         return self.model
 
     def measure(self, path: Path, language: str, expected_text: str | None = None) -> list[dict]:
+        if self.config["provider"] == "tts_events":
+            # Word boundaries the speech engine reported while making this exact clip (saved next to it).
+            metadata = path.with_suffix(".json")
+            if not metadata.exists():
+                raise ValueError("No engine word boundaries saved for this audio file")
+            words = json.loads(metadata.read_text(encoding="utf-8")).get("words")
+            if not words:
+                raise ValueError("The speech engine reported no word boundaries")
+            return words
         if self.config["provider"] != "whisper":
             return []
         self.prepare()
@@ -639,7 +707,9 @@ def build_audio(
                             recovered = True
             coverage = len(expected & timed.keys()) / max(1, len(expected))
             timing_source = "unavailable"
-            if timed:
+            if timed and alignment_config.get("provider") == "tts_events":
+                timing_source = "tts_word_boundary"
+            elif timed:
                 timing_source = "whisper_segment_and_page" if recovered else "whisper_measured"
             out.pages.append(
                 AudioPage(
