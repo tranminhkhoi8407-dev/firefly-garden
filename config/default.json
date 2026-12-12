@@ -28,7 +28,7 @@
     "sample_rate": 24000,
     "voices": {
       "en": "marin",
-      "vi": "sage",
+      "vi": "marin",
       "fr-FR": "marin",
       "es-ES": "marin"
     },

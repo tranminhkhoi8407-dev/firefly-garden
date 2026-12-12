@@ -1,5 +1,6 @@
 # AI tools declaration
 
+- Anthropic Claude (claude.ai): review of the repository against the brief, and on 2026-12-12 implementation help for the pipeline hardening (preflight before paid calls, bonus-failure handling, slogan/route rules, translation few-shot examples, TTS transcript/silence/duration checks, YOLO detection rules, the `firefly character` pair command, `scripts/rebuild_library.py` and the README quickstart). The candidate reviews and must be able to explain this code.
 - OpenAI ChatGPT / Codex: requirements analysis, implementation assistance, debugging, tests, copy and documentation. Repository commits identify AI-assisted work. The candidate must review and be able to explain the code.
 - Built-in OpenAI image generation: original static product artwork (not evidence of the runtime image API). Prompts and asset provenance are retained in `docs/ART.md`.
 - Configured OpenAI Responses API: live species/color analysis, outline, story, review, repair, translation and back-translation. Exact model and usage retained per run.

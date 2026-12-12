@@ -1,3 +1,5 @@
+> **Archived record.** This page describes an earlier state of the project and is kept for history only. The current setup and run instructions are in the [README Quickstart](../README.md#quickstart-the-one-command-pipeline); current measured results are in [RESULTS.md](RESULTS.md).
+
 # Requirements Traceability Matrix (`docs/REQUIREMENTS.md`)
 
 Verification date: **2026-12-11**. Status distinctions follow `AGENTS.md`: **Demo verified** (fixture/preview), **Implemented (unverified live)** (code/contract exists, live API key not present), or **Upstream Python pipeline** (exists in upstream repo; not executed in Node-only preview container).

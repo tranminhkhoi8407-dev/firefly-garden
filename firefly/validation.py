@@ -75,8 +75,21 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
         issues.append(issue("segment_ids", 0, "Segment IDs must be globally unique"))
     for cid in allowed_ids:
         slogan = chars[cid]["locales"][language]["slogan"]
-        if not any(s.speaker == cid and slogan in s.text for p in story.pages for s in p.segments):
+        spoken = sum(s.speaker == cid and slogan in s.text for p in story.pages for s in p.segments)
+        if not spoken:
             issues.append(issue("slogan", 0, f"{cid} must say exact canonical slogan in its own dialogue"))
+        elif spoken > 1:
+            issues.append(
+                issue("slogan_repeated", 0, f"{cid} says the slogan {spoken} times; keep exactly one line")
+            )
+        if any(s.speaker == "narrator" and slogan in s.text for p in story.pages for s in p.segments):
+            issues.append(
+                issue(
+                    "slogan_in_narration",
+                    0,
+                    f"Narration repeats {cid}'s slogan; keep it only in {cid}'s own dialogue segment",
+                )
+            )
         if not any(cid in p.skill_used_by for p in story.pages):
             issues.append(
                 issue("skill", 0, f"{cid} has no marked skill use; semantic review must check prose")
@@ -143,7 +156,8 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
                         "accurate_consistent",
                     )
                 )
-        if language == "fr-FR" and re.search(r"\S[!?;:]", page.text):
+        # "?!" is one punctuation group; only the first mark needs the space.
+        if language == "fr-FR" and re.search(r"[^\s!?][!?;:]", page.text):
             issues.append(
                 issue("punctuation", n, "French punctuation needs a preceding space", "accurate_consistent")
             )

@@ -22,8 +22,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-import cv2
-import numpy as np
+# cv2/numpy are imported where needed so the detection rules can be unit-tested without them.
 
 ALLOWED_SPECIES = {"rabbit", "cat", "dog", "duck", "turtle"}
 ALLOWED_COLORS = ["white", "black", "brown", "orange", "yellow"]
@@ -54,11 +53,55 @@ LABEL_NORMALIZATION = {
     "duckling": "duck",
     "turtle": "turtle",
     "tortoise": "turtle",
+    "sea turtle": "turtle",
 }
 
+# Open Images V7 also predicts parent classes. They overlap the real subject and must not win.
+GENERIC_PARENT_LABELS = {
+    "animal", "mammal", "carnivore", "reptile", "vertebrate", "invertebrate", "marine mammal", "pet",
+}
+# A generic "bird" box is only a duck candidate; the vision review must confirm it.
+DUCK_CANDIDATE_LABELS = {"bird"}
+NON_ANIMAL_LABELS = {"person", "man", "woman", "boy", "girl", "human face", "human head", "human hand"}
 
-def classify_dominant_color(bgr_crop: np.ndarray) -> tuple[str, bool]:
+
+def choose_detection(detections: list[dict]) -> tuple[dict | None, str | None]:
+    """Pick the subject from YOLO detections: [{label, conf, area_ratio, box}].
+
+    Returns (detection, species) where species is a supported label, or None for unknown.
+    Supported species compete first; an unsupported animal that clearly dominates them still
+    yields unknown, so a horse with a faint false "dog" box is not forced into the list.
+    """
+
+    def dominance(d):
+        return d["conf"] * (0.65 + 0.35 * min(1.0, d["area_ratio"] * 2.5))
+
+    usable = [d for d in detections if d["label"] not in GENERIC_PARENT_LABELS]
+    targets = [d for d in usable if d["label"] in LABEL_NORMALIZATION]
+    others = [
+        d for d in usable
+        if d["label"] not in LABEL_NORMALIZATION
+        and d["label"] not in DUCK_CANDIDATE_LABELS
+        and d["label"] not in NON_ANIMAL_LABELS
+    ]
+    best_other = max(others, key=dominance, default=None)
+    if targets:
+        best = max(targets, key=dominance)
+        if best_other and dominance(best_other) > 1.5 * dominance(best):
+            return best_other, None
+        return best, LABEL_NORMALIZATION[best["label"]]
+    birds = [d for d in usable if d["label"] in DUCK_CANDIDATE_LABELS]
+    if birds and not (best_other and dominance(best_other) > dominance(max(birds, key=dominance))):
+        return max(birds, key=dominance), "duck"
+    if best_other:
+        return best_other, None
+    return max(usable, key=dominance, default=None), None
+
+
+def classify_dominant_color(bgr_crop) -> tuple[str, bool]:
     """Classify dominant coat/plumage/shell color into the 5 allowed palette labels."""
+    import cv2
+
     if bgr_crop.size == 0:
         return "brown", True
 
@@ -100,6 +143,8 @@ def scan_single_image(
     image_path: Path,
     conf_threshold: float = 0.28,
 ) -> dict[str, Any]:
+    import cv2
+
     img = cv2.imread(str(image_path))
     if img is None:
         raise FileNotFoundError(f"Cannot read image: {image_path}")
@@ -119,33 +164,30 @@ def scan_single_image(
             "reason": "No target animal detected above confidence threshold.",
         }
 
-    best = None
-    best_score = -1.0
+    detections = []
     for b in boxes:
         cls_id = int(b.cls[0].item())
-        raw_label = str(names.get(cls_id, "unknown")).lower().strip()
-        conf = float(b.conf[0].item())
         x1, y1, x2, y2 = [float(v) for v in b.xyxy[0].tolist()]
-        area_ratio = max(0.01, ((x2 - x1) * (y2 - y1)) / max(1, img_w * img_h))
-        # Prioritize foreground dominant subject (area * confidence)
-        dominance = conf * (0.65 + 0.35 * min(1.0, area_ratio * 2.5))
-        if dominance > best_score:
-            best_score = dominance
-            best = (raw_label, conf, (x1, y1, x2, y2))
-
-    assert best is not None
-    raw_label, conf, (x1, y1, x2, y2) = best
-    norm_species = LABEL_NORMALIZATION.get(raw_label, "unknown")
-
-    if norm_species not in ALLOWED_SPECIES:
+        detections.append(
+            {
+                "label": str(names.get(cls_id, "unknown")).lower().strip(),
+                "conf": float(b.conf[0].item()),
+                "area_ratio": max(0.01, ((x2 - x1) * (y2 - y1)) / max(1, img_w * img_h)),
+                "box": (x1, y1, x2, y2),
+            }
+        )
+    chosen, norm_species = choose_detection(detections)
+    if chosen is None or norm_species is None:
+        label = chosen["label"] if chosen else "nothing usable"
         return {
             "species": "unknown",
             "color": None,
-            "confidence": round(conf, 4),
+            "confidence": round(chosen["conf"], 4) if chosen else 0.0,
             "ambiguous_color": False,
             "bbox": [],
-            "reason": f"Detected '{raw_label}', which is outside the 5 supported garden species.",
+            "reason": f"Detected '{label}', which is outside the 5 supported garden species.",
         }
+    raw_label, conf, (x1, y1, x2, y2) = chosen["label"], chosen["conf"], chosen["box"]
 
     ix1, iy1 = max(0, int(x1)), max(0, int(y1))
     ix2, iy2 = min(img_w, int(x2)), min(img_h, int(y2))
@@ -165,7 +207,8 @@ def scan_single_image(
         "confidence": round(conf, 4),
         "ambiguous_color": ambiguous,
         "bbox": norm_bbox,
-        "reason": f"YOLO detected '{raw_label}' (conf={conf:.2f}) with dominant {color} coat/shell.",
+        "reason": f"YOLO detected '{raw_label}' (conf={conf:.2f}) with dominant {color} coat/shell"
+        + ("; generic bird box, duck needs vision confirmation." if raw_label in DUCK_CANDIDATE_LABELS else "."),
     }
 
 

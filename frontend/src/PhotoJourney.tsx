@@ -33,7 +33,21 @@ type Journey = {
   error?: string;
   scan?: { species: string; color: string };
 };
-type Capability = { ok: boolean; mode: string; errors: string[] };
+/** Clear sample photos, one per species; focus/zoom keep the animal centred in a square card. */
+const SAMPLE_PHOTOS: {
+  id: string;
+  species: "rabbit" | "cat" | "dog" | "duck" | "turtle";
+  focus: string;
+  zoom?: number;
+}[] = [
+  { id: "rabbit-brown", species: "rabbit", focus: "50% 50%" },
+  { id: "cat-black", species: "cat", focus: "50% 40%" },
+  { id: "dog-brown", species: "dog", focus: "50% 40%" },
+  { id: "duck-yellow", species: "duck", focus: "40% 60%" },
+  { id: "turtle-brown", species: "turtle", focus: "30% 67%", zoom: 2.2 },
+];
+/** An animal outside the five species, to try the "unknown" answer. */
+const OTHER_SAMPLE = "unknown-horse";
 type Props = {
   opening?: boolean;
   openError?: string;
@@ -71,9 +85,8 @@ export default function PhotoJourney(p: Props) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [networkError, setNetworkError] = useState(false);
-  const [adult, setAdult] = useState(false);
-  const [capability, setCapability] = useState<Capability | null>(null);
-  const [token, setToken] = useState("");
+  // Only for servers that set FIREFLY_ADMIN_TOKEN; stored by an adult, never shown to the child.
+  const token = stored<string>("firefly-admin-token", "");
   const [resumeId, setResumeId] = useState(() =>
     stored<string>(savedJourneyKey, ""),
   );
@@ -251,21 +264,12 @@ export default function PhotoJourney(p: Props) {
     [],
   );
 
-  useEffect(() => {
-    if (!adult) return;
-    const controller = new AbortController();
-    void request<Capability>(
-      "/api/journeys/capabilities",
-      undefined,
-      controller.signal,
-    )
-      .then(setCapability)
-      .catch(() => {
-        if (!controller.signal.aborted)
-          setCapability({ ok: false, mode: "live", errors: [c.requestFailed] });
-      });
-    return () => controller.abort();
-  }, [adult, c.requestFailed]);
+  function pickSample(photo: Photo) {
+    setSelectedFile(null);
+    setPreview("");
+    setSelectedSample(photo);
+    setError("");
+  }
 
   function chooseFile(file?: File) {
     if (!file) return;
@@ -770,17 +774,20 @@ export default function PhotoJourney(p: Props) {
                 void create();
               }}
             >
-              <label htmlFor="child-name">{c.childName}</label>
-              <input
-                id="child-name"
-                required
-                maxLength={28}
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-                placeholder={c.nameHint}
-                autoComplete="given-name"
-              />
-              <fieldset className="entry-age">
+              <div className="entry-identity">
+                <div className="entry-name">
+                  <label htmlFor="child-name">{c.childName}</label>
+                  <input
+                    id="child-name"
+                    required
+                    maxLength={28}
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                    placeholder={c.nameHint}
+                    autoComplete="given-name"
+                  />
+                </div>
+                <fieldset className="entry-age">
                 <legend>{c.age}</legend>
                 <div>
                   {([5, 6, 7] as const).map((value) => (
@@ -794,7 +801,8 @@ export default function PhotoJourney(p: Props) {
                     </button>
                   ))}
                 </div>
-              </fieldset>
+                </fieldset>
+              </div>
               <div
                 className={`entry-upload ${preview || selectedSample ? "selected" : ""}`}
                 onDragOver={(e) => e.preventDefault()}
@@ -829,6 +837,59 @@ export default function PhotoJourney(p: Props) {
                   <Camera size={16} />
                   {c.camera}
                 </button>
+                <div className="entry-samples">
+                  <p>{c.samples}</p>
+                  <div className="entry-sample-grid">
+                    {SAMPLE_PHOTOS.map((sample) => {
+                      const photo = p.photos.find((x) => x.id === sample.id);
+                      if (!photo) return null;
+                      const pressed = selectedSample?.id === photo.id;
+                      return (
+                        <button
+                          type="button"
+                          key={photo.id}
+                          aria-pressed={pressed}
+                          aria-label={c.sampleLabels[sample.species]}
+                          onClick={() => pickSample(photo)}
+                        >
+                          <span className="entry-sample-frame">
+                            <img
+                              src={photo.url}
+                              alt=""
+                              loading="lazy"
+                              style={{
+                                objectPosition: sample.focus,
+                                transformOrigin: sample.focus,
+                                transform: sample.zoom
+                                  ? `scale(${sample.zoom})`
+                                  : undefined,
+                              }}
+                            />
+                            {pressed && (
+                              <span className="entry-sample-check">
+                                <Check size={14} strokeWidth={3} />
+                              </span>
+                            )}
+                          </span>
+                          <span>{c.sampleLabels[sample.species]}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {p.photos.some((x) => x.id === OTHER_SAMPLE) && (
+                    <button
+                      type="button"
+                      className="entry-sample-other"
+                      aria-pressed={selectedSample?.id === OTHER_SAMPLE}
+                      onClick={() => {
+                        const other = p.photos.find((x) => x.id === OTHER_SAMPLE);
+                        if (other) pickSample(other);
+                      }}
+                    >
+                      {c.sampleNote}
+                    </button>
+                  )}
+                </div>
               </div>
               <input
                 ref={fileInput}
@@ -862,50 +923,17 @@ export default function PhotoJourney(p: Props) {
                   {c.readAgain}
                 </button>
               )}
+              {resumeId && resumeAvailable && (
+                <button
+                  className="entry-resume"
+                  disabled={busy}
+                  onClick={() => void resume()}
+                >
+                  <BookOpen size={17} />
+                  {c.resume}
+                </button>
+              )}
             </div>
-            {resumeId && resumeAvailable && (
-              <button
-                className="entry-resume"
-                disabled={busy}
-                onClick={() => void resume()}
-              >
-                <BookOpen size={17} />
-                {c.resume}
-              </button>
-            )}
-            <details className="entry-samples">
-              <summary>{c.samples}</summary>
-              <p>{c.sampleNote}</p>
-              <div>
-                {p.photos
-                  .filter((photo) =>
-                    [
-                      "rabbit-white",
-                      "cat-orange",
-                      "dog-brown",
-                      "duck-yellow",
-                      "turtle-brown",
-                      "unknown-horse",
-                    ].includes(photo.id),
-                  )
-                  .map((photo) => (
-                    <button
-                      type="button"
-                      key={photo.id}
-                      aria-pressed={selectedSample?.id === photo.id}
-                      aria-label={photo.id}
-                      onClick={() => {
-                        setSelectedFile(null);
-                        setPreview("");
-                        setSelectedSample(photo);
-                        setError("");
-                      }}
-                    >
-                      <img src={photo.url} alt={photo.id} loading="lazy" />
-                    </button>
-                  ))}
-              </div>
-            </details>
           </>
         )}
         {p.opening && (
@@ -927,8 +955,8 @@ export default function PhotoJourney(p: Props) {
               <X size={18} />
             </button>
             {error === c.setup && (
-              <button type="button" onClick={() => setAdult(true)}>
-                {c.adult}
+              <button type="button" onClick={p.onDemo}>
+                {c.demo}
               </button>
             )}
             {p.openError && p.onRetryOpen && (
@@ -937,47 +965,6 @@ export default function PhotoJourney(p: Props) {
               </button>
             )}
           </div>
-        )}
-        <footer className="entry-footer">
-          <button aria-expanded={adult} onClick={() => setAdult(!adult)}>
-            {c.adult}
-          </button>
-        </footer>
-        {adult && (
-          <section className="entry-adult" aria-label={c.adultTitle}>
-            <h2>{c.adultTitle}</h2>
-            <p>{c.adultLead}</p>
-            <p>{c.setupCommand}</p>
-            <code>python scripts/setup_worker.py</code>
-            {capability ? (
-              capability.ok ? (
-                <p>{capability.mode === "demo" ? c.demoMode : c.adultReady}</p>
-              ) : (
-                <ul>
-                  {capability.errors.map((issue) => (
-                    <li key={issue}>{issue}</li>
-                  ))}
-                </ul>
-              )
-            ) : (
-              <p>{c.loading}</p>
-            )}
-            <label htmlFor="entry-token">{c.token}</label>
-            <input
-              id="entry-token"
-              type="password"
-              autoComplete="off"
-              value={token}
-              onChange={(e) => setToken(e.target.value)}
-            />
-            <a href="/voice-studio.html">{c.studio}</a>
-            {journey?.error && (
-              <details>
-                <summary>{c.diagnostics}</summary>
-                <p>{journey.error}</p>
-              </details>
-            )}
-          </section>
         )}
       </section>
       {cameraOpen && (

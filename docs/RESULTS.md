@@ -1,5 +1,7 @@
 # Results and reproducibility
 
+> **Which pipeline produced these numbers.** The live scan table used the vision-API scan, the method of the current default profile (`config/submission-lite.json`), which now adds a second appearance review of the photo. The three complete books were generated on 2026-12-11 with earlier story and art prompts (flat watercolor portraits, older slogan rules); `scripts/rebuild_library.py` regenerates them with the current photo-faithful 2.5D pipeline. Update this page after that run.
+
 Latest verification: **2026-12-11, Asia/Bangkok**. Environment: Windows x64, Python 3.12, and Node/Vite with committed dependency lockfiles.
 
 ## What has actually run

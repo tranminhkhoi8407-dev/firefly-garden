@@ -157,6 +157,7 @@ class AudioPage(StrictModel):
     words: list[WordTiming]
     timing_source: str
     alignment_coverage: float
+    transcript_similarity: float | None = None
     valid: bool
 
 

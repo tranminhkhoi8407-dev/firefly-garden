@@ -32,10 +32,17 @@ def export_book(source: Path, destination: Path, result: dict):
     assert len(actual_pages) == len(audio.pages), source
 
     # Keep the working manifests and WAV hashes in the original output directory.
-    prefixes = {"stories", "illustrations"}
+    prefixes = {"stories", "illustrations", "cast"}
     files = {
         "input.jpg",
         "scan.json",
+        "scan-raw.json",
+        "scan-refined.json",
+        "appearance.json",
+        "character-warning.json",
+        "scene-plan.json",
+        "world.used.json",
+        "result.json",
         "character.png",
         "character.prompt.txt",
         "character-meta.json",
@@ -67,8 +74,11 @@ def export_book(source: Path, destination: Path, result: dict):
                 review.with_name(evidence.get("version", f"version-{n}.json")),
             ):
                 files.add(related.relative_to(source).as_posix())
+    files.update(path.name for path in source.glob("*-failure.json"))
     for path in source.rglob("*"):
         relative = path.relative_to(source)
+        if "attempts" in relative.parts:
+            continue  # Rejected drafts stay in the working output folder.
         if path.is_file() and (relative.as_posix() in files or relative.parts[0] in prefixes):
             output = destination / relative
             output.parent.mkdir(parents=True, exist_ok=True)

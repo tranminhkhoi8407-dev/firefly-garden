@@ -1,3 +1,5 @@
+> **Archived record.** This page describes an earlier state of the project and is kept for history only. The current setup and run instructions are in the [README Quickstart](../README.md#quickstart-the-one-command-pipeline); current measured results are in [RESULTS.md](RESULTS.md).
+
 # Implementation and evidence status
 
 Historical 2026-12-09 record below. The restored Node/Python flow, current checks and authorized live pilot are recorded in [FLOW-REBUILD.md](FLOW-REBUILD.md); earlier missing-key and zero-paid statements below describe their original date only.

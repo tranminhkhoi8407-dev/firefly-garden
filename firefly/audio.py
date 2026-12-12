@@ -7,9 +7,12 @@ import subprocess
 import time
 import wave
 from pathlib import Path
+from urllib.parse import urlsplit
 from xml.sax.saxutils import escape
 
-from .config import ROOT, key_for, require_paid_api
+import httpx
+
+from .config import ROOT, key_for, openai_base_url, openai_realtime_url, require_paid_api
 from .media import ffmpeg_executable
 from .models import AudioManifest, AudioPage, Story, WordTiming
 from .pronunciation import map_measured_words, prepare
@@ -35,8 +38,50 @@ def write_wav(path: Path, raw: bytes, sample_rate: int = 24000):
         f.writeframes(raw)
 
 
+OPENAI_VOICE_PROVIDERS = {"openai_realtime", "openai_tts", "gateway_tts"}
+
+
+def decode_to_pcm(data: bytes) -> bytes:
+    """Any container ffmpeg reads (wav, mp3, ...) -> 24 kHz mono 16-bit PCM; empty bytes if undecodable."""
+    import tempfile
+
+    if not data:
+        return b""
+    with tempfile.TemporaryDirectory() as tmp:
+        source = Path(tmp) / "speech.bin"
+        source.write_bytes(data)
+        done = subprocess.run(
+            [ffmpeg_executable(), "-v", "error", "-i", str(source), "-ac", "1", "-ar", "24000", "-f", "s16le", "-"],
+            capture_output=True,
+        )
+    return done.stdout if done.returncode == 0 else b""
+
+
 class IncompleteSpeech(ProviderError):
     pass
+
+
+def pcm_rms(raw: bytes) -> float:
+    """Root mean square of 16-bit mono PCM; near zero means a silent file."""
+    from array import array
+
+    samples = array("h")
+    samples.frombytes(raw[: len(raw) - len(raw) % 2])
+    if not samples:
+        return 0.0
+    step = max(1, len(samples) // 48000)  # A sparse sample is enough to detect silence.
+    picked = samples[::step]
+    return (sum(v * v for v in picked) / len(picked)) ** 0.5
+
+
+def transcript_similarity(expected: str, transcript: str) -> float:
+    """Character-level similarity after removing case, accents and punctuation."""
+    from difflib import SequenceMatcher
+
+    from .pronunciation import normalize
+
+    a, b = normalize(expected), normalize(transcript)
+    return SequenceMatcher(None, a, b, autojunk=False).ratio() if a and b else 0.0
 
 
 class VoiceProvider(HTTPProvider):
@@ -46,6 +91,10 @@ class VoiceProvider(HTTPProvider):
             metadata = self._azure(text, language, voice, destination)
         elif cfg["provider"] == "openai_realtime":
             metadata = self._realtime(text, language, voice, destination)
+        elif cfg["provider"] == "openai_tts":
+            metadata = self._speech(text, language, voice, destination)
+        elif cfg["provider"] == "gateway_tts":
+            metadata = self._gateway_tts(text, language, voice, destination)
         else:
             raise ProviderError(f"Unknown voice provider {cfg['provider']}")
         if cfg["speed"] != 1:
@@ -90,7 +139,7 @@ class VoiceProvider(HTTPProvider):
             try:
                 with self.log.span("tts_api", language=language, voice=voice, attempt=attempt + 1):
                     with connect(
-                        "wss://api.openai.com/v1/realtime?model=" + cfg["model"],
+                        openai_realtime_url(cfg["model"]),
                         additional_headers={"Authorization": f"Bearer {key}"},
                         open_timeout=30,
                         max_size=8 * 1024 * 1024,
@@ -192,19 +241,163 @@ class VoiceProvider(HTTPProvider):
                                 break
                         else:
                             raise TimeoutError("TTS deadline")
+                    last_attempt = attempt + 1 == self.config["max_retries"]
+                    if len(raw) < 2 or len(raw) % 2:
+                        raise ValueError("Empty or invalid PCM audio")
+                    if pcm_rms(bytes(raw)) < cfg.get("min_rms", 20):
+                        self.log.event("tts_api", "silent_audio", language=language, attempt=attempt + 1)
+                        raise IncompleteSpeech("TTS returned silent audio")
+                    # A conversational voice model can add or drop words: compare what it said.
+                    similarity = transcript_similarity(text, transcript) if transcript else None
+                    verbatim = similarity is None or similarity >= cfg.get("min_transcript_similarity", 0.8)
+                    if not verbatim:
+                        self.log.event(
+                            "tts_api",
+                            "transcript_mismatch",
+                            language=language,
+                            attempt=attempt + 1,
+                            similarity=round(similarity, 3),
+                        )
+                        if not last_attempt:
+                            raise IncompleteSpeech("TTS transcript differs from the supplied text")
                     write_wav(destination, bytes(raw))
                     return {
                         "provider": "openai_realtime",
                         "model": cfg["model"],
                         "voice": voice,
                         "transcript": transcript,
+                        "transcript_similarity": similarity,
+                        "verbatim_check": "passed" if verbatim else "failed_after_retries",
                         "usage": usage,
                     }
-            except (TimeoutError, OSError, ConnectionClosed, InvalidStatus, IncompleteSpeech):
+            except InvalidStatus as exc:
+                status = exc.response.status_code
+                self.log.event("tts_api", "http", status=status, host=urlsplit(openai_realtime_url(cfg["model"])).hostname)
+                if status in {400, 401, 403, 404}:
+                    # Handshake refused before any audio: nothing billed, and retrying cannot fix a key/model.
+                    self.budget.settle(receipt, 0)
+                    raise ProviderError(
+                        f"tts_api: realtime handshake HTTP {status} (check key, base URL and model access)"
+                    ) from None
                 self.log.event("tts_api", "retry", attempt=attempt + 1, language=language)
                 if attempt + 1 == self.config["max_retries"]:
                     raise ProviderError("TTS transport retries exhausted") from None
                 time.sleep(min(8, 2**attempt))
+            except (TimeoutError, OSError, ConnectionClosed, IncompleteSpeech):
+                self.log.event("tts_api", "retry", attempt=attempt + 1, language=language)
+                if attempt + 1 == self.config["max_retries"]:
+                    raise ProviderError("TTS transport retries exhausted") from None
+                time.sleep(min(8, 2**attempt))
+        raise AssertionError("unreachable")
+
+    def _speech(self, text: str, language: str, voice: str, destination: Path) -> dict:
+        """OpenAI-compatible /audio/speech (e.g. gpt-4o-mini-tts) for gateways without the Realtime API.
+
+        Same narrator prompt and voices as the realtime path; the audio is normalised to 24 kHz mono PCM
+        whatever container the gateway returns. A speech model reads the input text itself, so there is
+        no transcript to compare (verbatim_check stays None); silence is still rejected and retried.
+        """
+        import tempfile
+
+        key = key_for("openai")
+        cfg = self.config["voice"]
+        instruction = prompt("voice", language=language)
+        if cfg.get("delivery"):
+            instruction += "\nPerformance direction (do not read it aloud): " + cfg["delivery"]
+        payload = {"model": cfg["model"], "voice": voice, "input": text, "response_format": "wav"}
+        if cfg.get("instructions", True):
+            payload["instructions"] = instruction
+        words = max(1, len(text.split()))
+        for attempt in range(self.config["max_retries"]):
+            response, receipt = self.request(
+                "POST",
+                f"{openai_base_url()}/audio/speech",
+                step="tts_api",
+                reserve=cfg["reserve_per_call_usd"],
+                headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                json=payload,
+            )
+            if "json" in response.headers.get("content-type", ""):
+                self.budget.settle(receipt, 0)
+                raise ProviderError("tts_api: the gateway returned JSON instead of audio; check the speech model")
+            with tempfile.TemporaryDirectory() as tmp:
+                source = Path(tmp) / "speech.bin"
+                source.write_bytes(response.content)
+                done = subprocess.run(
+                    [ffmpeg_executable(), "-v", "error", "-i", str(source), "-ac", "1", "-ar", "24000",
+                     "-f", "s16le", "-"],
+                    capture_output=True,
+                )
+            raw = done.stdout if done.returncode == 0 else b""
+            seconds = len(raw) / (24000 * 2)
+            # Speech responses carry no usage: estimate from the configured per-minute output price.
+            cost = (len(text) / 4 * cfg.get("text_input_per_million", 0) / 1e6
+                    + seconds / 60 * cfg.get("usd_per_minute", 0.015)) if raw else 0
+            self.budget.settle(receipt, cost)
+            if len(raw) < 2:
+                raise ProviderError("tts_api: response was not decodable audio")
+            if pcm_rms(raw) < cfg.get("min_rms", 20) or seconds < min(0.3, words * 0.1):
+                self.log.event("tts_api", "silent_audio", language=language, attempt=attempt + 1)
+                if attempt + 1 == self.config["max_retries"]:
+                    raise ProviderError("tts_api: speech stayed silent after retries")
+                continue
+            write_wav(destination, raw)
+            return {"provider": "openai_tts", "model": cfg["model"], "voice": voice, "transcript": None,
+                    "transcript_similarity": None, "verbatim_check": None,
+                    "usage": {"characters": len(text), "seconds": round(seconds, 2)}}
+        raise AssertionError("unreachable")
+
+    def _gateway_tts(self, text: str, language: str, voice: str, destination: Path) -> dict:
+        """A gateway's own speech routes (ShopAIKey: /tts/openai/speech, /tts/google/generations).
+
+        They answer with JSON holding a link to the stored audio, not audio bytes. Voices are mapped
+        through voice.voice_map (e.g. marin -> nova) because these routes offer a different voice set;
+        each character keeps a distinct voice. Silence is rejected and retried, as on the other paths.
+        """
+        cfg = self.config["voice"]
+        key = key_for("openai")
+        root = openai_base_url().removesuffix("/v1")
+        route = cfg.get("route", "openai")
+        spoken = (cfg.get("voice_maps", {}).get(route) or cfg.get("voice_map", {})).get(voice, voice)
+        if route == "google":
+            url, payload = f"{root}/tts/google/generations", {"text": text, "model": cfg["model"], "voice": spoken}
+        else:
+            url = f"{root}/tts/openai/speech"
+            payload = {"input": text, "model": cfg["model"], "voice": spoken, "response_format": "wav"}
+            if cfg.get("instructions"):
+                payload["instructions"] = prompt("voice", language=language)
+        words = max(1, len(text.split()))
+        for attempt in range(self.config["max_retries"]):
+            response, receipt = self.request(
+                "POST", url, step="tts_api", reserve=cfg["reserve_per_call_usd"],
+                headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"}, json=payload,
+            )
+            try:
+                link = str(response.json().get("url", ""))
+            except ValueError:
+                link = ""
+            if not link.startswith("https://"):
+                self.budget.settle(receipt, 0)
+                raise ProviderError("tts_api: the gateway did not return an audio link")
+            # The stored file is public by link; fetch it without our API key.
+            with httpx.Client(timeout=self.config["timeout_seconds"], follow_redirects=True) as client:
+                fetched = client.get(link)
+            raw = decode_to_pcm(fetched.content) if not fetched.is_error else b""
+            seconds = len(raw) / (24000 * 2)
+            cost = (len(text) * cfg.get("usd_per_million_chars", 0) / 1e6
+                    + seconds / 60 * cfg.get("usd_per_minute", 0)) if raw else 0
+            self.budget.settle(receipt, cost)
+            if len(raw) < 2:
+                raise ProviderError(f"tts_api: audio link was not decodable audio (HTTP {fetched.status_code})")
+            if pcm_rms(raw) < cfg.get("min_rms", 20) or seconds < min(0.3, words * 0.1):
+                self.log.event("tts_api", "silent_audio", language=language, attempt=attempt + 1)
+                if attempt + 1 == self.config["max_retries"]:
+                    raise ProviderError("tts_api: speech stayed silent after retries")
+                continue
+            write_wav(destination, raw)
+            return {"provider": "gateway_tts", "route": cfg.get("route", "openai"), "model": cfg["model"],
+                    "voice": spoken, "requested_voice": voice, "transcript": None, "transcript_similarity": None,
+                    "verbatim_check": None, "usage": {"characters": len(text), "seconds": round(seconds, 2)}}
         raise AssertionError("unreachable")
 
     def _azure(self, text: str, language: str, voice: str, destination: Path) -> dict:
@@ -323,11 +516,11 @@ def build_audio(
     page_aligners = [aligner]
     if fallback_model := alignment_config.get("fallback_model"):
         page_aligners.append(Aligner({**alignment_config, "model": fallback_model}))
-    native_cast = voice_cfg["provider"] == "openai_realtime" and config["bonuses"]["character_voices"]
+    native_cast = voice_cfg["provider"] in OPENAI_VOICE_PROVIDERS and config["bonuses"]["character_voices"]
     for language in config["audio_languages"]:
         story = stories[language]
         for page in story.pages:
-            chunks, timings, spoken_parts, voices = [], [], [], []
+            chunks, timings, spoken_parts, voices, similarities = [], [], [], [], []
             offset, index_offset = 0.0, 0
             segment_windows = {}
             for segment in page.segments:
@@ -372,14 +565,22 @@ def build_audio(
                     )
                 duration = wav_duration(cached)
                 count = len(spoken.tokens)
-                if not max(0.25, count * 0.12) <= duration <= max(12, count * 3.5 + 5):
+                low, high = plausible_duration(count, voice_cfg)
+                if not low <= duration <= high:
                     raise ValueError(
-                        f"Implausible speech duration: {language}, page {page.number}, segment {segment.id}"
+                        f"Implausible speech duration {duration:.1f}s for {count} words "
+                        f"(expected {low:.1f}-{high:.1f}s): {language}, page {page.number}, segment {segment.id}"
                     )
                 with wave.open(str(cached), "rb") as f:
                     if f.getframerate() != 24000:
                         raise ValueError("Expected 24kHz audio")
-                    chunks.append(f.readframes(f.getnframes()))
+                    frames = f.readframes(f.getnframes())
+                if pcm_rms(frames) < voice_cfg.get("min_rms", 20):
+                    raise ValueError(f"Silent speech file: {language}, page {page.number}, segment {segment.id}")
+                chunks.append(frames)
+                similarities.append(
+                    json.loads(metadata_file.read_text(encoding="utf-8")).get("transcript_similarity")
+                )
                 if config["bonuses"]["word_timing"]:
                     alignment_file = cache / (cache_key + "-" + segment_alignment_key + "-alignment.json")
                     try:
@@ -452,7 +653,21 @@ def build_audio(
                     words=[WordTiming(**timed[i]) for i in sorted(timed)],
                     timing_source=timing_source,
                     alignment_coverage=coverage,
+                    transcript_similarity=min(
+                        (v for v in similarities if v is not None), default=None
+                    ),
                     valid=True,
                 )
             )
     return out
+
+
+def plausible_duration(words: int, voice_cfg: dict) -> tuple[float, float]:
+    """Seconds a page segment may take at a child-friendly pace.
+
+    The words-per-minute window is wide enough for Vietnamese syllables and a slowed voice, but
+    rejects a truncated reading or a voice that keeps talking far beyond the supplied text.
+    """
+    fastest = voice_cfg.get("max_wpm", 330)
+    slowest = voice_cfg.get("min_wpm", 50)
+    return max(0.3, words * 60 / fastest), words * 60 / slowest + 2.0

@@ -16,6 +16,9 @@ const ROOT = __dirname;
 dotenv.config({ path: path.join(ROOT, ".env"), override: false });
 
 const PORT = Number(process.env.PORT || 3000);
+// Same rule as firefly/config.py: a gateway key (OPENAI_BASE_URL) is never sent to api.openai.com.
+const OPENAI_BASE_URL = (process.env.OPENAI_BASE_URL || "").trim().replace(/^["']|["']$/g, "").replace(/\/+$/, "")
+  || "https://api.openai.com/v1";
 const HOST = "0.0.0.0";
 const LOCALES = new Set(["en", "vi", "fr-FR", "es-ES"]);
 const MAX_UPLOAD_MEGAPIXELS = 24_000_000;
@@ -1490,7 +1493,7 @@ async function startServer() {
       const selectedVoice = allowedVoices.has(voice) ? voice : "coral";
       const selectedModel = model === "tts-1" || model === "tts-1-hd" ? model : "gpt-4o-mini-tts";
       try {
-        const openaiRes = await fetch("https://api.openai.com/v1/audio/speech", {
+        const openaiRes = await fetch(`${OPENAI_BASE_URL}/audio/speech`, {
           method: "POST",
           headers: {
             Authorization: `Bearer ${apiKey}`,
@@ -1631,7 +1634,7 @@ async function startServer() {
       let pending = ttsInFlight.get(cacheKey);
       if (!pending) {
         pending = (async () => {
-          const openaiRes = await fetch("https://api.openai.com/v1/audio/speech", {
+          const openaiRes = await fetch(`${OPENAI_BASE_URL}/audio/speech`, {
             method: "POST",
             headers: {
               Authorization: `Bearer ${apiKey}`,
@@ -1778,6 +1781,7 @@ async function startServer() {
     const address = server.address();
     const port = address && typeof address === "object" ? address.port : PORT;
     console.log(`Firefly Garden server listening on http://localhost:${port} (mode: ${config.mode})`);
+    console.log(`OpenAI-compatible API base: ${OPENAI_BASE_URL}`);
   });
   server.on("error", (error: NodeJS.ErrnoException) => {
     console.error(error.code === "EADDRINUSE"

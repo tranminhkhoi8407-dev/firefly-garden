@@ -7,3 +7,4 @@
 - eSpeak NG: local fixture speech engine, GPL-3.0-or-later; `espeakng-loader` packages its library/data. Engine binaries are installed as dependencies and are not checked into this repository. Recordings are clearly identified as synthetic fixture audio.
 - faster-whisper, imageio-ffmpeg and other dependencies: their package licenses apply. Model/checkpoint downloads for local Whisper/ComfyUI are separate from this repository and must be reviewed before redistribution.
 - This is a private recruitment submission. The original test PDF is not redistributed in the repository.
+- Garden animal calls (`data/sounds/`, trimmed copies in `frontend/public/narration/calls/`): "Meow" by IgnasD (OpenGameArt, CC0); rabbit, dog and duck recordings downloaded from Pixabay under the Pixabay Content License. Sources are listed in [data/sounds/README.md](../data/sounds/README.md).

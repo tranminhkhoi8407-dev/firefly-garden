@@ -1,0 +1,55 @@
+{
+  "_about": "Model ids and prices for a ShopAIKey key (OPENAI_BASE_URL=https://api.shopaikey.com/v1). Enable with FIREFLY_MODELS=config/models/shopaikey.json in .env. Applied on top of every profile.",
+  "_source": "Ids from GET /v1/models with this key (2026-12-12). Prices: ShopAIKey 'Cheap API' list, about 1.2x OpenAI list price (gpt-5 $1.50/$12, gpt-4.1 $2.40/$9.60, o4-mini $1.32/$5.28 per 1M); images are billed per call. The ShopAIKey balance remains the billing authority.",
+  "text": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "reasoning_effort": "none",
+    "review_reasoning_effort": "low",
+    "input_per_million": 1.5,
+    "output_per_million": 12.0,
+    "review_model": "gpt-4.1-mini",
+    "review_input_per_million": 0.48,
+    "review_output_per_million": 1.92,
+    "review_model_reasoning_effort": null
+  },
+  "image": {
+    "provider": "openai",
+    "model": "gpt-image-2.6-sunburst-1k",
+    "size": "1024x1024",
+    "quality": "high",
+    "usd_per_image": 0.24,
+    "reserve_per_call_usd": 0.26
+  },
+  "voice": {
+    "provider": "gateway_tts",
+    "route": "openai",
+    "model": "tts-1-hd",
+    "voice_maps": {
+      "openai": {
+        "marin": "nova",
+        "cedar": "echo",
+        "coral": "shimmer",
+        "shimmer": "alloy",
+        "ash": "onyx",
+        "verse": "fable",
+        "sage": "onyx"
+      },
+      "google": {
+        "marin": "Sulafat",
+        "cedar": "Achird",
+        "coral": "Leda",
+        "shimmer": "Zephyr",
+        "ash": "Umbriel",
+        "verse": "Puck",
+        "sage": "Gacrux"
+      }
+    },
+    "usd_per_million_chars": 36.0,
+    "usd_per_minute": 0,
+    "usd_per_call_estimate": 0.01,
+    "reserve_per_call_usd": 0.05,
+    "min_transcript_similarity": 0
+  },
+  "_choices": "gpt-5.1 writes, translates, repairs and reads the photo (scan/appearance: Part A accuracy); gpt-4.1-mini runs the quality gates (reviews, back-translation, identity checks) at about 1/6 of the price; gpt-image-2.6-sunburst-1k is the image model the 2.5D art direction was tuned for (flat per-call price, so quality high costs the same); speech uses the gateway's own /tts routes (its /v1/audio/speech answers 429 for this key); voice_maps keep narrator, supporting and main character voices distinct."
+}

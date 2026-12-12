@@ -1356,116 +1356,129 @@ export const FRIEND_META: Record<
   },
 };
 
+/** Opening line of every garden greeting; the child's name comes from the welcome form. */
+export const GREETING_HELLO: Record<LocaleCode, (name?: string) => string> = {
+  vi: (name) => (name ? `Chào ${name}!` : "Chào bé!"),
+  en: (name) => (name ? `Hi ${name}!` : "Hi there!"),
+  "fr-FR": (name) => (name ? `Coucou ${name}\u00a0!` : "Coucou\u00a0!"),
+  "es-ES": (name) => (name ? `¡Hola, ${name}!` : "¡Hola!"),
+};
+
+/**
+ * What each friend says after the hello: who they are, how they help, then their story slogan.
+ * Animal calls are real sounds (frontend/public/narration/calls), so they are not written here.
+ * scripts/prepare_greetings.py records these lines in the storyteller voice.
+ */
 export const FRIEND_GREETINGS: Record<
   string,
   Record<LocaleCode, { greeting: string; pitch: number; rate: number }>
 > = {
   mimi: {
     vi: {
-      greeting: "Chào bé! Mình là Thỏ Mimi. Đôi chân nhỏ của mình nhảy bật thật cao nè — mình thử cùng nhau nhé!",
+      greeting: "Mình là Thỏ Mimi. Gặp chỗ cao hay việc khó, mình hít một hơi thật sâu rồi nhảy thử. Mình thử nhé!",
       pitch: 1.18,
       rate: 0.96,
     },
     en: {
-      greeting: "Hi there! I'm Rabbit Mimi! My bouncy paws love reaching high branches — let's give it a try together!",
+      greeting: "I'm Rabbit Mimi. When something feels too high or too hard, I take a deep breath and jump. Let’s give it a try!",
       pitch: 1.18,
       rate: 0.96,
     },
     "fr-FR": {
-      greeting: "Coucou ! Je suis Mimi la lapine. J'adore sauter tout près des branches hautes — on essaie ensemble ?",
+      greeting: "C’est moi, Lapine Mimi. Quand quelque chose semble trop haut ou trop difficile, je respire bien fort et je saute. On essaie !",
       pitch: 1.18,
       rate: 0.96,
     },
     "es-ES": {
-      greeting: "¡Hola! Soy Mimi la conejita. ¡Mis patitas saltan muy alto entre las flores — vamos a intentarlo juntos!",
+      greeting: "Soy Conejita Mimi. Cuando algo parece muy alto o muy difícil, respiro hondo y salto. ¡Vamos a intentarlo!",
       pitch: 1.18,
       rate: 0.96,
     },
   },
   nori: {
     vi: {
-      greeting: "Meow nhẹ một cái! Mình là Mèo Nori. Mình vừa thấy một dấu lấp lánh sau tán lá, bé lại nhìn kỹ cùng mình nha!",
+      greeting: "Mình là Mèo Nori. Khu vườn giấu nhiều điều thú vị lắm, chỉ cần mình nhìn thật chậm và thật kỹ. Nhìn kỹ, thấy hay!",
       pitch: 1.12,
       rate: 0.95,
     },
     en: {
-      greeting: "Hello, explorer! I'm Cat Nori. Look closely behind that fern leaf — I spotted a tiny clue just for us!",
+      greeting: "I'm Cat Nori. The garden hides lots of little wonders, and we only need to look slowly and carefully. Look closely, find wonders!",
       pitch: 1.12,
       rate: 0.95,
     },
     "fr-FR": {
-      greeting: "Bonjour ! Je suis Nori la chatte curieuse. Regarde sous cette grande feuille, j'ai trouvé un petit indice !",
+      greeting: "C’est moi, Chatte Nori. Le jardin cache plein de petites merveilles : il suffit de regarder lentement. Regarde, quelle merveille !",
       pitch: 1.12,
       rate: 0.95,
     },
     "es-ES": {
-      greeting: "¡Hola! Soy Nori la gatita curiosa. Mira detrás de esa hoja verde, ¡encontré una pista brillante para los dos!",
+      greeting: "Soy Gatita Nori. El jardín esconde muchas maravillas pequeñas: solo hay que mirar despacio. ¡Mira bien y descubre!",
       pitch: 1.12,
       rate: 0.95,
     },
   },
   bobo: {
     vi: {
-      greeting: "Gâu gâu ấm áp! Mình là Chó Bobo. Đừng lo nhé, có mình lắng nghe và giúp bạn ngay đây!",
+      greeting: "Mình là Chó Bobo. Bạn nào cần giúp, mình sẽ lắng nghe thật kỹ và ở ngay bên cạnh. Có mình giúp đây!",
       pitch: 0.94,
       rate: 0.92,
     },
     en: {
-      greeting: "Warm woof! I'm Dog Bobo. Whenever a friend drops a bell or needs a paw, I'm always here to help!",
+      greeting: "I'm Dog Bobo. When a friend needs help, I listen carefully and stay close by. I am here to help!",
       pitch: 0.94,
       rate: 0.92,
     },
     "fr-FR": {
-      greeting: "Bonjour tout doux ! Je suis Bobo le chien. Si un ami a besoin d'aide, je suis toujours là pour lui !",
+      greeting: "C’est moi, Chien Bobo. Quand un ami a besoin d’aide, j’écoute bien et je reste tout près. Je suis là pour aider !",
       pitch: 0.94,
       rate: 0.92,
     },
     "es-ES": {
-      greeting: "¡Guau amable! Soy Bobo el perrito. No te preocupes, siempre estoy aquí para escuchar y ayudar a mis amigos.",
+      greeting: "Soy Perrito Bobo. Cuando un amigo necesita ayuda, escucho con atención y me quedo cerca. ¡Aquí estoy para ayudar!",
       pitch: 0.94,
       rate: 0.92,
     },
   },
   lulu: {
     vi: {
-      greeting: "Cạp cạp vui vẻ! Mình là Vịt Lulu. Chiếc lá rụng này ghép lại sẽ thành chiếc thuyền xinh đấy — thử cách mới nào!",
+      greeting: "Mình là Vịt Lulu. Một chiếc lá rơi cũng có thể thành chiếc thuyền xinh, nếu mình chịu nghĩ cách mới. Thử cách mới nào!",
       pitch: 1.2,
       rate: 0.97,
     },
     en: {
-      greeting: "Quack-quack! I'm Duck Lulu! With two fallen leaves and a clever twist, we can invent something wonderful!",
+      greeting: "I'm Duck Lulu. A fallen leaf can become a little boat if we think of a new way. Let’s try a new way!",
       pitch: 1.2,
       rate: 0.97,
     },
     "fr-FR": {
-      greeting: "Coin-coin joyeux ! Je suis Lulu la cane. Avec deux feuilles dorées, on va inventer une super idée !",
+      greeting: "C’est moi, Cane Lulu. Une feuille tombée peut devenir un petit bateau si on cherche une nouvelle idée. Essayons autrement !",
       pitch: 1.2,
       rate: 0.97,
     },
     "es-ES": {
-      greeting: "¡Cuac alegre! Soy Lulu la patita. Con dos hojas caídas podemos inventar algo genial — ¡probemos otra idea!",
+      greeting: "Soy Patita Lulu. Una hoja caída puede ser un barquito si pensamos una idea nueva. ¡Probemos otra idea!",
       pitch: 1.2,
       rate: 0.97,
     },
   },
   tilo: {
     vi: {
-      greeting: "Chào bạn nhỏ hiền lành! Mình là Rùa Tilo. Từng bước chậm mà chắc trên đá khô, chúng mình nhất định sẽ tới nơi!",
+      greeting: "Mình là Rùa Tilo. Mình đi chậm thôi, nhưng không bao giờ bỏ cuộc, nên lần nào cũng tới nơi. Từng bước, mình tới!",
       pitch: 0.86,
       rate: 0.86,
     },
     en: {
-      greeting: "Hello, little friend! I'm Turtle Tilo. Step by steady step along the dry mossy stones, we will get there together!",
+      greeting: "I'm Turtle Tilo. I walk slowly, but I never give up, so I always get there. One step at a time!",
       pitch: 0.86,
       rate: 0.86,
     },
     "fr-FR": {
-      greeting: "Bonjour petit ami ! Je suis Tilo la tortue. Pas à pas sur le chemin bien sec, nous arriverons toujours à bon port !",
+      greeting: "C’est moi, Tortue Tilo. Je marche doucement, mais je n’abandonne jamais, alors j’arrive toujours. Un pas à la fois !",
       pitch: 0.86,
       rate: 0.86,
     },
     "es-ES": {
-      greeting: "¡Hola, amiguito! Soy Tilo la tortuga. Un paso firme cada vez por el caminito seco, ¡y llegaremos juntos!",
+      greeting: "Soy Tortuga Tilo. Camino despacio, pero nunca me rindo, y siempre llego. ¡Un paso cada vez!",
       pitch: 0.86,
       rate: 0.86,
     },

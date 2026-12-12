@@ -16,13 +16,13 @@ from .content import make_story, scan_photo, story_characters, translate_story
 from .demo import fixture_story
 from .models import Appearance, Scan, Story
 from .personalization import personalize
-from .providers import ImageProvider, TextProvider
+from .providers import ImageProvider, ProviderError, TextProvider
 from .render import render_viewer
 from .scan import inspect_appearance, refine_scan
 from .scenes import create_scene, scene_instruction, scene_plan, supporting_portrait
 from .sprites import create_animation
 from .storage import Budget, Checkpoints, EventLog, digest, now, write_json
-from .topics import topic_for
+from .topics import auto_topic, topic_for
 
 
 class Stopped(RuntimeError):
@@ -108,6 +108,34 @@ def run_photo(
                 checkpoints.finish(name, key, files)
         if stop_after == name:
             raise Stopped(f"Intentional interruption after {name}; run the same command to resume")
+
+    bonus_failures: dict[str, str] = {}
+
+    def optional_stage(name, key, action, artifacts, failure_key=None):
+        """Run a bonus step; a checked failure is recorded instead of failing the whole photo.
+
+        Budget, pause and configuration errors are not caught. Delete ``<name>-failure.json``
+        to retry the step on the next run.
+        """
+        failure_file = folder / f"{name}-failure.json"
+
+        def guarded():
+            failure_file.unlink(missing_ok=True)
+            try:
+                action()
+            except (ValueError, ProviderError) as exc:
+                write_json(failure_file, {"step": name, "error": str(exc), "error_type": type(exc).__name__})
+                log.event(name, "bonus_failed", error_type=type(exc).__name__)
+
+        def files():
+            listed = artifacts() if callable(artifacts) else artifacts
+            return [f for f in listed if f.exists()] + ([failure_file] if failure_file.exists() else [])
+
+        stage(name, key, guarded, files)
+        if failure_file.exists():
+            bonus_failures[failure_key or name] = json.loads(failure_file.read_text(encoding="utf-8"))["error"]
+            return False
+        return True
 
     try:
         with Image.open(path) as im:
@@ -210,6 +238,8 @@ def run_photo(
                 return state
 
         requested_topic = (personalization or {}).get("topic_id") or config.get("story_topic")
+        if requested_topic == "auto":
+            requested_topic = auto_topic(scan.species, data, sha)
         if requested_topic:
             data["story_theme"] = topic_for(
                 requested_topic, instance_id or sha, [a["id"] for a in data["areas"]]
@@ -263,21 +293,46 @@ def run_photo(
                     cp = Checkpoints(cached, config)
                     try:
                         if not cp.valid("character", char_key):
-                            create_character(
-                                scan,
-                                main,
-                                images,
-                                text,
-                                cached,
-                                config,
-                                input_copy if config.get("reference_photo") else None,
-                                appearance,
+                            (cached / "character-warning.json").unlink(missing_ok=True)
+                            try:
+                                create_character(
+                                    scan,
+                                    main,
+                                    images,
+                                    text,
+                                    cached,
+                                    config,
+                                    input_copy if config.get("reference_photo") else None,
+                                    appearance,
+                                )
+                            except ValueError as exc:
+                                # Species and colour are the core Part B requirement. A portrait whose
+                                # review only disputes style/accessory details is kept and flagged.
+                                check_file = cached / "character-check.json"
+                                check = (
+                                    json.loads(check_file.read_text(encoding="utf-8"))
+                                    if check_file.exists()
+                                    else {}
+                                )
+                                core_ok = check.get("species_matches") and check.get("color_matches")
+                                if not (core_ok and config.get("keep_flagged_character", True)):
+                                    raise
+                                write_json(
+                                    cached / "character-warning.json",
+                                    {"accepted_with_warning": True, "reason": str(exc), "check": check},
+                                )
+                                log.event("character", "accepted_with_warning")
+                            cp.finish(
+                                "character",
+                                char_key,
+                                [cached / name for name in names + ["character-warning.json"]
+                                 if (cached / name).exists()],
                             )
-                            cp.finish("character", char_key, [cached / name for name in names])
                         else:
                             log.event("character", "shared_cache_hit")
                     finally:
-                        for name in names:
+                        (folder / "character-warning.json").unlink(missing_ok=True)
+                        for name in names + ["character-warning.json"]:
                             if (cached / name).exists():
                                 shutil.copy2(cached / name, folder / name)
 
@@ -302,8 +357,11 @@ def run_photo(
             lambda: (
                 [folder / "character.png", folder / "character-meta.json"]
                 + ([folder / "character-check.json"] if config["mode"] == "live" else [])
+                + ([folder / "character-warning.json"] if (folder / "character-warning.json").exists() else [])
             ),
         )
+        if (folder / "character-warning.json").exists():
+            bonus_failures["character_review"] = "portrait kept: species/colour passed, other review flags did not"
         if personalization and personalization.get("character_name"):
             data = personalize(data, main["id"], personalization["character_name"])
             child_age = personalization.get("child", {}).get("age", 6)
@@ -410,7 +468,7 @@ def run_photo(
                     "implementation": digest((ROOT / "firefly/sprites.py").read_bytes()),
                 }
             )
-            stage(
+            optional_stage(
                 "animation",
                 sprite_key,
                 lambda: create_animation(scan, main, stories["en"], images, text, folder),
@@ -441,13 +499,13 @@ def run_photo(
                     "code": digest((ROOT / "firefly/scenes.py").read_bytes()),
                 }
             )
-            stage(
+            support_ok = optional_stage(
                 "supporting_character",
                 support_key,
                 lambda: supporting_portrait(support, images, text, config, output / ".cache/cast", folder),
                 lambda: list((folder / "cast" / support["id"]).glob("*")),
             )
-            for page in stories["en"].pages:
+            for page in stories["en"].pages if support_ok else []:
                 dest = folder / f"illustrations/page-{page.number}.png"
                 key = digest(
                     {
@@ -462,7 +520,7 @@ def run_photo(
                         "code": digest((ROOT / "firefly/scenes.py").read_bytes()),
                     }
                 )
-                stage(
+                scene_ok = optional_stage(
                     f"illustration_{page.number}",
                     key,
                     lambda p=page: create_scene(
@@ -475,7 +533,9 @@ def run_photo(
                         dest.with_suffix(".prompt.txt"),
                     ],
                 )
-                illustrations[str(page.number)] = dest.relative_to(folder).as_posix()
+                if scene_ok:
+                    # A scene that failed its identity/action review stays in attempts/, not in the book.
+                    illustrations[str(page.number)] = dest.relative_to(folder).as_posix()
         audio_key = digest(
             {
                 "stories": {k: v.model_dump() for k, v in stories.items()},
@@ -526,7 +586,7 @@ def run_photo(
             ):
                 from .voice_cast import build_character_narration
 
-                if config["mode"] == "live" and config["voice"]["provider"] == "openai_realtime":
+                if config["mode"] == "live" and config["voice"]["provider"] in {"openai_realtime", "openai_tts", "gateway_tts"}:
                     from .voice_cast import build_native_character_narration
 
                     build_native_character_narration(
@@ -559,7 +619,6 @@ def run_photo(
         )
         manifest = json.loads((folder / "audio-manifest.json").read_text(encoding="utf-8"))
         timing_file = None
-        bonus_failures = {}
         if config["mode"] == "live" and config["bonuses"]["word_timing"]:
             timing_file = "timing-check.json"
             incomplete = []
@@ -590,6 +649,11 @@ def run_photo(
             )
             if incomplete or missing_languages:
                 bonus_failures["word_timing"] = "incomplete_word_coverage"
+        for review in sorted((folder / "quality").glob("*/result.json")):
+            decision = json.loads(review.read_text(encoding="utf-8"))
+            if not decision.get("passed", True):
+                label = "story_review" if review.parent.name == "en" else f"translation_review_{review.parent.name}"
+                bonus_failures[label] = "unresolved_review_findings"
         result = {
             **state,
             "status": "complete",
@@ -620,7 +684,7 @@ def run_photo(
         write_json(folder / "result.json", result)
         write_json(folder / "config.used.json", config)
         render_viewer(folder, result, {k: v.model_dump() for k, v in stories.items()}, manifest)
-        state.update(status="complete", step="complete", finished_at=now())
+        state.update(status="complete", step="complete", finished_at=now(), bonus_failures=bonus_failures)
     except Stopped as exc:
         state.update(status="interrupted", reason=str(exc))
     except Exception as exc:

@@ -1,0 +1,21 @@
+{
+  "extends": "web.json",
+  "scan": {
+    "provider": "vision_api"
+  },
+  "story_topic": "auto",
+  "bonuses": {
+    "animation": true,
+    "context_poses": true,
+    "illustration_prompts": true,
+    "illustrations": false,
+    "translation_review": true,
+    "back_translation": true,
+    "character_voices": true,
+    "all_language_audio": false,
+    "word_timing": false
+  },
+  "audio_languages": ["en", "vi"],
+  "keep_unresolved_reviews": true,
+  "keep_flagged_character": true
+}

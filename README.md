@@ -1,12 +1,68 @@
 # Firefly Garden · Đom Đóm
 
-A picture-book garden for children aged 5–7: turn an animal photo into a character, name it, then read its own adventure in four languages and listen page by page. Prepared demos are also available. **Candidate:** Trần Minh Khôi. AI assistance is disclosed in [AI_TOOLS.md](AI_TOOLS.md).
+Photo of an animal → a character in that species and color → an eight-page story for children aged 5–7 in English, French, Spanish and Vietnamese → page-by-page audio read by a toy voice. One command runs the whole pipeline for a batch of photos. **Candidate:** Trần Minh Khôi. AI assistance is disclosed in [AI_TOOLS.md](AI_TOOLS.md).
 
-This checkout runs **Node.js + Express + React/Vite**, with a restored **Python worker** for photo-to-book generation. The Node server remains the web entry point. The worker is optional for reading prepared demos; install it below to create new characters and stories. Older evidence documents may describe a different UI or runtime; see [the current rebuild notes](docs/FLOW-REBUILD.md).
+## Quickstart: the one-command pipeline
+
+Requires **Python 3.12** (3.11+ works for the core pipeline) and an OpenAI API key. Nothing else is downloaded for this path: no GPU, no YOLO weights, no Node.js.
+
+macOS / Linux:
+
+```bash
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.lock
+cp .env.example .env            # then put your key in OPENAI_API_KEY=
+python -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg
+```
+
+Windows (PowerShell):
+
+```powershell
+py -3.12 -m venv .venv; .venv\Scripts\Activate.ps1
+pip install -r requirements.lock
+if (!(Test-Path .env)) { Copy-Item .env.example .env }   # then put your key in OPENAI_API_KEY=
+python -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg
+```
+
+A key from an OpenAI-compatible gateway also needs its base URL in `.env`, for example `OPENAI_BASE_URL=https://api.shopaikey.com/v1`; every client (text, images, realtime voice, web speech, doctor) uses it. Gateways name and price models differently, so also set `FIREFLY_MODELS=config/models/shopaikey.json` (model ids, per-call image price and a cheaper checker model for reviews, applied on top of every profile; speech then uses `tts-1-hd` through the gateway's own `/tts/openai/speech` route, because that gateway has no Realtime model and its `/v1/audio/speech` answers 429 for this key; voices are mapped so narrator, supporting character and main character stay distinct). `FIREFLY_MAX_COST_USD=8` in `.env` raises or lowers the local spending ceiling without editing a profile. `python scripts/smoke_gateway.py` makes one small paid call per capability before a whole book. `python -m firefly doctor --check-key` makes one free `GET /models` request, prints the effective API base, and lists which configured models the key can call (the key itself is never printed).
+
+You can also pass a folder: `python -m firefly run data/photos`. The command first checks the key, packages and settings and stops before any paid request if something is missing. It prints progress for each photo and step, writes `outputs/live/run.log`, and exits with a summary.
+
+| Output (per photo, `outputs/live/<photo-id>/`) | What it is |
+|---|---|
+| `scan.json` | Species and main color (or `unknown`), with the model's reason |
+| `character.png`, `character.gif`, `sprites.png` | Photo-faithful 2.5D portrait and a four-pose sheet driven by the story |
+| `stories/{en,fr-FR,es-ES,vi}.json` | Eight pages each; segments mark narration vs. character lines |
+| `quality/`, `back-translation/` | Every draft, review and repair round; back-translation differences |
+| `audio/{en,vi}/page-NN.wav`, `audio-manifest.json` | One file per page, linked to its text and duration |
+| `events.jsonl`, `status.json`, `result.json` | Timestamped step log (every API and TTS call), status and flags |
+| `viewer.html` | Standalone story viewer: language switch and per-page audio |
+
+`batch-summary.json` in the output folder lists every photo with its status. A photo that fails (for example an unreadable file) does not stop the others. A bonus step that cannot pass its review (pose sheet, scene image, a translation's semantic review) is recorded under `bonus_failures` instead of failing the photo; safety findings and structural rule violations still fail it.
+
+**Settings** live in `config/` and keys only in `.env` (ignored by Git). The default profile is [`config/submission-lite.json`](config/submission-lite.json): vision-API scan, photo-faithful portrait and pose sheet, story topic chosen from each main character's own value, four text languages, EN/VI audio, no scene images (each page still gets an illustration prompt). Other profiles: `config/web.json` (local YOLO + eight 2.5D scene images per book), `config/all-bonuses.json` (FR/ES audio and word timing; needs `pip install -r requirements-alignment.lock`), `config/alternate-text.json` (different LLM, no code change).
+
+**Resume.** Run the same command again after an interruption: finished steps are reused after their checksums are verified (`resume_hit` in `events.jsonl`). `--stop-after story` stops on purpose to demonstrate this.
+
+**Cost.** About $0.35–0.6 per photo with the lite profile and $0.9–1.6 with `config/web.json` (estimates from this project's ledger). `outputs/budget-ledger.json` is a local estimate with a ceiling (`max_cost_usd`); `python -m firefly budget` shows it and `--archive` starts a new one. The provider dashboard is the billing authority.
+
+Other commands:
+
+```bash
+python -m firefly doctor                                  # check setup, no paid request
+python -m firefly character duck:black turtle:white      # Part B: portraits for chosen pairs, no photo
+python -m firefly character --all                        # all 25 species x color pairs + grid.png
+python -m firefly evaluate                                # Part A accuracy on data/photos/manifest.json
+python -m pytest -q                                       # offline tests with fake providers
+```
+
+## Web app (optional)
+
+The same pipeline also powers a local picture-book app (Node.js + Express + React/Vite) with a bookshelf, reader and adult area. It is not needed for the pipeline above.
 
 ![Firefly Garden](docs/screenshots/home-desktop.webp)
 
-## Chạy trên Windows / Run locally
+### Run the web app locally
 
 Requires **Node.js 22.12+ within version 22, or Node.js 24+**, with npm. This checkout was checked with Node.js 24.15.0 on Windows. Python and Bun are not required to read the bundled demo books.
 
@@ -105,7 +161,7 @@ New web journeys use `config/web.json`: local YOLO plus reference-photo appearan
 
 This fuller profile makes more image calls than the earlier pilot. All jobs share the existing estimated $4 application ceiling. A failed identity/scene check stops after bounded repairs and preserves its files for review. Restart the Node server after pulling backend changes; `tsx server.ts` does not watch the server automatically.
 
-**Local paid generation is currently paused at the user's request (2026-12-12, provider balance shown: $0.06).** The ignored `outputs/paid-api-paused.flag` blocks new provider calls; `FIREFLY_PAID_API_PAUSED=1` also enables the pause. Keep the flag while credit is unavailable. Existing books, image files and recorded page audio still work. The ledger is an estimate, not the provider balance or invoice. A paused Doctor result is expected and makes no paid request.
+**Pausing paid calls.** Creating an empty `outputs/paid-api-paused.flag` (ignored by Git) or setting `FIREFLY_PAID_API_PAUSED=1` blocks every provider call; existing books, images and recorded audio keep working. Delete the flag to resume generation.
 
 The new [photo-faithful 2.5D evidence](docs/evidence/2_5d-20261212/README.md) includes a complete live book already packaged for reading without API credit. Open **Xem thử truyện mẫu**, then **Tủ sách của bé**, and choose **Chó Bông và Chuột Teo khám phá tiếng gõ nhẹ**. It has eight scene images, four text languages and recorded EN/VI audio.
 
@@ -114,14 +170,14 @@ The startup log's `mode: demo` describes the prepared-book service. New photo jo
 The full CLI uses the same pipeline without the interactive naming pause:
 
 ```powershell
-.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/web.json --topic curiosity --output outputs/live
+.venv\Scripts\python.exe -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --config config/web.json
 ```
 
-A user-authorized one-photo live pilot completed with the animal named Bắp, four eight-page story languages and 16 EN/VI recordings. Its shared application estimate including debugging/retries was about **$0.55**; this is not an expected per-book price or a provider invoice. See [actual evidence and samples](docs/evidence/live-pilot/verification.json) and [limits](docs/FLOW-REBUILD.md). No live three-photo batch or full-bonus evaluation was run.
+A user-authorized one-photo live pilot completed with the animal named Bắp, four eight-page story languages and 16 EN/VI recordings. Its shared application estimate including debugging/retries was about **$0.55**; this is not an expected per-book price or a provider invoice. See [actual evidence and samples](docs/evidence/live-pilot/verification.json) and [limits](docs/FLOW-REBUILD.md).
 
 CLI runs use canonical names; personalized web runs save a per-book name list. Repeating the same CLI command resumes verified checkpoints. The free fixture journey profile `config/demo-journey.json` is for explicitly labeled offline UX testing only; select it through `FIREFLY_JOURNEY_CONFIG`. It is not AI quality evidence. Leave `FIREFLY_CONFIG` unset to keep prepared books available in the app.
 
-The primary creation flow uses local YOLO plus an OpenAI reference-image review. The older `/api/scan` adapter can still invoke Gemini when `GEMINI_API_KEY` is configured; use empty keys when testing prepared books. Voice auditions also require provider credentials and explicit confirmation. Respect the user's approximately $5 budget, estimated $4 application ceiling and reserve; provider billing remains authoritative. Preserve existing ledgers, checkpoints and audio caches.
+The primary creation flow uses local YOLO plus an OpenAI reference-image review. The older `/api/scan` adapter can still invoke Gemini when `GEMINI_API_KEY` is configured; use empty keys when testing prepared books. Voice auditions also require provider credentials and explicit confirmation. Provider billing remains authoritative; keep existing ledgers, checkpoints and audio caches so reruns reuse paid work.
 
 
 ## Reproduce the free browser flow check
@@ -147,6 +203,30 @@ The script refuses live profiles. It checks desktop/mobile entry, camera capture
 To check the packaged live book without generating anything, run `.venv\Scripts\python.exe scripts/check_live_book.py --url http://localhost:3000`. It blocks browser mutations and checks the eight existing images, language changes, EN/VI playback and mobile layout. It does not assess new AI accuracy or charge a provider.
 
 For all optional bonus paths, use `config/web-all-bonuses.json` through `FIREFLY_JOURNEY_CONFIG` (or CLI `--config`). First install `requirements-alignment.lock` and run `python -m firefly doctor --config config/web-all-bonuses.json --prepare-alignment`. This can download local alignment weights. It enables four-language audio, measured timing and reference sprites; it can spend more of the shared $4 application ceiling. Try one photo and review identity/pronunciation before any batch. A configured bonus is not proof of live quality or earned points.
+
+### Refresh the bookshelf books
+
+`scripts/rebuild_library.py` regenerates the bookshelf's live books with the current photo-faithful 2.5D pipeline and replaces older-style books for the same photos (they are moved to `samples/archive/`, not deleted):
+
+```powershell
+.venv\Scripts\python.exe scripts/rebuild_library.py --dry-run          # plan and cost estimate only
+.venv\Scripts\python.exe scripts/rebuild_library.py                    # rabbit, cat, dog with 2.5D scenes
+.venv\Scripts\python.exe scripts/rebuild_library.py --species rabbit cat dog duck turtle --profile lite
+```
+
+Each animal gets its own topic (Mimi: courage, Nori: curiosity, Bobo: kindness, Lulu: creativity, Tilo: perseverance), so the books differ in supporting friend and route. Restart `npm run dev` afterwards.
+
+### Garden greetings in the storyteller voice
+
+Tapping a friend plays its real call (rabbit, cat, dog, duck; Tilo the turtle has none), then "Chào <child name>!" and a short greeting in the same narrator voice as "Lời chào của Đom Đóm". The greeting texts live in `FRIEND_GREETINGS` in `frontend/src/i18n.ts`; each ends with the friend's story slogan. Call recordings are in `data/sounds/` ([sources](data/sounds/README.md)).
+
+```powershell
+.venv\Scripts\python.exe scripts/prepare_greetings.py --calls-only   # calls only, no paid request
+.venv\Scripts\python.exe scripts/prepare_greetings.py --dry-run
+.venv\Scripts\python.exe scripts/prepare_greetings.py                # six short recordings
+```
+
+The child's name is spoken through `/api/tts/speak` with the same voice and cached per name, so it needs the API (not paused); otherwise the recorded "Chào bé!" plays. The call and the greeting always play; until the greetings are recorded, the page falls back to the browser's Vietnamese voice.
 
 ## Project layout and evidence
 

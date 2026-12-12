@@ -15,7 +15,7 @@ import httpx
 from PIL import Image, ImageOps
 from pydantic import BaseModel
 
-from .config import ROOT, key_for, require_paid_api
+from .config import ROOT, key_for, openai_base_url, require_paid_api
 from .storage import Budget, EventLog
 
 T = TypeVar("T", bound=BaseModel)
@@ -62,29 +62,57 @@ class HTTPProvider:
                         step,
                         "http",
                         status=response.status_code,
+                        # Host only (never headers or query), so logs show which gateway answered.
+                        host=httpx.URL(url).host,
                         request_id=response.headers.get("x-request-id", ""),
                     )
+                    if response.is_error:
+                        # Do not echo vendor bodies into results: they may contain submitted user data.
+                        # Only the provider's short error message goes to the local event log, key removed.
+                        try:
+                            message = str(response.json().get("error", {}).get("message", ""))[:300]
+                        except (ValueError, AttributeError):
+                            message = ""
+                        token = (headers or {}).get("Authorization", "").removeprefix("Bearer ").strip()
+                        if message:
+                            self.log.event(step, "error_detail", status=response.status_code,
+                                           message=message.replace(token, "[key]") if token else message)
+                    if response.status_code == 429 and receipt:
+                        # Rate-limited or no channel: the request was refused, so nothing was billed.
+                        self.budget.settle(receipt, 0)
+                        receipt = None
                     if response.status_code in {408, 409, 429} or response.status_code >= 500:
                         raise httpx.HTTPStatusError(
                             "Transient API error", request=response.request, response=response
                         )
                     if response.is_error:
-                        # Do not echo vendor bodies: they may contain submitted user data.
                         if receipt:
                             self.budget.settle(receipt, 0)
                         raise ProviderError(
                             f"{step}: HTTP {response.status_code}. Check model access/configuration and provider dashboard."
                         )
                 return response, receipt
-            except (httpx.TransportError, httpx.HTTPStatusError):
-                # A timeout may have been billed. Keep its full reservation.
-                self.log.event(step, "retry", attempt=attempt + 1, outcome="uncertain_cost_reserved")
+            except (httpx.TransportError, httpx.HTTPStatusError) as exc:
+                status = exc.response.status_code if isinstance(exc, httpx.HTTPStatusError) else None
+                # A timeout may have been billed: keep its reservation. A 429 was refused and is settled at 0.
+                self.log.event(step, "retry", attempt=attempt + 1,
+                               outcome="refused_not_billed" if status == 429 else "uncertain_cost_reserved")
                 if attempt + 1 == self.config["max_retries"]:
                     raise ProviderError(
                         f"{step}: transient API failures exhausted {attempt + 1} attempts"
+                        + (f" (last HTTP {status})" if status else "")
                     ) from None
-                time.sleep(min(8, 2**attempt) + random.uniform(0, 0.3))
+                wait = min(8, 2**attempt)
+                if status == 429:  # Honour the gateway's Retry-After, otherwise back off longer.
+                    try:
+                        wait = min(30.0, float(exc.response.headers.get("retry-after", "")))
+                    except ValueError:
+                        wait = min(30, 5 * (attempt + 1))
+                time.sleep(wait + random.uniform(0, 0.3))
         raise ProviderError("No attempts configured")
+
+
+CHECK_STEPS = ("review_", "back_translate_", "character_identity", "sprite_identity", "scene_identity")
 
 
 class TextProvider(HTTPProvider):
@@ -97,17 +125,24 @@ class TextProvider(HTTPProvider):
             raise ProviderError(f"Unknown text provider: {provider}")
         key = key_for(provider)
         base = (
-            os.getenv("COMPATIBLE_BASE_URL", "https://api.openai.com/v1")
+            (os.getenv("COMPATIBLE_BASE_URL") or "").strip().rstrip("/") or openai_base_url()
             if provider == "compatible"
-            else "https://api.openai.com/v1"
+            else openai_base_url()
         )
         schema = model_type.model_json_schema()
         content = [{"type": "input_text", "text": instruction}]
         for index, path in enumerate(images or []):
             content.append({"type": "input_text", "text": f"IMAGE {index + 1} OF {len(images)}:"})
             content.append({"type": "input_image", "image_url": image_data(path), "detail": "high"})
+        # Optional cheaper checker model: quality gates (reviews, back-translation, identity checks) only.
+        checker = bool(cfg.get("review_model")) and step.startswith(CHECK_STEPS)
+        model = cfg["review_model"] if checker else cfg["model"]
+        input_price = cfg.get("review_input_per_million", cfg["input_per_million"]) if checker else cfg["input_per_million"]
+        output_price = (
+            cfg.get("review_output_per_million", cfg["output_per_million"]) if checker else cfg["output_per_million"]
+        )
         payload = {
-            "model": cfg["model"],
+            "model": model,
             "input": [{"role": "user", "content": content}],
             "max_output_tokens": cfg["max_output_tokens"],
             "text": {
@@ -123,14 +158,14 @@ class TextProvider(HTTPProvider):
         effort = cfg.get("reasoning_effort")
         if step.startswith("review_"):
             effort = cfg.get("review_reasoning_effort", effort)
+        if checker:
+            effort = cfg.get("review_model_reasoning_effort")  # None for non-reasoning checker models.
         if effort is not None:
             payload["reasoning"] = {"effort": effort}
         input_bound = (
             len(instruction.encode()) + len(json.dumps(schema).encode()) + 6000 * len(images or []) + 1000
         )
-        reserve = (
-            input_bound * cfg["input_per_million"] + cfg["max_output_tokens"] * cfg["output_per_million"]
-        ) / 1e6
+        reserve = (input_bound * input_price + cfg["max_output_tokens"] * output_price) / 1e6
         response, receipt = self.request(
             "POST",
             base.rstrip("/") + "/responses",
@@ -142,11 +177,7 @@ class TextProvider(HTTPProvider):
         data = response.json()
         usage = data.get("usage", {})
         cost = (
-            (
-                usage.get("input_tokens", 0) * cfg["input_per_million"]
-                + usage.get("output_tokens", 0) * cfg["output_per_million"]
-            )
-            / 1e6
+            (usage.get("input_tokens", 0) * input_price + usage.get("output_tokens", 0) * output_price) / 1e6
             if usage
             else None
         )
@@ -216,7 +247,7 @@ class ImageProvider(HTTPProvider):
             ]
             response, receipt = self.request(
                 "POST",
-                "https://api.openai.com/v1/images/edits",
+                f"{openai_base_url()}/images/edits",
                 step="image_api",
                 reserve=reserve,
                 headers=headers,
@@ -226,7 +257,7 @@ class ImageProvider(HTTPProvider):
         else:
             response, receipt = self.request(
                 "POST",
-                "https://api.openai.com/v1/images/generations",
+                f"{openai_base_url()}/images/generations",
                 step="image_api",
                 reserve=reserve,
                 headers=headers,
@@ -243,11 +274,22 @@ class ImageProvider(HTTPProvider):
             ) / 1e6
         else:
             cost = None
+        if cfg.get("usd_per_image") is not None:
+            # Gateways often bill images per call, not per token: their list price is the real cost.
+            cost = float(cfg["usd_per_image"])
         self.budget.settle(receipt, cost, usage)
-        result = data.get("data", [{}])[0]
-        if not result.get("b64_json"):
+        result = (data.get("data") or [{}])[0]
+        if result.get("b64_json"):
+            raw = base64.b64decode(result["b64_json"])
+        elif str(result.get("url", "")).startswith("https://"):
+            # Some gateways return a CDN link instead of base64; fetch it without our API key.
+            with httpx.Client(timeout=self.config["timeout_seconds"], follow_redirects=True) as client:
+                fetched = client.get(result["url"])
+            if fetched.is_error:
+                raise ProviderError(f"image_api: image link returned HTTP {fetched.status_code}")
+            raw = fetched.content
+        else:
             raise ProviderError("image_api: no encoded image returned")
-        raw = base64.b64decode(result["b64_json"])
         with Image.open(io.BytesIO(raw)) as image:
             image.verify()
         destination.parent.mkdir(parents=True, exist_ok=True)

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "location": {
     "en": "Firefly Garden",
     "fr-FR": "Jardin des Lucioles",
@@ -57,7 +57,7 @@
           "name": "Thỏ Mimi",
           "species_noun": "Thỏ",
           "slogan": "Mình thử nhé!",
-          "pronoun": "cô ấy",
+          "pronoun": "cô bé",
           "respelling": "Mi Mi"
         }
       }
@@ -97,7 +97,7 @@
           "name": "Mèo Nori",
           "species_noun": "Mèo",
           "slogan": "Nhìn kỹ, thấy hay!",
-          "pronoun": "cô ấy",
+          "pronoun": "cô bé",
           "respelling": "Nô Ri"
         }
       }
@@ -137,7 +137,7 @@
           "name": "Chó Bobo",
           "species_noun": "Chó",
           "slogan": "Có mình giúp đây!",
-          "pronoun": "cậu ấy",
+          "pronoun": "cậu bé",
           "respelling": "Bô Bô"
         }
       }
@@ -177,7 +177,7 @@
           "name": "Vịt Lulu",
           "species_noun": "Vịt",
           "slogan": "Thử cách mới nào!",
-          "pronoun": "cô ấy",
+          "pronoun": "cô bé",
           "respelling": "Lu Lu"
         }
       }
@@ -217,7 +217,7 @@
           "name": "Rùa Tilo",
           "species_noun": "Rùa",
           "slogan": "Từng bước, mình tới!",
-          "pronoun": "cậu ấy",
+          "pronoun": "cậu bé",
           "respelling": "Ti Lô"
         }
       }
@@ -257,7 +257,7 @@
           "name": "Sóc Pip",
           "species_noun": "Sóc",
           "slogan": "Thắt nút nhỏ, giúp việc to!",
-          "pronoun": "cậu ấy",
+          "pronoun": "cậu bé",
           "respelling": "Píp"
         }
       }
@@ -297,7 +297,7 @@
           "name": "Nhím Uma",
           "species_noun": "Nhím",
           "slogan": "Mỗi món có chỗ riêng!",
-          "pronoun": "cô ấy",
+          "pronoun": "cô bé",
           "respelling": "U Ma"
         }
       }
@@ -337,7 +337,7 @@
           "name": "Chuột Teo",
           "species_noun": "Chuột",
           "slogan": "Chân bé cũng giúp được!",
-          "pronoun": "cậu ấy",
+          "pronoun": "cậu bé",
           "respelling": "Tê Ô"
         }
       }
@@ -500,35 +500,116 @@
     }
   ],
   "locale_rules": {
-    "en": "Simple concrete words. Species noun before name.",
-    "fr-FR": "Use French guillemets and nonbreaking space before ! ? : ;. Respect feminine/masculine agreement. Species noun before name.",
-    "es-ES": "Use opening ¡ and ¿ where appropriate. Respect gender and number. Species noun before name.",
-    "vi": "Use the canonical pronoun for each character on every page. Natural short spoken sentences. Species noun before name."
+    "en": "Simple concrete words for ages 5-7. Species noun before name.",
+    "fr-FR": "Species noun before name, without an article in the name itself (Lapine Mimi). Area names keep their article: à la Porte des Feuilles, au Pont du Ruisseau, près de l’Arbre aux Lanternes. Guillemets « » with a nonbreaking space inside, and a nonbreaking space before ! ? : ;. Adjectives, participles and pronouns agree with each character's grammatical gender; a mixed pair takes the masculine plural (ils, contents, tous les deux). Keep one narrative tense; the present tense reads aloud most easily.",
+    "es-ES": "Species noun before name, without an article in the name itself (Conejita Mimi). Area names always take their article: en la Puerta de las Hojas, al Puente del Arroyo, junto al Árbol de los Farolillos (a + el = al, de + el = del). Opening ¡ and ¿ with every exclamation and question. Adjectives and participles agree with each character's gender; a mixed pair takes the masculine plural (juntos, contentos). Short, everyday Peninsular Spanish.",
+    "vi": "Species noun before name (Thỏ Mimi). Use the canonical pronoun for each character on every page; refer to both friends as \"hai bạn\" or \"cả hai\", never \"họ\". Short spoken sentences with concrete everyday words; avoid Sino-Vietnamese or abstract terms and literal calques (\"teamwork\" is \"cùng nhau\", not \"làm việc nhóm\"). No space before punctuation; dialogue uses a colon and “…”."
   },
   "banned_words": {
     "en": [
+      "kill",
+      "killed",
+      "killing",
+      "die",
+      "died",
+      "dead",
+      "death",
+      "blood",
+      "bloody",
+      "gun",
+      "knife",
+      "weapon",
+      "bomb",
+      "monster",
+      "stupid",
+      "idiot",
+      "dumb",
+      "hate",
+      "shut up",
+      "nightmare",
+      "drown",
       "suicide",
       "murder",
       "torture",
-      "pornography"
+      "pornography",
+      "beer",
+      "wine",
+      "cigarette"
     ],
     "fr-FR": [
+      "tuer",
+      "tué",
+      "mort",
+      "morte",
+      "mourir",
+      "sang",
+      "pistolet",
+      "couteau",
+      "arme",
+      "bombe",
+      "monstre",
+      "stupide",
+      "idiot",
+      "idiote",
+      "déteste",
+      "tais-toi",
+      "cauchemar",
+      "noyer",
       "suicide",
       "meurtre",
       "torture",
-      "pornographie"
+      "pornographie",
+      "bière",
+      "vin",
+      "cigarette"
     ],
     "es-ES": [
+      "matar",
+      "mató",
+      "muerto",
+      "muerta",
+      "morir",
+      "sangre",
+      "pistola",
+      "cuchillo",
+      "arma",
+      "bomba",
+      "monstruo",
+      "estúpido",
+      "estúpida",
+      "idiota",
+      "odio",
+      "cállate",
+      "pesadilla",
+      "ahogarse",
       "suicidio",
       "asesinato",
       "tortura",
-      "pornografía"
+      "pornografía",
+      "cerveza",
+      "vino",
+      "cigarrillo"
     ],
     "vi": [
+      "giết",
+      "chết",
+      "máu",
+      "súng",
+      "con dao",
+      "quả bom",
+      "quái vật",
+      "ngu ngốc",
+      "đồ ngốc",
+      "căm ghét",
+      "im miệng",
+      "ác mộng",
+      "chết đuối",
       "tự sát",
       "giết người",
       "tra tấn",
-      "khiêu dâm"
+      "khiêu dâm",
+      "rượu",
+      "thuốc lá"
     ]
   }
 }

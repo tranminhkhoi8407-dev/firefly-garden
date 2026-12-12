@@ -1,0 +1,57 @@
+{
+  "calls": {
+    "mimi": "/narration/calls/rabbit.mp3",
+    "nori": "/narration/calls/cat.mp3",
+    "bobo": "/narration/calls/dog.mp3",
+    "lulu": "/narration/calls/duck.mp3"
+  },
+  "hello": {
+    "vi": {
+      "text": "Chào bé!",
+      "file": "/narration/greetings/hello-vi-b05d0e4c7f40.mp3",
+      "voice": "marin"
+    }
+  },
+  "greetings": {
+    "mimi": {
+      "vi": {
+        "text": "Mình là Thỏ Mimi. Gặp chỗ cao hay việc khó, mình hít một hơi thật sâu rồi nhảy thử. Mình thử nhé!",
+        "file": "/narration/greetings/mimi-vi-cc41ce29c7e6.mp3",
+        "duration": 8.92425,
+        "voice": "marin"
+      }
+    },
+    "nori": {
+      "vi": {
+        "text": "Mình là Mèo Nori. Khu vườn giấu nhiều điều thú vị lắm, chỉ cần mình nhìn thật chậm và thật kỹ. Nhìn kỹ, thấy hay!",
+        "file": "/narration/greetings/nori-vi-9d536cbdb90f.mp3",
+        "duration": 9.810166666666667,
+        "voice": "marin"
+      }
+    },
+    "bobo": {
+      "vi": {
+        "text": "Mình là Chó Bobo. Bạn nào cần giúp, mình sẽ lắng nghe thật kỹ và ở ngay bên cạnh. Có mình giúp đây!",
+        "file": "/narration/greetings/bobo-vi-353b1e319854.mp3",
+        "duration": 8.509708333333334,
+        "voice": "marin"
+      }
+    },
+    "lulu": {
+      "vi": {
+        "text": "Mình là Vịt Lulu. Một chiếc lá rơi cũng có thể thành chiếc thuyền xinh, nếu mình chịu nghĩ cách mới. Thử cách mới nào!",
+        "file": "/narration/greetings/lulu-vi-5f42b1eaffde.mp3",
+        "duration": 10.343166666666667,
+        "voice": "marin"
+      }
+    },
+    "tilo": {
+      "vi": {
+        "text": "Mình là Rùa Tilo. Mình đi chậm thôi, nhưng không bao giờ bỏ cuộc, nên lần nào cũng tới nơi. Từng bước, mình tới!",
+        "file": "/narration/greetings/tilo-vi-3f20b479e48b.mp3",
+        "duration": 9.869875,
+        "voice": "marin"
+      }
+    }
+  }
+}

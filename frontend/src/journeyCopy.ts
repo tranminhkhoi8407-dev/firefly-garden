@@ -21,8 +21,9 @@ const vi = {
   art: "Thế giới minh họa Đom Đóm",
   original: "Ảnh của bé",
   character: "Người bạn trong truyện",
-  samples: "Chưa có ảnh? Thử một ảnh mẫu",
-  sampleNote: "Ảnh mẫu được cấp phép. Tạo mới vẫn sử dụng pipeline đã chọn.",
+  samples: "hoặc chọn một bạn có sẵn",
+  sampleNote: "Thử ảnh một con vật khác",
+  sampleLabels: { rabbit: "Thỏ", cat: "Mèo", dog: "Chó", duck: "Vịt", turtle: "Rùa" },
   back: "Về trang đầu",
   waiting: "Một người bạn đang thành hình…",
   queued: "Đom đóm sẽ đến lượt bé ngay thôi.",
@@ -83,7 +84,10 @@ const vi = {
   requestFailed:
     "Chưa thực hiện được bước này. Bé thử lại hoặc nhờ người lớn kiểm tra nhé.",
 };
-type Copy = { [K in keyof typeof vi]: string };
+type SampleLabels = Record<"rabbit" | "cat" | "dog" | "duck" | "turtle", string>;
+type Copy = {
+  [K in keyof typeof vi]: K extends "sampleLabels" ? SampleLabels : string;
+};
 const en: Copy = {
   brand: "Firefly Garden",
   title: "One little photo.",
@@ -105,9 +109,9 @@ const en: Copy = {
   art: "An illustrated Firefly Garden",
   original: "Your photo",
   character: "Your storybook friend",
-  samples: "No photo? Try a sample",
-  sampleNote:
-    "Licensed sample photos. New creations still use the selected pipeline.",
+  samples: "or pick a ready-made friend",
+  sampleNote: "Try a different animal",
+  sampleLabels: { rabbit: "Rabbit", cat: "Cat", dog: "Dog", duck: "Duck", turtle: "Turtle" },
   back: "Back to the beginning",
   waiting: "A new friend is taking shape…",
   queued: "The fireflies will be with you shortly.",
@@ -196,9 +200,9 @@ const fr: Copy = {
   art: "Le monde illustré des Lucioles",
   original: "Ta photo",
   character: "Ton ami dans le livre",
-  samples: "Pas de photo ? Essaie un exemple",
-  sampleNote:
-    "Photos exemples autorisées. Une nouvelle création utilise toujours le processus choisi.",
+  samples: "ou choisis un ami tout prêt",
+  sampleNote: "Essaie un autre animal",
+  sampleLabels: { rabbit: "Lapin", cat: "Chat", dog: "Chien", duck: "Canard", turtle: "Tortue" },
   waiting: "Un nouvel ami prend forme…",
   queued: "Les lucioles arrivent bientôt.",
   scan: "Découvrir ton ami",
@@ -281,9 +285,9 @@ const es: Copy = {
   art: "El mundo ilustrado de Luciérnagas",
   original: "Tu foto",
   character: "Tu amigo en el cuento",
-  samples: "¿Sin foto? Prueba un ejemplo",
-  sampleNote:
-    "Fotos de ejemplo con permiso de uso. Cada creación nueva utiliza el proceso elegido.",
+  samples: "o elige un amigo de ejemplo",
+  sampleNote: "Prueba con otro animal",
+  sampleLabels: { rabbit: "Conejo", cat: "Gato", dog: "Perro", duck: "Pato", turtle: "Tortuga" },
   waiting: "Un nuevo amigo está tomando forma…",
   queued: "Las luciérnagas llegarán pronto.",
   scan: "Conocer a tu amigo",

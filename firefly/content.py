@@ -55,6 +55,7 @@ def checked_story(
     folder: Path,
     max_repairs: int,
     source: Story | None = None,
+    keep_unresolved: bool = False,
 ) -> Story:
     folder.mkdir(parents=True, exist_ok=True)
     previous = [file for file in folder.glob("*.json") if file.is_file()]
@@ -184,15 +185,25 @@ def checked_story(
             )
             return story
         if round_no == max_repairs:
+            # Structural rules (pages, slogans, names, banned words) and any safety finding are hard
+            # failures. Remaining semantic critic findings keep a readable, honestly flagged draft.
+            hard = deterministic or any(i.group == "safety" for i in issues)
+            keep = keep_unresolved and not hard
             write_json(
                 folder / "result.json",
                 {
                     "passed": False,
+                    "available_for_review": keep,
                     "repairs": round_no,
+                    "version": f"normalized-{round_no}.json",
+                    "raw_version": f"version-{round_no}.json",
+                    "review": f"review-{round_no}.json",
                     "issues": [i.model_dump() for i in issues],
                     "review_passed": review.passed,
                 },
             )
+            if keep:
+                return story
             raise ValueError(
                 f"{story.language} quality checks failed after {max_repairs} repair rounds; see {folder.name}/result.json"
             )
@@ -282,7 +293,14 @@ def make_story(
         "en",
     ):
         raise ValueError("Generated story changed the input identity or locale")
-    return checked_story(story, world, provider, folder / "quality/en", config["max_repairs"])
+    return checked_story(
+        story,
+        world,
+        provider,
+        folder / "quality/en",
+        config["max_repairs"],
+        keep_unresolved=config.get("keep_unresolved_reviews", True),
+    )
 
 
 def translate_story(
@@ -305,7 +323,13 @@ def translate_story(
         raise ValueError("Translation returned the wrong locale")
     if config["bonuses"]["translation_review"]:
         story = checked_story(
-            story, world, provider, folder / f"quality/{lang}", config["max_repairs"], source
+            story,
+            world,
+            provider,
+            folder / f"quality/{lang}",
+            config["max_repairs"],
+            source,
+            keep_unresolved=config.get("keep_unresolved_reviews", True),
         )
     else:
         issues = validate_story(story, world, source)

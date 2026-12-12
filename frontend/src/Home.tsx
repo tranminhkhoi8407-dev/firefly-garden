@@ -13,7 +13,7 @@ import {
   Volume2,
   X,
 } from "lucide-react";
-import { FRIEND_GREETINGS, getUi } from "./i18n";
+import { FRIEND_GREETINGS, GREETING_HELLO, getUi } from "./i18n";
 import { isVerifiedDemoBookIdentity } from "./scenes";
 import { friendMeta, FRIENDS } from "./shared";
 import { soundscape } from "./soundscape";
@@ -25,6 +25,18 @@ import {
   pickSpecializedBrowserVoice,
   resolveOpenAIVoice,
 } from "./voiceProfiles";
+
+// The Vietnamese storyteller voice (firefly guidance and story narration).
+const VI_NARRATOR_VOICE = "marin";
+
+// frontend/public/narration/greetings.json, written by scripts/prepare_greetings.py.
+type GreetingClip = { text: string; file: string };
+type GreetingManifest = {
+  calls?: Record<string, string>;
+  hello?: Partial<Record<LocaleCode, GreetingClip>>;
+  greetings?: Record<string, Partial<Record<LocaleCode, GreetingClip>>>;
+};
+
 
 export function StoryCards({
   books,
@@ -188,6 +200,18 @@ export default function Home(p: Props) {
   const speechEpoch = useRef(0);
   const greetingAudio = useRef<HTMLAudioElement | null>(null);
   const fallbackTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Greetings pre-recorded in the storyteller voice of the firefly guidance
+  // (scripts/prepare_greetings.py). They play without any API request.
+  const [greetingClips, setGreetingClips] = useState<GreetingManifest>({});
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/narration/greetings.json", { signal: controller.signal })
+      .then((res) => (res.ok ? res.json() : {}))
+      .then((clips: GreetingManifest) => setGreetingClips(clips || {}))
+      .catch(() => {});
+    return () => controller.abort();
+  }, []);
 
   useEffect(() => {
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
@@ -204,17 +228,24 @@ export default function Home(p: Props) {
     };
   }, []);
 
+  const childName = p.childProfile?.name?.trim() || "";
+
+  /** "Chào Danny!" + what the friend says; the hello and body are spoken separately. */
+  function greetingParts(friendId: string, locale: LocaleCode) {
+    const entry = FRIEND_GREETINGS[friendId]?.[locale] || FRIEND_GREETINGS.bobo.vi;
+    const hello = GREETING_HELLO[locale](childName);
+    return { entry, hello, body: entry.greeting, text: `${hello} ${entry.greeting}` };
+  }
+
   useEffect(() => {
     // Update visible greeting text if language changes while spotlight open
     if (activeFriendId && greetingText) {
       const safeLocale = (
         p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi"
       ) as LocaleCode;
-      setGreetingText(
-        FRIEND_GREETINGS[activeFriendId]?.[safeLocale]?.greeting || null,
-      );
+      setGreetingText(greetingParts(activeFriendId, safeLocale).text);
     }
-  }, [p.locale]);
+  }, [p.locale, childName]);
 
   function stopGreeting() {
     speechEpoch.current += 1;
@@ -244,13 +275,18 @@ export default function Home(p: Props) {
     const entry =
       FRIEND_GREETINGS[friendId]?.[safeLocale] || FRIEND_GREETINGS.bobo.vi;
     const voiceProfile = getLanguageVoiceProfile(safeLocale);
+    // Vietnamese greetings use the narrator voice, so no per-friend pitch.
+    const narratorOnly = safeLocale === "vi";
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       const u = new SpeechSynthesisUtterance(greeting);
       u.lang = voiceProfile.bcp47;
-      const voice = pickSpecializedBrowserVoice(safeLocale, friendId);
+      const voice = pickSpecializedBrowserVoice(
+        safeLocale,
+        narratorOnly ? "narrator" : friendId,
+      );
       if (voice) u.voice = voice;
-      u.pitch = entry.pitch;
-      u.rate = entry.rate;
+      u.pitch = narratorOnly ? 1 : entry.pitch;
+      u.rate = narratorOnly ? 0.95 : entry.rate;
       u.onend = () => {
         if (speechEpoch.current === epoch) setPlayingGreetingId(null);
       };
@@ -278,41 +314,70 @@ export default function Home(p: Props) {
     const safeLocale = (
       p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi"
     ) as LocaleCode;
-    const entry =
-      FRIEND_GREETINGS[friendId]?.[safeLocale] || FRIEND_GREETINGS.bobo.vi;
+    const { hello, body, text } = greetingParts(friendId, safeLocale);
 
-    setGreetingText(entry.greeting);
+    setGreetingText(text);
     setPlayingGreetingId(friendId);
     soundscape.playFriendMotif(friendId);
     p.onAwardSpark?.(`greet:${friendId}`);
 
-    void fetchOpenAISpeechUrl({
-      text: entry.greeting,
-      language: safeLocale,
-      speaker: friendId,
-      voice: resolveOpenAIVoice(safeLocale, friendId),
-    }).then((audioUrl) => {
-      if (speechEpoch.current !== epoch) return;
-      if (!audioUrl) {
-        speakGreetingFallback(entry.greeting, friendId, safeLocale, epoch);
+    const alive = () => speechEpoch.current === epoch;
+    const voice =
+      safeLocale === "vi"
+        ? VI_NARRATOR_VOICE
+        : resolveOpenAIVoice(safeLocale, friendId);
+    const speaker = safeLocale === "vi" ? "narrator" : friendId;
+    const playClip = (url: string) =>
+      new Promise<boolean>((resolve) => {
+        if (!alive()) return resolve(false);
+        const audioEl = new Audio(url);
+        greetingAudio.current = audioEl;
+        audioEl.onended = () => resolve(true);
+        audioEl.onerror = () => resolve(false);
+        void audioEl.play().catch(() => resolve(false));
+      });
+    const finish = () => {
+      if (alive()) setPlayingGreetingId(null);
+    };
+    const fallback = () => {
+      if (alive()) speakGreetingFallback(text, friendId, safeLocale, epoch);
+    };
+
+    void (async () => {
+      // 1. The friend's real call (no call for Tilo the turtle).
+      const call = greetingClips.calls?.[friendId];
+      if (call) {
+        // Let the short friend chime finish before the call.
+        await new Promise((r) => setTimeout(r, 300));
+        await playClip(call);
+        if (!alive()) return;
+        await new Promise((r) => setTimeout(r, 120));
+        if (!alive()) return;
+      }
+      const prepared = greetingClips.greetings?.[friendId]?.[safeLocale];
+      if (prepared && prepared.text === body) {
+        // 2. "Chào Danny!" in the storyteller voice: the server caches each name once.
+        //    Without a name, or while the API is off, the pre-recorded "Chào bé!" is used.
+        const generic = greetingClips.hello?.[safeLocale];
+        const named = childName
+          ? await fetchOpenAISpeechUrl({ text: hello, language: safeLocale, speaker, voice })
+          : null;
+        const helloUrl =
+          named ||
+          (generic && generic.text === GREETING_HELLO[safeLocale]() ? generic.file : null);
+        if (!alive()) return;
+        if (helloUrl) await playClip(helloUrl);
+        if (!alive()) return;
+        // 3. The pre-recorded greeting in the same voice as "Lời chào của Đom Đóm".
+        if (await playClip(prepared.file)) finish();
+        else fallback();
         return;
       }
-      const audioEl = new Audio(audioUrl);
-      greetingAudio.current = audioEl;
-      audioEl.onended = () => {
-        if (speechEpoch.current === epoch) setPlayingGreetingId(null);
-      };
-      audioEl.onerror = () => {
-        if (speechEpoch.current === epoch) {
-          speakGreetingFallback(entry.greeting, friendId, safeLocale, epoch);
-        }
-      };
-      void audioEl.play().catch(() => {
-        if (speechEpoch.current === epoch) {
-          speakGreetingFallback(entry.greeting, friendId, safeLocale, epoch);
-        }
-      });
-    });
+      const url = await fetchOpenAISpeechUrl({ text, language: safeLocale, speaker, voice });
+      if (!alive()) return;
+      if (url && (await playClip(url))) finish();
+      else fallback();
+    })();
   }
 
   const inspectedFriend = activeFriendId
@@ -328,7 +393,7 @@ export default function Home(p: Props) {
     p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi"
   ) as LocaleCode;
   const currentGreetingLine = inspectedFriend
-    ? FRIEND_GREETINGS[inspectedFriend.id]?.[safeLocale]?.greeting
+    ? greetingParts(inspectedFriend.id, safeLocale).text
     : null;
 
   return (
