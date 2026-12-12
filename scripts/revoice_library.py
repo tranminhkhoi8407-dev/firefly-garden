@@ -34,10 +34,16 @@ from firefly.storage import Budget, EventLog, digest, write_json  # noqa: E402
 COMPANION_FILES = ["audio-manifest-character.json", "character-voice.json"]
 
 
-class ShelfStory(Story):
-    """A finished bookshelf story: authored demo books have 11 pages, generated ones 8."""
+class ShelfPage(Page):
+    """Authored festival chapters label pages chapter_N instead of the four story phases."""
 
-    pages: list[Page] = Field(min_length=1)
+    part: str
+
+
+class ShelfStory(Story):
+    """A finished bookshelf story: authored demo books have 11 or 30 pages, generated ones 8."""
+
+    pages: list[ShelfPage] = Field(min_length=1)
 
 
 def to_mp3(source: Path, target: Path) -> None:
