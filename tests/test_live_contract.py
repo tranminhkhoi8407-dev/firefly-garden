@@ -11,7 +11,7 @@ from PIL import Image
 from firefly.audio import write_wav
 from firefly.config import ROOT, character, load_config, world
 from firefly.demo import fixture_story
-from firefly.models import BackTranslation, IdentityCheck, Outline, Review, Scan, Story
+from firefly.models import BackTranslation, CharacterCheck, IdentityCheck, Outline, Review, Scan, Story
 from firefly.pipeline import run_batch
 
 
@@ -35,8 +35,8 @@ def test_live_branches_and_resume_with_fake_providers(tmp_path, monkeypatch):
                 ambiguous_color=False,
                 bbox=[],
             )
-        if model_type is IdentityCheck:
-            return IdentityCheck(
+        if model_type in (IdentityCheck, CharacterCheck):
+            return model_type(
                 passed=True,
                 species_matches=True,
                 color_matches=True,
@@ -44,6 +44,9 @@ def test_live_branches_and_resume_with_fake_providers(tmp_path, monkeypatch):
                 consistent_features=True,
                 poses_match_context=True,
                 notes="TEST STUB",
+                **(
+                    {"accessories_match": True, "style_matches": True} if model_type is CharacterCheck else {}
+                ),
             )
         if model_type is Outline:
             return Outline(

@@ -8,7 +8,9 @@ from pathlib import Path
 from filelock import FileLock
 from PIL import Image
 
+from .art import art_variables, direction
 from .audio import Aligner, VoiceProvider, build_audio
+from .character_generation import create_character
 from .config import ROOT, budget_path, world
 from .content import make_story, scan_photo, story_characters, translate_story
 from .demo import fixture_story
@@ -16,6 +18,7 @@ from .models import Appearance, IdentityCheck, Scan, Story
 from .personalization import personalize
 from .providers import ImageProvider, TextProvider, prompt
 from .render import render_viewer
+from .scan import inspect_appearance, refine_scan
 from .storage import Budget, Checkpoints, EventLog, digest, now, write_json
 
 
@@ -49,52 +52,18 @@ def fixture_scan(path: Path, data: dict) -> Scan:
     )
 
 
-def create_character(scan, main, images, text, folder, config, reference=None, appearance=None):
-    instruction = prompt(
-        "character",
-        species=scan.species,
-        color=scan.color,
-        name=main["given_name"],
-        visual=main["visual"],
-        appearance=appearance or "Use the supplied identity; no photo details were recorded.",
-    )
-    (folder / "character.prompt.txt").write_text(instruction, encoding="utf-8")
-    metadata = (
-        images.generate(instruction, folder / "character.png", reference)
-        if reference
-        else images.generate(instruction, folder / "character.png")
-    )
-    instruction = f"Inspect this single generated picture-book animal. Expected species={scan.species}, dominant color={scan.color}, details={main['visual']}. Require one character and frame_count=1. Check anatomy, body color and child-friendly appearance. Set consistent_features and poses_match_context true only if expected details and friendly greeting match. Return honest checks."
-    if reference:
-        instruction += f" The first image is the source photo. Compare its visible distinguishing features ({appearance}) with the second image. Do not demand photorealism or add stock character accessories."
-    check = text.generate(
-        instruction,
-        IdentityCheck,
-        "character_identity",
-        ([reference] if reference else []) + [folder / "character.png"],
-    )
-    write_json(folder / "character-check.json", check.model_dump())
-    write_json(folder / "character-meta.json", metadata)
-    if not all(
-        [
-            check.passed,
-            check.frame_count == 1,
-            check.species_matches,
-            check.color_matches,
-            check.consistent_features,
-            check.poses_match_context,
-        ]
-    ):
-        raise ValueError("Generated character failed identity check; see character-check.json")
-
-
 def create_animation(scan, main, story, images, text, folder):
     contexts = [
         {"page": p.number, "pose": p.pose, "expression": p.expression}
         for p in [story.pages[0], story.pages[2], story.pages[4], story.pages[7]]
     ]
     instruction = prompt(
-        "sprite", species=scan.species, color=scan.color, visual=main["visual"], contexts=contexts
+        "sprite",
+        species=scan.species,
+        color=scan.color,
+        visual=main["visual"],
+        contexts=contexts,
+        **art_variables(True),
     )
     (folder / "sprites.prompt.txt").write_text(instruction, encoding="utf-8")
     sprite = folder / "sprites.png"
@@ -224,10 +193,11 @@ def run_photo(
                 value = scan_yolo(path, config)
             else:
                 value = scan_photo(path, text, data, config["unknown_threshold"])
-            write_json(folder / "scan.json", value.model_dump())
+            write_json(folder / "scan-raw.json", value.model_dump())
 
-        stage("scan", scan_key, scan_action, [folder / "scan.json"])
-        scan = Scan.model_validate_json((folder / "scan.json").read_text(encoding="utf-8"))
+        stage("scan", scan_key, scan_action, [folder / "scan-raw.json"])
+        scan = Scan.model_validate_json((folder / "scan-raw.json").read_text(encoding="utf-8"))
+        write_json(folder / "scan.json", scan.model_dump())
         uses_reference = config["mode"] == "live" and config.get("reference_photo", False)
         if scan.species == "unknown" and not uses_reference:
             state.update(status="skipped_unknown", step="scan", finished_at=now(), reason=scan.reason)
@@ -237,12 +207,7 @@ def run_photo(
         if uses_reference:
 
             def appearance_action():
-                observed = text.generate(
-                    prompt("appearance", species=scan.species, color=scan.color),
-                    Appearance,
-                    "appearance_api",
-                    [input_copy],
-                )
+                observed = inspect_appearance(input_copy, scan, text)
                 write_json(folder / "appearance.json", observed.model_dump())
 
             stage(
@@ -259,39 +224,25 @@ def run_photo(
                 [folder / "appearance.json"],
             )
             appearance = json.loads((folder / "appearance.json").read_text(encoding="utf-8"))
-            if (
-                appearance["species"] == "unknown"
-                or appearance["dominant_color"] is None
-                or (scan.species != "unknown" and appearance["species"] != scan.species)
-            ):
-                state.update(
-                    status="skipped_unknown",
-                    step="appearance",
-                    finished_at=now(),
-                    reason="Photo identity could not be verified. Choose a clearer photo.",
-                )
-                write_json(folder / "status.json", state)
-                return state
-            species_source = (
-                "vision_fallback_after_yolo_unknown"
-                if scan.species == "unknown"
-                else "local_yolo_verified_by_vision"
-            )
-            scan = scan.model_copy(
-                update={
-                    "species": appearance["species"],
-                    "color": appearance["dominant_color"],
-                    "reason": scan.reason + "; identity/color reviewed against photo reference",
-                }
-            )
+            raw_species = scan.species
+            scan = refine_scan(scan, Appearance.model_validate(appearance))
+            write_json(folder / "scan.json", scan.model_dump())
             write_json(
                 folder / "scan-refined.json",
                 {
                     **scan.model_dump(),
                     "color_source": "vision_reference_review",
-                    "species_source": species_source,
+                    "species_source": "vision_fallback_after_yolo_unknown"
+                    if raw_species == "unknown"
+                    else "local_yolo_verified_by_vision",
                 },
             )
+            if scan.species == "unknown":
+                state.update(
+                    status="skipped_unknown", step="appearance", finished_at=now(), reason=scan.reason
+                )
+                write_json(folder / "status.json", state)
+                return state
 
         main, support = story_characters(scan, data, sha)
         if appearance:
@@ -332,6 +283,8 @@ def run_photo(
                 "visual": main["visual"],
                 "mode": config["mode"],
                 "prompts": prompt_hash("character"),
+                "art_direction": direction(),
+                "character_implementation": digest((ROOT / "firefly/character_generation.py").read_bytes()),
                 "appearance": appearance,
                 "reference": sha if config.get("reference_photo") else None,
             }

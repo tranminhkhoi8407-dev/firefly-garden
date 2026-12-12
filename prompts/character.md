@@ -1,7 +1,8 @@
 SUBJECT: one original child-friendly {color} {species}, named {name}.
-IDENTITY: {visual}. The {color} body/coat/plumage/shell must remain clearly dominant; accessories are small and muted. Anatomy and silhouette must make the species unmistakable.
+IDENTITY: {visual}. Shared palette label: {color}. Preserve all actual secondary colors and the positions of markings; the palette label is not an instruction to paint the whole animal uniformly. Anatomy and silhouette must make the species unmistakable.
 PHOTO REFERENCE: {appearance}. Preserve the source animal's visible identity, especially nose color, markings, ear shape and face. The attached photo is the primary visual reference. Garden styling must not overwrite those features. Do not write a name on the image.
-STYLE: original 2D children's picture-book gouache, rounded forms, gentle ink outline, subtle paper grain, warm soft light. Same Firefly Garden art direction, ages 5–7.
-BACKGROUND: plain warm cream, no scenery, no typography.
-POSE: friendly full-body greeting, centered with generous margins.
-AVOID / NEGATIVE INSTRUCTIONS: extra animals, extra limbs, humans, photorealism, 3D, glossy plastic, scary faces, weapons, text, logos, watermarks, large accessories that hide species or body color. Do not imitate copyrighted characters.
+REFERENCE POLICY: {reference_policy}
+STYLE: {style}
+BACKGROUND: {background}
+POSE: Friendly calm stance. When a photo is supplied, keep its recognizable head angle and visible body proportions; do not invent a full body from a cropped face. Centered, comfortable margins.
+AVOID / NEGATIVE INSTRUCTIONS: {negative} Do not imitate copyrighted characters.

@@ -90,7 +90,7 @@ def test_evaluation_cannot_score_demo(tmp_path):
 
 
 def test_character_rejects_contradictory_pass_flag(tmp_path):
-    from firefly.models import IdentityCheck, Scan
+    from firefly.models import CharacterCheck, Scan
     from firefly.pipeline import create_character
 
     class Images:
@@ -100,7 +100,7 @@ def test_character_rejects_contradictory_pass_flag(tmp_path):
 
     class Critic:
         def generate(self, *args):
-            return IdentityCheck(
+            return CharacterCheck(
                 passed=True,
                 species_matches=True,
                 color_matches=True,
@@ -108,6 +108,8 @@ def test_character_rejects_contradictory_pass_flag(tmp_path):
                 consistent_features=True,
                 poses_match_context=True,
                 notes="Four characters despite a contradictory passed flag",
+                accessories_match=True,
+                style_matches=True,
             )
 
     scan = Scan(
@@ -115,5 +117,5 @@ def test_character_rejects_contradictory_pass_flag(tmp_path):
     )
     main = {"given_name": "Mimi", "visual": "folded ear"}
     with pytest.raises(ValueError, match="identity check"):
-        create_character(scan, main, Images(), Critic(), tmp_path, {})
+        create_character(scan, main, Images(), Critic(), tmp_path, {"image": {}, "max_character_repairs": 0})
     assert (tmp_path / "character-check.json").exists()

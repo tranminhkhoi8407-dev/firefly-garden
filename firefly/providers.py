@@ -165,10 +165,13 @@ class TextProvider(HTTPProvider):
 
 
 class ImageProvider(HTTPProvider):
-    def generate(self, instruction: str, destination: Path, reference: Path | None = None) -> dict:
+    def generate(
+        self, instruction: str, destination: Path, reference: Path | list[Path] | None = None
+    ) -> dict:
         cfg = self.config["image"]
+        references = [reference] if isinstance(reference, Path) else list(reference or [])
         if cfg["provider"] == "comfyui":
-            if reference:
+            if references:
                 raise ProviderError(
                     "The configured ComfyUI adapter is text-only; use a reference-capable adapter for photo identity and sprites."
                 )
@@ -184,29 +187,36 @@ class ImageProvider(HTTPProvider):
             "n": 1,
             "output_format": "png",
         }
+        if cfg.get("complexity"):
+            params["complexity"] = cfg["complexity"]
         if cfg.get("seed") is not None:
             raise ProviderError(
                 "The OpenAI image adapter does not expose a seed. Set image.seed=null; reference images provide identity control."
             )
         headers = {"Authorization": f"Bearer {key}"}
         reserve = cfg["reserve_per_call_usd"]
-        if reference:
-            with reference.open("rb") as f:
-                response, receipt = self.request(
-                    "POST",
-                    "https://api.openai.com/v1/images/edits",
-                    step="image_api",
-                    reserve=reserve,
-                    headers=headers,
-                    data={k: str(v) for k, v in params.items()},
-                    files={
-                        "image[]": (
-                            reference.name,
-                            f,
-                            "image/jpeg" if reference.suffix.lower() in {".jpg", ".jpeg"} else "image/png",
-                        )
-                    },
+        if references:
+            # Immutable bytes can be replayed on transport retries; open streams may be exhausted.
+            files = [
+                (
+                    "image[]",
+                    (
+                        p.name,
+                        p.read_bytes(),
+                        "image/jpeg" if p.suffix.lower() in {".jpg", ".jpeg"} else "image/png",
+                    ),
                 )
+                for p in references
+            ]
+            response, receipt = self.request(
+                "POST",
+                "https://api.openai.com/v1/images/edits",
+                step="image_api",
+                reserve=reserve,
+                headers=headers,
+                data={k: str(v) for k, v in params.items()},
+                files=files,
+            )
         else:
             response, receipt = self.request(
                 "POST",
@@ -243,7 +253,9 @@ class ImageProvider(HTTPProvider):
             "quality": cfg["quality"],
             "seed": None,
             "seed_supported": False,
-            "reference": reference.name if reference else None,
+            "reference": references[0].name if references else None,
+            "references": [p.name for p in references],
+            "complexity": cfg.get("complexity"),
             "usage": usage,
         }
 

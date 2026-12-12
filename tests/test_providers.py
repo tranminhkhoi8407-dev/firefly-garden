@@ -4,7 +4,7 @@ import pytest
 from firefly.config import load_config, world
 from firefly.content import scan_photo
 from firefly.models import Scan
-from firefly.providers import ProviderError, TextProvider
+from firefly.providers import ImageProvider, ProviderError, TextProvider
 from firefly.storage import Budget, EventLog
 
 
@@ -106,3 +106,32 @@ def test_retries_are_bounded_and_redacted(tmp_path, monkeypatch):
     assert len(calls) == cfg["max_retries"]
     assert "never log me" not in (tmp_path / "log.jsonl").read_text(encoding="utf-8")
     assert p.budget.summary()["calls"] == 3
+
+
+def test_image_edits_keep_ordered_replayable_reference_bytes(tmp_path, monkeypatch):
+    import base64
+
+    from PIL import Image
+
+    monkeypatch.setenv("OPENAI_API_KEY", "TEST-ONLY")
+    cfg = load_config()
+    provider = ImageProvider(
+        cfg, EventLog(tmp_path / "events.jsonl", "TEST"), Budget(tmp_path / "budget.json", 4)
+    )
+    refs = [tmp_path / "main.png", tmp_path / "support.png"]
+    for ref in refs:
+        Image.new("RGB", (16, 16), "white").save(ref)
+
+    def request(method, url, **kwargs):
+        assert url.endswith("/images/edits")
+        files = kwargs["files"]
+        assert [row[1][0] for row in files] == ["main.png", "support.png"]
+        assert all(row[0] == "image[]" and isinstance(row[1][1], bytes) for row in files)
+        receipt = provider.budget.reserve(0.01, "TEST")
+        return httpx.Response(
+            200, json={"data": [{"b64_json": base64.b64encode(refs[0].read_bytes()).decode()}]}
+        ), receipt
+
+    monkeypatch.setattr(provider, "request", request)
+    result = provider.generate("TEST", tmp_path / "out.png", refs)
+    assert result["references"] == ["main.png", "support.png"] and not result["seed_supported"]

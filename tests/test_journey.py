@@ -7,7 +7,7 @@ from PIL import Image
 
 from firefly.config import ROOT, load_config, world
 from firefly.demo import fixture_story
-from firefly.models import Appearance, AudioManifest, IdentityCheck, Scan
+from firefly.models import Appearance, AudioManifest, CharacterCheck, Scan
 from firefly.personalization import personalize, validate_name
 from firefly.pipeline import run_photo
 from firefly.storage import digest
@@ -55,10 +55,10 @@ def test_photo_reference_survives_naming_without_regenerating_character(tmp_path
             return Appearance(
                 species="dog", dominant_color="yellow", features=["red nose", "folded ears"], uncertainty=""
             )
-        assert kind is IdentityCheck
+        assert kind is CharacterCheck
         assert len(images) == 2 and images[0].name == "input.jpg"
         assert "red nose" in instruction
-        return IdentityCheck(
+        return CharacterCheck(
             passed=True,
             species_matches=True,
             color_matches=True,
@@ -66,6 +66,8 @@ def test_photo_reference_survives_naming_without_regenerating_character(tmp_path
             consistent_features=True,
             poses_match_context=True,
             notes="TEST ONLY",
+            accessories_match=True,
+            style_matches=True,
         )
 
     def image(self, instruction, destination, reference=None):

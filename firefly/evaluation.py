@@ -7,7 +7,7 @@ from pathlib import Path
 from .config import budget_path, world
 from .content import scan_photo
 from .providers import TextProvider
-from .storage import Budget, EventLog, write_json
+from .storage import Budget, EventLog, digest, write_json
 
 
 def evaluate(manifest: Path, output: Path, config: dict) -> dict:
@@ -33,6 +33,16 @@ def evaluate(manifest: Path, output: Path, config: dict) -> dict:
                     result = scan_yolo(path, config)
             else:
                 result = scan_photo(path, provider, world(), config["unknown_threshold"])
+            raw = result
+            evidence = output / "predictions" / digest(path.read_bytes())[:16]
+            write_json(evidence / "scan-raw.json", raw.model_dump())
+            if config.get("reference_photo"):
+                from .scan import inspect_appearance, refine_scan
+
+                observed = inspect_appearance(path, raw, provider)
+                write_json(evidence / "appearance.json", observed.model_dump())
+                result = refine_scan(raw, observed)
+            write_json(evidence / "scan.json", result.model_dump())
             rows.append(
                 {
                     "file": row["file"],
@@ -62,6 +72,7 @@ def evaluate(manifest: Path, output: Path, config: dict) -> dict:
     report = {
         "mode": "live",
         "scan_provider": config.get("scan", {}).get("provider", "vision_api"),
+        "reference_refinement": bool(config.get("reference_photo")),
         "dataset": str(manifest),
         "species_known": metric(known, lambda r: r["prediction"]["species"] == r["expected_species"]),
         "color_all_known": metric(known, lambda r: r["prediction"]["color"] == r["expected_color"]),

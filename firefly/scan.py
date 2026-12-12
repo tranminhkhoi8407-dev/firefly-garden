@@ -5,7 +5,39 @@ from __future__ import annotations
 from functools import lru_cache
 from pathlib import Path
 
-from .models import Scan
+from .models import Appearance, Scan
+
+
+def inspect_appearance(path, raw, provider):
+    from .providers import prompt
+
+    return provider.generate(
+        prompt("appearance", species=raw.species, color=raw.color), Appearance, "appearance_api", [path]
+    )
+
+
+def refine_scan(raw: Scan, observed: Appearance) -> Scan:
+    """Same final species/color gate for runtime and measured evaluation."""
+    if (
+        observed.species == "unknown"
+        or observed.dominant_color is None
+        or (raw.species != "unknown" and observed.species != raw.species)
+    ):
+        return Scan(
+            species="unknown",
+            color=None,
+            confidence=raw.confidence,
+            reason="Photo identity could not be verified; unsupported or conflicting species.",
+            ambiguous_color=True,
+            bbox=[],
+        )
+    return raw.model_copy(
+        update={
+            "species": observed.species,
+            "color": observed.dominant_color,
+            "reason": raw.reason + "; identity/color reviewed against photo reference",
+        }
+    )
 
 
 @lru_cache(maxsize=2)

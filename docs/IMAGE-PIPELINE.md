@@ -1,0 +1,13 @@
+# Runtime animal identity and 2.5D art
+
+The user's 2026-12-12 direction takes priority over historical gouache prompts: keep the photo animal's visible anatomy, coat patches and nose/ear/face details, prohibit invented accessories, and generate softly dimensional children's book art. Existing authored assets and prior live results retain their original provenance.
+
+Part A stores `scan-raw.json` separately from the final machine-readable `scan.json`. Runtime and evaluation use the same reference appearance refinement and species disagreement gate. An unsupported or conflicting identity produces `unknown` with `color: null`. Color uses one of the five shared labels; secondary markings remain in `appearance.json`. No test-image training or threshold tuning is performed. Small sourced-photo metrics do not establish hidden-set accuracy.
+
+Part B uses the configured OpenAI Image API from code. Reference edits were chosen because visible identity matters; the adapter accepts ordered main/support references for later scenes and stores model, size, quality, complexity, reference names, usage and honest seed support. [Official image generation/editing documentation](https://developers.openai.com/api/docs/guides/image-generation) describes the edit endpoint and multiple input images. The adapter sends replayable image bytes so transport retries do not reuse exhausted streams. Keys remain server-side.
+
+`config/art-direction.json` supplies shared material, background and negative instructions to the parameterized portrait and sprite prompts. `CharacterCheck` independently checks identity, style and accessories, alongside single-character framing. Photo angles may become natural poses; an added bow still fails. A failed candidate can receive one focused repair by default, with old images/checks preserved in `character-attempts/`. Hashes cover prompt, image settings, source bytes and output bytes; repeating the same failed request never buys unlimited candidates. Model review is fallible and still needs visual spot checks.
+
+The four-frame sprite path keeps the validated portrait as its reference and uses story pose/expression variables. A sprite sheet/GIF is an implemented bonus path, not proof that any unexecuted run has passed identity or pose review. Live provider results, code-only checks and authored demo fixtures must be reported separately.
+
+Tests cover five parameterized species/color pairs, unknown/conflict handling, runtime/evaluation agreement, rejecting invented bows, bounded repairs and ordered byte-based multi-reference requests. These fake-provider tests do not measure image or scan accuracy. Actual checked outputs belong in dated evidence records.

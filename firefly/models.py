@@ -100,6 +100,11 @@ class IdentityCheck(StrictModel):
     notes: str
 
 
+class CharacterCheck(IdentityCheck):
+    accessories_match: bool
+    style_matches: bool
+
+
 class WordTiming(StrictModel):
     word: str
     start: float
