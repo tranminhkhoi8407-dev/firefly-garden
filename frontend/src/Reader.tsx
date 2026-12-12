@@ -824,9 +824,7 @@ export default function Reader({
             <MapPin size={16} />
             {area(current.area_id)}
           </div>
-          {resolveSceneMode(book, current.number) !== "runtime-artifact" && (
-            <p className="tap-friends-guide">{ui.readerTapFriendHint}</p>
-          )}
+          <p className="tap-friends-guide">{ui.readerTapFriendHint}</p>
         </div>
 
         <div className="text-page">

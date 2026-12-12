@@ -4,6 +4,7 @@ import { getUi } from "./i18n";
 import { presentationFor, sceneBackdrop, sprite } from "./presentation";
 import {
   getHotspotsForPage,
+  getRuntimeInteraction,
   getSceneInteraction,
   resolveSceneMode,
   type HotspotDef,
@@ -351,14 +352,33 @@ export default function StoryScene({
   const hotspots = !failed
     ? getHotspotsForPage(book, current.number, mode, current)
     : [];
-  const interaction = getSceneInteraction(
-    book,
-    current,
-    locale,
-    activeFriendName,
-    "Pip",
-    activeFriendId,
-  );
+  const runtimeChat = mode === "runtime-artifact";
+  const supportId = book.result.supporting_id || "pip";
+  const supportMeta = friendMeta(supportId, locale);
+  const supportName =
+    book.world?.characters.find((actor) => actor.id === supportId)?.locales[locale]
+      ?.name ||
+    supportMeta.name ||
+    (supportId === "pip" ? "Pip" : supportId);
+  const mainChatName =
+    book.world?.characters.find((actor) => actor.id === book.result.main_id)
+      ?.locales[locale]?.name || name;
+  // Generated books: the supporting friend's own portrait, or the authored Pip art for Pip.
+  const supportPortrait = book.result.supporting_character_file
+    ? book.files_url + book.result.supporting_character_file
+    : supportId === "pip"
+      ? sprite("pip-1")
+      : null;
+  const interaction = runtimeChat
+    ? getRuntimeInteraction(book, current, locale, mainChatName, supportName)
+    : getSceneInteraction(
+        book,
+        current,
+        locale,
+        activeFriendName,
+        "Pip",
+        activeFriendId,
+      );
 
   const effectiveSpeaker = activeSegment?.speaker || spokenSpeakerId;
   const mainSpeaking =
@@ -404,7 +424,15 @@ export default function StoryScene({
 
   function triggerDialogue(starter: "main" | "pip") {
     clearInteractionTimers();
-    soundscape.playFriendMotif(starter === "main" ? activeFriendId : "pip");
+    soundscape.playFriendMotif(
+      starter === "main"
+        ? runtimeChat
+          ? book.result.main_id
+          : activeFriendId
+        : runtimeChat
+          ? supportId
+          : "pip",
+    );
     onAwardSpark?.(`chat:${book.id}:${current.number}`);
 
     if (starter === "main") {
@@ -757,16 +785,82 @@ export default function StoryScene({
             className={`runtime-stage ${illustration ? "runtime-scene" : ""}`}
             data-scene-page={current.number}
           >
-            <img
-              src={
-                book.files_url + (illustration || book.result.character_file)
+            {illustration ? (
+              <img
+                src={book.files_url + illustration}
+                alt={name}
+                onError={(e) => {
+                  e.currentTarget.hidden = true;
+                }}
+              />
+            ) : (
+              <>
+                <Scenery areaId={current.area_id} />
+                {stageAtmosphere}
+              </>
+            )}
+            <div
+              className={
+                "runtime-chat " +
+                (illustration ? "runtime-chat-scene" : "runtime-chat-duo")
               }
-              alt={name}
-              onError={(e) => {
-                e.currentTarget.hidden = true;
-              }}
-            />
-            <span>{name}</span>
+            >
+              <button
+                type="button"
+                className={
+                  "stage-actor-btn runtime-friend runtime-friend-main " +
+                  (mainSpeaking ? "actor-active actor-speech-glow " : "") +
+                  (hoppingActor === "main" || hoppingActor === "both"
+                    ? "actor-hopping"
+                    : "")
+                }
+                aria-label={`${mainChatName} — ${ui.readerTalkTogether}`}
+                onClick={() => triggerDialogue("main")}
+              >
+                {mainBubble && (
+                  <span className="stage-bubble bubble-main" role="status">
+                    <strong>{mainChatName}</strong>
+                    <span>{mainBubble}</span>
+                  </span>
+                )}
+                <img
+                  src={book.files_url + book.result.character_file}
+                  alt=""
+                  draggable={false}
+                />
+                <span className="runtime-friend-name">{mainChatName}</span>
+              </button>
+              <button
+                type="button"
+                className={
+                  "stage-actor-btn runtime-friend runtime-friend-support " +
+                  (supportPortrait ? "" : "runtime-friend-noart ") +
+                  (effectiveSpeaker === supportId
+                    ? "actor-active actor-speech-glow "
+                    : "") +
+                  (hoppingActor === "pip" || hoppingActor === "both"
+                    ? "actor-hopping"
+                    : "")
+                }
+                aria-label={`${supportName} — ${ui.readerTalkTogether}`}
+                onClick={() => triggerDialogue("pip")}
+              >
+                {pipBubble && (
+                  <span className="stage-bubble bubble-pip" role="status">
+                    <strong>{supportName}</strong>
+                    <span>{pipBubble}</span>
+                  </span>
+                )}
+                {supportPortrait ? (
+                  <img src={supportPortrait} alt="" draggable={false} />
+                ) : (
+                  <span className="runtime-friend-initial" aria-hidden="true">
+                    {supportName.slice(0, 1)}
+                  </span>
+                )}
+                <span className="runtime-friend-name">{supportName}</span>
+              </button>
+            </div>
             {stageSubtitles}
           </div>
         )}

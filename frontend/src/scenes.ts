@@ -815,3 +815,64 @@ export function resolveSceneMode(book: Book, pageNumber: number): SceneMode {
   }
   return "runtime-artifact";
 }
+
+// Generated books have any supporting friend (Pip, Teo, Uma...), so their chat uses the page's own
+// dialogue first and otherwise short, name-safe lines for the page's story phase.
+const RUNTIME_CHAT: Record<
+  LocaleCode,
+  Record<"greeting" | "problem" | "solution" | "ending", [string, string]>
+> = {
+  vi: {
+    greeting: ["{support} ơi, mình cùng đi khám phá nhé!", "Đi thôi {main}! Mình ở ngay bên cạnh bạn!"],
+    problem: ["Ôi, có chuyện rồi! {support} giúp mình nghĩ cách nhé?", "Đừng lo {main}, mình cùng thử từng bước một!"],
+    solution: ["Mình làm được rồi nè {support}!", "Giỏi quá {main}! Hai đứa mình phối hợp thật ăn ý!"],
+    ending: ["Đi cùng bạn vui ghê {support} ạ!", "Mai mình lại chơi tiếp nha {main}!"],
+  },
+  en: {
+    greeting: ["{support}, let's go and explore together!", "Let's go, {main}! I'm right beside you!"],
+    problem: ["Oh no, a problem! {support}, can you help me think?", "Don't worry, {main}. Let's try one small step at a time!"],
+    solution: ["We did it, {support}!", "Great job, {main}! We make a wonderful team!"],
+    ending: ["Exploring with you is so much fun, {support}!", "Let's play again tomorrow, {main}!"],
+  },
+  "fr-FR": {
+    greeting: ["{support}, on part explorer ensemble ?", "Allons-y, {main} ! Je suis juste à côté de toi !"],
+    problem: ["Oh, un souci ! {support}, tu m'aides à trouver une idée ?", "Pas de panique, {main}. Essayons petit à petit !"],
+    solution: ["On a réussi, {support} !", "Bravo, {main} ! Quelle belle équipe !"],
+    ending: ["C'est si amusant avec toi, {support} !", "On rejoue demain, {main} ?"],
+  },
+  "es-ES": {
+    greeting: ["{support}, ¿vamos a explorar juntos?", "¡Vamos, {main}! ¡Estoy a tu lado!"],
+    problem: ["¡Oh, un problema! {support}, ¿me ayudas a pensar?", "Tranquilo, {main}. ¡Probemos paso a paso!"],
+    solution: ["¡Lo logramos, {support}!", "¡Muy bien, {main}! ¡Somos un gran equipo!"],
+    ending: ["¡Qué divertido explorar contigo, {support}!", "¡Mañana jugamos otra vez, {main}!"],
+  },
+};
+
+export function getRuntimeInteraction(
+  book: Book,
+  page: Page,
+  locale: string,
+  mainName: string,
+  supportName: string,
+): SceneDialoguePair {
+  const safeLocale = (locale in RUNTIME_CHAT ? locale : "en") as LocaleCode;
+  const phase =
+    page.part === "beginning" || page.part === "problem" || page.part === "solution"
+      ? page.part === "beginning"
+        ? "greeting"
+        : page.part
+      : "ending";
+  const fill = (line: string) =>
+    line.replace(/\{main\}/g, mainName).replace(/\{support\}/g, supportName);
+  const [mainFallback, supportFallback] = RUNTIME_CHAT[safeLocale][phase];
+  const mainId = book.result.main_id;
+  const supportId = book.result.supporting_id;
+  const mainSeg = page.segments.find((s) => s.speaker === mainId)?.text;
+  const supportSeg = page.segments.find((s) => s.speaker === supportId)?.text;
+  const mainLine = mainSeg || fill(mainFallback);
+  const supportLine = supportSeg || fill(supportFallback);
+  return {
+    mainFirst: { mainLine, pipReply: supportLine },
+    pipFirst: { pipLine: supportLine, mainReply: mainLine },
+  };
+}

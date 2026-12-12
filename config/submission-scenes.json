@@ -1,0 +1,7 @@
+{
+  "extends": "submission-lite.json",
+  "_about": "Default one-command profile plus a checked 2.5D scene per page: the main friend and the supporting friend acting out the page (like the Bong and Teo book). Adds a supporting portrait and 8-16 images per book, so it costs about 2-4 USD more per book on the gateway.",
+  "bonuses": {
+    "illustrations": true
+  }
+}
