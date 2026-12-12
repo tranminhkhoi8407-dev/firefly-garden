@@ -1,6 +1,23 @@
 {
-  "passed": true,
-  "repairs": 1,
-  "version": "version-1.json",
-  "review": "review-1.json"
+  "passed": false,
+  "available_for_review": true,
+  "repairs": 2,
+  "version": "normalized-2.json",
+  "raw_version": "version-2.json",
+  "review": "review-2.json",
+  "issues": [
+    {
+      "code": "faithful_detail",
+      "page": 1,
+      "detail": "Color and leaf setting from the source are omitted.\nSource: \"orange Cat Nori watches tiny lights blink between big leaves\"\nTranslation: \"Chatte Nori regarde de petites lumières clignoter\"\nSmallest fix: add color and leaf context, e.g. \"Chatte Nori orange regarde de petites lumières clignoter entre de grandes feuilles\".",
+      "group": "faithful"
+    },
+    {
+      "code": "natural_child_vocab",
+      "page": 1,
+      "detail": "The compound \"pendentif-gland\" is not very natural or clear for young children.\nTranslation phrase: \"frotte son pendentif-gland sur son gilet\"\nSmallest fix: use a more idiomatic, concrete wording, e.g. \"frotte son pendentif en forme de gland sur son gilet\".",
+      "group": "natural"
+    }
+  ],
+  "review_passed": false
 }

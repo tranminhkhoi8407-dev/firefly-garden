@@ -1,0 +1,16 @@
+{
+  "species": "dog",
+  "dominant_color": "brown",
+  "features": [
+    "no visible accessories",
+    "medium-sized dog with proportionally narrow head and visible upper torso",
+    "ears large, upright with slightly folded tips and darker inner fur",
+    "coat short and smooth, overall light brown/tan",
+    "distinct white strip running from forehead down the muzzle and under chin",
+    "dark muzzle with black nose",
+    "eyes amber/brown",
+    "tongue visible, pink",
+    "subtle darker shading around eyes and sides of muzzle"
+  ],
+  "uncertainty": "Body below upper torso not visible; coat color assessment based only on visible areas. Breed and any hidden markings cannot be determined from this view."
+}

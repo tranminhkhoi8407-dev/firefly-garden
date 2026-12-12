@@ -5,5 +5,7 @@
   "frame_count": 1,
   "consistent_features": true,
   "poses_match_context": true,
-  "notes": "Single cute white rabbit in one frame; anatomy is child-friendly and friendly greeting pose matches. One ear is folded, and a tiny leaf-star badge is present."
+  "notes": "The single animal is a white rabbit matching the expected species and dominant color with white body and head. The ears are upright and relatively long with darker grayish-brown coloration toward tips and outer edges visible. The face is small and rounded. The nose appears pale/pinkish. The eyes are dark and positioned forward on the sides of the head. There are no visible accessories or added features. The lighting and shading are warm and consistent with softly dimensional 2.5D storybook style shading and matte texture, preserving the animal's silhouette and simplified fur tufts. The pose is a neutral, safe stance suitable for children aged 5–7. The framing shows exactly one animal in the image with no distracting elements. Overall the image matches the style and character requirements well and passes all checks.",
+  "accessories_match": true,
+  "style_matches": true
 }

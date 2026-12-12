@@ -1,22 +1,30 @@
 {
   "provider": "openai",
-  "model": "gpt-image-2.6-flare",
-  "size": "1536x1024",
-  "quality": "low",
+  "model": "gpt-image-2.6-sunburst-1k",
+  "size": "1024x1024",
+  "quality": "high",
   "seed": null,
   "seed_supported": false,
-  "reference": null,
+  "reference": "input.jpg",
+  "references": [
+    "input.jpg"
+  ],
+  "complexity": "medium",
   "usage": {
-    "input_tokens": 182,
+    "prompt_tokens": 1901,
+    "completion_tokens": 0,
+    "total_tokens": 2666,
+    "input_tokens": 1901,
+    "output_tokens": 765,
     "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 182
-    },
-    "output_tokens": 664,
-    "output_tokens_details": {
-      "image_tokens": 664,
-      "text_tokens": 0
-    },
-    "total_tokens": 846
-  }
+      "cached_tokens": 0,
+      "text_tokens": 1136,
+      "audio_tokens": 0,
+      "image_tokens": 765
+    }
+  },
+  "generation_key": "93035429831fa4b2a081e4921ca57c1dc4ac6aa777e1cde41a2111346abb053f",
+  "repair_round": 1,
+  "sha256": "d26cc51b7d62e1aea80662ddc14ebbc417f141f697114bfa8475364926827160",
+  "art_version": "photo-faithful-2.5d-v2"
 }

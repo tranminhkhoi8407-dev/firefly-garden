@@ -4,27 +4,31 @@
   "input_name": "cat-orange.jpg",
   "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
   "status": "complete",
-  "step": "audio_es-ES",
-  "started_at": "2026-12-11T07:50:40.655843+00:00",
-  "finished_at": "2026-12-11T07:50:50.976313+00:00",
+  "step": "audio",
+  "started_at": "2026-12-12T13:49:59.438481+00:00",
+  "finished_at": "2026-12-12T14:01:11.075729+00:00",
   "main_id": "nori",
-  "supporting_id": "pip",
+  "supporting_id": "teo",
   "scan": {
     "species": "cat",
     "color": "orange",
-    "confidence": 0.99,
-    "reason": "A clearly dominant foreground cat is visible on the couch; the smaller cat in the background does not change the main subject. Its coat is predominantly orange.",
+    "confidence": 0.96,
+    "reason": "Two cats are present; the large orange cat in the foreground is clearly dominant, with a solid orange coat.; identity/color reviewed against photo reference",
     "ambiguous_color": false,
     "bbox": [
       0.0,
-      0.29,
-      0.61,
-      1.0
+      0.38,
+      0.55,
+      0.99
     ]
   },
   "character_file": "character.png",
   "animation_file": "character.gif",
   "timing_file": "timing-check.json",
+  "bonus_failures": {
+    "translation_review_es-ES": "unresolved_review_findings",
+    "translation_review_fr-FR": "unresolved_review_findings"
+  },
   "illustrations": {},
   "story_files": {
     "en": "stories/en.json",
@@ -33,17 +37,40 @@
     "vi": "stories/vi.json"
   },
   "audio_file": "audio-manifest.json",
-  "companion_audio_file": null,
-  "bonus_failures": {
-    "translation_review_es-ES": "unresolved_review_findings",
-    "word_timing": "incomplete_word_coverage"
-  },
   "viewer_file": "viewer.html",
   "budget": {
-    "limit_usd": 4.0,
-    "estimated_committed_usd": 2.19688175,
-    "calls": 344,
+    "limit_usd": 12.0,
+    "estimated_committed_usd": 7.13148052,
+    "calls": 256,
     "billing_authority": "provider dashboard; this app cannot observe other applications"
   },
-  "provenance": "live API outputs"
+  "personalization": {},
+  "world_file": "world.used.json",
+  "topic": {
+    "id": "curiosity",
+    "labels": {
+      "vi": "Tò mò và khám phá",
+      "en": "Curiosity and discovery",
+      "fr-FR": "Curiosité et découverte",
+      "es-ES": "Curiosidad y descubrimiento"
+    },
+    "supporting_id": "teo",
+    "purpose": "Follow observable clues, ask a simple question and discover a concrete answer.",
+    "situation_id": "curiosity-3",
+    "premise": "Find a missing small object using clues rather than guessing.",
+    "page_areas": [
+      "leaf_gate",
+      "leaf_gate",
+      "brook_bridge",
+      "brook_bridge",
+      "brook_bridge",
+      "brook_bridge",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "scene_plan_file": "scene-plan.json",
+  "supporting_character_file": null,
+  "provenance": "live API outputs",
+  "companion_audio_file": null
 }

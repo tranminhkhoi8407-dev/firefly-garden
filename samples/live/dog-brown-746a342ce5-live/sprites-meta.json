@@ -1,45 +1,52 @@
 {
   "provider": "openai",
-  "model": "gpt-image-2.6-flare",
+  "model": "gpt-image-2.6-sunburst-1k",
   "size": "1536x1024",
-  "quality": "low",
+  "quality": "high",
   "seed": null,
   "seed_supported": false,
   "reference": "character.png",
+  "references": [
+    "character.png"
+  ],
+  "complexity": "medium",
   "usage": {
-    "input_tokens": 1884,
+    "prompt_tokens": 1742,
+    "completion_tokens": 0,
+    "total_tokens": 2847,
+    "input_tokens": 1742,
+    "output_tokens": 1105,
     "input_tokens_details": {
-      "image_tokens": 1536,
-      "text_tokens": 348
-    },
-    "output_tokens": 664,
-    "output_tokens_details": {
-      "image_tokens": 664,
-      "text_tokens": 0
-    },
-    "total_tokens": 2548
+      "cached_tokens": 0,
+      "text_tokens": 977,
+      "audio_tokens": 0,
+      "image_tokens": 765
+    }
   },
+  "generation_key": "306fd05bec367484d126d1c12436d690d3062e482f40db619de788ca4694b4f2",
+  "sha256": "22dac443458d915acd9590cc7e206ff2e2f96e0d8dbd862b3c0e326167fdd187",
+  "repair_round": 1,
   "contexts": [
     {
       "page": 1,
-      "pose": "Bobo stands upright with a helpful wave; Pip points down the sunny path.",
-      "expression": "Bobo is warm and eager; Pip is cheerful and encouraging."
+      "pose": "Bobo seated, Uma walking, both facing each other",
+      "expression": "curious, friendly"
     },
     {
       "page": 3,
-      "pose": "Bobo leans forward, head tilted to listen; Pip pauses behind him.",
-      "expression": "Bobo looks thoughtful and alert; Pip looks concerned but trusting."
+      "pose": "Both walking side by side, Uma cradling basket",
+      "expression": "careful, hopeful"
     },
     {
       "page": 5,
-      "pose": "Bobo braces the vine with both paws; Pip tugs the loop upward.",
-      "expression": "Bobo looks steady and kind; Pip looks focused and proud."
+      "pose": "Uma crouched sorting, Bobo stepping toward grass",
+      "expression": "focused, cooperative"
     },
     {
       "page": 8,
-      "pose": "Bobo waves one paw; Pip gives a cheerful nod.",
-      "expression": "Both look proud, cozy, and content."
+      "pose": "Uma placing buttons, Bobo lying comfortably",
+      "expression": "relaxed, joyful"
     }
   ],
-  "method": "Reference image editing plus visual review; frames are not claimed identical merely because a seed is fixed."
+  "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."
 }

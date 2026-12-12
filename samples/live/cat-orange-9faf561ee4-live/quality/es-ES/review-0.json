@@ -1,27 +1,18 @@
 {
   "round": 0,
-  "version": "version-0.json",
   "passed": false,
-  "deterministic_issues": [
-    {
-      "code": "identity",
-      "page": 0,
-      "detail": "Main species/color does not match canonical input",
-      "group": "requirements"
-    },
-    {
-      "code": "source_identity",
-      "page": 0,
-      "detail": "Translation changed source identity",
-      "group": "faithful"
-    },
-    {
-      "code": "immutable_identity",
-      "page": 0,
-      "detail": "Restore locale/main/support/species/color: ('es-ES', 'nori', 'pip', 'cat', 'orange')",
-      "group": "accurate_consistent"
-    }
-  ],
-  "semantic_review": null,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "agreement_gender_number",
+        "page": 8,
+        "detail": "Concordancia de género: en p8s1, los sujetos gramaticales son «su mirada atenta y las pequeñas patitas» (ambos femeninos), pero el adjetivo va en masculino plural.\n\nTraducción actual: «…su mirada atenta y las pequeñas patitas resolvieran juntos el misterio del rastro brillante.»\nCorrección mínima: cambiar a «resolvieran juntas el misterio del rastro brillante.»",
+        "group": "natural"
+      }
+    ],
+    "notes": ""
+  },
   "kind": "live_review"
 }

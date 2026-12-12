@@ -1,0 +1,594 @@
+{
+  "version": 2,
+  "location": {
+    "en": "Firefly Garden",
+    "fr-FR": "Jardin des Lucioles",
+    "es-ES": "Jardín de las Luciérnagas",
+    "vi": "Khu vườn Đom Đóm"
+  },
+  "species": [
+    "rabbit",
+    "cat",
+    "dog",
+    "duck",
+    "turtle"
+  ],
+  "colors": [
+    "white",
+    "black",
+    "brown",
+    "orange",
+    "yellow"
+  ],
+  "color_rule": "Dominant visible coat, plumage or shell/body color; ignore background and accessories. Use the nearest of the five palette labels; record multicolor/ambiguous cases. Unsupported species never coerced to a known species. Color null for unknown species.",
+  "characters": [
+    {
+      "id": "mimi",
+      "species": "rabbit",
+      "given_name": "Mimi",
+      "gender": "female",
+      "value": "courage",
+      "skill": "jumping to reach a high place",
+      "visual": "one folded ear, tiny leaf-star badge",
+      "role": "main",
+      "locales": {
+        "en": {
+          "name": "Rabbit Mimi",
+          "species_noun": "Rabbit",
+          "slogan": "Let’s give it a try!",
+          "pronoun": "she",
+          "respelling": "Mee-mee"
+        },
+        "fr-FR": {
+          "name": "Lapine Mimi",
+          "species_noun": "Lapine",
+          "slogan": "On essaie !",
+          "pronoun": "elle",
+          "respelling": "Mi-mi"
+        },
+        "es-ES": {
+          "name": "Conejita Mimi",
+          "species_noun": "Conejita",
+          "slogan": "¡Vamos a intentarlo!",
+          "pronoun": "ella",
+          "respelling": "Mi-mi"
+        },
+        "vi": {
+          "name": "Thỏ Mimi",
+          "species_noun": "Thỏ",
+          "slogan": "Mình thử nhé!",
+          "pronoun": "cô bé",
+          "respelling": "Mi Mi"
+        }
+      }
+    },
+    {
+      "id": "nori",
+      "species": "cat",
+      "given_name": "Nori",
+      "gender": "female",
+      "value": "curiosity",
+      "skill": "careful observation to find hidden clues",
+      "visual": "curled tail, small fabric explorer satchel",
+      "role": "main",
+      "locales": {
+        "en": {
+          "name": "Cat Nori",
+          "species_noun": "Cat",
+          "slogan": "Look closely, find wonders!",
+          "pronoun": "she",
+          "respelling": "Nor-ee"
+        },
+        "fr-FR": {
+          "name": "Chatte Nori",
+          "species_noun": "Chatte",
+          "slogan": "Regarde, quelle merveille !",
+          "pronoun": "elle",
+          "respelling": "No-ri"
+        },
+        "es-ES": {
+          "name": "Gatita Nori",
+          "species_noun": "Gatita",
+          "slogan": "¡Mira bien y descubre!",
+          "pronoun": "ella",
+          "respelling": "No-ri"
+        },
+        "vi": {
+          "name": "Mèo Nori",
+          "species_noun": "Mèo",
+          "slogan": "Nhìn kỹ, thấy hay!",
+          "pronoun": "cô bé",
+          "respelling": "Nô Ri"
+        }
+      }
+    },
+    {
+      "id": "bobo",
+      "species": "dog",
+      "given_name": "Bobo",
+      "gender": "male",
+      "value": "kindness",
+      "skill": "listening carefully to locate a sound",
+      "visual": "no visible accessories; medium-sized dog with proportionally narrow head and visible upper torso; ears large, upright with slightly folded tips and darker inner fur; coat short and smooth, overall light brown/tan; distinct white strip running from forehead down the muzzle and under chin; dark muzzle with black nose; eyes amber/brown; tongue visible, pink; subtle darker shading around eyes and sides of muzzle",
+      "role": "main",
+      "locales": {
+        "en": {
+          "name": "Dog Bobo",
+          "species_noun": "Dog",
+          "slogan": "I am here to help!",
+          "pronoun": "he",
+          "respelling": "Boh-boh"
+        },
+        "fr-FR": {
+          "name": "Chien Bobo",
+          "species_noun": "Chien",
+          "slogan": "Je suis là pour aider !",
+          "pronoun": "il",
+          "respelling": "Bo-bo"
+        },
+        "es-ES": {
+          "name": "Perrito Bobo",
+          "species_noun": "Perrito",
+          "slogan": "¡Aquí estoy para ayudar!",
+          "pronoun": "él",
+          "respelling": "Bo-bo"
+        },
+        "vi": {
+          "name": "Chó Bobo",
+          "species_noun": "Chó",
+          "slogan": "Có mình giúp đây!",
+          "pronoun": "cậu bé",
+          "respelling": "Bô Bô"
+        }
+      }
+    },
+    {
+      "id": "lulu",
+      "species": "duck",
+      "given_name": "Lulu",
+      "gender": "female",
+      "value": "creativity",
+      "skill": "joining fallen leaves to make a useful little tool",
+      "visual": "round beak, small leaf pouch",
+      "role": "main",
+      "locales": {
+        "en": {
+          "name": "Duck Lulu",
+          "species_noun": "Duck",
+          "slogan": "Let’s try a new way!",
+          "pronoun": "she",
+          "respelling": "Loo-loo"
+        },
+        "fr-FR": {
+          "name": "Cane Lulu",
+          "species_noun": "Cane",
+          "slogan": "Essayons autrement !",
+          "pronoun": "elle",
+          "respelling": "Lou-lou"
+        },
+        "es-ES": {
+          "name": "Patita Lulu",
+          "species_noun": "Patita",
+          "slogan": "¡Probemos otra idea!",
+          "pronoun": "ella",
+          "respelling": "Lu-lu"
+        },
+        "vi": {
+          "name": "Vịt Lulu",
+          "species_noun": "Vịt",
+          "slogan": "Thử cách mới nào!",
+          "pronoun": "cô bé",
+          "respelling": "Lu Lu"
+        }
+      }
+    },
+    {
+      "id": "tilo",
+      "species": "turtle",
+      "given_name": "Tilo",
+      "gender": "male",
+      "value": "perseverance",
+      "skill": "remembering a safe route step by step",
+      "visual": "rounded spiral shell, little leaf collar",
+      "role": "main",
+      "locales": {
+        "en": {
+          "name": "Turtle Tilo",
+          "species_noun": "Turtle",
+          "slogan": "One step at a time!",
+          "pronoun": "he",
+          "respelling": "Tee-loh"
+        },
+        "fr-FR": {
+          "name": "Tortue Tilo",
+          "species_noun": "Tortue",
+          "slogan": "Un pas à la fois !",
+          "pronoun": "il",
+          "respelling": "Ti-lo"
+        },
+        "es-ES": {
+          "name": "Tortuga Tilo",
+          "species_noun": "Tortuga",
+          "slogan": "¡Un paso cada vez!",
+          "pronoun": "él",
+          "respelling": "Ti-lo"
+        },
+        "vi": {
+          "name": "Rùa Tilo",
+          "species_noun": "Rùa",
+          "slogan": "Từng bước, mình tới!",
+          "pronoun": "cậu bé",
+          "respelling": "Ti Lô"
+        }
+      }
+    },
+    {
+      "id": "pip",
+      "species": "squirrel",
+      "given_name": "Pip",
+      "gender": "male",
+      "value": "resourcefulness",
+      "skill": "tying a secure loop with a fallen vine",
+      "visual": "fluffy tail, little woven belt",
+      "role": "supporting",
+      "locales": {
+        "en": {
+          "name": "Squirrel Pip",
+          "species_noun": "Squirrel",
+          "slogan": "A little knot helps a lot!",
+          "pronoun": "he",
+          "respelling": "Pip"
+        },
+        "fr-FR": {
+          "name": "Écureuil Pip",
+          "species_noun": "Écureuil",
+          "slogan": "Un petit nœud nous aide !",
+          "pronoun": "il",
+          "respelling": "Pip"
+        },
+        "es-ES": {
+          "name": "Ardilla Pip",
+          "species_noun": "Ardilla",
+          "slogan": "¡Un nudito nos ayuda!",
+          "pronoun": "él",
+          "respelling": "Pip"
+        },
+        "vi": {
+          "name": "Sóc Pip",
+          "species_noun": "Sóc",
+          "slogan": "Thắt nút nhỏ, giúp việc to!",
+          "pronoun": "cậu bé",
+          "respelling": "Píp"
+        }
+      }
+    },
+    {
+      "id": "uma",
+      "species": "hedgehog",
+      "given_name": "Uma",
+      "gender": "female",
+      "value": "care",
+      "skill": "sorting small objects by their shape",
+      "visual": "soft rounded quills, flower pin",
+      "role": "supporting",
+      "locales": {
+        "en": {
+          "name": "Hedgehog Uma",
+          "species_noun": "Hedgehog",
+          "slogan": "Every piece has a place!",
+          "pronoun": "she",
+          "respelling": "Oo-mah"
+        },
+        "fr-FR": {
+          "name": "Hérissonne Uma",
+          "species_noun": "Hérissonne",
+          "slogan": "Chaque chose à sa place !",
+          "pronoun": "elle",
+          "respelling": "Ou-ma"
+        },
+        "es-ES": {
+          "name": "Eriza Uma",
+          "species_noun": "Eriza",
+          "slogan": "¡Cada cosa en su lugar!",
+          "pronoun": "ella",
+          "respelling": "U-ma"
+        },
+        "vi": {
+          "name": "Nhím Uma",
+          "species_noun": "Nhím",
+          "slogan": "Mỗi món có chỗ riêng!",
+          "pronoun": "cô bé",
+          "respelling": "U Ma"
+        }
+      }
+    },
+    {
+      "id": "teo",
+      "species": "mouse",
+      "given_name": "Teo",
+      "gender": "male",
+      "value": "attention",
+      "skill": "fitting through a small gap to retrieve a lost object",
+      "visual": "big round ears, tiny cloth vest",
+      "role": "supporting",
+      "locales": {
+        "en": {
+          "name": "Mouse Teo",
+          "species_noun": "Mouse",
+          "slogan": "Small paws can help!",
+          "pronoun": "he",
+          "respelling": "Tay-oh"
+        },
+        "fr-FR": {
+          "name": "Souris Teo",
+          "species_noun": "Souris",
+          "slogan": "Les petites pattes aident !",
+          "pronoun": "il",
+          "respelling": "Té-o"
+        },
+        "es-ES": {
+          "name": "Ratón Teo",
+          "species_noun": "Ratón",
+          "slogan": "¡Las patitas ayudan!",
+          "pronoun": "él",
+          "respelling": "Te-o"
+        },
+        "vi": {
+          "name": "Chuột Teo",
+          "species_noun": "Chuột",
+          "slogan": "Chân bé cũng giúp được!",
+          "pronoun": "cậu bé",
+          "respelling": "Tê Ô"
+        }
+      }
+    }
+  ],
+  "areas": [
+    {
+      "id": "leaf_gate",
+      "description": "A welcoming wooden gate beneath broad leaves.",
+      "locales": {
+        "en": {
+          "name": "Leaf Gate",
+          "respelling": "Leaf Gate"
+        },
+        "fr-FR": {
+          "name": "Porte des Feuilles",
+          "respelling": "Porte des Feuilles"
+        },
+        "es-ES": {
+          "name": "Puerta de las Hojas",
+          "respelling": "Puerta de las Hojas"
+        },
+        "vi": {
+          "name": "Cổng Lá",
+          "respelling": "Cổng Lá"
+        }
+      }
+    },
+    {
+      "id": "flower_meadow",
+      "description": "A sunny meadow of tiny flowers and smooth stepping stones.",
+      "locales": {
+        "en": {
+          "name": "Flower Meadow",
+          "respelling": "Flower Meadow"
+        },
+        "fr-FR": {
+          "name": "Prairie des Fleurs",
+          "respelling": "Prairie des Fleurs"
+        },
+        "es-ES": {
+          "name": "Prado de las Flores",
+          "respelling": "Prado de las Flores"
+        },
+        "vi": {
+          "name": "Bãi Hoa",
+          "respelling": "Bãi Hoa"
+        }
+      }
+    },
+    {
+      "id": "brook_bridge",
+      "description": "A low wooden bridge over a shallow sparkling brook.",
+      "locales": {
+        "en": {
+          "name": "Brook Bridge",
+          "respelling": "Brook Bridge"
+        },
+        "fr-FR": {
+          "name": "Pont du Ruisseau",
+          "respelling": "Pont du Ruisseau"
+        },
+        "es-ES": {
+          "name": "Puente del Arroyo",
+          "respelling": "Puente del Arroyo"
+        },
+        "vi": {
+          "name": "Cầu Suối",
+          "respelling": "Cầu Suối"
+        }
+      }
+    },
+    {
+      "id": "windy_hill",
+      "description": "A gentle grassy hill where fallen leaves flutter.",
+      "locales": {
+        "en": {
+          "name": "Breezy Hill",
+          "respelling": "Breezy Hill"
+        },
+        "fr-FR": {
+          "name": "Colline du Vent",
+          "respelling": "Colline du Vent"
+        },
+        "es-ES": {
+          "name": "Colina del Viento",
+          "respelling": "Colina del Viento"
+        },
+        "vi": {
+          "name": "Đồi Gió",
+          "respelling": "Đồi Gió"
+        }
+      }
+    },
+    {
+      "id": "lantern_tree",
+      "description": "An old welcoming tree with warm lanterns and a reading nook.",
+      "locales": {
+        "en": {
+          "name": "Lantern Tree",
+          "respelling": "Lantern Tree"
+        },
+        "fr-FR": {
+          "name": "Arbre aux Lanternes",
+          "respelling": "Arbre aux Lanternes"
+        },
+        "es-ES": {
+          "name": "Árbol de los Farolillos",
+          "respelling": "Árbol de los Farolillos"
+        },
+        "vi": {
+          "name": "Cây Đèn",
+          "respelling": "Cây Đèn"
+        }
+      }
+    }
+  ],
+  "locale_rules": {
+    "en": "Simple concrete words for ages 5-7. Species noun before name.",
+    "fr-FR": "Species noun before name, without an article in the name itself (Lapine Mimi). Area names keep their article: à la Porte des Feuilles, au Pont du Ruisseau, près de l’Arbre aux Lanternes. Guillemets « » with a nonbreaking space inside, and a nonbreaking space before ! ? : ;. Adjectives, participles and pronouns agree with each character's grammatical gender; a mixed pair takes the masculine plural (ils, contents, tous les deux). Keep one narrative tense; the present tense reads aloud most easily.",
+    "es-ES": "Species noun before name, without an article in the name itself (Conejita Mimi). Area names always take their article: en la Puerta de las Hojas, al Puente del Arroyo, junto al Árbol de los Farolillos (a + el = al, de + el = del). Opening ¡ and ¿ with every exclamation and question. Adjectives and participles agree with each character's gender; a mixed pair takes the masculine plural (juntos, contentos). Short, everyday Peninsular Spanish.",
+    "vi": "Species noun before name (Thỏ Mimi). Use the canonical pronoun for each character on every page; refer to both friends as \"hai bạn\" or \"cả hai\", never \"họ\". Short spoken sentences with concrete everyday words; avoid Sino-Vietnamese or abstract terms and literal calques (\"teamwork\" is \"cùng nhau\", not \"làm việc nhóm\"). No space before punctuation; dialogue uses a colon and “…”."
+  },
+  "banned_words": {
+    "en": [
+      "kill",
+      "killed",
+      "killing",
+      "die",
+      "died",
+      "dead",
+      "death",
+      "blood",
+      "bloody",
+      "gun",
+      "knife",
+      "weapon",
+      "bomb",
+      "monster",
+      "stupid",
+      "idiot",
+      "dumb",
+      "hate",
+      "shut up",
+      "nightmare",
+      "drown",
+      "suicide",
+      "murder",
+      "torture",
+      "pornography",
+      "beer",
+      "wine",
+      "cigarette"
+    ],
+    "fr-FR": [
+      "tuer",
+      "tué",
+      "mort",
+      "morte",
+      "mourir",
+      "sang",
+      "pistolet",
+      "couteau",
+      "arme",
+      "bombe",
+      "monstre",
+      "stupide",
+      "idiot",
+      "idiote",
+      "déteste",
+      "tais-toi",
+      "cauchemar",
+      "noyer",
+      "suicide",
+      "meurtre",
+      "torture",
+      "pornographie",
+      "bière",
+      "vin",
+      "cigarette"
+    ],
+    "es-ES": [
+      "matar",
+      "mató",
+      "muerto",
+      "muerta",
+      "morir",
+      "sangre",
+      "pistola",
+      "cuchillo",
+      "arma",
+      "bomba",
+      "monstruo",
+      "estúpido",
+      "estúpida",
+      "idiota",
+      "odio",
+      "cállate",
+      "pesadilla",
+      "ahogarse",
+      "suicidio",
+      "asesinato",
+      "tortura",
+      "pornografía",
+      "cerveza",
+      "vino",
+      "cigarrillo"
+    ],
+    "vi": [
+      "giết",
+      "chết",
+      "máu",
+      "súng",
+      "con dao",
+      "quả bom",
+      "quái vật",
+      "ngu ngốc",
+      "đồ ngốc",
+      "căm ghét",
+      "im miệng",
+      "ác mộng",
+      "chết đuối",
+      "tự sát",
+      "giết người",
+      "tra tấn",
+      "khiêu dâm",
+      "rượu",
+      "thuốc lá"
+    ]
+  },
+  "story_theme": {
+    "id": "kindness",
+    "labels": {
+      "vi": "Tử tế và sẻ chia",
+      "en": "Kindness and sharing",
+      "fr-FR": "Gentillesse et partage",
+      "es-ES": "Amabilidad y compartir"
+    },
+    "supporting_id": "uma",
+    "purpose": "Notice a friend's need and offer practical help without a moral lecture.",
+    "situation_id": "kindness-3",
+    "premise": "Help a friend organize a small collection so both can enjoy it.",
+    "page_areas": [
+      "leaf_gate",
+      "leaf_gate",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "flower_meadow",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  }
+}

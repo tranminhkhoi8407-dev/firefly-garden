@@ -5,10 +5,10 @@
   "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
   "status": "complete",
   "step": "complete",
-  "started_at": "2026-12-11T07:50:40.655843+00:00",
-  "finished_at": "2026-12-11T07:50:50.990610+00:00",
+  "started_at": "2026-12-12T13:49:59.438481+00:00",
+  "finished_at": "2026-12-12T14:01:11.084291+00:00",
   "bonus_failures": {
     "translation_review_es-ES": "unresolved_review_findings",
-    "word_timing": "incomplete_word_coverage"
+    "translation_review_fr-FR": "unresolved_review_findings"
   }
 }

@@ -1,63 +1,14 @@
 {
   "language": "vi",
   "pages": [
-    "At Leaf Gate, brown Dog Bobo with floppy ears and a muted green heart kerchief sees Squirrel Pip by the wooden gate under broad leaves. Dog Bobo smiles. “I’m here to help!”",
-    "They follow the smooth stepping stones through Flower Meadow, the safest, clearest way to the bridge. Tiny flowers sparkle like little stars as Dog Bobo carries the book carefully and Squirrel Pip hops beside him, quiet and happy.",
-    "At Brook Bridge, a fallen vine lies across the walkway, making it look blocked. Dog Bobo stops, listens carefully, and hears a soft tap-tap where the vine brushes the rail.",
-    "They go to Breezy Hill by the gentle grass path, because the wind can help them gather the vine safely. The vine keeps sliding away, so Squirrel Pip crouches and studies it. “A little knot helps a lot!”",
-    "Back at Brook Bridge, Dog Bobo holds the vine steady while Squirrel Pip pulls the loop into place. The vine lifts off the walking boards, and they set it neatly beside the bridge. “I’m here to help!”",
-    "With the bridge clear, they follow the straight path to Lantern Tree, the gentle safe route to the reading nook. “I’m here to help!”",
-    "Dog Bobo and Squirrel Pip sit under the warm lanterns and share the picture book together. The nook feels extra bright and snug, and their teamwork makes the quiet place shine.",
-    "At Leaf Gate, Dog Bobo waves goodbye to the garden path. “I’m here to help!” “A little knot helps a lot!”"
+    "At Leaf Gate, Dog Bobo sat waiting. Hedgehog Uma came carrying a basket full of shiny buttons, hoping they could arrange a bright Button Path together.",
+    "Uma’s buttons tumbled about, making her worried. Dog Bobo moved closer, listening carefully to the lost buttons while Uma sorted them by their shapes. \"I am here to help!\" said Bobo.",
+    "Bobo and Uma thought the Flower Meadow would stop the buttons from rolling away. They walked together, looking for a large, flat stone for their Button Path to be neat and easy to view.",
+    "On the smooth stone, Uma spilled out the buttons. A light breeze blew, pushing some buttons toward the flowers. Uma frowned, afraid they would scatter. Bobo promised to watch and listen to every button.",
+    "Uma separated the buttons into rounds, squares, and stars on the stone. Nearby, Bobo listened to the clicks in the grass and brought back the rolling buttons.",
+    "Together, Uma arranged the groups of buttons neatly. A gentle wind pushed a star button under a flower. Bobo found it, and the two proudly finished their curved Button Path.",
+    "Bobo invited Uma to carry the Button Path to Lantern Tree so they could rest or read while enjoying it later. Uma put the sorted button groups back into the basket, and they walked carefully, holding the basket firmly.",
+    "At Lantern Tree, Uma placed each group of buttons into a curved path on the shelf. Bobo listened to their soft clinks. The two curled up together in a corner to read, admiring the Button Path under the warm light."
   ],
-  "differences": [
-    {
-      "code": "no_issue",
-      "page": 1,
-      "detail": "Meaning preserved; wording is naturally different.",
-      "group": "wording"
-    },
-    {
-      "code": "no_issue",
-      "page": 2,
-      "detail": "Meaning preserved; wording is naturally different.",
-      "group": "wording"
-    },
-    {
-      "code": "no_issue",
-      "page": 3,
-      "detail": "Meaning preserved; wording is naturally different.",
-      "group": "wording"
-    },
-    {
-      "code": "no_issue",
-      "page": 4,
-      "detail": "Meaning preserved; wording is naturally different.",
-      "group": "wording"
-    },
-    {
-      "code": "no_issue",
-      "page": 5,
-      "detail": "Meaning preserved; wording is naturally different.",
-      "group": "wording"
-    },
-    {
-      "code": "no_issue",
-      "page": 6,
-      "detail": "Meaning preserved; wording is naturally different.",
-      "group": "wording"
-    },
-    {
-      "code": "no_issue",
-      "page": 7,
-      "detail": "Meaning preserved; wording is naturally different.",
-      "group": "wording"
-    },
-    {
-      "code": "omission",
-      "page": 8,
-      "detail": "The final page omits that Bobo waves goodbye to the garden path while returning home with Pip; the rest is only the closing exchange.",
-      "group": "content"
-    }
-  ]
+  "differences": []
 }

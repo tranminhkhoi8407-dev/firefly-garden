@@ -1,22 +1,15 @@
 {
   "round": 1,
-  "version": "version-1.json",
   "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
     "passed": false,
     "issues": [
       {
-        "code": "faithful",
+        "code": "natural-grammar",
         "page": 2,
-        "detail": "Add the omitted comparison to thicker grass. Source says 'to avoid the thicker grass'; translation only says 'pour atteindre le pont'. Small fix: include that they choose this way to avoid the thicker grass.",
-        "group": "faithful"
-      },
-      {
-        "code": "faithful",
-        "page": 4,
-        "detail": "The action changes from careful observation to a stronger action. Source: 'studies it'; translation: 'l’observe'. Small fix: use a phrase like 'l’examine' or 'l’étudie' to match the careful checking.",
-        "group": "faithful"
+        "detail": "French grammar needs elision before a vowel.\n\nCurrent: « Les boutons de Hérissonne Uma roulent et se mélangent. »\nFix: « Les boutons d’Hérissonne Uma roulent et se mélangent. »",
+        "group": "natural"
       }
     ],
     "notes": ""

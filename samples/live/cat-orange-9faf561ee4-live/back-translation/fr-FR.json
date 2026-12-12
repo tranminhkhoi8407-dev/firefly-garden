@@ -1,87 +1,171 @@
 {
   "language": "fr-FR",
   "pages": [
-    "At Leaf Gate, orange Cat Nori looks up through broad leaves, spots glittery pollen on the path, and adjusts her small explorer satchel. She smiles, ready to go. “Look closely, find wonders!”",
-    "In Flower Meadow, Cat Nori notices one stepping stone turned sideways and finds a torn page with a lantern drawing. Squirrel Pip waits by the flowers and points to the stone. “A little knot helps a lot!”",
-    "On Brook Bridge, they find a curly vine ribbon snagged on the rail. The torn page feels slippery, so Squirrel Pip wraps the pieces together to keep them from sliding away.",
-    "At Breezy Hill, Cat Nori studies fluttering leaves and paper bits. They all point toward Lantern Tree, so she knows the missing page likely drifted there, and the book can be fixed in order.",
-    "Squirrel Pip uses the fallen vine to make a secure loop around the torn page pieces. The neat holder keeps the pieces together while they walk to Lantern Tree. “A little knot helps a lot!”",
-    "At Lantern Tree, Cat Nori spots the missing page tucked between two warm lantern cushions. She compares the torn edges with Squirrel Pip’s vine holder, and the pieces match exactly. “Look closely, find wonders!”",
-    "Cat Nori and Squirrel Pip settle under the lantern glow and read the repaired picture book together. All the pages are in the right order, and the nook feels extra cheerful.",
-    "Back at Leaf Gate, Cat Nori tucks her satchel close and Squirrel Pip smooths his woven belt. They wave to the garden, glad teamwork helped them find the missing page."
+    "On a calm evening at Leaf Gate, Cat Nori watches tiny blinking lights between large leaves while Mouse Teo polishes his little acorn pendant on a string by gently rubbing it on his vest until it shines.",
+    "Mouse Teo hangs the shining acorn pendant on a small branch, then goes off to play. When he disappears, Cat Nori holds back her worry and watches the leaves to find clues.",
+    "Cat Nori notices a faint sparkle and dragged leaves leaving the branch and following the safe small path toward Brook Bridge, so they follow the shiny trail of Mouse Teo’s pendant.",
+    "At Brook Bridge, they see small wet marks and a line in the dust leading to a crack. Cat Nori studies each mark while Mouse Teo watches quietly. Nori says, 'Look, what a wonder!'",
+    "Cat Nori spots the pendant under the bridge. Mouse Teo looks at the small opening, touches his tiny vest, and knows he can safely wiggle through to grab it. He says, 'Small paws can help!'",
+    "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him up, and they cheer as the pendant rests on his neck.",
+    "Mystery solved, Cat Nori suggests resting. They follow the safe path toward Lantern Tree, admire Mouse Teo’s pendant, and chat about clues, not guesses, that guided their steps.",
+    "In the nook of Lantern Tree, they cuddle up. Mouse Teo hangs the pendant. Cat Nori feels calm and proud that their attentive eyes and small paws solved the mystery of the shiny trail."
   ],
   "differences": [
     {
-      "code": "SPEAKER_TEXT_LOSS",
+      "code": "agent_change",
       "page": 1,
-      "detail": "The back translation omits the French rendering of Nori's spoken line; otherwise the page content is preserved.",
-      "group": "harmless wording"
+      "detail": "In page 1, the back translation accurately keeps Cat Nori as the observer and Mouse Teo polishing the pendant; no change in agent.",
+      "group": "Agent"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "omission",
       "page": 1,
-      "detail": "French uses gendered noun phrase 'la Chatte Nori' for Nori; the English original simply says 'orange Cat Nori'. No story-role change.",
-      "group": "harmless wording"
+      "detail": "Back translation omits the detail that Mouse Teo rubs the pendant gently on his vest until it shines, simplifying to 'polishing until it shines'.",
+      "group": "Action Detail"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "omission",
       "page": 2,
-      "detail": "French uses 'la Chatte Nori' and 'L’Écureuil Pip', adding grammatical gender markers that are not explicit in English.",
-      "group": "harmless wording"
+      "detail": "In page 2, Mouse Teo hangs the pendant on a low branch and goes to play, back translation captures same but less explicit about 'low twig' versus 'small branch'.",
+      "group": "Wording Difference"
     },
     {
-      "code": "SPEAKER_TEXT_LOSS",
+      "code": "addition",
       "page": 2,
-      "detail": "The back translation omits the French rendering of Pip's spoken line; plot meaning remains the same.",
-      "group": "harmless wording"
+      "detail": "Back translation adds that Cat Nori 'swallows her worry' which is more a metaphor, original says 'retient son inquiétude' (holds back her worry).",
+      "group": "Meaning Nuance"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "wording_difference",
+      "page": 2,
+      "detail": "Back translation uses 'carefully scans leaves' versus 'observe leaves carefully' in original, no substantial meaning change.",
+      "group": "Harmless Wording"
+    },
+    {
+      "code": "addition",
       "page": 3,
-      "detail": "French uses gendered species labels ('l’Écureuil Pip'); no change in agent or action.",
-      "group": "harmless wording"
+      "detail": "Page 3 back translation specifies Nori 'points with her paw' toward trail, original mentions she notices the trail but does not mention pointing.",
+      "group": "Action Addition"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "wording_difference",
+      "page": 3,
+      "detail": "Back translation frames trail as 'slightly dragged leaves curve along the safe dirt path,' original is similar but more explicitly 'dragged leaves leading from twig along safe garden path'.",
+      "group": "Harmless Wording"
+    },
+    {
+      "code": "omission",
+      "page": 3,
+      "detail": "Back translation omits the direct mention of Teo's hopefulness; original says Teo hopeful, back translation says 'hopeful' applies but slightly less explicit.",
+      "group": "Minor Omission"
+    },
+    {
+      "code": "omission",
       "page": 4,
-      "detail": "French uses 'la Chatte Nori'; otherwise the scene matches the original.",
-      "group": "harmless wording"
+      "detail": "Page 4 back translation splits original segment into two, keeping same content; no change in agents or actions.",
+      "group": "Structural Difference"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "wording_difference",
+      "page": 4,
+      "detail": "Back translation says 'a dusty line leading to a crack' instead of 'a line in the dust leading to a crack'; equivalent meaning.",
+      "group": "Harmless Wording"
+    },
+    {
+      "code": "addition",
+      "page": 4,
+      "detail": "Back translation quotes Nori saying 'Look, what a wonder!' versus original 'Look closely, find wonders!' Slight difference in wording and tone.",
+      "group": "Wording Difference"
+    },
+    {
+      "code": "omission",
+      "page": 4,
+      "detail": "Back translation omits that Teo is 'whisper-quiet,' simply says 'quiet' or 'silent' looking.",
+      "group": "Minor Omission"
+    },
+    {
+      "code": "addition",
       "page": 5,
-      "detail": "French uses 'L’Écureuil Pip'; no meaningful narrative change.",
-      "group": "harmless wording"
+      "detail": "In page 5, back translation includes Teo 'feels his tiny vest' before deciding to wriggle through gap, original only says 'feels his tiny vest'. Similar but slight addition of Teo's action.",
+      "group": "Action Addition"
     },
     {
-      "code": "SPEAKER_TEXT_LOSS",
+      "code": "wording_difference",
       "page": 5,
-      "detail": "The back translation omits the French rendering of Pip's spoken line; the action remains the same.",
-      "group": "harmless wording"
+      "detail": "Back translation translates Teo's line as 'Small paws can help!' original is 'Les petites pattes aident !' — equivalent meaning.",
+      "group": "Harmless Wording"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "omission",
+      "page": 5,
+      "detail": "Back translation slightly omits detail about Nori's paws not quite touching pendant when reaching down; original mentions it explicitly, back translation less so.",
+      "group": "Minor Omission"
+    },
+    {
+      "code": "wording_difference",
+      "page": 5,
+      "detail": "Back translation says Teo 'kneels' instead of 'measures the narrow gap with paws'; original specifically describes effort to measure. Meaning preserved but less explicit in back translation.",
+      "group": "Harmless Wording"
+    },
+    {
+      "code": "omission",
       "page": 6,
-      "detail": "French uses 'la Chatte Nori' and 'l’Écureuil Pip'; no change in storyline.",
-      "group": "harmless wording"
+      "detail": "Page 6 back translation omits that Teo grabs the 'acorn string' explicitly, says 'acorn string' but less focus on string grab action, subtle difference.",
+      "group": "Minor Omission"
     },
     {
-      "code": "SPEAKER_TEXT_LOSS",
+      "code": "addition",
       "page": 6,
-      "detail": "The back translation omits the French rendering of Nori's spoken line; no meaningful change.",
-      "group": "harmless wording"
+      "detail": "Back translation specifies that Cat Nori helps Teo slip the pendant back around his neck, explicit in back translation; original implies this but less explicit.",
+      "group": "Action Addition"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "wording_difference",
+      "page": 6,
+      "detail": "Back translation uses 'cheer as pendant rests safely on his neck' versus original 'cheer as pendant rests safely on his neck' - minor wording difference, equivalent meaning.",
+      "group": "Harmless Wording"
+    },
+    {
+      "code": "addition",
       "page": 7,
-      "detail": "French uses gendered animal nouns ('La Chatte', 'l’Écureuil'); content otherwise aligns.",
-      "group": "harmless wording"
+      "detail": "Page 7 back translation adds that Nori suggests resting, original says 'suggests resting' — equivalent, no difference.",
+      "group": "Harmless Wording"
     },
     {
-      "code": "GENDER_NOUN",
+      "code": "omission",
+      "page": 7,
+      "detail": "Back translation omits 'chatting how clues, not guesses, guided every step' slightly, but retains the idea about clues guiding steps rather than guesses.",
+      "group": "Minor Omission"
+    },
+    {
+      "code": "wording_difference",
+      "page": 7,
+      "detail": "Back translation says 'admiring Mouse Teo’s pendant and chatting about clues' slightly different ordering but same meaning.",
+      "group": "Harmless Wording"
+    },
+    {
+      "code": "addition",
+      "page": 7,
+      "detail": "Back translation specifies walking side by side on familiar safe path, original states walking along familiar safe path; 'side by side' is added detail.",
+      "group": "Action Addition"
+    },
+    {
+      "code": "omission",
       "page": 8,
-      "detail": "French uses 'la Chatte Nori' and 'l’Écureuil Pip'; no change in meaning.",
-      "group": "harmless wording"
+      "detail": "Page 8 back translation omits that Teo hangs the pendant specifically on a hook at eye-level; back translation just says 'hangs the pendant'.",
+      "group": "Minor Omission"
+    },
+    {
+      "code": "wording_difference",
+      "page": 8,
+      "detail": "Back translation says Nori feels 'calm, proud', original says 'calm, proud'; equivalent wording.",
+      "group": "Harmless Wording"
+    },
+    {
+      "code": "omission",
+      "page": 8,
+      "detail": "Back translation does not mention explicitly 'looking at the pendant and each other' but implies shared proud look.",
+      "group": "Minor Omission"
     }
   ]
 }

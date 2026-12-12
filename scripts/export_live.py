@@ -65,6 +65,10 @@ def export_book(source: Path, destination: Path, result: dict):
     for review in (source / "quality").glob("*/result.json"):
         decision = json.loads(review.read_text(encoding="utf-8"))
         files.add(review.relative_to(source).as_posix())
+        for key in ("version", "raw_version", "review"):
+            # The decision names the accepted (normalized) version; keep every file it points to.
+            if decision.get(key) and review.with_name(decision[key]).is_file():
+                files.add(review.with_name(decision[key]).relative_to(source).as_posix())
         for n in range(decision["repairs"] + 1):
             pass_file = review.with_name(f"review-{n}.json")
             evidence = json.loads(pass_file.read_text(encoding="utf-8"))

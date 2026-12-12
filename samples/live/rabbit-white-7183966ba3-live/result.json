@@ -4,27 +4,30 @@
   "input_name": "rabbit-white.jpg",
   "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
   "status": "complete",
-  "step": "audio_es-ES",
-  "started_at": "2026-12-11T07:50:28.219196+00:00",
-  "finished_at": "2026-12-11T07:50:40.613996+00:00",
+  "step": "audio",
+  "started_at": "2026-12-12T13:05:04.123954+00:00",
+  "finished_at": "2026-12-12T13:17:46.208557+00:00",
   "main_id": "mimi",
   "supporting_id": "pip",
   "scan": {
     "species": "rabbit",
     "color": "white",
-    "confidence": 0.99,
-    "reason": "A white rabbit is the clearly dominant animal in the foreground.",
+    "confidence": 0.96,
+    "reason": "There is a single clearly visible rabbit in the foreground. Its fur is predominantly white, with darker markings only on the ears, so white is the dominant coat color.; identity/color reviewed against photo reference",
     "ambiguous_color": false,
     "bbox": [
-      0.517,
-      0.345,
-      0.999,
-      0.999
+      0.55,
+      0.43,
+      0.96,
+      0.98
     ]
   },
   "character_file": "character.png",
   "animation_file": "character.gif",
   "timing_file": "timing-check.json",
+  "bonus_failures": {
+    "animation": "Sprite failed identity/context/four-panel row checks after bounded repairs; see sprites-check.json"
+  },
   "illustrations": {},
   "story_files": {
     "en": "stories/en.json",
@@ -33,16 +36,40 @@
     "vi": "stories/vi.json"
   },
   "audio_file": "audio-manifest.json",
-  "companion_audio_file": null,
-  "bonus_failures": {
-    "translation_review_fr-FR": "unresolved_review_findings"
-  },
   "viewer_file": "viewer.html",
   "budget": {
-    "limit_usd": 4.0,
-    "estimated_committed_usd": 2.19688175,
-    "calls": 344,
+    "limit_usd": 12.0,
+    "estimated_committed_usd": 3.69918718,
+    "calls": 153,
     "billing_authority": "provider dashboard; this app cannot observe other applications"
   },
-  "provenance": "live API outputs"
+  "personalization": {},
+  "world_file": "world.used.json",
+  "topic": {
+    "id": "courage",
+    "labels": {
+      "vi": "Dũng cảm thử điều mới",
+      "en": "Trying something new",
+      "fr-FR": "Oser essayer",
+      "es-ES": "Atreverse a intentar"
+    },
+    "supporting_id": "pip",
+    "purpose": "Take a small safe first step and ask for help when trying something unfamiliar.",
+    "situation_id": "courage-2",
+    "premise": "Prepare a tiny garden decoration despite uncertainty about how to begin.",
+    "page_areas": [
+      "leaf_gate",
+      "leaf_gate",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "scene_plan_file": "scene-plan.json",
+  "supporting_character_file": null,
+  "provenance": "live API outputs",
+  "companion_audio_file": null
 }

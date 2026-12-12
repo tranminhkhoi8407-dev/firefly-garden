@@ -1,6 +1,5 @@
 {
-  "round": 1,
-  "version": "version-1.json",
+  "round": 2,
   "passed": true,
   "deterministic_issues": [],
   "semantic_review": {

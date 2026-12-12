@@ -1,16 +1,16 @@
 {
-  "title": "Nori y Pip encuentran la página perdida",
+  "title": "La Gatita Nori, el Ratón Teo y el rastro brillante de pistas",
   "language": "es-ES",
   "main_id": "nori",
-  "supporting_id": "pip",
-  "species": "gato",
-  "color": "naranja",
+  "supporting_id": "teo",
+  "species": "cat",
+  "color": "orange",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
-      "move_reason": "Nori quiere visitar el rincón de lectura del Árbol de los Farolillos porque oyó que allí hay un libro nuevo de imágenes.",
+      "move_reason": "",
       "skill_used_by": [
         "nori"
       ],
@@ -18,67 +18,56 @@
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "En la Puerta de las Hojas, la Gatita Nori naranja mira entre hojas grandes, ve polen brillante en el camino y ajusta su pequeña bolsa de exploradora. Sonríe, lista para irse."
-        },
-        {
-          "id": "p1s2",
-          "speaker": "nori",
-          "text": "¡Mira bien y descubre!"
+          "text": "En una tarde suave y tranquila, junto a la Puerta de las Hojas, la Gatita Nori mira cómo parpadean pequeñas luces entre las hojas grandes, mientras el Ratón Teo pule su pequeño colgante de bellota con una cuerdecita, frotándolo en su chaleco hasta que brilla."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with a curled tail and small fabric explorer satchel, looking up under broad leaves near a wooden gate, expression curious and bright, pose alert and stepping forward, soft garden path, no text.",
-      "pose": "alert and stepping forward",
-      "expression": "curious and bright"
+      "illustration_prompt": "Evening at Leaf Gate in a cozy garden, wide view. An orange cat, Cat Nori, with fluffy curved tail and triangular ears, watches tiny firefly-like lights between big leaves near a wooden gate. Nearby, Mouse Teo in a tiny cloth vest sits on a root, polishing a small acorn pendant on a string. Soft warm lighting, stylized 2.5D children’s picture-book art, matte surfaces, gentle shadows.",
+      "pose": "Nori sitting alert, Teo focused on pendant",
+      "expression": "curious, relaxed"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "Nori sigue el camino seguro de piedras por el prado para buscar la pista del libro sin salir del sendero del jardín.",
+      "area_id": "leaf_gate",
+      "move_reason": "",
       "skill_used_by": [
-        "nori",
-        "pip"
+        "nori"
       ],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "En el Prado de las Flores, la Gatita Nori nota que una piedra del camino está girada y encuentra una página rota con un dibujo de un farolillo. La Ardilla Pip espera junto a las flores y señala la piedra."
-        },
-        {
-          "id": "p2s2",
-          "speaker": "pip",
-          "text": "¡Un nudito nos ayuda!"
+          "text": "El Ratón Teo cuelga el brillante colgante de bellota en una ramita baja y vuelve a jugar. Cuando desaparece, la Gatita Nori se traga la preocupación y mira con cuidado las hojas, buscando pistas."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene in Flower Meadow: orange Cat Nori with satchel and Squirrel Pip with fluffy tail and little woven belt beside flowers and stepping stones, one stone turned sideways, torn page with lantern drawing on the ground, Nori thoughtful, Pip helpful, no text.",
-      "pose": "Nori leans toward the clue while Pip points at the stone",
-      "expression": "thoughtful and helpful"
+      "illustration_prompt": "Close view at Leaf Gate. The shiny acorn pendant now hangs from a low twig. Mouse Teo runs back toward the twig with worried eyes and empty paws. Orange Cat Nori crouches nearby, nose close to the ground, studying leaves and soil carefully. Stylized 2.5D art, warm evening light.",
+      "pose": "Nori crouched examining ground, Teo reaching toward empty twig",
+      "expression": "surprised, concerned"
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "Nori y Pip caminan por el puente bajo porque la esquina de la página muestra que el dibujo del farolillo debió venir de la parte del Árbol de los Farolillos del jardín.",
+      "move_reason": "They follow the glimmer and leaf trail to Brook Bridge to keep searching for the pendant there.",
       "skill_used_by": [
-        "pip"
+        "nori"
       ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "En el Puente del Arroyo, encuentran una cinta de enredadera rizada enganchada en la baranda. La página rota resbala, así que la Ardilla Pip envuelve los trozos juntos para que no se escapen."
+          "text": "La Gatita Nori ve un leve brillo y hojas arrastradas que salen de la ramita y van por el sendero seguro hacia el Puente del Arroyo, así que siguen el rastro brillante, todavía buscando el colgante del Ratón Teo."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Brook Bridge: orange Cat Nori holding torn page pieces, Squirrel Pip on the low wooden bridge by a sparkling brook, curly vine ribbon snagged on the rail, both concentrating, no text.",
-      "pose": "both leaning over the bridge rail",
-      "expression": "careful and focused"
+      "illustration_prompt": "Garden path leading from Leaf Gate toward Brook Bridge. Medium view. A faint shiny glimmer and a trail of slightly dragged leaves curve along the safe dirt path. Orange Cat Nori points with her paw, looking determined, while Mouse Teo stands beside her, hopeful. The low wooden bridge is visible ahead over a shallow brook. Stylized 2.5D art, warm light.",
+      "pose": "Both walking together along path, Nori slightly ahead",
+      "expression": "determined, hopeful"
     },
     {
       "number": 4,
       "part": "problem",
-      "area_id": "windy_hill",
-      "move_reason": "Toman el camino suave cuesta arriba hasta la Colina del Viento porque allí el aire puede ayudarles a entender hacia dónde pudo volar la página suelta.",
+      "area_id": "brook_bridge",
+      "move_reason": "",
       "skill_used_by": [
         "nori"
       ],
@@ -86,94 +75,100 @@
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "En la Colina del Viento, la Gatita Nori observa hojas que aletean y trocitos de papel. Todos señalan hacia el Árbol de los Farolillos, así que sabe que la página perdida quizá fue hasta allí, y que el libro puede arreglarse en orden."
+          "text": "En el Puente del Arroyo encuentran huellitas mojadas y una línea en el polvo que lleva hasta una rendija. La Gatita Nori estudia cada marca mientras el Ratón Teo mira, en un silencio de susurro."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "nori",
+          "text": "¡Mira bien y descubre!"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Breezy Hill: orange Cat Nori with satchel standing on grassy hill while paper bits and leaves flutter toward Lantern Tree direction, Squirrel Pip beside her, both watching the wind, no text.",
-      "pose": "Nori stands thinking while Pip watches the wind",
-      "expression": "alert and understanding"
+      "illustration_prompt": "On top of Brook Bridge, medium close view. The wooden boards show small wet pawprints and a thin line in the dust leading toward the edge. Orange Cat Nori leans over the railing, carefully checking both sides and the boards below. Mouse Teo stands close, watching and listening. Shallow sparkling brook flows underneath. Stylized 2.5D art, warm light, gentle shadows.",
+      "pose": "Nori leaning over railing, Teo beside her",
+      "expression": "focused, thinking"
     },
     {
       "number": 5,
       "part": "solution",
-      "area_id": "windy_hill",
-      "move_reason": "Pip se queda en el sendero de hierba cerca de la cima para recoger la enredadera con cuidado sin cruzar otra vez el arroyo.",
+      "area_id": "brook_bridge",
+      "move_reason": "",
       "skill_used_by": [
-        "pip"
+        "teo"
       ],
       "segments": [
         {
           "id": "p5s1",
           "speaker": "narrator",
-          "text": "La Ardilla Pip usa la enredadera caída para hacer un lazo seguro alrededor de los trozos de la página rota. El sujetador ordenado mantiene juntos los trozos mientras caminan hacia el Árbol de los Farolillos."
+          "text": "La Gatita Nori ve el colgante bajo el puente. El Ratón Teo comprueba la rendija estrecha, toca su pequeño chaleco y sabe que puede deslizarse con cuidado para atraparlo."
         },
         {
           "id": "p5s2",
-          "speaker": "pip",
-          "text": "¡Un nudito nos ayuda!"
+          "speaker": "teo",
+          "text": "¡Las patitas ayudan!"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Breezy Hill: Squirrel Pip tying a fallen vine into a secure loop around torn page pieces while orange Cat Nori watches with relief, grassy hill and drifting leaves, neat holder visible, no text.",
-      "pose": "Pip knits the vine loop while Nori watches",
-      "expression": "proud and relieved"
+      "illustration_prompt": "Under and beside Brook Bridge, low angle medium shot. Between two close bridge boards, the acorn pendant glints just under the surface. Orange Cat Nori lies on the bridge reaching down, paws not quite touching the pendant. Mouse Teo kneels, measuring the narrow gap with his small paws, looking thoughtfully at his own tiny cloth vest. Stylized 2.5D art, warm light over cool brook.",
+      "pose": "Nori reaching down, Teo testing gap with paws",
+      "expression": "relieved, excited"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "lantern_tree",
-      "move_reason": "Nori guía el camino por el sendero liso hasta el Árbol de los Farolillos porque todas las pistas apuntan allí y es el rincón de lectura que querían visitar.",
+      "area_id": "brook_bridge",
+      "move_reason": "",
       "skill_used_by": [
-        "nori"
+        "teo"
       ],
       "segments": [
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "En el Árbol de los Farolillos, la Gatita Nori ve la página perdida entre dos cojines de farolillo cálidos. Compara los bordes rotos con el sujetador de enredadera de la Ardilla Pip, y las piezas encajan exactamente."
-        },
-        {
-          "id": "p6s2",
-          "speaker": "nori",
-          "text": "¡Mira bien y descubre!"
+          "text": "Con mucho cuidado, el Ratón Teo se escurre por la rendija, agarra la cuerdecita de la bellota y sale marcha atrás. La Gatita Nori lo levanta. Los dos celebran cuando el colgante queda de nuevo seguro en su cuello."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori with satchel pointing to a hidden page between warm lantern cushions, Squirrel Pip nearby holding the vine loop, cozy reading nook under the old tree, both smiling, no text.",
-      "pose": "Nori points to the hidden page while Pip holds the loop",
-      "expression": "excited and satisfied"
+      "illustration_prompt": "Top of Brook Bridge, close cheerful view. Mouse Teo wriggles backward up through the narrow gap, clutching the acorn pendant string in his tiny paws. Orange Cat Nori gently holds his waist, helping him out. The pendant now shines as Nori helps Teo slip it back around his neck. Sparkling brook beneath, stylized 2.5D art, warm light.",
+      "pose": "Nori lifting Teo, Teo holding pendant",
+      "expression": "happy, triumphant"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "Se quedan en el Árbol de los Farolillos para disfrutar del libro terminado en el rincón seguro y acogedor.",
-      "skill_used_by": [],
+      "move_reason": "They want a cozy bright place to rest and admire the found pendant, so they go to Lantern Tree.",
+      "skill_used_by": [
+        "nori",
+        "teo"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "La Gatita Nori y la Ardilla Pip se sientan bajo la luz de los farolillos y leen juntas el libro de imágenes arreglado. Todas las páginas están en el orden correcto, y el rincón se siente más alegre."
+          "text": "Con el misterio resuelto, la Gatita Nori propone descansar. Siguen el sendero seguro hasta el Árbol de los Farolillos, admirando el colgante del Ratón Teo y charlando de cómo las pistas, y no las suposiciones, guiaron cada paso juntos."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori and Squirrel Pip sitting close in a cozy reading nook under lantern glow, repaired picture book open between them, both relaxed and happy, no text.",
-      "pose": "both sitting and reading",
-      "expression": "peaceful and happy"
+      "illustration_prompt": "Garden path leading from Brook Bridge to Lantern Tree at dusk. Wide view. Orange Cat Nori and Mouse Teo walk side by side on the familiar safe path. The acorn pendant hangs on Teo’s chest. Ahead stands the old Lantern Tree, glowing with warm hanging lanterns and a visible cozy reading nook among roots. Stylized 2.5D art, warm lantern glow against dimming sky.",
+      "pose": "Both walking calmly toward tree, Teo touching pendant",
+      "expression": "content, thoughtful"
     },
     {
       "number": 8,
       "part": "happy_ending",
-      "area_id": "leaf_gate",
-      "move_reason": "Vuelven por el mismo camino seguro hasta la Puerta de las Hojas porque es el trayecto tranquilo y conocido de regreso a casa después de su aventura en el jardín.",
-      "skill_used_by": [],
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori",
+        "teo"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "De vuelta en la Puerta de las Hojas, la Gatita Nori guarda su bolsa cerca y la Ardilla Pip alisa su cinturón tejido. Saluden al jardín, contentos de que el trabajo en equipo les ayudara a encontrar la página perdida."
+          "text": "En el rincón del Árbol de los Farolillos, se acurrucan. El Ratón Teo cuelga el colgante. La Gatita Nori se siente tranquila y orgullosa de que su mirada atenta y las pequeñas patitas resolvieran juntos el misterio del rastro brillante."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with curled tail and small satchel standing beside Squirrel Pip with fluffy tail and woven belt, both waving near the wooden gate under broad leaves, calm homecoming, no text.",
-      "pose": "both waving goodbye",
-      "expression": "content and proud"
+      "illustration_prompt": "Inside the reading nook of Lantern Tree, cozy close view. Warm lanterns hang above. Orange Cat Nori and Mouse Teo curl up together on a soft cushion. The acorn pendant hangs from a little hook beside them at eye level. Both smile proudly, looking at the pendant and each other. Stylized 2.5D art, warm intimate lighting, gentle shadows.",
+      "pose": "Both curled up, looking at pendant on hook",
+      "expression": "peaceful, proud"
     }
   ]
 }

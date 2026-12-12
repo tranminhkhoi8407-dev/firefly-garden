@@ -1,8 +1,8 @@
 {
-  "title": "Le chemin des lanternes de Chien Bobo et Écureuil Pip",
+  "title": "Chemin de Boutons de Chien Bobo et Hérissonne Uma",
   "language": "fr-FR",
   "main_id": "bobo",
-  "supporting_id": "pip",
+  "supporting_id": "uma",
   "species": "dog",
   "color": "brown",
   "pages": [
@@ -10,176 +10,161 @@
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
-      "move_reason": "Bobo veut apporter un livre d’images au coin lecture de l’Arbre aux Lanternes pour une visite tranquille.",
+      "move_reason": "",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "À la Porte des Feuilles, Chien Bobo, brun aux oreilles tombantes et au foulard cœur vert doux, trouve Écureuil Pip près de la porte en bois, sous de larges feuilles. Chien Bobo sourit."
-        },
-        {
-          "id": "p1s2",
-          "speaker": "bobo",
-          "text": "Je suis là pour aider !"
+          "text": "À la Porte des Feuilles, Chien Bobo attend. Hérissonne Uma arrive avec un panier de feuilles plein de boutons brillants pour créer ensemble un joli chemin de boutons."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with floppy ears and muted green heart kerchief, and Squirrel Pip with fluffy tail and little woven belt, both visible by a wooden gate under broad leaves; Bobo stands smiling, Pip points ahead, bright calm garden, no text, pose and expression clear.",
-      "pose": "Bobo stands upright with a helpful wave; Pip points down the sunny path.",
-      "expression": "Bobo is warm and eager; Pip is cheerful and encouraging."
+      "illustration_prompt": "Medium shot at Leaf Gate: light brown Dog Bobo with white facial stripe, upright ears and smooth coat sits by a wooden gate under broad leaves, watching soft-quilled Hedgehog Uma with a flower pin carefully carry a leaf basket full of shiny buttons.",
+      "pose": "Bobo seated, Uma walking, both facing each other",
+      "expression": "curious, friendly"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "Ils marchent sur le chemin lisse des pierres dans la Prairie des Fleurs, car c’est la route la plus sûre et la plus claire pour atteindre le pont et éviter l’herbe plus épaisse.",
-      "skill_used_by": [],
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "uma",
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Ils suivent les pierres plates lisses à travers la Prairie des Fleurs, la route la plus sûre et la plus claire jusqu’au pont, pour éviter l’herbe plus épaisse. Les toutes petites fleurs brillent comme des étoiles pendant que Chien Bobo porte le livre avec soin et qu’Écureuil Pip trottine à côté de lui, calme et heureux."
+          "text": "Les boutons d’Hérissonne Uma roulent et se mélangent. Elle s’inquiète. Chien Bobo vient aider, il écoute les boutons perdus pendant qu’elle les range par forme."
+        },
+        {
+          "id": "p2s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
         }
       ],
-      "illustration_prompt": "Simple picture book scene in Flower Meadow: brown Dog Bobo with muted green heart kerchief carrying a picture book carefully, and Squirrel Pip with fluffy tail hopping beside him; tiny flowers and stepping stones, sunny quiet meadow, no text, both visible, pose and expression clear.",
-      "pose": "Bobo walks carefully with the book held in both paws; Pip hops lightly beside him.",
-      "expression": "Both look calm, focused, and pleased."
+      "illustration_prompt": "Medium shot at Leaf Gate: Uma kneels on the ground, worried as loose buttons roll away from her small leaf basket. Dog Bobo leans closer, alert ears forward, gently offering help, some buttons scattered on the path.",
+      "pose": "Uma kneeling, Bobo leaning toward her",
+      "expression": "worried to reassured"
     },
     {
       "number": 3,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Ils doivent traverser le Pont du Ruisseau pour rejoindre l’Arbre aux Lanternes, mais une liane tombée s’est glissée sur le chemin et le rend en désordre et bloqué.",
+      "area_id": "flower_meadow",
+      "move_reason": "Ils vont à la Prairie des Fleurs pour trouver une grande pierre calme où leur chemin de boutons restera bien rangé et facile à partager.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Chien Bobo et Hérissonne Uma pensent que la Prairie des Fleurs gardera les boutons sans qu’ils roulent. Ils cherchent une grande pierre plate où leur chemin reste bien rangé et facile à voir pour eux deux."
+        }
+      ],
+      "illustration_prompt": "Wide shot of Flower Meadow: sunny meadow with tiny flowers and smooth stepping stones. Dog Bobo and Hedgehog Uma walk along the garden path; Uma carefully carries the leaf basket of buttons toward a wide flat stone.",
+      "pose": "Both walking side by side, Uma cradling basket",
+      "expression": "careful, hopeful"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "",
       "skill_used_by": [
         "bobo"
       ],
       "segments": [
         {
-          "id": "p3s1",
-          "speaker": "narrator",
-          "text": "Au Pont du Ruisseau, une liane tombée est posée sur le passage et donne l’impression qu’il est bloqué. Chien Bobo s’arrête, écoute bien et entend un petit tap-tap là où la liane frotte la rambarde."
-        }
-      ],
-      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief and Squirrel Pip near a low wooden bridge over a sparkling brook; a fallen vine lies across the boards, Bobo listens with head tilted, Pip watches, no text, pose and expression clear.",
-      "pose": "Bobo leans forward, head tilted to listen; Pip pauses behind him.",
-      "expression": "Bobo looks thoughtful and alert; Pip looks concerned but trusting."
-    },
-    {
-      "number": 4,
-      "part": "problem",
-      "area_id": "windy_hill",
-      "move_reason": "Ils vont sur la Colline du Vent par le doux sentier d’herbe, car le vent peut les aider à rassembler la liane sans marcher au bord du ruisseau.",
-      "skill_used_by": [
-        "pip"
-      ],
-      "segments": [
-        {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "Ils vont sur la Colline du Vent par le doux sentier d’herbe, car le vent peut les aider à rassembler la liane en sécurité. La liane glisse sans cesse, alors Écureuil Pip s’accroupit et l’étudie."
-        },
-        {
-          "id": "p4s2",
-          "speaker": "pip",
-          "text": "Un petit nœud nous aide !"
+          "text": "Sur la pierre lisse, Hérissonne Uma verse les boutons. Une brise douce pousse certains vers les fleurs. Hérissonne Uma fronce les sourcils, Chien Bobo le voit et promet de surveiller chaque bouton."
         }
       ],
-      "illustration_prompt": "Simple picture book scene on Breezy Hill: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt beside a long fallen vine in grassy wind; Pip crouches tying a secure loop, Bobo watches, leaves flutter, no text, pose and expression clear.",
-      "pose": "Pip crouches low to tie the vine; Bobo stands ready nearby.",
-      "expression": "Pip looks clever and determined; Bobo looks hopeful and supportive."
+      "illustration_prompt": "Medium shot in Flower Meadow: on a smooth stone, Uma has poured out many buttons. A gentle breeze blows, making a few buttons roll toward nearby flowers. Dog Bobo notices her worry and stands ready to watch and listen.",
+      "pose": "Uma leaning toward rolling buttons, Bobo standing alert",
+      "expression": "concerned, encouraging"
     },
     {
       "number": 5,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "Ils reviennent au Pont du Ruisseau par le même chemin en bois sûr pour utiliser la boucle de Pip et dégager le passage ensemble.",
+      "area_id": "flower_meadow",
+      "move_reason": "",
       "skill_used_by": [
-        "pip"
+        "uma",
+        "bobo"
       ],
       "segments": [
         {
           "id": "p5s1",
           "speaker": "narrator",
-          "text": "De retour au Pont du Ruisseau, Chien Bobo tient la liane bien en place pendant qu’Écureuil Pip met la boucle comme il faut. La liane se soulève des planches du passage, et ils la posent bien sagement à côté du pont."
+          "text": "Hérissonne Uma trie les boutons ronds, carrés et en étoile sur la pierre. Tout près, Chien Bobo suit chaque petit cliquetis dans l’herbe et ramène les boutons qui s’échappent."
         },
         {
           "id": "p5s2",
-          "speaker": "bobo",
-          "text": "Je suis là pour aider !"
+          "speaker": "uma",
+          "text": "Chaque chose à sa place !"
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief holding a vine steady, and Squirrel Pip with fluffy tail pulling a loop to lift the vine off the bridge boards; sparkling brook below, both visible, no text, pose and expression clear.",
-      "pose": "Bobo braces the vine with both paws; Pip tugs the loop upward.",
-      "expression": "Bobo looks steady and kind; Pip looks focused and proud."
+      "illustration_prompt": "Close shot in Flower Meadow: Uma carefully sorts buttons on the stone into small groups—round, square, star-shaped. Nearby grass hides a few rolling buttons. Dog Bobo listens, ears perked, following tiny clinks to fetch strays.",
+      "pose": "Uma crouched sorting, Bobo stepping toward grass",
+      "expression": "focused, cooperative"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "lantern_tree",
-      "move_reason": "Le pont dégagé, ils suivent le chemin tout droit jusqu’à l’Arbre aux Lanternes, parce que c’est la route douce et sûre vers le coin lecture.",
+      "area_id": "flower_meadow",
+      "move_reason": "",
       "skill_used_by": [
-        "bobo",
-        "pip"
+        "uma",
+        "bobo"
       ],
       "segments": [
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "Le pont dégagé, ils suivent le chemin tout droit jusqu’à l’Arbre aux Lanternes, la route douce et sûre vers le coin lecture."
-        },
-        {
-          "id": "p6s2",
-          "speaker": "bobo",
-          "text": "Je suis là pour aider !"
+          "text": "En travaillant ensemble, Hérissonne Uma forme des groupes bien rangés. Une brise fait tinter un dernier bouton étoile sous une fleur. Chien Bobo le cherche et ils terminent fièrement leur chemin de boutons courbé."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail in a cozy reading nook under warm lanterns; Bobo listens near a shelf, Pip checks a tidy ribbon loop, book nearby, no text, pose and expression clear.",
-      "pose": "Bobo leans in listening; Pip adjusts the ribbon loop on the shelf.",
-      "expression": "Both look careful, satisfied, and peaceful."
+      "illustration_prompt": "Medium shot in Flower Meadow: all buttons now gathered. Uma checks each tidy shape group while Dog Bobo listens near a flower, finding one last hidden star button. Together they arrange a curving Button Path on the stone.",
+      "pose": "Both bending over the stone, arranging buttons",
+      "expression": "happy, proud"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "Ils restent à l’Arbre aux Lanternes pour profiter du coin paisible maintenant que le chemin est ouvert et que leur travail est terminé.",
+      "move_reason": "Ils vont à l’Arbre aux Lanternes pour poser leur chemin de boutons fini dans un coin lecture où ils pourront en profiter plus tard.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Chien Bobo et Écureuil Pip s’assoient sous les lanternes chaudes et lisent le livre d’images ensemble. Le coin paraît encore plus lumineux et douillet, et leur travail d’équipe fait briller ce lieu calme."
+          "text": "Chien Bobo propose d’emporter leur chemin de boutons à l’Arbre aux Lanternes pour en profiter plus tard. Hérissonne Uma glisse doucement les boutons rangés dans le panier, et ils y vont en le tenant bien."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail sitting together under warm lanterns in a cozy nook, sharing a picture book, peaceful setting, no text, pose and expression clear.",
-      "pose": "Both sit close together with the open book between them.",
-      "expression": "Bobo and Pip smile softly, relaxed and happy."
+      "illustration_prompt": "Wide shot: Dog Bobo and Hedgehog Uma walk from Flower Meadow toward Lantern Tree, an old welcoming tree with warm lanterns and a cozy reading nook. Uma carries the leaf basket of sorted buttons; Bobo walks close, steadying the path.",
+      "pose": "Both walking calmly toward the tree",
+      "expression": "content, careful"
     },
     {
       "number": 8,
       "part": "happy_ending",
-      "area_id": "leaf_gate",
-      "move_reason": "Ils retournent à la Porte des Feuilles par le même chemin sûr, car il est temps de rentrer après leur belle visite.",
-      "skill_used_by": [],
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "uma",
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "À la Porte des Feuilles, Chien Bobo fait signe au revoir au chemin du jardin."
-        },
-        {
-          "id": "p8s2",
-          "speaker": "bobo",
-          "text": "Je suis là pour aider !"
-        },
-        {
-          "id": "p8s3",
-          "speaker": "pip",
-          "text": "Un petit nœud nous aide !"
+          "text": "À l’Arbre aux Lanternes, Hérissonne Uma pose chaque groupe de boutons en chemin courbé sur l’étagère. Chien Bobo écoute leurs petits cliquetis. Ils se blottissent dans le coin lecture et profitent du joli dessin lumineux."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt by the wooden gate under broad leaves; Bobo waves goodbye, Pip nods cheerfully, cozy garden homeward feel, no text, pose and expression clear.",
-      "pose": "Bobo waves one paw; Pip gives a cheerful nod.",
-      "expression": "Both look proud, cozy, and content."
+      "illustration_prompt": "Medium shot at Lantern Tree reading nook: warm lantern light glows. Uma gently sets grouped buttons on a low shelf. Dog Bobo listens to their soft clinks, smiling. Both curl up nearby, admiring the Button Path picture.",
+      "pose": "Uma placing buttons, Bobo lying comfortably",
+      "expression": "relaxed, joyful"
     }
   ]
 }

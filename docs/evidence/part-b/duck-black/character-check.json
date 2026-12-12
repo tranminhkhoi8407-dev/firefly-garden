@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The character is a single black duck with no visible accessories, matching the expected species and coloration. The dominant color is black with natural orange beak and feet, consistent with the source animal's color patches. The eyes are expressive and natural-sized, not oversized. The face patches and silhouette are preserved. The style is a softly sculpted 2.5D children's picture-book character with grouped soft feather forms, broad gentle shading, and matte surfaces. Lighting is warm and consistent. The pose is a friendly, safe neutral stance appropriate for the context. There is no evidence of any clothing, badges, or other accessories, meeting the accessories criteria. The overall rendering is clearly storybook art with dimensionality, not photorealism, watercolor, gouache, or glossy plastic. All checklist criteria are met.",
+  "accessories_match": true,
+  "style_matches": true
+}

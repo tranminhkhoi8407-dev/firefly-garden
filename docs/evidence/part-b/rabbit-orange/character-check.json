@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The character is a single orange rabbit with no clothing or accessories, matching the expected species and color details. The nose is a natural soft pink, and the eye placement and shape are consistent with a real rabbit's facial proportions. The ear outlines and face patches, including white patches on the chest and tail areas, are accurate. The style is a softly sculpted 2.5D children's picture-book character with grouped soft fur tufts and broad gentle shading. The surface is matte with soft contact shadows and warm consistent lighting. The eyes are expressive and natural size, not oversized. The pose is a friendly, safe neutral stance. Overall, all checks pass for a well-rendered dimensional storybook art that is not photographic, not watercolor/gouache, and not glossy plastic. The rendering material and style match requirements, and the single-frame image is suitable for the target age group (5–7).",
+  "accessories_match": true,
+  "style_matches": true
+}

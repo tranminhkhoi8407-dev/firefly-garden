@@ -1,75 +1,171 @@
 {
   "language": "es-ES",
   "pages": [
-    "At Leaf Gate, Bunny Mimi, with one folded ear and a tiny leaf-star badge, smiled beneath the big leaves. She looked at the path and decided to go to Lantern Tree for story time.\n\n\"Let’s try it!\"",
-    "Bunny Mimi hopped across the smooth stones in Flower Meadow. The little flowers swayed in the breeze, and she felt happy on the safe path to find Squirrel Pip by the bridge.",
-    "At Brook Bridge, Bunny Mimi found Squirrel Pip, with a fluffy tail and a small woven belt. A vine cord hung loose beside the reading nook basket across the brook, and Bunny Mimi’s bookmark got stuck on the opposite bank.",
-    "Up on Breezy Hill, Squirrel Pip found a fallen vine. He made a secure loop so the loop could reach the loose cord safely.\n\n\"A little knot helps a lot!\"",
-    "Back at Brook Bridge, Bunny Mimi said, \"Let’s try it!\" Then she jumped high, hooked the looped vine onto the basket corner, and pulled the loose cord closer.\n\n\"Let’s try it!\"",
-    "At Lantern Tree, Bunny Mimi and Squirrel Pip gently pulled together. The bookmark came free, and the cozy reading nook shone again with the warm lantern light.",
-    "Bunny Mimi settled into the nook, and Squirrel Pip curled up beside her. They smiled at the lantern glow and the tidy basket, glad their teamwork worked so well.",
-    "At Leaf Gate, Bunny Mimi waved and Squirrel Pip smiled. They went home happy, ready for another day.\n\n\"Let’s try it!\"\n\n\"A little knot helps a lot!\""
+    "Near Leaf Gate, Rabbit Mimi stood on the sunny path. A corner seemed empty. She imagined a small dancing decoration there to make friends smile as they passed.",
+    "Squirrel Pip came running up beside Mimi. She showed him the plain corner. They thought of a tiny decoration for Leaf Gate, but Mimi’s paws stayed still. She did not know how to begin.",
+    "To find ideas, they took a basket with smooth stones and a bright ribbon to Breezy Hill. Mimi wanted fluttering leaves. The breeze might teach them how to make the decoration dance at Leaf Gate.",
+    "At Breezy Hill, the air whistled around them. The leaves they picked flew away. The ribbon dragged on the grass and got dirt on it. Mimi’s ears drooped. She worried she didn't know how to hold everything together.",
+    "Mimi looked at a low branch over the grass. Bending her knees, she gave a big leap toward it. If she hung the ribbon there, the leaves could dance safely, fluttering way up. \"Let’s try!\" she said.",
+    "With one more brave leap, Mimi hooked the ribbon on the branch. Pip looped a fallen vine around leaves and stones, making a strong circle the wind could spin safely. \"A little knot helps us!\" said Pip.",
+    "At golden dusk, they carefully lifted the finished decoration and carried it together to Lantern Tree, where it could spin and shine beside the lanterns in the cozy reading nook.",
+    "Under Lantern Tree, they hung the dancing circle from a low branch. The leaves whispered softly and the stones sparkled. Mimi felt warm and proud. She had tried something new with Pip's help."
   ],
   "differences": [
     {
-      "code": "name",
+      "code": "addition",
       "page": 1,
-      "detail": "Translated the place/title wording and character naming naturally, but the English original uses the story title 'Mimi and Pip’s Lantern-Reading Path'; the back translation shifts to a more literal 'Lantern Tree for story time' phrasing within the page text. No meaning change beyond wording.",
-      "group": "harmless"
+      "detail": "Original states 'white Rabbit Mimi' as a description, translation says 'the Conejita Mimi' which omits 'white' adjective explicitly but makes her identity clear by species and nickname; harmless difference.",
+      "group": "description"
     },
     {
-      "code": "gender",
+      "code": "harmless wording",
       "page": 1,
-      "detail": "Original says 'She looked down the path'; back translation says 'She looked at the path.' This is a harmless compression, but the pronoun/agent reference remains Mimi.",
-      "group": "harmless"
+      "detail": "Original 'A small corner felt bare' vs translation 'Un rincón se veía vacío', both indicate a bare corner, the Spanish is slightly more visual ('se veía vacío') but same meaning.",
+      "group": "wording"
     },
     {
-      "code": "wording",
+      "code": "harmless wording",
       "page": 1,
-      "detail": "\"Let’s give it a try!\" was rendered as \"Let’s try it!\" in the back translation, which is a harmless paraphrase.",
-      "group": "harmless"
+      "detail": "Translation uses 'She imagined a tiny dancing decoration there to make friends smile' vs original 'She imagined a tiny dancing decoration there to make friends smile as they walked by' - omission of 'as they walked by' is minor, does not change meaning.",
+      "group": "omission"
     },
     {
-      "code": "wording",
+      "code": "change of agent",
       "page": 2,
-      "detail": "\"smooth stepping stones\" became \"smooth stones\" and \"meet Squirrel Pip near the bridge\" became \"find Squirrel Pip by the bridge.\" Meaning preserved.",
-      "group": "harmless"
+      "detail": "Original says 'Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot.' Translation says 'La Ardilla Pip se acercó corriendo junto a la Conejita Mimi. Ella le enseñó el rincón soso.' - 'Ella' (she) in Spanish clearly refers to Mimi, same as original; no meaningful change though gendered pronouns differ in Spanish.",
+      "group": "agent"
     },
     {
-      "code": "wording",
+      "code": "harmless wording",
+      "page": 2,
+      "detail": "Original says 'They planned a tiny Leaf Gate decoration' vs 'Pensaron un adorno pequeñito para la Puerta de las Hojas' - same meaning, 'pequeñito' is a diminutive for 'tiny', no issue.",
+      "group": "wording"
+    },
+    {
+      "code": "harmless wording",
+      "page": 2,
+      "detail": "Original 'Rabbit Mimi’s paws felt still' vs 'las patas de la Conejita Mimi se quedaron quietas' - direct translation, same meaning.",
+      "group": "wording"
+    },
+    {
+      "code": "omission",
+      "page": 2,
+      "detail": "Original 'She was not sure how to begin' vs 'No sabía cómo empezar' - exact same, no omission.",
+      "group": "omission"
+    },
+    {
+      "code": "harmless wording",
       "page": 3,
-      "detail": "\"shallow brook\" became \"opposite bank\" / \"across the brook\" in the back translation; still conveys the same location and obstacle, with no substantive change.",
-      "group": "harmless"
+      "detail": "Original 'To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill.' vs 'Para tener ideas, llevaron una cesta con piedras lisas y una cinta brillante a la Colina del Viento.' Same meaning, slight wording difference.",
+      "group": "wording"
     },
     {
-      "code": "skill",
+      "code": "change of direction",
+      "page": 3,
+      "detail": "Original 'Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate.' vs 'La Conejita Mimi quería hojas que revolotearan. La brisa podía enseñarles cómo hacer que su adorno bailara en la Puerta de las Hojas.' - no change in direction or action, only wording.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 3,
+      "detail": "Translation includes 'La brisa podía enseñarles cómo hacer que su adorno bailara' implying the breeze teaches them how to make the decoration dance, original implies breeze 'might show how their decoration could dance' - same meaning, slight nuance but not material.",
+      "group": "addition"
+    },
+    {
+      "code": "harmless wording",
       "page": 4,
-      "detail": "Original says Pip 'tied a secure loop so the loop could reach the loose cord safely'; back translation is broadly equivalent, though 'reach the loose cord' slightly simplifies the mechanism. No real action change.",
-      "group": "harmless"
+      "detail": "Original 'On Breezy Hill the wind whooshed around them.' vs translation 'En la Colina del Viento el aire silbaba a su alrededor.' Both express wind blowing around them, no meaningful change.",
+      "group": "wording"
     },
     {
-      "code": "wording",
+      "code": "omission",
+      "page": 4,
+      "detail": "Original 'Leaves they picked up kept flying away.' vs 'Las hojas que cogían salían volando.' - translation omits 'kept' (continuity) but conveys the leaves flying away on pickup, minor omission, no meaningful change.",
+      "group": "omission"
+    },
+    {
+      "code": "harmless wording",
+      "page": 4,
+      "detail": "Original 'The ribbon dragged in the grass, catching dirt.' vs 'La cinta se arrastraba por la hierba y se llenaba de tierra.' - equivalent meaning.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 4,
+      "detail": "Translation adds description of 'Las orejas de la Conejita Mimi se bajaron' (Mimi's ears came down) expressing worry physically, while original says 'Rabbit Mimi’s ears drooped.' Same content, no change.",
+      "group": "addition"
+    },
+    {
+      "code": "harmless wording",
+      "page": 4,
+      "detail": "Original 'She worried she did not know how to keep everything together.' vs 'Le preocupaba no saber cómo mantener todo junto.' - same meaning.",
+      "group": "wording"
+    },
+    {
+      "code": "change of action focus",
       "page": 5,
-      "detail": "Original says Mimi 'hooked the looped vine over the basket corner, and brought the loose cord within reach.' Back translation says she 'hooked the looped vine onto the basket corner, and pulled the loose cord closer.' Same action, slightly different wording.",
-      "group": "harmless"
+      "detail": "Original 'Rabbit Mimi eyed a low branch above the grass. She bent her knees and gave a big hop, reaching toward it.' vs 'La Conejita Mimi miró una rama baja sobre la hierba. Doblando las rodillas, dio un gran salto hacia ella.' - both depict same action, no change.",
+      "group": "action"
     },
     {
-      "code": "wording",
+      "code": "addition",
+      "page": 5,
+      "detail": "Translation includes Mimi speaking a motivational phrase '¡Vamos a intentarlo!' not present as direct quote in original but implied by action. Minor addition giving Mimi explicit speech.",
+      "group": "addition"
+    },
+    {
+      "code": "change of action focus",
       "page": 6,
-      "detail": "'The bookmark came free' / 'warm lantern light' are faithful paraphrases of the original's 'bookmark came free' and 'glowed again with warm lantern light.'",
-      "group": "harmless"
+      "detail": "Original 'With one more brave jump, Rabbit Mimi hooks the ribbon on the branch.' vs 'Con un salto valiente más, la Conejita Mimi enganchó la cinta en la rama.' - same meaning, no change.",
+      "group": "action"
     },
     {
-      "code": "wording",
+      "code": "harmless wording",
+      "page": 6,
+      "detail": "Original 'Squirrel Pip loops a fallen vine around leaves and stones, making a sturdy circle the wind can spin safely.' vs 'La Ardilla Pip pasó una enredadera caída alrededor de hojas y piedras, haciendo un aro fuerte que el viento podía girar sin peligro.' Equivalent.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 6,
+      "detail": "Translation adds Pip's line '¡Un nudito nos ayuda!' while original says 'A little knot helps a lot!' Minor addition with direct speech to Pip.",
+      "group": "addition"
+    },
+    {
+      "code": "harmless wording",
       "page": 7,
-      "detail": "'tidy basket' matches the original meaning; no meaningful difference.",
-      "group": "harmless"
+      "detail": "Original 'At golden evening, they gently lifted the finished decoration and carried it to Lantern Tree' vs 'Al atardecer dorado, levantaron con cuidado el adorno terminado y lo llevaron juntos hasta el Árbol de los Farolillos' - same meaning.",
+      "group": "wording"
     },
     {
-      "code": "wording",
+      "code": "addition",
+      "page": 7,
+      "detail": "Translation specifies 'donde podía girar y brillar junto a los farolillos del acogedor rincón de lectura' versus original 'where it could twirl and sparkle beside the cozy reading lanterns' - almost identical, no meaningful change.",
+      "group": "addition"
+    },
+    {
+      "code": "harmless wording",
       "page": 8,
-      "detail": "Final line keeps the closing sentiments but back-translates the repeated dialogue as 'Let’s try it!' and 'A little knot helps a lot!' instead of the original wording. Content is unchanged.",
-      "group": "harmless"
+      "detail": "Original 'Under Lantern Tree, they hung the dancing circle on a low branch.' vs 'Bajo el Árbol de los Farolillos, colgaron el aro danzante de una rama baja.' no meaningful difference.",
+      "group": "wording"
+    },
+    {
+      "code": "harmless wording",
+      "page": 8,
+      "detail": "Original 'The leaves rustled softly and the stones glimmered.' vs 'Las hojas susurraban despacio y las piedras relucían.' Equally descriptive.",
+      "group": "wording"
+    },
+    {
+      "code": "harmless wording",
+      "page": 8,
+      "detail": "Original 'Rabbit Mimi felt warm and proud.' vs 'La Conejita Mimi se sintió calentita y orgullosa.' same meaning.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 8,
+      "detail": "Translation adds 'Había probado algo nuevo con la ayuda de la Ardilla Pip.' implying Mimi tried something new with Pip's help; original states 'She had tried something new with Squirrel Pip’s help.' Very close, no material difference.",
+      "group": "addition"
     }
   ]
 }

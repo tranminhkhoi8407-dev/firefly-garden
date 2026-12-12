@@ -1,0 +1,54 @@
+{
+  "finished_at": "2026-12-12T14:30:42.823472+00:00",
+  "pairs": 5,
+  "review_passed": 5,
+  "rows": [
+    {
+      "pair": "duck-black",
+      "species": "duck",
+      "color": "black",
+      "folder": "duck-black",
+      "review_passed": true,
+      "image": "duck-black/character.png"
+    },
+    {
+      "pair": "turtle-white",
+      "species": "turtle",
+      "color": "white",
+      "folder": "turtle-white",
+      "review_passed": true,
+      "image": "turtle-white/character.png"
+    },
+    {
+      "pair": "rabbit-orange",
+      "species": "rabbit",
+      "color": "orange",
+      "folder": "rabbit-orange",
+      "review_passed": true,
+      "image": "rabbit-orange/character.png"
+    },
+    {
+      "pair": "cat-yellow",
+      "species": "cat",
+      "color": "yellow",
+      "folder": "cat-yellow",
+      "review_passed": true,
+      "image": "cat-yellow/character.png"
+    },
+    {
+      "pair": "dog-white",
+      "species": "dog",
+      "color": "white",
+      "folder": "dog-white",
+      "review_passed": true,
+      "image": "dog-white/character.png"
+    }
+  ],
+  "budget": {
+    "limit_usd": 12.0,
+    "estimated_committed_usd": 10.43450132,
+    "calls": 275,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "note": "Review verdicts come from the configured vision model; inspect grid.png yourself."
+}

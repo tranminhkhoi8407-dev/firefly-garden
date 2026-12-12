@@ -1,78 +1,83 @@
 {
-  "title": "Bobo and Pip's Lantern Path",
+  "title": "Bobo and Uma’s Button Path",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
-      "move_reason": "Bobo wants to bring a picture book to the Lantern Tree reading nook for a quiet visit.",
-      "beat": "At Leaf Gate, Bobo meets Pip by the wooden gate under the broad leaves. Bobo smiles in his green heart kerchief and says, \"I am here to help!\" Pip points to the sunny path ahead and says, \"A little knot helps a lot!\"",
+      "move_reason": "",
+      "beat": "Bobo waits at Leaf Gate and notices Uma arriving with a jumble of shiny buttons in a little leaf basket. He admires them and learns Uma wants to make a shared \"Button Path\" picture for them both to enjoy.",
       "skill_used_by": []
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "They walk the smooth stepping-stone path through Flower Meadow because it is the safest, clearest way to reach the bridge and avoid the thicker grass.",
-      "beat": "In Flower Meadow, tiny flowers dot the ground like little stars. Bobo carries the book carefully while Pip hops beside him, and the two friends enjoy the bright, quiet walk.",
-      "skill_used_by": []
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "beat": "Uma tries to lay out the buttons on the ground, but the pieces roll and mix, and she looks worried. Bobo offers to help, saying he can listen to find any buttons that get lost, while Uma explains she can sort them by shape so their picture will be clear.",
+      "skill_used_by": [
+        "uma",
+        "bobo"
+      ]
     },
     {
       "number": 3,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "They need to cross Brook Bridge to reach Lantern Tree, but a fallen vine has slipped across the path and made the walkway look messy and blocked.",
-      "beat": "Bobo stops and listens very carefully. He hears a soft tap-tap from the loose vine brushing the bridge rail, and he follows the sound to the spot where it needs help.",
+      "area_id": "flower_meadow",
+      "move_reason": "They need a wide, flat, calm place so the buttons will not roll away and both friends can see and share the finished picture.",
+      "beat": "They decide the Flower Meadow is the best place to make the Button Path because it has flat stepping stones. They walk safely along the garden path from Leaf Gate, Uma carrying the basket carefully, until they reach a smooth stone in the sunny meadow.",
+      "skill_used_by": []
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "beat": "On the smooth stone, Uma pours out the buttons, but a gentle breeze makes some roll toward the flowers. Uma worries about keeping the collection tidy and shared. Bobo notices her concern and promises to help keep track of every button so none go missing.",
       "skill_used_by": [
         "bobo"
       ]
     },
     {
-      "number": 4,
-      "part": "problem",
-      "area_id": "windy_hill",
-      "move_reason": "They move to Breezy Hill by the gentle grass path because the wind can help them gather the vine without stepping on the brook edge.",
-      "beat": "On Breezy Hill, the vine keeps sliding away. Pip crouches, studies the long fallen vine, and ties a secure loop around it so it stays easy to hold. He says, \"A little knot helps a lot!\"",
-      "skill_used_by": [
-        "pip"
-      ]
-    },
-    {
       "number": 5,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "They return to Brook Bridge by the same safe wooden path to use Pip's loop and clear the walkway together.",
-      "beat": "Bobo holds the vine steady while Pip pulls the loop into place. Bobo says, \"I am here to help!\" Then they lift the vine off the walking boards and set it neatly beside the bridge.",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "beat": "Uma begins sorting the buttons into little shape groups—round, square, starry—using her careful eyes and paws so they will be easier to place. Bobo listens closely for tiny clinks and taps from any button that rolls away into the grass, following each sound to bring them back.",
       "skill_used_by": [
-        "pip"
+        "uma",
+        "bobo"
       ]
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "lantern_tree",
-      "move_reason": "With the bridge clear, they follow the straight path to Lantern Tree because that is the gentle, safe route to the reading nook.",
-      "beat": "At Lantern Tree, Bobo and Pip place the picture book in the cozy nook. Bobo listens one more time and finds the soft rustle of pages and leaves, and Pip checks that the vine loop also helps keep the book ribbon tidy on the shelf.",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "beat": "Working together, Uma keeps checking that each shape group is neat while Bobo listens again to find one last missing star button hidden under a flower. With every button sorted and safely gathered, they arrange the pieces into a curvy \"Button Path\" that has room for both of them to stand and admire.",
       "skill_used_by": [
-        "bobo",
-        "pip"
+        "uma",
+        "bobo"
       ]
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They stay at Lantern Tree to enjoy the peaceful nook now that the path is open and their job is done.",
-      "beat": "Bobo and Pip sit under the warm lanterns and share the book together. The little nook feels extra bright and snug, and both friends smile at their neat teamwork.",
+      "move_reason": "They want to place their shared Button Path picture somewhere cozy where they can enjoy it together later while they rest or read.",
+      "beat": "Bobo suggests they take the finished Button Path picture to the Lantern Tree, where the reading nook is cozy and safe. They carefully slide the buttons back into the basket in their shape groups and walk along the garden path from Flower Meadow to Lantern Tree, keeping the basket steady.",
       "skill_used_by": []
     },
     {
       "number": 8,
       "part": "happy_ending",
-      "area_id": "leaf_gate",
-      "move_reason": "They walk back to Leaf Gate along the same safe route, because it is time to head home after their happy visit.",
-      "beat": "At Leaf Gate, Bobo waves goodbye to the garden path and says, \"I am here to help!\" Pip gives a cheerful nod and says, \"A little knot helps a lot!\" Then the two friends go home feeling proud and cozy.",
-      "skill_used_by": []
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "beat": "At the Lantern Tree, Uma gently sets the sorted buttons on a low shelf in the reading nook, keeping each shape group together. Bobo listens to the soft clink of the buttons finding their places and smiles. They admire their shared Button Path picture, say their slogans proudly, and curl up to enjoy the warm lantern light and their tidy, shared collection.",
+      "skill_used_by": [
+        "uma",
+        "bobo"
+      ]
     }
   ]
 }

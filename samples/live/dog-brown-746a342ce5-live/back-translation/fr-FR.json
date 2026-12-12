@@ -1,63 +1,14 @@
 {
   "language": "fr-FR",
   "pages": [
-    "At Leaf Gate, Dog Bobo, brown with floppy ears and a muted green heart kerchief, finds Squirrel Pip by the wooden gate under broad leaves. Dog Bobo smiles. \"I am here to help!\"",
-    "They follow the smooth stepping stones through Flower Meadow, the safest, clearest way to the bridge. Tiny flowers sparkle like little stars as Dog Bobo carries the book carefully and Squirrel Pip hops beside him, quiet and happy.",
-    "At Brook Bridge, a fallen vine lies across the walkway, making it look blocked. Dog Bobo stops, listens carefully, and hears a soft tap-tap where the vine brushes the rail.",
-    "They go to Breezy Hill by the gentle grass path, because the wind can help them gather the vine safely. The vine keeps sliding away, so Squirrel Pip crouches and studies it. \"A little knot helps a lot!\"",
-    "Back at Brook Bridge, Dog Bobo holds the vine steady while Squirrel Pip pulls the loop into place. The vine lifts off the walking boards, and they set it neatly beside the bridge. \"I am here to help!\"",
-    "With the bridge clear, they follow the straight path to Lantern Tree, the gentle safe route to the reading nook. \"I am here to help!\"",
-    "Dog Bobo and Squirrel Pip sit under the warm lanterns and share the picture book together. The nook feels extra bright and snug, and their teamwork makes the quiet place shine.",
-    "At Leaf Gate, Dog Bobo waves goodbye to the garden path. \"I am here to help!\" \"A little knot helps a lot!\""
+    "At Leaf Gate, Dog Bobo waits patiently. Hedgehog Uma comes along carrying a basket full of shiny buttons made of leaves to craft a pretty button path together.",
+    "Hedgehog Uma’s buttons roll around and get mixed-up. She worries about them. Dog Bobo comes to help and listens carefully for lost buttons while she sorts them by shape.",
+    "Dog Bobo and Hedgehog Uma think the Flower Meadow will keep buttons from rolling away. They look for a big flat stone where their button path can stay tidy and easy to see for both of them.",
+    "On the smooth stone, Hedgehog Uma pours out the buttons. A gentle breeze pushes some toward flowers. Hedgehog Uma frowns; Dog Bobo notices and promises to watch over every button.",
+    "Hedgehog Uma sorts the round, square, and star-shaped buttons on the stone. Nearby, Dog Bobo listens closely for clinks in the grass and fetches buttons that roll away.",
+    "Working together, Hedgehog Uma arranges neat groups. A breeze jingles one last star button under a flower. Dog Bobo finds it and they finish their curved button path proudly.",
+    "Dog Bobo suggests taking their finished button path to the Lantern Tree to enjoy later. Hedgehog Uma gently slides the sorted buttons back into the basket, and they walk holding it carefully.",
+    "At the Lantern Tree, Hedgehog Uma places each button group along a curved path on the shelf. Dog Bobo listens to their tiny clinks. They snuggle in the reading corner and enjoy the pretty glowing picture."
   ],
-  "differences": [
-    {
-      "code": "OK",
-      "page": 1,
-      "detail": "No meaningful difference; names and roles match, with only normal wording variation.",
-      "group": "none"
-    },
-    {
-      "code": "OK",
-      "page": 2,
-      "detail": "No meaningful difference; the route and actions are preserved.",
-      "group": "none"
-    },
-    {
-      "code": "OK",
-      "page": 3,
-      "detail": "No meaningful difference; the blocked path and listening action are preserved.",
-      "group": "none"
-    },
-    {
-      "code": "OK",
-      "page": 4,
-      "detail": "No meaningful difference; Pip’s problem-solving line is equivalent.",
-      "group": "none"
-    },
-    {
-      "code": "OK",
-      "page": 5,
-      "detail": "No meaningful difference; the same teamwork solution is preserved.",
-      "group": "none"
-    },
-    {
-      "code": "OK",
-      "page": 6,
-      "detail": "No meaningful difference; the route to Lantern Tree and helping role are preserved.",
-      "group": "none"
-    },
-    {
-      "code": "OK",
-      "page": 7,
-      "detail": "No meaningful difference; only harmless wording variation.",
-      "group": "none"
-    },
-    {
-      "code": "OK",
-      "page": 8,
-      "detail": "No meaningful difference; goodbye scene and closing lines are preserved.",
-      "group": "none"
-    }
-  ]
+  "differences": []
 }

@@ -1,0 +1,212 @@
+{
+  "mode": "live",
+  "scan_provider": "yolo",
+  "reference_refinement": true,
+  "dataset": "C:\\Users\\Admin\\Desktop\\Tran-Minh-Khoi\\data\\photos\\manifest.json",
+  "species_known": {
+    "correct": 8,
+    "total": 8,
+    "accuracy": 1.0
+  },
+  "color_all_known": {
+    "correct": 8,
+    "total": 8,
+    "accuracy": 1.0
+  },
+  "unknown_rejection": {
+    "correct": 2,
+    "total": 2,
+    "accuracy": 1.0
+  },
+  "joint_known": {
+    "correct": 8,
+    "total": 8,
+    "accuracy": 1.0
+  },
+  "api_errors": 0,
+  "confusion": {
+    "rabbit→rabbit": 2,
+    "cat→cat": 2,
+    "dog→dog": 1,
+    "duck→duck": 2,
+    "turtle→turtle": 1,
+    "unknown→unknown": 2
+  },
+  "rows": [
+    {
+      "file": "rabbit-white.jpg",
+      "expected_species": "rabbit",
+      "expected_color": "white",
+      "prediction": {
+        "species": "rabbit",
+        "color": "white",
+        "confidence": 0.8491,
+        "reason": "YOLO detected 'rabbit' (conf=0.85) with dominant white coat/shell.; identity/color reviewed against photo reference",
+        "ambiguous_color": false,
+        "bbox": [
+          0.486,
+          0.3926,
+          0.9998,
+          1.0
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "rabbit-brown.jpg",
+      "expected_species": "rabbit",
+      "expected_color": "brown",
+      "prediction": {
+        "species": "rabbit",
+        "color": "brown",
+        "confidence": 0.6898,
+        "reason": "YOLO detected 'rabbit' (conf=0.69) with dominant yellow coat/shell.; identity/color reviewed against photo reference",
+        "ambiguous_color": true,
+        "bbox": [
+          0.0839,
+          0.1131,
+          0.8219,
+          0.8918
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "cat-orange.jpg",
+      "expected_species": "cat",
+      "expected_color": "orange",
+      "prediction": {
+        "species": "cat",
+        "color": "orange",
+        "confidence": 0.8873,
+        "reason": "YOLO detected 'cat' (conf=0.89) with dominant orange coat/shell.; identity/color reviewed against photo reference",
+        "ambiguous_color": false,
+        "bbox": [
+          0.0014,
+          0.3411,
+          0.7293,
+          0.9952
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "cat-black.jpg",
+      "expected_species": "cat",
+      "expected_color": "black",
+      "prediction": {
+        "species": "cat",
+        "color": "black",
+        "confidence": 0.8427,
+        "reason": "YOLO detected 'cat' (conf=0.84) with dominant black coat/shell.; identity/color reviewed against photo reference",
+        "ambiguous_color": false,
+        "bbox": [
+          0.1923,
+          0.1134,
+          0.8623,
+          0.9994
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "dog-brown.jpg",
+      "expected_species": "dog",
+      "expected_color": "brown",
+      "prediction": {
+        "species": "dog",
+        "color": "brown",
+        "confidence": 0.6143,
+        "reason": "YOLO detected 'dog' (conf=0.61) with dominant orange coat/shell.; identity/color reviewed against photo reference",
+        "ambiguous_color": true,
+        "bbox": [
+          0.2315,
+          0.0167,
+          0.8193,
+          0.9986
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "duck-yellow.jpg",
+      "expected_species": "duck",
+      "expected_color": "yellow",
+      "prediction": {
+        "species": "duck",
+        "color": "yellow",
+        "confidence": 0.2808,
+        "reason": "Detected 'goose', which is outside the 5 supported garden species.; identity/color reviewed against photo reference",
+        "ambiguous_color": false,
+        "bbox": []
+      },
+      "error": null
+    },
+    {
+      "file": "duck-yellow-2.jpg",
+      "expected_species": "duck",
+      "expected_color": "yellow",
+      "prediction": {
+        "species": "duck",
+        "color": "yellow",
+        "confidence": 0.0,
+        "reason": "No target animal detected above confidence threshold.; identity/color reviewed against photo reference",
+        "ambiguous_color": false,
+        "bbox": []
+      },
+      "error": null
+    },
+    {
+      "file": "turtle-brown.jpg",
+      "expected_species": "turtle",
+      "expected_color": "brown",
+      "prediction": {
+        "species": "turtle",
+        "color": "brown",
+        "confidence": 0.8128,
+        "reason": "YOLO detected 'tortoise' (conf=0.81) with dominant black coat/shell.; identity/color reviewed against photo reference",
+        "ambiguous_color": true,
+        "bbox": [
+          0.1884,
+          0.5448,
+          0.4203,
+          0.8592
+        ]
+      },
+      "error": null
+    },
+    {
+      "file": "unknown-horse.jpg",
+      "expected_species": "unknown",
+      "expected_color": null,
+      "prediction": {
+        "species": "unknown",
+        "color": null,
+        "confidence": 0.8652,
+        "reason": "Photo identity could not be verified; unsupported or conflicting species.",
+        "ambiguous_color": true,
+        "bbox": []
+      },
+      "error": null
+    },
+    {
+      "file": "unknown-horse-2.jpg",
+      "expected_species": "unknown",
+      "expected_color": null,
+      "prediction": {
+        "species": "unknown",
+        "color": null,
+        "confidence": 0.8386,
+        "reason": "Photo identity could not be verified; unsupported or conflicting species.",
+        "ambiguous_color": true,
+        "bbox": []
+      },
+      "error": null
+    }
+  ],
+  "notes": [
+    "All held-out images are counted in denominators, including API failures.",
+    "Confidence threshold is uncalibrated until separately validated.",
+    "Small hand-labeled dataset; these numbers do not establish generalization to the hidden set."
+  ]
+}

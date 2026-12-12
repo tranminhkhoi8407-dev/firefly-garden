@@ -1,37 +1,18 @@
 {
   "round": 1,
-  "version": "version-1.json",
   "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
     "passed": false,
     "issues": [
       {
-        "code": "gender",
-        "page": 1,
-        "detail": "“lista para irse” sounds like Nori is leaving the garden, but the source means she is ready to go on the trip toward the reading nook. Small fix: use “lista para salir” or “lista para marcharse” only if the departure is from Leaf Gate.",
-        "group": "faithful"
-      },
-      {
-        "code": "meaning",
-        "page": 4,
-        "detail": "“el libro puede arreglarse en orden” adds an unnatural idea and weakens the source’s meaning that the book can be fixed in the correct sequence. Small fix: change to “y que el libro puede arreglarse” or “y que el libro puede ordenarse bien”.",
-        "group": "faithful"
-      },
-      {
-        "code": "meaning",
+        "code": "faithful.meaning.omission",
         "page": 7,
-        "detail": "“la Gatita Nori y la Ardilla Pip se sientan” changes the source’s simple action into a more formal reflexive phrasing and slightly loses the childlike narration. Small fix: use “Nori y Pip se sientan” or “La Gatita Nori y la Ardilla Pip se sientan” only if keeping the names is necessary.",
-        "group": "natural"
-      },
-      {
-        "code": "meaning",
-        "page": 8,
-        "detail": "“Saluden al jardín” changes the source’s narration into a direct command to the characters and omits the source’s statement that they are glad teamwork helped them. Small fix: replace with “Saludan al jardín, contentos de que el trabajo en equipo les ayudara a encontrar la página perdida.”",
+        "detail": "The contrast between clues and guesses is missing, weakening the value message.\nSource: \"chatting how clues, not guesses, guided every step together.\"\nTranslation: \"charlando de cómo las pistas guiaron cada paso juntos.\"\nFix: \"charlando de cómo las pistas, y no las suposiciones, guiaron cada paso juntos.\"",
         "group": "faithful"
       }
     ],
-    "notes": "Minor style issues were checked only where they affect meaning or child-appropriate narration."
+    "notes": ""
   },
   "kind": "live_review"
 }

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The character is a single yellow/orange tabby cat with white chest and paws, consistent with the expected species and color pattern. The nose is a natural pink, matching the source, and the eyes are placed naturally and are expressive but not oversized. The ear outlines and stripes are consistent with a typical domestic cat. The style is a softly dimensional 2.5D children's picture-book illustration with broad gentle shading, matte-like surfaces, and soft contact shadows. Fur is represented as grouped soft tufts rather than fine photographic strands. The pose is a friendly, neutral sitting stance suitable for the context. There are no clothings, accessories, badges, or bags. Lighting is warm and consistent. No photographic microtexture, glossy plastic, or flat watercolor style is presented. The character preserves the animal silhouette and proportions with suitable stylistic simplification. Overall, all criteria are met.",
+  "accessories_match": true,
+  "style_matches": true
+}

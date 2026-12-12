@@ -1,51 +1,14 @@
 {
   "language": "vi",
   "pages": [
-    "At Leaf Gate, white Rabbit Mimi, with one folded ear and a tiny leaf-star badge, smiled under the broad leaves. She looked down the path and decided to visit Lantern Tree for story time. \"Let’s give it a try!\"",
-    "White Rabbit Mimi hopped across the smooth stones in Flower Meadow. Tiny flowers bobbed in the breeze, and she felt cheerful on the safe path to meet Squirrel Pip near the bridge.",
-    "At Brook Bridge, Rabbit Mimi met Squirrel Pip, with a fluffy tail and little woven belt. A vine cord hung loose by the reading nook basket across the brook, and Rabbit Mimi’s bookmark stayed stuck on the far side.",
-    "Up Breezy Hill, Squirrel Pip found a fallen vine. He tied a secure loop so the loop could reach the loose cord safely. \"A little knot helps a lot!\"",
-    "Back at Brook Bridge, Rabbit Mimi said, Let’s give it a try! Then she jumped high, hooked the looped vine over the basket corner, and brought the loose cord within reach. \"Let’s give it a try!\"",
-    "At Lantern Tree, Rabbit Mimi and Squirrel Pip tugged gently together. The bookmark came free, and the cozy reading nook glowed again with warm lantern light.",
-    "Rabbit Mimi settled into the nook, and Squirrel Pip curled beside her. They smiled at the lantern glow and tidy basket, glad their teamwork worked so well.",
-    "At Leaf Gate, Rabbit Mimi waved and Squirrel Pip grinned. They headed home happy, ready for another day. \"Let’s give it a try!\" \"A little knot helps a lot!\""
+    "Near the Leaf Gate, Rabbit Mimi stood on a sunny path. A small empty corner caught her eye. She imagined placing a little dancing ornament there to make her friends smile as they passed by.",
+    "Squirrel Pip ran quickly to Rabbit Mimi. She showed him the empty patch of earth. Together they thought up a decoration for the Leaf Gate, but Rabbit Mimi’s feet stayed still; she wasn’t sure how to start.",
+    "To find inspiration, the two friends brought a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted to find fluttering leaves. She hoped the wind would reveal how to make a dancing decoration at the Leaf Gate.",
+    "On Breezy Hill, the wind swirled around them. The leaves they tried to catch kept flying away. The ribbon dragged across the grass and got dirty. Rabbit Mimi’s ears drooped; she worried because she didn’t know how to keep everything together.",
+    "Rabbit Mimi spotted a low branch near the grass. She bent her knees and jumped high, reaching up. If she hung the ribbon there, the leaves could safely flutter and dance above.",
+    "With another brave jump, Rabbit Mimi hooked the ribbon onto the branch. Squirrel Pip wrapped a fallen vine around the leaves and stones, making a sturdy circle so the wind could spin it safely.",
+    "In the golden afternoon, the two friends gently lifted the finished decoration and took it to Lantern Tree, so the circle could spin and sparkle beside the warm reading lights.",
+    "Under the Lantern Tree, they hung the dancing circle on a low branch. The leaves rustled softly and the stones shimmered. Rabbit Mimi felt warm and proud. She had dared to try something new with Squirrel Pip’s help."
   ],
-  "differences": [
-    {
-      "code": "omission",
-      "page": 1,
-      "detail": "The Vietnamese version omits the narration’s explicit phrasing that Mimi is planning a cozy adventure to Lantern Tree and the direct speech is translated more loosely as a separate English sentence.",
-      "group": "meaning"
-    },
-    {
-      "code": "change",
-      "page": 3,
-      "detail": "The bookmark is described as being on the far side/stuck across the brook rather than the original wording that it stayed stuck on the far side; overall meaning is preserved.",
-      "group": "location"
-    },
-    {
-      "code": "change",
-      "page": 4,
-      "detail": "Pip’s line is changed from 'A little knot helps a lot!' to the Vietnamese equivalent. No substantive story change.",
-      "group": "style"
-    },
-    {
-      "code": "omission",
-      "page": 5,
-      "detail": "The Vietnamese version adds a repeated English sentence for Mimi’s speech instead of translating it; the action remains the same.",
-      "group": "style"
-    },
-    {
-      "code": "change",
-      "page": 6,
-      "detail": "'The bookmark came free' matches the original meaning, but the Vietnamese text frames the result less directly as the cozy nook glowing again; no major narrative change.",
-      "group": "style"
-    },
-    {
-      "code": "omission",
-      "page": 8,
-      "detail": "The Vietnamese version appends untranslated English dialogue lines at the end of the page, but the scene itself matches the original.",
-      "group": "style"
-    }
-  ]
+  "differences": []
 }

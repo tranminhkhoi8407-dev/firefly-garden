@@ -1,0 +1,175 @@
+{
+  "art_version": "photo-faithful-2.5d-v2",
+  "topic": {
+    "id": "courage",
+    "labels": {
+      "vi": "Dũng cảm thử điều mới",
+      "en": "Trying something new",
+      "fr-FR": "Oser essayer",
+      "es-ES": "Atreverse a intentar"
+    },
+    "supporting_id": "pip",
+    "purpose": "Take a small safe first step and ask for help when trying something unfamiliar.",
+    "situation_id": "courage-2",
+    "premise": "Prepare a tiny garden decoration despite uncertainty about how to begin.",
+    "page_areas": [
+      "leaf_gate",
+      "leaf_gate",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "cast": [
+    "mimi",
+    "pip"
+  ],
+  "pages": [
+    {
+      "scene_id": "scene-1",
+      "page": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "text": "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by.",
+      "pose": "standing, looking toward bare corner of path",
+      "expression": "thoughtful, hopeful",
+      "illustration_prompt": "Wide view of Leaf Gate on a sunny morning. A small white rabbit, Rabbit Mimi, stands just inside the welcoming wooden gate beneath broad leaves, looking at a bare corner of the path. She imagines a decoration there, ears upright, face thoughtful and hopeful.",
+      "prior_events": []
+    },
+    {
+      "scene_id": "scene-2",
+      "page": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "text": "Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot. They planned a tiny Leaf Gate decoration, but Rabbit Mimi’s paws felt still. She was not sure how to begin.",
+      "pose": "standing side by side, gesturing toward corner",
+      "expression": "curious, friendly",
+      "illustration_prompt": "Medium view at Leaf Gate. White Rabbit Mimi points toward the bare corner while Squirrel Pip with a fluffy tail and little woven belt stands beside her, listening. Both look curious and friendly, surrounded by leafy branches and the wooden gate.",
+      "prior_events": [
+        "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by."
+      ]
+    },
+    {
+      "scene_id": "scene-3",
+      "page": 3,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They go to Breezy Hill to find fluttery leaves and inspiration for their dancing garden decoration.",
+      "skill_used_by": [],
+      "text": "To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate.",
+      "pose": "walking up the hill, holding basket together",
+      "expression": "determined, searching",
+      "illustration_prompt": "Wide view of Breezy Hill with grass and fluttering fallen leaves. White Rabbit Mimi and Squirrel Pip carry a small basket holding smooth stones and a ribbon, walking uphill against a gentle breeze, looking around with determined, searching expressions.",
+      "prior_events": [
+        "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by.",
+        "Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot. They planned a tiny Leaf Gate decoration, but Rabbit Mimi’s paws felt still. She was not sure how to begin."
+      ]
+    },
+    {
+      "scene_id": "scene-4",
+      "page": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [],
+      "text": "On Breezy Hill the wind whooshed around them. Leaves they picked up kept flying away. The ribbon dragged in the grass, catching dirt. Rabbit Mimi’s ears drooped. She worried she did not know how to keep everything together.",
+      "pose": "bending to catch blowing leaves",
+      "expression": "worried, frustrated",
+      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi tries to hold colorful leaves and a ribbon, but the wind blows leaves from her paws while the ribbon trails on the grass. Squirrel Pip reaches for a leaf, both looking worried and frustrated.",
+      "prior_events": [
+        "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by.",
+        "Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot. They planned a tiny Leaf Gate decoration, but Rabbit Mimi’s paws felt still. She was not sure how to begin.",
+        "To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate."
+      ]
+    },
+    {
+      "scene_id": "scene-5",
+      "page": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "text": "Rabbit Mimi eyed a low branch above the grass. She bent her knees and gave a big hop, reaching toward it. If she hangs the ribbon there, the leaves can dance safely, fluttering high. Let’s give it a try!",
+      "pose": "mid-jump toward branch, paw reaching up",
+      "expression": "focused, brave",
+      "illustration_prompt": "Medium close view on Breezy Hill. White Rabbit Mimi bends her knees and leaps up toward a low tree branch that is still a bit high, holding one end of the ribbon, while Squirrel Pip watches from below with an encouraging look.",
+      "prior_events": [
+        "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by.",
+        "Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot. They planned a tiny Leaf Gate decoration, but Rabbit Mimi’s paws felt still. She was not sure how to begin.",
+        "To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate.",
+        "On Breezy Hill the wind whooshed around them. Leaves they picked up kept flying away. The ribbon dragged in the grass, catching dirt. Rabbit Mimi’s ears drooped. She worried she did not know how to keep everything together."
+      ]
+    },
+    {
+      "scene_id": "scene-6",
+      "page": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "pip"
+      ],
+      "text": "With one more brave jump, Rabbit Mimi hooks the ribbon on the branch. Squirrel Pip loops a fallen vine around leaves and stones, making a sturdy circle the wind can spin safely. A little knot helps a lot!",
+      "pose": "standing, paws busy tying vine and adjusting decoration",
+      "expression": "confident, pleased",
+      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi now stands under the branch where the ribbon is hooked over it. Squirrel Pip holds a fallen vine, tying a secure loop that gathers leaves and stones into a hanging circle. Both look confident and pleased.",
+      "prior_events": [
+        "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by.",
+        "Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot. They planned a tiny Leaf Gate decoration, but Rabbit Mimi’s paws felt still. She was not sure how to begin.",
+        "To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate.",
+        "On Breezy Hill the wind whooshed around them. Leaves they picked up kept flying away. The ribbon dragged in the grass, catching dirt. Rabbit Mimi’s ears drooped. She worried she did not know how to keep everything together.",
+        "Rabbit Mimi eyed a low branch above the grass. She bent her knees and gave a big hop, reaching toward it. If she hangs the ribbon there, the leaves can dance safely, fluttering high. Let’s give it a try!"
+      ]
+    },
+    {
+      "scene_id": "scene-7",
+      "page": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They bring the new decoration to Lantern Tree so others can enjoy it in the cozy reading nook.",
+      "skill_used_by": [],
+      "text": "At golden evening, they gently lifted the finished decoration and carried it to Lantern Tree, where it could twirl and sparkle beside the cozy reading lanterns.",
+      "pose": "walking together, holding decoration between them",
+      "expression": "careful, content",
+      "illustration_prompt": "Wide view of the path near Lantern Tree in soft evening light. White Rabbit Mimi and Squirrel Pip carefully carry their dangling circle decoration of leaves, stones, ribbon, and vine together toward the old tree with warm glowing lanterns and a cozy nook.",
+      "prior_events": [
+        "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by.",
+        "Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot. They planned a tiny Leaf Gate decoration, but Rabbit Mimi’s paws felt still. She was not sure how to begin.",
+        "To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate.",
+        "On Breezy Hill the wind whooshed around them. Leaves they picked up kept flying away. The ribbon dragged in the grass, catching dirt. Rabbit Mimi’s ears drooped. She worried she did not know how to keep everything together.",
+        "Rabbit Mimi eyed a low branch above the grass. She bent her knees and gave a big hop, reaching toward it. If she hangs the ribbon there, the leaves can dance safely, fluttering high. Let’s give it a try!",
+        "With one more brave jump, Rabbit Mimi hooks the ribbon on the branch. Squirrel Pip loops a fallen vine around leaves and stones, making a sturdy circle the wind can spin safely. A little knot helps a lot!"
+      ]
+    },
+    {
+      "scene_id": "scene-8",
+      "page": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [],
+      "text": "Under Lantern Tree, they hung the dancing circle on a low branch. The leaves rustled softly and the stones glimmered. Rabbit Mimi felt warm and proud. She had tried something new with Squirrel Pip’s help.",
+      "pose": "reaching up to hang decoration, then standing back to admire",
+      "expression": "proud, happy",
+      "illustration_prompt": "Medium close view under Lantern Tree at dusk. Warm lanterns glow above a cozy reading nook. White Rabbit Mimi and Squirrel Pip hang the dancing circle decoration from a low branch, watching it spin gently in the lantern light, both looking proud and happy.",
+      "prior_events": [
+        "Near Leaf Gate, white Rabbit Mimi stood on the sunny path. A small corner felt bare. She imagined a tiny dancing decoration there to make friends smile as they walked by.",
+        "Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot. They planned a tiny Leaf Gate decoration, but Rabbit Mimi’s paws felt still. She was not sure how to begin.",
+        "To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate.",
+        "On Breezy Hill the wind whooshed around them. Leaves they picked up kept flying away. The ribbon dragged in the grass, catching dirt. Rabbit Mimi’s ears drooped. She worried she did not know how to keep everything together.",
+        "Rabbit Mimi eyed a low branch above the grass. She bent her knees and gave a big hop, reaching toward it. If she hangs the ribbon there, the leaves can dance safely, fluttering high. Let’s give it a try!",
+        "With one more brave jump, Rabbit Mimi hooks the ribbon on the branch. Squirrel Pip loops a fallen vine around leaves and stones, making a sturdy circle the wind can spin safely. A little knot helps a lot!",
+        "At golden evening, they gently lifted the finished decoration and carried it to Lantern Tree, where it could twirl and sparkle beside the cozy reading lanterns."
+      ]
+    }
+  ]
+}

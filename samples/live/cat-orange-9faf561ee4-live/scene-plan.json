@@ -1,0 +1,189 @@
+{
+  "art_version": "photo-faithful-2.5d-v2",
+  "topic": {
+    "id": "curiosity",
+    "labels": {
+      "vi": "Tò mò và khám phá",
+      "en": "Curiosity and discovery",
+      "fr-FR": "Curiosité et découverte",
+      "es-ES": "Curiosidad y descubrimiento"
+    },
+    "supporting_id": "teo",
+    "purpose": "Follow observable clues, ask a simple question and discover a concrete answer.",
+    "situation_id": "curiosity-3",
+    "premise": "Find a missing small object using clues rather than guessing.",
+    "page_areas": [
+      "leaf_gate",
+      "leaf_gate",
+      "brook_bridge",
+      "brook_bridge",
+      "brook_bridge",
+      "brook_bridge",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "cast": [
+    "nori",
+    "teo"
+  ],
+  "pages": [
+    {
+      "scene_id": "scene-1",
+      "page": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "text": "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
+      "pose": "Nori sitting alert, Teo focused on pendant",
+      "expression": "curious, relaxed",
+      "illustration_prompt": "Evening at Leaf Gate in a cozy garden, wide view. An orange cat, Cat Nori, with fluffy curved tail and triangular ears, watches tiny firefly-like lights between big leaves near a wooden gate. Nearby, Mouse Teo in a tiny cloth vest sits on a root, polishing a small acorn pendant on a string. Soft warm lighting, stylized 2.5D children’s picture-book art, matte surfaces, gentle shadows.",
+      "prior_events": []
+    },
+    {
+      "scene_id": "scene-2",
+      "page": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "text": "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
+      "pose": "Nori crouched examining ground, Teo reaching toward empty twig",
+      "expression": "surprised, concerned",
+      "illustration_prompt": "Close view at Leaf Gate. The shiny acorn pendant now hangs from a low twig. Mouse Teo runs back toward the twig with worried eyes and empty paws. Orange Cat Nori crouches nearby, nose close to the ground, studying leaves and soil carefully. Stylized 2.5D art, warm evening light.",
+      "prior_events": [
+        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines."
+      ]
+    },
+    {
+      "scene_id": "scene-3",
+      "page": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "They follow the glimmer and leaf trail to Brook Bridge to keep searching for the pendant there.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "text": "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
+      "pose": "Both walking together along path, Nori slightly ahead",
+      "expression": "determined, hopeful",
+      "illustration_prompt": "Garden path leading from Leaf Gate toward Brook Bridge. Medium view. A faint shiny glimmer and a trail of slightly dragged leaves curve along the safe dirt path. Orange Cat Nori points with her paw, looking determined, while Mouse Teo stands beside her, hopeful. The low wooden bridge is visible ahead over a shallow brook. Stylized 2.5D art, warm light.",
+      "prior_events": [
+        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
+        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues."
+      ]
+    },
+    {
+      "scene_id": "scene-4",
+      "page": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "text": "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
+      "pose": "Nori leaning over railing, Teo beside her",
+      "expression": "focused, thinking",
+      "illustration_prompt": "On top of Brook Bridge, medium close view. The wooden boards show small wet pawprints and a thin line in the dust leading toward the edge. Orange Cat Nori leans over the railing, carefully checking both sides and the boards below. Mouse Teo stands close, watching and listening. Shallow sparkling brook flows underneath. Stylized 2.5D art, warm light, gentle shadows.",
+      "prior_events": [
+        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
+        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
+        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant."
+      ]
+    },
+    {
+      "scene_id": "scene-5",
+      "page": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "teo"
+      ],
+      "text": "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!",
+      "pose": "Nori reaching down, Teo testing gap with paws",
+      "expression": "relieved, excited",
+      "illustration_prompt": "Under and beside Brook Bridge, low angle medium shot. Between two close bridge boards, the acorn pendant glints just under the surface. Orange Cat Nori lies on the bridge reaching down, paws not quite touching the pendant. Mouse Teo kneels, measuring the narrow gap with his small paws, looking thoughtfully at his own tiny cloth vest. Stylized 2.5D art, warm light over cool brook.",
+      "prior_events": [
+        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
+        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
+        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
+        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!"
+      ]
+    },
+    {
+      "scene_id": "scene-6",
+      "page": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "teo"
+      ],
+      "text": "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him. They cheer as the pendant rests safely on his neck.",
+      "pose": "Nori lifting Teo, Teo holding pendant",
+      "expression": "happy, triumphant",
+      "illustration_prompt": "Top of Brook Bridge, close cheerful view. Mouse Teo wriggles backward up through the narrow gap, clutching the acorn pendant string in his tiny paws. Orange Cat Nori gently holds his waist, helping him out. The pendant now shines as Nori helps Teo slip it back around his neck. Sparkling brook beneath, stylized 2.5D art, warm light.",
+      "prior_events": [
+        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
+        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
+        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
+        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
+        "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!"
+      ]
+    },
+    {
+      "scene_id": "scene-7",
+      "page": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They want a cozy bright place to rest and admire the found pendant, so they go to Lantern Tree.",
+      "skill_used_by": [
+        "nori",
+        "teo"
+      ],
+      "text": "Mystery solved, Cat Nori suggests resting. They follow the safe path to Lantern Tree, admiring Mouse Teo’s pendant and chatting how clues, not guesses, guided every step together.",
+      "pose": "Both walking calmly toward tree, Teo touching pendant",
+      "expression": "content, thoughtful",
+      "illustration_prompt": "Garden path leading from Brook Bridge to Lantern Tree at dusk. Wide view. Orange Cat Nori and Mouse Teo walk side by side on the familiar safe path. The acorn pendant hangs on Teo’s chest. Ahead stands the old Lantern Tree, glowing with warm hanging lanterns and a visible cozy reading nook among roots. Stylized 2.5D art, warm lantern glow against dimming sky.",
+      "prior_events": [
+        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
+        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
+        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
+        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
+        "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!",
+        "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him. They cheer as the pendant rests safely on his neck."
+      ]
+    },
+    {
+      "scene_id": "scene-8",
+      "page": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori",
+        "teo"
+      ],
+      "text": "In Lantern Tree’s nook, they curl up. Mouse Teo hangs the pendant. Cat Nori feels calm, proud their careful looking and small paws solved the shiny trail mystery.",
+      "pose": "Both curled up, looking at pendant on hook",
+      "expression": "peaceful, proud",
+      "illustration_prompt": "Inside the reading nook of Lantern Tree, cozy close view. Warm lanterns hang above. Orange Cat Nori and Mouse Teo curl up together on a soft cushion. The acorn pendant hangs from a little hook beside them at eye level. Both smile proudly, looking at the pendant and each other. Stylized 2.5D art, warm intimate lighting, gentle shadows.",
+      "prior_events": [
+        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
+        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
+        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
+        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
+        "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!",
+        "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him. They cheer as the pendant rests safely on his neck.",
+        "Mystery solved, Cat Nori suggests resting. They follow the safe path to Lantern Tree, admiring Mouse Teo’s pendant and chatting how clues, not guesses, guided every step together."
+      ]
+    }
+  ]
+}

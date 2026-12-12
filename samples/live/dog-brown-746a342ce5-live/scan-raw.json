@@ -1,0 +1,13 @@
+{
+  "species": "dog",
+  "color": "brown",
+  "confidence": 0.95,
+  "reason": "Single clearly visible dog in foreground with predominantly brown coat and some black/white markings; brown is the nearest dominant color from the allowed palette.",
+  "ambiguous_color": true,
+  "bbox": [
+    0.276,
+    0.151,
+    0.792,
+    0.983
+  ]
+}

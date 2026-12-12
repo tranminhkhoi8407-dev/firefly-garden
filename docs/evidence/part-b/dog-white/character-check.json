@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The character is a single white dog with no accessories, matching the required species and color. The nose is appropriately shaded and matches the typical dog's nose color. Eye placement and ear outline align well with a natural dog silhouette. The face patches and visible proportions maintain the source's features with simplification into soft sculpted fur tufts. The style is a softly dimensional 2.5D book art with matte surfaces, broad gentle shading, and soft shadows, not glossy or photorealistic. The dog has expressive natural-size eyes and friendly neutral pose appropriate for children's illustration. The background is plain and does not distract, supporting single-character framing. Overall, this is a good stylized children's picture-book character adhering to all requirements.",
+  "accessories_match": true,
+  "style_matches": true
+}

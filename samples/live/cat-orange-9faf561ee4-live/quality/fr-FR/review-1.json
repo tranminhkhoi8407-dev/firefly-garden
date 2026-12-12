@@ -1,11 +1,17 @@
 {
   "round": 1,
-  "version": "version-1.json",
-  "passed": true,
+  "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": true,
-    "issues": [],
+    "passed": false,
+    "issues": [
+      {
+        "code": "naturalness_clarity",
+        "page": 7,
+        "detail": "La phrase est bancale et peu claire pour un enfant : « qui guident chaque pas ensemble ». On comprend mal qui est guidé, et « chaque pas ensemble » n’est pas idiomatique.\n\nCorrection minimale :\nRemplacer « qui guident chaque pas ensemble » par « qui ont guidé tous leurs pas ».\nPhrase complète : « … admirent le pendentif de Souris Teo et bavardent sur les indices, pas les devinettes, qui ont guidé tous leurs pas. »",
+        "group": "natural"
+      }
+    ],
     "notes": ""
   },
   "kind": "live_review"

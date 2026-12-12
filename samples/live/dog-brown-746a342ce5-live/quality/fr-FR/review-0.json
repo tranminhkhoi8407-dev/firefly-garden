@@ -1,27 +1,18 @@
 {
   "round": 0,
-  "version": "normalized-0.json",
   "passed": false,
-  "deterministic_issues": [
-    {
-      "code": "identity",
-      "page": 0,
-      "detail": "Main species/color does not match canonical input",
-      "group": "requirements"
-    },
-    {
-      "code": "source_identity",
-      "page": 0,
-      "detail": "Translation changed source identity",
-      "group": "faithful"
-    },
-    {
-      "code": "immutable_identity",
-      "page": 0,
-      "detail": "Restore locale/main/support/species/color: ('fr-FR', 'bobo', 'pip', 'dog', 'brown')",
-      "group": "accurate_consistent"
-    }
-  ],
-  "semantic_review": null,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "natural-wording",
+        "page": 8,
+        "detail": "L’onomatopée anglaise rend la phrase moins naturelle pour des enfants francophones : « leurs petits clinks ». Remplacer par un terme français simple, par exemple : « leurs petits cliquetis ».",
+        "group": "natural"
+      }
+    ],
+    "notes": ""
+  },
   "kind": "live_review"
 }

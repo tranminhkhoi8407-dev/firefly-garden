@@ -1,98 +1,84 @@
 {
-  "title": "El camino lector de farolillos de Conejita Mimi y Ardilla Pip",
+  "title": "El adorno danzante de la Conejita Mimi",
   "language": "es-ES",
   "main_id": "mimi",
   "supporting_id": "pip",
-  "species": "conejo",
-  "color": "blanco",
+  "species": "rabbit",
+  "color": "white",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
-      "move_reason": "Puerta de las Hojas les da la bienvenida, así que Mimi empieza allí para planear una aventura acogedora hacia el Árbol de los Farolillos.",
+      "move_reason": "",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "En Puerta de las Hojas, Conejita Mimi, con una oreja doblada y una diminuta insignia de estrella hoja, sonrió bajo las hojas grandes. Miró el camino y decidió ir al Árbol de los Farolillos para la hora del cuento."
-        },
-        {
-          "id": "p1s2",
-          "speaker": "mimi",
-          "text": "¡Vamos a intentarlo!"
+          "text": "Cerca de la Puerta de las Hojas, la Conejita Mimi estaba en el sendero soleado. Un rincón se veía vacío. Se imaginó allí un pequeño adorno que bailara para hacer sonreír a los amigos al pasar."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with one folded ear and a tiny leaf-star badge, alone beneath broad leaves, smiling and looking down a path toward adventure, calm morning light, no text, pose and expression show hopeful planning and cheerful curiosity.",
-      "pose": "standing at the gate, one paw lifted",
-      "expression": "hopeful smile"
+      "illustration_prompt": "Wide view of Leaf Gate on a sunny morning. A small white rabbit, Rabbit Mimi, stands just inside the welcoming wooden gate beneath broad leaves, looking at a bare corner of the path. She imagines a decoration there, ears upright, face thoughtful and hopeful.",
+      "pose": "standing, looking toward bare corner of path",
+      "expression": "thoughtful, hopeful"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "Ella elige las piedras planas por Prado de las Flores porque son una manera segura y fácil de seguir.",
-      "skill_used_by": [
-        "mimi"
-      ],
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Conejita Mimi saltó por las piedras lisas en Prado de las Flores. Las florecitas se mecían con la brisa, y ella se sintió contenta en el camino seguro para encontrar a Ardilla Pip junto al puente."
+          "text": "La Ardilla Pip se acercó corriendo junto a la Conejita Mimi. Ella le enseñó el rincón soso. Pensaron un adorno pequeñito para la Puerta de las Hojas, pero las patas de la Conejita Mimi se quedaron quietas. No sabía cómo empezar."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene in Flower Meadow: white Rabbit Mimi with one folded ear and tiny leaf-star badge hopping over smooth stepping stones among tiny flowers, bright sunny meadow, no text, pose and expression show light jumping and happy focus.",
-      "pose": "mid-hop across stones",
-      "expression": "cheerful"
+      "illustration_prompt": "Medium view at Leaf Gate. White Rabbit Mimi points toward the bare corner while Squirrel Pip with a fluffy tail and little woven belt stands beside her, listening. Both look curious and friendly, surrounded by leafy branches and the wooden gate.",
+      "pose": "standing side by side, gesturing toward corner",
+      "expression": "curious, friendly"
     },
     {
       "number": 3,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Cruzan Puente del Arroyo porque es la forma segura de pasar el arroyo poco profundo de camino al Árbol de los Farolillos.",
+      "area_id": "windy_hill",
+      "move_reason": "They go to Breezy Hill to find fluttery leaves and inspiration for their dancing garden decoration.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "En Puente del Arroyo, Conejita Mimi encontró a Ardilla Pip, con una cola esponjosa y un pequeño cinturón tejido. Una cuerda de vid colgaba suelta junto a la cesta del rincón de lectura, al otro lado del arroyo, y el marcapáginas de Conejita Mimi se quedó atascado en la orilla de enfrente."
+          "text": "Para tener ideas, llevaron una cesta con piedras lisas y una cinta brillante a la Colina del Viento. La Conejita Mimi quería hojas que revolotearan. La brisa podía enseñarles cómo hacer que su adorno bailara en la Puerta de las Hojas."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with folded ear and leaf-star badge beside squirrel Pip with fluffy tail and little woven belt, looking across a low wooden bridge at a dangling vine cord and a stuck bookmark, shallow sparkling brook below, no text, poses and expressions show concern and thinking.",
-      "pose": "Mimi reaching toward the brook, Pip peering ahead",
-      "expression": "worried and alert"
+      "illustration_prompt": "Wide view of Breezy Hill with grass and fluttering fallen leaves. White Rabbit Mimi and Squirrel Pip carry a small basket holding smooth stones and a ribbon, walking uphill against a gentle breeze, looking around with determined, searching expressions.",
+      "pose": "walking up the hill, holding basket together",
+      "expression": "determined, searching"
     },
     {
       "number": 4,
       "part": "problem",
       "area_id": "windy_hill",
-      "move_reason": "Toman el sendero de hierba por Colina del Viento porque es más seguro que resbalar cerca del agua.",
-      "skill_used_by": [
-        "pip"
-      ],
+      "move_reason": "",
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "Arriba, en Colina del Viento, Ardilla Pip encontró una vid caída. Hizo un lazo seguro para que el lazo pudiera alcanzar la cuerda suelta sin peligro."
-        },
-        {
-          "id": "p4s2",
-          "speaker": "pip",
-          "text": "¡Un nudito nos ayuda!"
+          "text": "En la Colina del Viento el aire silbaba a su alrededor. Las hojas que cogían salían volando. La cinta se arrastraba por la hierba y se llenaba de tierra. Las orejas de la Conejita Mimi se bajaron. Le preocupaba no saber cómo mantener todo junto."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Breezy Hill: squirrel Pip with fluffy tail and little woven belt tying a secure loop with a fallen vine while white Rabbit Mimi watches nearby, grassy hill with fluttering leaves, no text, pose and expression show careful hands and determined teamwork.",
-      "pose": "Pip kneeling to tie vine, Mimi watching",
-      "expression": "focused and encouraging"
+      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi tries to hold colorful leaves and a ribbon, but the wind blows leaves from her paws while the ribbon trails on the grass. Squirrel Pip reaches for a leaf, both looking worried and frustrated.",
+      "pose": "bending to catch blowing leaves",
+      "expression": "worried, frustrated"
     },
     {
       "number": 5,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "Mimi vuelve a Puente del Arroyo porque ahora la vid con lazo puede ayudar a alcanzar el marcapáginas atascado desde el lado del puente con seguridad.",
+      "area_id": "windy_hill",
+      "move_reason": "",
       "skill_used_by": [
         "mimi"
       ],
@@ -100,7 +86,7 @@
         {
           "id": "p5s1",
           "speaker": "narrator",
-          "text": "De vuelta en Puente del Arroyo, Conejita Mimi dijo: ¡Vamos a intentarlo! Luego saltó alto, enganchó la vid con lazo en la esquina de la cesta y acercó la cuerda suelta."
+          "text": "La Conejita Mimi miró una rama baja sobre la hierba. Doblando las rodillas, dio un gran salto hacia ella. Si colgaba allí la cinta, las hojas podrían bailar seguras, revoloteando bien alto."
         },
         {
           "id": "p5s2",
@@ -108,15 +94,15 @@
           "text": "¡Vamos a intentarlo!"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with one folded ear and leaf-star badge springing upward to hook a looped vine over a basket corner while squirrel Pip watches from the bridge, shallow brook below, no text, pose and expression show brave jumping and hopeful concentration.",
-      "pose": "jumping upward with outstretched paw",
-      "expression": "brave and determined"
+      "illustration_prompt": "Medium close view on Breezy Hill. White Rabbit Mimi bends her knees and leaps up toward a low tree branch that is still a bit high, holding one end of the ribbon, while Squirrel Pip watches from below with an encouraging look.",
+      "pose": "mid-jump toward branch, paw reaching up",
+      "expression": "focused, brave"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "lantern_tree",
-      "move_reason": "Siguen por el camino llano hasta el Árbol de los Farolillos porque la cuerda suelta ya es fácil de llevar allí sin pasos difíciles.",
+      "area_id": "windy_hill",
+      "move_reason": "",
       "skill_used_by": [
         "pip"
       ],
@@ -124,56 +110,51 @@
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "En el Árbol de los Farolillos, Conejita Mimi y Ardilla Pip tiraron con suavidad juntas. El marcapáginas se soltó, y el rincón de lectura acogedor brilló otra vez con la luz cálida de los farolillos."
+          "text": "Con un salto valiente más, la Conejita Mimi enganchó la cinta en la rama. La Ardilla Pip pasó una enredadera caída alrededor de hojas y piedras, haciendo un aro fuerte que el viento podía girar sin peligro."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "pip",
+          "text": "¡Un nudito nos ayuda!"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Lantern Tree: white Rabbit Mimi with folded ear and leaf-star badge and squirrel Pip with fluffy tail and little woven belt gently tugging together near a warm reading nook with lanterns glowing, old tree trunk, no text, pose and expression show teamwork and relief.",
-      "pose": "both pulling gently on vine",
-      "expression": "relieved and happy"
+      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi now stands under the branch where the ribbon is hooked over it. Squirrel Pip holds a fallen vine, tying a secure loop that gathers leaves and stones into a hanging circle. Both look confident and pleased.",
+      "pose": "standing, paws busy tying vine and adjusting decoration",
+      "expression": "confident, pleased"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "Se quedan en el Árbol de los Farolillos porque es el lugar tranquilo y perfecto para disfrutar del cuento ahora que todo está arreglado.",
+      "move_reason": "They bring the new decoration to Lantern Tree so others can enjoy it in the cozy reading nook.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Conejita Mimi se acomodó en el rincón, y Ardilla Pip se acurrucó a su lado. Sonrieron al ver el brillo de los farolillos y la cesta ordenada, felices de que su trabajo en equipo funcionara tan bien."
+          "text": "Al atardecer dorado, levantaron con cuidado el adorno terminado y lo llevaron juntos hasta el Árbol de los Farolillos, donde podía girar y brillar junto a los farolillos del acogedor rincón de lectura."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene inside Lantern Tree reading nook: white Rabbit Mimi with folded ear and leaf-star badge sitting cozy while squirrel Pip with fluffy tail curls beside her, lanterns glowing warmly, no text, pose and expression show resting and contentment.",
-      "pose": "Mimi seated with book, Pip curled beside",
-      "expression": "peaceful smiles"
+      "illustration_prompt": "Wide view of the path near Lantern Tree in soft evening light. White Rabbit Mimi and Squirrel Pip carefully carry their dangling circle decoration of leaves, stones, ribbon, and vine together toward the old tree with warm glowing lanterns and a cozy nook.",
+      "pose": "walking together, holding decoration between them",
+      "expression": "careful, content"
     },
     {
       "number": 8,
       "part": "happy_ending",
-      "area_id": "leaf_gate",
-      "move_reason": "Vuelven a casa por el mismo camino seguro porque es una forma suave y conocida después de su visita acogedora.",
+      "area_id": "lantern_tree",
+      "move_reason": "",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "En Puerta de las Hojas, Conejita Mimi agitó la pata y Ardilla Pip sonrió. Se fueron a casa contentos, listos para otro día."
-        },
-        {
-          "id": "p8s2",
-          "speaker": "mimi",
-          "text": "¡Vamos a intentarlo!"
-        },
-        {
-          "id": "p8s3",
-          "speaker": "pip",
-          "text": "¡Un nudito nos ayuda!"
+          "text": "Bajo el Árbol de los Farolillos, colgaron el aro danzante de una rama baja. Las hojas susurraban despacio y las piedras relucían. La Conejita Mimi se sintió calentita y orgullosa. Había probado algo nuevo con la ayuda de la Ardilla Pip."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with folded ear and leaf-star badge waving goodbye beside squirrel Pip with fluffy tail and little woven belt, broad leaves overhead, safe path home, no text, pose and expression show cheerful farewell and friendly pride.",
-      "pose": "Mimi waving, Pip grinning",
-      "expression": "happy and proud"
+      "illustration_prompt": "Medium close view under Lantern Tree at dusk. Warm lanterns glow above a cozy reading nook. White Rabbit Mimi and Squirrel Pip hang the dancing circle decoration from a low branch, watching it spin gently in the lantern light, both looking proud and happy.",
+      "pose": "reaching up to hang decoration, then standing back to admire",
+      "expression": "proud, happy"
     }
   ]
 }

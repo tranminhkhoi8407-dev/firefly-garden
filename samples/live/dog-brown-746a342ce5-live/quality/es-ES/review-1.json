@@ -1,0 +1,18 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful_action_actors_p7",
+        "page": 7,
+        "detail": "The source has Uma carrying the basket while Bobo walks close to steady it, but the translation says they are both physically holding it: \"sujetándola bien entre los dos\". This changes the actors and the action.\n\nSource: \"Uma carefully slides the sorted buttons back into the basket, and they walk there, keeping the basket steady.\"\nTranslation: \"...y caminan hasta allí, sujetándola bien entre los dos.\"\n\nSmall fix: remove \"entre los dos\" so it matches the source while staying natural:\n\"Perrito Bobo propone llevar su Camino de Botones al Árbol de los Farolillos para disfrutarlo más tarde mientras descansan o leen. Eriza Uma coloca los botones ordenados en la cesta y caminan hasta allí, sujetándola bien.\"",
+        "group": "faithful"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

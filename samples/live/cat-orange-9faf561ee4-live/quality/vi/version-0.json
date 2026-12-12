@@ -1,8 +1,8 @@
 {
-  "title": "Nori và Pip tìm trang sách bị mất",
+  "title": "Mèo Nori và Chuột Teo và Vệt Dấu Lấp Lánh",
   "language": "vi",
   "main_id": "nori",
-  "supporting_id": "pip",
+  "supporting_id": "teo",
   "species": "cat",
   "color": "orange",
   "pages": [
@@ -10,7 +10,7 @@
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
-      "move_reason": "Nori muốn đến góc đọc sách ở Cây Đèn vì cô ấy nghe nói ở đó có một cuốn sách tranh mới.",
+      "move_reason": "",
       "skill_used_by": [
         "nori"
       ],
@@ -18,67 +18,56 @@
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "Ở Cổng Lá, Mèo Nori màu cam ngước nhìn qua những chiếc lá to, thấy phấn lấp lánh trên lối đi, rồi chỉnh lại chiếc túi thám hiểm nhỏ. Cô ấy mỉm cười, sẵn sàng lên đường."
-        },
-        {
-          "id": "p1s2",
-          "speaker": "nori",
-          "text": "Nhìn kỹ, thấy hay!"
+          "text": "Buổi tối êm ở Cổng Lá, Mèo Nori màu cam ngồi nhìn những đốm sáng bé tí chớp chớp giữa các lá to, còn Chuột Teo lau chiếc mặt dây chuyền hạt sồi trên sợi dây, xoa nhẹ lên áo ghi-lê cho nó bóng lên."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with a curled tail and small fabric explorer satchel, looking up under broad leaves near a wooden gate, expression curious and bright, pose alert and stepping forward, soft garden path, no text.",
-      "pose": "alert and stepping forward",
-      "expression": "curious and bright"
+      "illustration_prompt": "Evening at Leaf Gate in a cozy garden, wide view. An orange cat, Cat Nori, with fluffy curved tail and triangular ears, watches tiny firefly-like lights between big leaves near a wooden gate. Nearby, Mouse Teo in a tiny cloth vest sits on a root, polishing a small acorn pendant on a string. Soft warm lighting, stylized 2.5D children’s picture-book art, matte surfaces, gentle shadows.",
+      "pose": "Nori sitting alert, Teo focused on pendant",
+      "expression": "curious, relaxed"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "Nori đi theo lối đá an toàn qua bãi hoa để tìm dấu vết cuốn sách mà không rời khỏi con đường trong vườn.",
+      "area_id": "leaf_gate",
+      "move_reason": "",
       "skill_used_by": [
-        "nori",
-        "pip"
+        "nori"
       ],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Ở Bãi Hoa, Mèo Nori thấy một viên đá bước bị xoay nghiêng và tìm được một mảnh trang rách có hình chiếc đèn lồng. Sóc Pip đứng đợi bên những bông hoa và chỉ vào viên đá."
-        },
-        {
-          "id": "p2s2",
-          "speaker": "pip",
-          "text": "Thắt nút nhỏ, giúp việc to!"
+          "text": "Chuột Teo treo mặt dây chuyền hạt sồi bóng loáng lên một cành thấp rồi quay lại chơi. Khi nó biến mất, Mèo Nori nuốt lo lắng vào trong và cẩn thận nhìn khắp lá trên đất để tìm dấu vết."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene in Flower Meadow: orange Cat Nori with satchel and Squirrel Pip with fluffy tail and little woven belt beside flowers and stepping stones, one stone turned sideways, torn page with lantern drawing on the ground, Nori thoughtful, Pip helpful, no text.",
-      "pose": "Nori leans toward the clue while Pip points at the stone",
-      "expression": "thoughtful and helpful"
+      "illustration_prompt": "Close view at Leaf Gate. The shiny acorn pendant now hangs from a low twig. Mouse Teo runs back toward the twig with worried eyes and empty paws. Orange Cat Nori crouches nearby, nose close to the ground, studying leaves and soil carefully. Stylized 2.5D art, warm evening light.",
+      "pose": "Nori crouched examining ground, Teo reaching toward empty twig",
+      "expression": "surprised, concerned"
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "Nori và Pip đi trên lối cầu thấp vì góc trang có hình chiếc đèn lồng cho thấy mảnh trang chắc đã đến từ phía Cây Đèn của khu vườn.",
+      "move_reason": "They follow the glimmer and leaf trail to Brook Bridge to keep searching for the pendant there.",
       "skill_used_by": [
-        "pip"
+        "nori"
       ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Trên Cầu Suối, họ thấy một dải dây leo cong mắc vào thanh cầu. Mảnh trang rách trơn quá, nên Sóc Pip quấn các mảnh lại để chúng không trượt đi."
+          "text": "Mèo Nori thấy một vệt sáng nhẹ và lá bị kéo lê dẫn từ cành cây theo lối nhỏ an toàn trong vườn về phía Cầu Suối, nên hai bạn đi theo vệt sáng ấy, tiếp tục tìm mặt dây chuyền của Chuột Teo."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Brook Bridge: orange Cat Nori holding torn page pieces, Squirrel Pip on the low wooden bridge by a sparkling brook, curly vine ribbon snagged on the rail, both concentrating, no text.",
-      "pose": "both leaning over the bridge rail",
-      "expression": "careful and focused"
+      "illustration_prompt": "Garden path leading from Leaf Gate toward Brook Bridge. Medium view. A faint shiny glimmer and a trail of slightly dragged leaves curve along the safe dirt path. Orange Cat Nori points with her paw, looking determined, while Mouse Teo stands beside her, hopeful. The low wooden bridge is visible ahead over a shallow brook. Stylized 2.5D art, warm light.",
+      "pose": "Both walking together along path, Nori slightly ahead",
+      "expression": "determined, hopeful"
     },
     {
       "number": 4,
       "part": "problem",
-      "area_id": "windy_hill",
-      "move_reason": "Họ đi lên con dốc nhẹ đến Đồi Gió vì gió ở đó có thể giúp họ hiểu trang rời đã bay về đâu.",
+      "area_id": "brook_bridge",
+      "move_reason": "",
       "skill_used_by": [
         "nori"
       ],
@@ -86,94 +75,100 @@
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "Ở Đồi Gió, Mèo Nori nhìn những chiếc lá và mảnh giấy bay lượn. Tất cả đều chỉ về phía Cây Đèn, nên cô ấy biết trang bị mất có lẽ đã bay đến đó, và cuốn sách có thể được xếp lại đúng thứ tự."
+          "text": "Trên Cầu Suối, hai bạn thấy những dấu chân ướt và một vệt bụi mỏng kéo đến một khe hở. Mèo Nori xem kỹ từng dấu, còn Chuột Teo đứng bên, im lặng nhìn."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "nori",
+          "text": "Mèo Nori nói: “Nhìn kỹ, thấy hay!”"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Breezy Hill: orange Cat Nori with satchel standing on grassy hill while paper bits and leaves flutter toward Lantern Tree direction, Squirrel Pip beside her, both watching the wind, no text.",
-      "pose": "Nori stands thinking while Pip watches the wind",
-      "expression": "alert and understanding"
+      "illustration_prompt": "On top of Brook Bridge, medium close view. The wooden boards show small wet pawprints and a thin line in the dust leading toward the edge. Orange Cat Nori leans over the railing, carefully checking both sides and the boards below. Mouse Teo stands close, watching and listening. Shallow sparkling brook flows underneath. Stylized 2.5D art, warm light, gentle shadows.",
+      "pose": "Nori leaning over railing, Teo beside her",
+      "expression": "focused, thinking"
     },
     {
       "number": 5,
       "part": "solution",
-      "area_id": "windy_hill",
-      "move_reason": "Pip ở lại trên lối cỏ gần đỉnh đồi để gom dây leo an toàn mà không phải băng qua con suối مرة nữa.",
+      "area_id": "brook_bridge",
+      "move_reason": "",
       "skill_used_by": [
-        "pip"
+        "teo"
       ],
       "segments": [
         {
           "id": "p5s1",
           "speaker": "narrator",
-          "text": "Sóc Pip dùng dây leo rụng để làm một vòng buộc chắc quanh các mảnh trang rách. Giá đỡ gọn gàng giữ các mảnh lại với nhau khi họ đi đến Cây Đèn."
+          "text": "Mèo Nori phát hiện mặt dây chuyền dưới gầm cầu. Chuột Teo nhìn khe hẹp, sờ chiếc áo ghi-lê bé xíu của cậu bé và biết mình có thể chui an toàn qua để lấy sợi dây hạt sồi."
         },
         {
           "id": "p5s2",
-          "speaker": "pip",
-          "text": "Thắt nút nhỏ, giúp việc to!"
+          "speaker": "teo",
+          "text": "Chuột Teo nói: “Chân bé cũng giúp được!”"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Breezy Hill: Squirrel Pip tying a fallen vine into a secure loop around torn page pieces while orange Cat Nori watches with relief, grassy hill and drifting leaves, neat holder visible, no text.",
-      "pose": "Pip knits the vine loop while Nori watches",
-      "expression": "proud and relieved"
+      "illustration_prompt": "Under and beside Brook Bridge, low angle medium shot. Between two close bridge boards, the acorn pendant glints just under the surface. Orange Cat Nori lies on the bridge reaching down, paws not quite touching the pendant. Mouse Teo kneels, measuring the narrow gap with his small paws, looking thoughtfully at his own tiny cloth vest. Stylized 2.5D art, warm light over cool brook.",
+      "pose": "Nori reaching down, Teo testing gap with paws",
+      "expression": "relieved, excited"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "lantern_tree",
-      "move_reason": "Nori dẫn đường theo lối trơn phẳng đến Cây Đèn vì mọi dấu vết đều chỉ về đó, và đó là góc đọc sách họ muốn đến.",
+      "area_id": "brook_bridge",
+      "move_reason": "",
       "skill_used_by": [
-        "nori"
+        "teo"
       ],
       "segments": [
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "Ở Cây Đèn, Mèo Nori thấy trang bị mất được kẹp giữa hai chiếc đệm đèn lồng ấm áp. Cô ấy so mép rách với giá giữ bằng dây leo của Sóc Pip, và các mảnh khớp khít hoàn toàn."
-        },
-        {
-          "id": "p6s2",
-          "speaker": "nori",
-          "text": "Nhìn kỹ, thấy hay!"
+          "text": "Chuột Teo khéo léo luồn qua khe, nắm chặt sợi dây hạt sồi rồi lùi ra. Mèo Nori đỡ cậu bé lên. Hai bạn reo vui khi mặt dây chuyền lại nằm an toàn trên cổ Chuột Teo."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori with satchel pointing to a hidden page between warm lantern cushions, Squirrel Pip nearby holding the vine loop, cozy reading nook under the old tree, both smiling, no text.",
-      "pose": "Nori points to the hidden page while Pip holds the loop",
-      "expression": "excited and satisfied"
+      "illustration_prompt": "Top of Brook Bridge, close cheerful view. Mouse Teo wriggles backward up through the narrow gap, clutching the acorn pendant string in his tiny paws. Orange Cat Nori gently holds his waist, helping him out. The pendant now shines as Nori helps Teo slip it back around his neck. Sparkling brook beneath, stylized 2.5D art, warm light.",
+      "pose": "Nori lifting Teo, Teo holding pendant",
+      "expression": "happy, triumphant"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "Họ ở lại Cây Đèn để thưởng thức cuốn sách đã hoàn chỉnh trong góc nhỏ an toàn, ấm áp.",
-      "skill_used_by": [],
+      "move_reason": "They want a cozy bright place to rest and admire the found pendant, so they go to Lantern Tree.",
+      "skill_used_by": [
+        "nori",
+        "teo"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Mèo Nori và Sóc Pip ngồi dưới ánh đèn lồng và cùng đọc cuốn sách tranh đã được sửa xong. Tất cả các trang đều đúng thứ tự, và góc đọc sách trở nên vui tươi hơn."
+          "text": "Bí mật đã xong, Mèo Nori rủ nghỉ ngơi. Hai bạn đi theo lối an toàn đến Cây Đèn, vừa ngắm mặt dây chuyền trên ngực Chuột Teo vừa trò chuyện rằng chính dấu vết, không phải đoán mò, đã dẫn từng bước đi cùng nhau."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Lantern Tree: orange Cat Nori and Squirrel Pip sitting close in a cozy reading nook under lantern glow, repaired picture book open between them, both relaxed and happy, no text.",
-      "pose": "both sitting and reading",
-      "expression": "peaceful and happy"
+      "illustration_prompt": "Garden path leading from Brook Bridge to Lantern Tree at dusk. Wide view. Orange Cat Nori and Mouse Teo walk side by side on the familiar safe path. The acorn pendant hangs on Teo’s chest. Ahead stands the old Lantern Tree, glowing with warm hanging lanterns and a visible cozy reading nook among roots. Stylized 2.5D art, warm lantern glow against dimming sky.",
+      "pose": "Both walking calmly toward tree, Teo touching pendant",
+      "expression": "content, thoughtful"
     },
     {
       "number": 8,
       "part": "happy_ending",
-      "area_id": "leaf_gate",
-      "move_reason": "Họ đi lại trên con đường an toàn quen thuộc về Cổng Lá vì đó là lối về nhà yên bình sau chuyến phiêu lưu trong vườn.",
-      "skill_used_by": [],
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori",
+        "teo"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Trở lại Cổng Lá, Mèo Nori ôm chiếc túi sát vào người, còn Sóc Pip vuốt phẳng chiếc thắt lưng đan. Họ vẫy chào khu vườn, vui vì đã cùng nhau tìm được trang bị mất."
+          "text": "Trong hốc Cây Đèn, hai bạn cuộn mình lại. Chuột Teo treo mặt dây chuyền lên. Mèo Nori thấy lòng nhẹ nhõm, tự hào vì đôi mắt nhìn kỹ và đôi chân bé bỏng đã cùng giải được bí mật vệt sáng lấp lánh."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: orange Cat Nori with curled tail and small satchel standing beside Squirrel Pip with fluffy tail and woven belt, both waving near the wooden gate under broad leaves, calm homecoming, no text.",
-      "pose": "both waving goodbye",
-      "expression": "content and proud"
+      "illustration_prompt": "Inside the reading nook of Lantern Tree, cozy close view. Warm lanterns hang above. Orange Cat Nori and Mouse Teo curl up together on a soft cushion. The acorn pendant hangs from a little hook beside them at eye level. Both smile proudly, looking at the pendant and each other. Stylized 2.5D art, warm intimate lighting, gentle shadows.",
+      "pose": "Both curled up, looking at pendant on hook",
+      "expression": "peaceful, proud"
     }
   ]
 }

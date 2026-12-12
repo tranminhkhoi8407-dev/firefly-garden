@@ -1,0 +1,13 @@
+{
+  "species": "rabbit",
+  "color": "white",
+  "confidence": 0.96,
+  "reason": "There is a single clearly visible rabbit in the foreground. Its fur is predominantly white, with darker markings only on the ears, so white is the dominant coat color.",
+  "ambiguous_color": false,
+  "bbox": [
+    0.55,
+    0.43,
+    0.96,
+    0.98
+  ]
+}

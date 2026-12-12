@@ -1,6 +1,29 @@
 {
-  "passed": true,
+  "passed": false,
+  "available_for_review": true,
   "repairs": 2,
-  "version": "version-2.json",
-  "review": "review-2.json"
+  "version": "normalized-2.json",
+  "raw_version": "version-2.json",
+  "review": "review-2.json",
+  "issues": [
+    {
+      "code": "p2s2_quotations",
+      "page": 2,
+      "detail": "Dialogue is not marked with French guillemets. For read‑aloud clarity and locale rules, mark Bobo’s line with guillemets and nonbreaking spaces.\nCurrent: \"Je suis là pour aider !\"\nFix: « Je suis là pour aider ! »",
+      "group": "accurate"
+    },
+    {
+      "code": "p5s2_quotations",
+      "page": 5,
+      "detail": "Dialogue is not marked with French guillemets. Mark Uma’s slogan with guillemets and nonbreaking spaces.\nCurrent: \"Chaque chose à sa place !\"\nFix: « Chaque chose à sa place ! »",
+      "group": "accurate"
+    },
+    {
+      "code": "p6s1_fetch_vs_search",
+      "page": 6,
+      "detail": "Bobo only \"searches\" for the button instead of clearly fetching it back, slightly changing the event.\nSource: \"Dog Bobo fetches it, and they finish their curvy Button Path proudly.\"\nTranslation: \"Chien Bobo le cherche et ils terminent fièrement leur chemin de boutons courbé.\"\nFix: replace \"le cherche\" with a verb that shows he brings it back: \"Chien Bobo le rapporte et ils terminent fièrement leur chemin de boutons courbé.\"",
+      "group": "faithful"
+    }
+  ],
+  "review_passed": false
 }

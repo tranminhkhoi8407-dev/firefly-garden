@@ -1,4 +1,24 @@
-REFERENCE IMAGE is the canonical identity. Generate ONE image containing EXACTLY FOUR equal-width panels in a single horizontal row. Each panel shows the SAME white rabbit, full body, same scale, same face, proportions and accessory details: one folded ear, tiny leaf-star badge. Plain cream background. Leave a clear margin in each panel. No text, numbers, dividing borders or other characters.
-Style: original warm 2D gouache children's picture book, subtle paper texture, soft outlines, age 5–7.
-Panel poses/expressions from the story: [{"page": 1, "pose": "standing at the gate, one paw lifted", "expression": "hopeful smile"}, {"page": 3, "pose": "Mimi reaching toward the brook, Pip peering ahead", "expression": "worried and alert"}, {"page": 5, "pose": "jumping upward with outstretched paw", "expression": "brave and determined"}, {"page": 8, "pose": "Mimi waving, Pip grinning", "expression": "happy and proud"}].
-Preserve the reference's main body color exactly. Vary the requested expression/pose while maintaining identity. Avoid extra limbs, cropped limbs, human anatomy, 3D, photorealism, scary faces, logos, watermarks and copyrighted characters.
+REFERENCE IMAGE is the canonical identity. Generate ONE image containing EXACTLY FOUR equal-width panels in a single horizontal row. Each panel shows the SAME white rabbit, full body, same scale, same face, proportions and accessory details: no visible accessories; white body and head; ears upright and relatively long; ears mostly white with darker grayish-brown coloration toward tips and outer edges; small, rounded face profile; nose appears pale/pinkish; eyes appear dark, positioned forward on the side of the head. Plain cream background. Leave a clear margin in each panel. No text, numbers, dividing borders or other characters.
+Style: Original stylized 2.5D children's picture-book character, clearly a softly sculpted miniature rendered as illustration. Use grouped soft fur tufts or simplified feather/shell forms, broad gentle shading, matte surfaces and soft contact shadows. Preserve the SOURCE animal's silhouette, facial proportions and exact color-patch arrangement, while simplifying photographic microtexture into sculpted forms. Expressive natural-size eyes; no oversized baby-head proportions. Warm consistent lighting across the cast. Clearly dimensional storybook art, not a photograph, not photoreal individual hair microstrands, not watercolor/gouache and not glossy plastic.
+Identity policy: The source photo is the authority for the main animal's visible identity. Preserve exact visible nose color, facial markings, secondary coat colors, eye placement, ear shape and head/body proportions. Do not invent hidden features. Add NO bows, ribbons, collars, scarves, badges, clothes or other accessories absent from the source. Do not borrow the garden's stock character accessories. Preserve existing visible accessories only.
+Panel poses/expressions from the story: [{"page": 1, "pose": "standing, looking toward bare corner of path", "expression": "thoughtful, hopeful"}, {"page": 3, "pose": "walking up the hill, holding basket together", "expression": "determined, searching"}, {"page": 5, "pose": "mid-jump toward branch, paw reaching up", "expression": "focused, brave"}, {"page": 8, "pose": "reaching up to hang decoration, then standing back to admire", "expression": "proud, happy"}].
+Preserve the reference's body colors, facial markings and nose color exactly. Vary the requested expression/pose while maintaining identity. Negative instructions: No invented accessories, recolored nose, changed facial markings, oversized eyes, unrelated stock animal, extra animals, extra limbs, human hands, text, logos, watermarks, dangerous or frightening imagery. No cropped limbs or copyrighted characters. Each panel is a still pose; four panels do not prove a smoothly animated action.
+
+REPAIR: The sprite sheet shows four panels in a single horizontal row, matching the expected frame count and layout. The style matches well with the reference, showing a similar soft, painterly style and friendly animal design. The dominant color is white with similar grayish-brown tips on the ears, consistent with the reference. The species is clearly rabbit, matching the reference. 
+
+However, there is an accessory discrepancy: The second panel shows the rabbit holding a basket, which is not present in the reference (which specifies no visible accessories). This causes 'accessories_match' to be false.
+
+Regarding consistent features: The nose color has changed to a darker brownish shade in the sprite panels versus the pale/pinkish nose in the reference, which is a significant difference. Additionally, the facial patches and ear markings are slightly shifted or darker, notably in the last two panels, altering face consistency. This leads to consistent_features being false.
+
+Pose and expression in each panel align well with the story contexts (thoughtful sitting, determined walking with basket, focused mid-jump reaching paw, proud reaching up to hang decoration), so poses_match_context are true.
+
+Summary:
+- Species matches rabbit
+- Color matches
+- Style matches reference
+- Four panels in a single horizontal row
+- Accessories do not match (basket introduced)
+- Features have changed noticeably (nose color, slight face/ear marking changes)
+- Poses and expressions align with context
+
+Passed is false due to accessory and consistent features failures.

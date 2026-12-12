@@ -1,98 +1,84 @@
 {
-  "title": "Le chemin de lecture à la lanterne de Lapine Mimi et d’Écureuil Pip",
+  "title": "La décoration dansante de Lapine Mimi dans le jardin",
   "language": "fr-FR",
   "main_id": "mimi",
   "supporting_id": "pip",
-  "species": "lapin",
+  "species": "rabbit",
   "color": "white",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
-      "move_reason": "Porte des Feuilles les accueille, alors Lapine Mimi commence ici pour préparer une aventure douillette jusqu’à Arbre aux Lanternes.",
+      "move_reason": "",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "À la Porte des Feuilles, Lapine Mimi, avec une oreille repliée et un tout petit badge étoile-feuille, souriait sous les grandes feuilles. Elle regarda le chemin et décida d’aller à Arbre aux Lanternes pour l’heure de l’histoire."
-        },
-        {
-          "id": "p1s2",
-          "speaker": "mimi",
-          "text": "On essaie !"
+          "text": "Près de la Porte des Feuilles, Lapine Mimi se tient sur le chemin ensoleillé. Un petit coin lui paraît vide. Elle imagine là une minuscule décoration dansante pour faire sourire les amis qui passent."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with one folded ear and a tiny leaf-star badge, alone beneath broad leaves, smiling and looking down a path toward adventure, calm morning light, no text, pose and expression show hopeful planning and cheerful curiosity.",
-      "pose": "standing at the gate, one paw lifted",
-      "expression": "hopeful smile"
+      "illustration_prompt": "Wide view of Leaf Gate on a sunny morning. A small white rabbit, Rabbit Mimi, stands just inside the welcoming wooden gate beneath broad leaves, looking at a bare corner of the path. She imagines a decoration there, ears upright, face thoughtful and hopeful.",
+      "pose": "standing, looking toward bare corner of path",
+      "expression": "pensif, plein d’espoir"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "Elle choisit les pierres plates à travers la Prairie des Fleurs, car c’est un chemin sûr et facile pour avancer.",
-      "skill_used_by": [
-        "mimi"
-      ],
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Lapine Mimi sauta sur les pierres lisses de la Prairie des Fleurs. De petites fleurs se balançaient dans le vent, et elle se sentait joyeuse sur le chemin sûr vers Écureuil Pip, près du pont."
+          "text": "Écureuil Pip file jusqu’à Lapine Mimi. Elle lui montre l’endroit tout simple. Ils imaginent une petite décoration pour la Porte des Feuilles, mais les pattes de Lapine Mimi restent immobiles. Elle ne sait pas comment commencer."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene in Flower Meadow: white Rabbit Mimi with one folded ear and tiny leaf-star badge hopping over smooth stepping stones among tiny flowers, bright sunny meadow, no text, pose and expression show light jumping and happy focus.",
-      "pose": "mid-hop across stones",
-      "expression": "cheerful"
+      "illustration_prompt": "Medium view at Leaf Gate. White Rabbit Mimi points toward the bare corner while Squirrel Pip with a fluffy tail and little woven belt stands beside her, listening. Both look curious and friendly, surrounded by leafy branches and the wooden gate.",
+      "pose": "standing side by side, gesturing toward corner",
+      "expression": "curieux, amical"
     },
     {
       "number": 3,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "Ils traversent le Pont du Ruisseau parce que c’est le chemin sûr pour passer au-dessus du petit ruisseau, en route vers Arbre aux Lanternes.",
+      "area_id": "windy_hill",
+      "move_reason": "Ils vont à la Colline du Vent pour trouver des feuilles qui volent et des idées pour leur décoration de jardin dansante.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Au Pont du Ruisseau, Lapine Mimi rencontra Écureuil Pip, avec une queue touffue et une petite ceinture tressée. Une liane pendait libre près du panier du coin lecture, de l’autre côté du ruisseau, et le marque-page de Lapine Mimi était resté coincé là-bas."
+          "text": "Pour trouver des idées, ils portent un panier de galets lisses et un ruban brillant jusqu’à la Colline du Vent. Lapine Mimi veut des feuilles qui volent. La brise peut montrer comment leur décoration dansera à la Porte des Feuilles."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with folded ear and leaf-star badge beside squirrel Pip with fluffy tail and little woven belt, looking across a low wooden bridge at a dangling vine cord and a stuck bookmark, shallow sparkling brook below, no text, poses and expressions show concern and thinking.",
-      "pose": "Mimi reaching toward the brook, Pip peering ahead",
-      "expression": "worried and alert"
+      "illustration_prompt": "Wide view of Breezy Hill with grass and fluttering fallen leaves. White Rabbit Mimi and Squirrel Pip carry a small basket holding smooth stones and a ribbon, walking uphill against a gentle breeze, looking around with determined, searching expressions.",
+      "pose": "walking up the hill, holding basket together",
+      "expression": "déterminé, en train de chercher"
     },
     {
       "number": 4,
       "part": "problem",
       "area_id": "windy_hill",
-      "move_reason": "Ils prennent le sentier herbeux de la Colline du Vent, car c’est plus sûr que de glisser près de l’eau.",
-      "skill_used_by": [
-        "pip"
-      ],
+      "move_reason": "",
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "En haut de la Colline du Vent, Écureuil Pip trouva une liane tombée. Il fit une boucle solide pour que la boucle puisse atteindre la lanière libre en toute sécurité."
-        },
-        {
-          "id": "p4s2",
-          "speaker": "pip",
-          "text": "Un petit nœud nous aide !"
+          "text": "Sur la Colline du Vent, le vent souffle autour d’eux. Les feuilles qu’ils ramassent s’envolent sans arrêt. Le ruban traîne dans l’herbe et se salit. Les oreilles de Lapine Mimi tombent. Elle s’inquiète de ne pas réussir à tout garder ensemble."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene on Breezy Hill: squirrel Pip with fluffy tail and little woven belt tying a secure loop with a fallen vine while white Rabbit Mimi watches nearby, grassy hill with fluttering leaves, no text, pose and expression show careful hands and determined teamwork.",
-      "pose": "Pip kneeling to tie vine, Mimi watching",
-      "expression": "focused and encouraging"
+      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi tries to hold colorful leaves and a ribbon, but the wind blows leaves from her paws while the ribbon trails on the grass. Squirrel Pip reaches for a leaf, both looking worried and frustrated.",
+      "pose": "bending to catch blowing leaves",
+      "expression": "inquiète, frustrée"
     },
     {
       "number": 5,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "Mimi retourne au Pont du Ruisseau, car la liane en boucle peut maintenant aider à atteindre le marque-page coincé en toute sécurité depuis le côté du pont.",
+      "area_id": "windy_hill",
+      "move_reason": "",
       "skill_used_by": [
         "mimi"
       ],
@@ -100,23 +86,23 @@
         {
           "id": "p5s1",
           "speaker": "narrator",
-          "text": "De retour au Pont du Ruisseau, Lapine Mimi dit : « On essaie ! » Puis elle sauta très haut, accrocha la liane en boucle au coin du panier et mit la lanière libre à portée."
+          "text": "Lapine Mimi regarde une branche basse au-dessus de l’herbe. Elle plie les genoux et fait un grand bond pour l’attraper. Si elle accroche le ruban là-haut, les feuilles pourront danser en sécurité, en voletant bien haut."
         },
         {
           "id": "p5s2",
           "speaker": "mimi",
-          "text": "On essaie !"
+          "text": "On essaie !"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Brook Bridge: white Rabbit Mimi with one folded ear and leaf-star badge springing upward to hook a looped vine over a basket corner while squirrel Pip watches from the bridge, shallow brook below, no text, pose and expression show brave jumping and hopeful concentration.",
-      "pose": "jumping upward with outstretched paw",
-      "expression": "brave and determined"
+      "illustration_prompt": "Medium close view on Breezy Hill. White Rabbit Mimi bends her knees and leaps up toward a low tree branch that is still a bit high, holding one end of the ribbon, while Squirrel Pip watches from below with an encouraging look.",
+      "pose": "mid-jump toward branch, paw reaching up",
+      "expression": "concentrée, courageuse"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "lantern_tree",
-      "move_reason": "Ils suivent le chemin plat jusqu’à Arbre aux Lanternes, car la lanière libre est maintenant facile à guider jusqu’au but sans marches difficiles.",
+      "area_id": "windy_hill",
+      "move_reason": "",
       "skill_used_by": [
         "pip"
       ],
@@ -124,56 +110,51 @@
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "À Arbre aux Lanternes, Lapine Mimi et Écureuil Pip tirèrent doucement ensemble. Le marque-page se libéra, et le coin lecture douillet brilla de nouveau sous la chaude lumière des lanternes."
+          "text": "Avec un saut encore plus courageux, Lapine Mimi accroche le ruban à la branche. Écureuil Pip entoure feuilles et galets avec une liane tombée, et fait un cercle solide que le vent peut faire tourner sans danger."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "pip",
+          "text": "Un petit nœud nous aide !"
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Lantern Tree: white Rabbit Mimi with folded ear and leaf-star badge and squirrel Pip with fluffy tail and little woven belt gently tugging together near a warm reading nook with lanterns glowing, old tree trunk, no text, pose and expression show teamwork and relief.",
-      "pose": "both pulling gently on vine",
-      "expression": "relieved and happy"
+      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi now stands under the branch where the ribbon is hooked over it. Squirrel Pip holds a fallen vine, tying a secure loop that gathers leaves and stones into a hanging circle. Both look confident and pleased.",
+      "pose": "standing, paws busy tying vine and adjusting decoration",
+      "expression": "confiants, contents"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "Ils restent à Arbre aux Lanternes, car c’est l’endroit calme et parfait pour profiter de l’histoire maintenant que tout est réparé.",
+      "move_reason": "Ils apportent la nouvelle décoration à l’Arbre aux Lanternes pour que les autres en profitent dans le coin lecture douillet.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Lapine Mimi s’installa dans le coin, et Écureuil Pip se blottit près d’elle. Ils souriaient à la lueur des lanternes et au panier bien rangé, heureux que leur travail d’équipe ait si bien réussi."
+          "text": "Au soir doré, ils soulèvent doucement la décoration terminée et l’emportent vers l’Arbre aux Lanternes, où elle pourra tournoyer et briller près des lanternes du coin lecture douillet."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene inside Lantern Tree reading nook: white Rabbit Mimi with folded ear and leaf-star badge sitting cozy while squirrel Pip with fluffy tail curls beside her, lanterns glowing warmly, no text, pose and expression show resting and contentment.",
-      "pose": "Mimi seated with book, Pip curled beside",
-      "expression": "peaceful smiles"
+      "illustration_prompt": "Wide view of the path near Lantern Tree in soft evening light. White Rabbit Mimi and Squirrel Pip carefully carry their dangling circle decoration of leaves, stones, ribbon, and vine together toward the old tree with warm glowing lanterns and a cozy nook.",
+      "pose": "walking together, holding decoration between them",
+      "expression": "attentifs, contents"
     },
     {
       "number": 8,
       "part": "happy_ending",
-      "area_id": "leaf_gate",
-      "move_reason": "Ils rentrent par le même chemin sûr, car c’est une route douce et familière après leur visite douillette.",
+      "area_id": "lantern_tree",
+      "move_reason": "",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "À la Porte des Feuilles, Lapine Mimi fit signe de la patte et Écureuil Pip sourit largement. Ils rentrèrent heureux, prêts pour un autre jour."
-        },
-        {
-          "id": "p8s2",
-          "speaker": "mimi",
-          "text": "On essaie !"
-        },
-        {
-          "id": "p8s3",
-          "speaker": "pip",
-          "text": "Un petit nœud nous aide !"
+          "text": "Sous l’Arbre aux Lanternes, ils accrochent le cercle dansant à une branche basse. Les feuilles bruissent doucement et les galets scintillent. Lapine Mimi se sent toute chaude et fière. Elle a essayé quelque chose de nouveau avec l’aide d’Écureuil Pip."
         }
       ],
-      "illustration_prompt": "Simple picture-book scene at Leaf Gate: white Rabbit Mimi with folded ear and leaf-star badge waving goodbye beside squirrel Pip with fluffy tail and little woven belt, broad leaves overhead, safe path home, no text, pose and expression show cheerful farewell and friendly pride.",
-      "pose": "Mimi waving, Pip grinning",
-      "expression": "happy and proud"
+      "illustration_prompt": "Medium close view under Lantern Tree at dusk. Warm lanterns glow above a cozy reading nook. White Rabbit Mimi and Squirrel Pip hang the dancing circle decoration from a low branch, watching it spin gently in the lantern light, both looking proud and happy.",
+      "pose": "reaching up to hang decoration, then standing back to admire",
+      "expression": "fiers, heureux"
     }
   ]
 }

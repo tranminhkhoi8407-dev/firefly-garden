@@ -1,27 +1,24 @@
 {
   "round": 0,
-  "version": "normalized-0.json",
   "passed": false,
-  "deterministic_issues": [
-    {
-      "code": "identity",
-      "page": 0,
-      "detail": "Main species/color does not match canonical input",
-      "group": "requirements"
-    },
-    {
-      "code": "source_identity",
-      "page": 0,
-      "detail": "Translation changed source identity",
-      "group": "faithful"
-    },
-    {
-      "code": "immutable_identity",
-      "page": 0,
-      "detail": "Restore locale/main/support/species/color: ('fr-FR', 'nori', 'pip', 'cat', 'orange')",
-      "group": "accurate_consistent"
-    }
-  ],
-  "semantic_review": null,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful-meaning",
+        "page": 4,
+        "detail": "« tout chuchotant » suggests Mouse Teo is whispering out loud, while the source says he is watching in very quiet silence.\nSource: « while Mouse Teo watches, whisper-quiet. »\nMinimally fix to preserve the meaning of silent watching: « pendant que Souris Teo regarde, tout silencieux. »",
+        "group": "faithful"
+      },
+      {
+        "code": "child-friendly-vocab",
+        "page": 7,
+        "detail": "« les suppositions » is abstract and relatively advanced for 5–7-year-olds compared with the simple idea of “guesses” in the source.\nSource: « clues, not guesses, guided every step together. »\nMinimally fix with a more concrete, child-friendly word: « bavardent sur les indices, pas les devinettes, qui guident chaque pas ensemble. »",
+        "group": "child-friendly"
+      }
+    ],
+    "notes": ""
+  },
   "kind": "live_review"
 }

@@ -1,0 +1,15 @@
+{
+  "species": "cat",
+  "color": "orange",
+  "confidence": 0.96,
+  "reason": "Two cats are present; the large orange cat in the foreground is clearly dominant, with a solid orange coat.; identity/color reviewed against photo reference",
+  "ambiguous_color": false,
+  "bbox": [
+    0.0,
+    0.38,
+    0.55,
+    0.99
+  ],
+  "color_source": "vision_reference_review",
+  "species_source": "local_yolo_verified_by_vision"
+}

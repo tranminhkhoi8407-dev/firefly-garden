@@ -3,19 +3,15 @@
   "available_for_review": true,
   "repairs": 2,
   "version": "normalized-2.json",
+  "raw_version": "version-2.json",
   "review": "review-2.json",
   "issues": [
     {
-      "code": "faithful",
-      "page": 7,
-      "detail": "Change the number to match the source: \"leen juntas\" implies only the two characters, while the source says they read the repaired picture book together (with no gender-specific wording needed). Small fix: use a neutral phrasing like \"leen el libro de imágenes arreglado juntos\".",
+      "code": "faithful_p8_agency",
+      "page": 8,
+      "detail": "El original reparte el mérito entre ambos: \"Cat Nori feels calm, proud **their** careful looking and small paws solved the shiny trail mystery.\" En la traducción se entiende que es la mirada de Nori sola: \"de que **su mirada atenta y las pequeñas patitas** resolvieran juntas el misterio del rastro brillante\", desplazando el foco del trabajo conjunto. Arreglo mínimo: \"de que **sus miradas atentas y sus pequeñas patitas** resolvieran juntas el misterio del rastro brillante.\"",
       "group": "faithful"
-    },
-    {
-      "code": "natural",
-      "page": 7,
-      "detail": "\"leen juntas\" is unnatural here because it forces feminine agreement for a mixed pair and sounds less idiomatic than a neutral collective form. Small fix: change to \"leen el libro de imágenes arreglado juntos\" or \"leen juntos el libro de imágenes arreglado\".",
-      "group": "natural"
     }
-  ]
+  ],
+  "review_passed": false
 }

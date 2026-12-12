@@ -1,9 +1,12 @@
 {
-  "passed": true,
+  "passed": false,
   "species_matches": true,
   "color_matches": true,
   "frame_count": 4,
-  "consistent_features": true,
+  "consistent_features": false,
   "poses_match_context": true,
-  "notes": "Reference and sprite both depict a white rabbit with the same key immutable details: one folded ear, tiny green leaf-star badge on the chest, rounded rabbit anatomy, and matching cute face style (dark eyes, pink nose, small smile). All four full-body panels are consistent. Panel 1 matches standing with one paw lifted and a hopeful smile. Panel 2 shows an extended paw and alert/worried expression. Panel 3 shows a clear jump with lifted feet and a brave/determined look. Panel 4 shows a raised paw that reads as waving, with a happy/proud grin. No incompatible species, color, accessory, or facial changes observed."
+  "notes": "The sprite sheet is a single horizontal row of four panels featuring a white rabbit with upright ears having darker grayish-brown tips and edges, matching the reference species and color. The eyes are dark and positioned well, and no visible accessories are present, consistent with the reference. However, in the last two panels, the rabbit is shown jumping and reaching up, with a healthier, rounder face and consistent ear patterns. The first two panels have the rabbit sitting and walking, matching the reference postures. The narrative poses generally align with the panel actions: sitting/thoughtful, walking/determined, jumping/focused, and reaching/proud. Nonetheless, there is a difference in the nose coloration—the sprite's nose appears white or pale rather than pale pinkish as in the reference, and the facial profile appears slightly more rounded without the subtle face patch shading from the reference. These constitute changes in immutable details, leading to a consistent_features fail. Overall, pose and expression align well with the story context except for the slight face/nose feature inconsistency, and accessories match (none present) and color/species match well. Style matches closely, with no distinct deviation in rendering style noted. Thus, main reason for rejection is inconsistent facial features in some panels, particularly the nose color and subtle face shading.",
+  "accessories_match": false,
+  "style_matches": true,
+  "single_row": true
 }

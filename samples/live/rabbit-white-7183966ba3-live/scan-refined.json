@@ -1,0 +1,15 @@
+{
+  "species": "rabbit",
+  "color": "white",
+  "confidence": 0.96,
+  "reason": "There is a single clearly visible rabbit in the foreground. Its fur is predominantly white, with darker markings only on the ears, so white is the dominant coat color.; identity/color reviewed against photo reference",
+  "ambiguous_color": false,
+  "bbox": [
+    0.55,
+    0.43,
+    0.96,
+    0.98
+  ],
+  "color_source": "vision_reference_review",
+  "species_source": "local_yolo_verified_by_vision"
+}

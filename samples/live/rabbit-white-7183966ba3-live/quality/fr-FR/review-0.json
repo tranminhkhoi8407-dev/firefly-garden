@@ -1,27 +1,48 @@
 {
   "round": 0,
-  "version": "normalized-0.json",
   "passed": false,
-  "deterministic_issues": [
-    {
-      "code": "identity",
-      "page": 0,
-      "detail": "Main species/color does not match canonical input",
-      "group": "requirements"
-    },
-    {
-      "code": "source_identity",
-      "page": 0,
-      "detail": "Translation changed source identity",
-      "group": "faithful"
-    },
-    {
-      "code": "immutable_identity",
-      "page": 0,
-      "detail": "Restore locale/main/support/species/color: ('fr-FR', 'mimi', 'pip', 'rabbit', 'white')",
-      "group": "accurate_consistent"
-    }
-  ],
-  "semantic_review": null,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "punctuation_dialogue",
+        "page": 5,
+        "detail": "Ajouter des guillemets français autour de la réplique de Mimi.\nTraduction : « On essaie ! »\nCorrection minimale : « On essaie ! »",
+        "group": "accurate"
+      },
+      {
+        "code": "punctuation_dialogue",
+        "page": 6,
+        "detail": "Ajouter des guillemets français autour de la réplique de Pip.\nTraduction : « Un petit nœud nous aide ! »\nCorrection minimale : « Un petit nœud nous aide ! »",
+        "group": "accurate"
+      },
+      {
+        "code": "agreement_expression",
+        "page": 1,
+        "detail": "Accord de genre dans la description d’expression : Mimi est féminine.\nTraduction : \"expression\": \"pensif, plein d’espoir\"\nCorrection minimale : \"expression\": \"pensive, pleine d’espoir\"",
+        "group": "accurate"
+      },
+      {
+        "code": "agreement_expression",
+        "page": 2,
+        "detail": "Accord en nombre et en genre pour les deux personnages (masculin pluriel).\nTraduction : \"expression\": \"curieux, amical\"\nCorrection minimale : \"expression\": \"curieux, amicaux\"",
+        "group": "accurate"
+      },
+      {
+        "code": "agreement_expression",
+        "page": 3,
+        "detail": "Accord en nombre et en genre pour les deux personnages (masculin pluriel).\nTraduction : \"expression\": \"déterminé, en train de chercher\"\nCorrection minimale : \"expression\": \"déterminés, en train de chercher\"",
+        "group": "accurate"
+      },
+      {
+        "code": "agreement_expression",
+        "page": 4,
+        "detail": "Accord en nombre et en genre pour les deux personnages (masculin pluriel).\nTraduction : \"expression\": \"inquiète, frustrée\"\nCorrection minimale : \"expression\": \"inquiets, frustrés\"",
+        "group": "accurate"
+      }
+    ],
+    "notes": "Texte principal très fidèle, naturel et adapté aux 5–7 ans ; seuls restent quelques accords dans les champs d’expression et les guillemets manquants pour les dialogues."
+  },
   "kind": "live_review"
 }

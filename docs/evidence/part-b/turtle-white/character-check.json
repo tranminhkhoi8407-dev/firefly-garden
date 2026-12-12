@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The white turtle has no accessories present, matching the requirement. The species is clearly a turtle, with appropriate shell shape and limb structure matching the source animal. The dominant white color and subtle secondary patchy colors on the head and limbs are consistent. The nose is a soft pale tone matching a natural turtle nose. Eyes are large, expressive but natural size and well placed on the face. Ear outlines are consistent with a turtle's lack of external ears, which is correct. The shell patches and body proportions match a typical turtle silhouette without exaggerated baby-head proportions. The style is a softly sculpted 2.5D illustration consistent with a children's picture-book character, with broad gentle shading, matte surfaces, and soft contact shadows. The pose is a friendly, safe, neutral stance fitting for character presentation. The image has a warm, even lighting consistent across the figure. The single frame and framing focus solely on one character on a neutral background, suitable for children's illustration. Overall, this image passes all required checks for style, character consistency, and accessory rejection.",
+  "accessories_match": true,
+  "style_matches": true
+}

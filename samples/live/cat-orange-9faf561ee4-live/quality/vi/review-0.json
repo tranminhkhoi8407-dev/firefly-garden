@@ -1,36 +1,10 @@
 {
   "round": 0,
-  "version": "version-0.json",
-  "passed": false,
+  "passed": true,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": false,
-    "issues": [
-      {
-        "code": "meaning",
-        "page": 1,
-        "detail": "Change of location meaning: 'ở Cây Đèn' makes the visit sound like it is already at Lantern Tree, but the source says Nori wants to visit the Lantern Tree reading nook. Fix to a destination phrasing such as 'ở góc đọc sách Cây Đèn' or 'đến góc đọc sách ở Cây Đèn'.",
-        "group": "faithful"
-      },
-      {
-        "code": "natural",
-        "page": 3,
-        "detail": "Unnatural phrasing: 'đi trên lối cầu thấp' sounds awkward. Use a natural Vietnamese path phrase, e.g. 'đi qua cầu thấp' or 'đi trên cây cầu thấp'.",
-        "group": "natural"
-      },
-      {
-        "code": "meaning",
-        "page": 5,
-        "detail": "Wrong meaning in the move reason: 'không phải băng qua con suối مرة nữa' includes stray Arabic and changes the intended path reference. Fix to 'không phải băng qua con suối thêm lần nữa'.",
-        "group": "faithful"
-      },
-      {
-        "code": "natural",
-        "page": 5,
-        "detail": "Foreign script slipped into the sentence: 'مرة nữa'. Replace with Vietnamese only, e.g. 'thêm lần nữa'.",
-        "group": "natural"
-      }
-    ],
+    "passed": true,
+    "issues": [],
     "notes": ""
   },
   "kind": "live_review"

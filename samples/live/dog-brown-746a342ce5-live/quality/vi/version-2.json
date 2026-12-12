@@ -1,8 +1,8 @@
 {
-  "title": "Con Đường Đèn của Chó Bobo và Sóc Pip",
+  "title": "Đường Nút của Chó Bobo và Nhím Uma",
   "language": "vi",
   "main_id": "bobo",
-  "supporting_id": "pip",
+  "supporting_id": "uma",
   "species": "dog",
   "color": "brown",
   "pages": [
@@ -10,176 +10,161 @@
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
-      "move_reason": "Bobo wants to bring a picture book to the Lantern Tree reading nook for a quiet visit.",
+      "move_reason": "",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "Ở Cổng Lá, Chó Bobo nâu với đôi tai cụp và chiếc khăn quàng hình trái tim màu xanh lá dịu thấy Sóc Pip bên cổng gỗ dưới những tán lá to. Chó Bobo mỉm cười."
-        },
-        {
-          "id": "p1s2",
-          "speaker": "bobo",
-          "text": "Có mình giúp đây!"
+          "text": "Ở Cổng Lá, Chó Bobo ngồi đợi. Nhím Uma ôm giỏ lá đầy nút áo lấp lánh, mong cả hai sẽ xếp được một Đường Nút thật sáng."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with floppy ears and muted green heart kerchief, and Squirrel Pip with fluffy tail and little woven belt, both visible by a wooden gate under broad leaves; Bobo stands smiling, Pip points ahead, bright calm garden, no text, pose and expression clear.",
-      "pose": "Bobo stands upright with a helpful wave; Pip points down the sunny path.",
-      "expression": "Bobo is warm and eager; Pip is cheerful and encouraging."
+      "illustration_prompt": "Medium shot at Leaf Gate: light brown Dog Bobo with white facial stripe, upright ears and smooth coat sits by a wooden gate under broad leaves, watching soft-quilled Hedgehog Uma with a flower pin carefully carry a leaf basket full of shiny buttons.",
+      "pose": "Bobo seated, Uma walking, both facing each other",
+      "expression": "curious, friendly"
     },
     {
       "number": 2,
       "part": "beginning",
-      "area_id": "flower_meadow",
-      "move_reason": "They walk the smooth stepping-stone path through Flower Meadow because it is the safest, clearest way to reach the bridge and avoid the thicker grass.",
-      "skill_used_by": [],
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "uma",
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Họ theo những phiến đá phẳng qua Bãi Hoa, là đường an toàn và rõ nhất tới cây cầu. Những bông hoa nhỏ lấp lánh như sao bé, còn Chó Bobo cẩn thận ôm sách và Sóc Pip nhảy bên cạnh, yên lặng và vui."
+          "text": "Nút áo của Nhím Uma lăn tứ tung, cô bé lo lắng. Chó Bobo lại gần, lắng nghe các nút áo bị lạc trong khi cô bé chia chúng theo hình dáng."
+        },
+        {
+          "id": "p2s2",
+          "speaker": "bobo",
+          "text": "Có mình giúp đây!"
         }
       ],
-      "illustration_prompt": "Simple picture book scene in Flower Meadow: brown Dog Bobo with muted green heart kerchief carrying a picture book carefully, and Squirrel Pip with fluffy tail hopping beside him; tiny flowers and stepping stones, sunny quiet meadow, no text, both visible, pose and expression clear.",
-      "pose": "Bobo walks carefully with the book held in both paws; Pip hops lightly beside him.",
-      "expression": "Both look calm, focused, and pleased."
+      "illustration_prompt": "Medium shot at Leaf Gate: Uma kneels on the ground, worried as loose buttons roll away from her small leaf basket. Dog Bobo leans closer, alert ears forward, gently offering help, some buttons scattered on the path.",
+      "pose": "Uma kneeling, Bobo leaning toward her",
+      "expression": "worried to reassured"
     },
     {
       "number": 3,
       "part": "problem",
-      "area_id": "brook_bridge",
-      "move_reason": "They need to cross Brook Bridge to reach Lantern Tree, but a fallen vine has slipped across the path and made the walkway look messy and blocked.",
+      "area_id": "flower_meadow",
+      "move_reason": "They go to Flower Meadow to find a wide, flat, calm stone where their Button Path picture will stay tidy and easy to share.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Chó Bobo và Nhím Uma nghĩ Bãi Hoa sẽ giúp nút áo không lăn nữa. Hai bạn cùng đi, tìm một tảng đá to, phẳng để Đường Nút chung gọn gàng, dễ nhìn."
+        }
+      ],
+      "illustration_prompt": "Wide shot of Flower Meadow: sunny meadow with tiny flowers and smooth stepping stones. Dog Bobo and Hedgehog Uma walk along the garden path; Uma carefully carries the leaf basket of buttons toward a wide flat stone.",
+      "pose": "Both walking side by side, Uma cradling basket",
+      "expression": "careful, hopeful"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "",
       "skill_used_by": [
         "bobo"
       ],
       "segments": [
         {
-          "id": "p3s1",
-          "speaker": "narrator",
-          "text": "Ở Cầu Suối, một dây leo rơi nằm ngang trên lối đi, làm đường như bị chặn. Chó Bobo dừng lại, lắng nghe thật kỹ, rồi nghe tiếng chạm khẽ nơi dây leo quệt vào tay vịn."
-        }
-      ],
-      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief and Squirrel Pip near a low wooden bridge over a sparkling brook; a fallen vine lies across the boards, Bobo listens with head tilted, Pip watches, no text, pose and expression clear.",
-      "pose": "Bobo leans forward, head tilted to listen; Pip pauses behind him.",
-      "expression": "Bobo looks thoughtful and alert; Pip looks concerned but trusting."
-    },
-    {
-      "number": 4,
-      "part": "problem",
-      "area_id": "windy_hill",
-      "move_reason": "They move to Breezy Hill by the gentle grass path because the wind can help them gather the vine without stepping on the brook edge.",
-      "skill_used_by": [
-        "pip"
-      ],
-      "segments": [
-        {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "Họ đi đến Đồi Gió theo lối cỏ êm, vì gió có thể giúp họ gom dây leo an toàn. Dây leo cứ trượt đi, nên Sóc Pip ngồi thấp xuống và xem xét nó."
-        },
-        {
-          "id": "p4s2",
-          "speaker": "pip",
-          "text": "Thắt nút nhỏ, giúp việc to!"
+          "text": "Trên tảng đá nhẵn, Nhím Uma đổ nút áo ra. Gió nhẹ thổi, vài nút áo lăn về phía hoa. Nhím Uma nhăn mặt, sợ chúng văng tứ tung. Chó Bobo hứa sẽ nhìn và nghe từng nút áo."
         }
       ],
-      "illustration_prompt": "Simple picture book scene on Breezy Hill: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt beside a long fallen vine in grassy wind; Pip crouches tying a secure loop, Bobo watches, leaves flutter, no text, pose and expression clear.",
-      "pose": "Pip crouches low to tie the vine; Bobo stands ready nearby.",
-      "expression": "Pip looks clever and determined; Bobo looks hopeful and supportive."
+      "illustration_prompt": "Medium shot in Flower Meadow: on a smooth stone, Uma has poured out many buttons. A gentle breeze blows, making a few buttons roll toward nearby flowers. Dog Bobo notices her worry and stands ready to watch and listen.",
+      "pose": "Uma leaning toward rolling buttons, Bobo standing alert",
+      "expression": "concerned, encouraging"
     },
     {
       "number": 5,
       "part": "solution",
-      "area_id": "brook_bridge",
-      "move_reason": "They return to Brook Bridge by the same safe wooden path to use Pip's loop and clear the walkway together.",
+      "area_id": "flower_meadow",
+      "move_reason": "",
       "skill_used_by": [
-        "pip"
+        "uma",
+        "bobo"
       ],
       "segments": [
         {
           "id": "p5s1",
           "speaker": "narrator",
-          "text": "Quay lại Cầu Suối, Chó Bobo giữ cho dây leo đứng yên còn Sóc Pip kéo vòng buộc vào đúng chỗ. Dây leo được nhấc khỏi mặt cầu, và họ đặt nó gọn ngay bên cạnh mặt cầu, ngoài ván cầu."
+          "text": "Nhím Uma chia nút áo tròn, vuông và hình sao trên mặt đá. Ngay gần đó, Chó Bobo nghe từng tiếng lách cách trong cỏ và mang các nút áo bị lăn về lại."
         },
         {
           "id": "p5s2",
-          "speaker": "bobo",
-          "text": "Có mình giúp đây!"
+          "speaker": "uma",
+          "text": "Mỗi món có chỗ riêng!"
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Brook Bridge: brown Dog Bobo with muted green heart kerchief holding a vine steady, and Squirrel Pip with fluffy tail pulling a loop to lift the vine off the bridge boards; sparkling brook below, both visible, no text, pose and expression clear.",
-      "pose": "Bobo braces the vine with both paws; Pip tugs the loop upward.",
-      "expression": "Bobo looks steady and kind; Pip looks focused and proud."
+      "illustration_prompt": "Close shot in Flower Meadow: Uma carefully sorts buttons on the stone into small groups—round, square, star-shaped. Nearby grass hides a few rolling buttons. Dog Bobo listens, ears perked, following tiny clinks to fetch strays.",
+      "pose": "Uma crouched sorting, Bobo stepping toward grass",
+      "expression": "focused, cooperative"
     },
     {
       "number": 6,
       "part": "solution",
-      "area_id": "lantern_tree",
-      "move_reason": "With the bridge clear, they follow the straight path to Lantern Tree because that is the gentle, safe route to the reading nook.",
+      "area_id": "flower_meadow",
+      "move_reason": "",
       "skill_used_by": [
-        "bobo",
-        "pip"
+        "uma",
+        "bobo"
       ],
       "segments": [
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "Khi cây cầu đã thông, họ theo con đường thẳng đến Cây Đèn, là lối đi thẳng, nhẹ nhàng và an toàn đến góc đọc sách."
-        },
-        {
-          "id": "p6s2",
-          "speaker": "bobo",
-          "text": "Có mình giúp đây!"
+          "text": "Cùng nhau, Nhím Uma xếp các nhóm nút áo ngay ngắn. Gió khẽ đẩy một nút hình sao trốn dưới bông hoa. Chó Bobo tìm được, rồi cả hai hoàn thành Đường Nút uốn cong, rất đỗi tự hào."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail in a cozy reading nook under warm lanterns; Bobo listens near a shelf, Pip checks a tidy ribbon loop, book nearby, no text, pose and expression clear.",
-      "pose": "Bobo leans in listening; Pip adjusts the ribbon loop on the shelf.",
-      "expression": "Both look careful, satisfied, and peaceful."
+      "illustration_prompt": "Medium shot in Flower Meadow: all buttons now gathered. Uma checks each tidy shape group while Dog Bobo listens near a flower, finding one last hidden star button. Together they arrange a curving Button Path on the stone.",
+      "pose": "Both bending over the stone, arranging buttons",
+      "expression": "happy, proud"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They stay at Lantern Tree to enjoy the peaceful nook now that the path is open and their job is done.",
+      "move_reason": "They go to Lantern Tree to place their finished Button Path picture in a cozy reading nook where they can enjoy it together later.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Chó Bobo và Sóc Pip ngồi dưới những chiếc đèn lồng ấm áp và cùng chia sẻ quyển sách tranh. Góc đọc sách sáng hơn và êm hơn, còn sự hợp tác của họ làm nơi yên tĩnh ấy rực lên."
+          "text": "Chó Bobo rủ Nhím Uma mang Đường Nút đến Cây Đèn để lát nữa nghỉ ngơi hay đọc sách, cả hai còn ngắm tiếp. Nhím Uma trút các nhóm nút áo lại vào giỏ, rồi hai bạn đi, giữ giỏ thật chắc."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Lantern Tree: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail sitting together under warm lanterns in a cozy nook, sharing a picture book, peaceful setting, no text, pose and expression clear.",
-      "pose": "Both sit close together with the open book between them.",
-      "expression": "Bobo and Pip smile softly, relaxed and happy."
+      "illustration_prompt": "Wide shot: Dog Bobo and Hedgehog Uma walk from Flower Meadow toward Lantern Tree, an old welcoming tree with warm lanterns and a cozy reading nook. Uma carries the leaf basket of sorted buttons; Bobo walks close, steadying the path.",
+      "pose": "Both walking calmly toward the tree",
+      "expression": "content, careful"
     },
     {
       "number": 8,
       "part": "happy_ending",
-      "area_id": "leaf_gate",
-      "move_reason": "They walk back to Leaf Gate along the same safe route, because it is time to head home after their happy visit.",
-      "skill_used_by": [],
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "uma",
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Ở Cổng Lá, Chó Bobo vẫy tay tạm biệt lối đi trong vườn khi cùng Sóc Pip trở về nhà."
-        },
-        {
-          "id": "p8s2",
-          "speaker": "bobo",
-          "text": "Có mình giúp đây!"
-        },
-        {
-          "id": "p8s3",
-          "speaker": "pip",
-          "text": "Thắt nút nhỏ, giúp việc to!"
+          "text": "Ở Cây Đèn, Nhím Uma đặt từng nhóm nút áo thành một con đường cong trên kệ. Chó Bobo lắng nghe tiếng lách cách khe khẽ. Hai bạn cuộn mình trong góc đọc sách, cùng ngắm Đường Nút dưới ánh đèn ấm áp."
         }
       ],
-      "illustration_prompt": "Simple picture book scene at Leaf Gate: brown Dog Bobo with muted green heart kerchief and Squirrel Pip with fluffy tail and woven belt by the wooden gate under broad leaves; Bobo waves goodbye, Pip nods cheerfully, cozy garden homeward feel, no text, pose and expression clear.",
-      "pose": "Bobo waves one paw; Pip gives a cheerful nod.",
-      "expression": "Both look proud, cozy, and content."
+      "illustration_prompt": "Medium shot at Lantern Tree reading nook: warm lantern light glows. Uma gently sets grouped buttons on a low shelf. Dog Bobo listens to their soft clinks, smiling. Both curl up nearby, admiring the Button Path picture.",
+      "pose": "Uma placing buttons, Bobo lying comfortably",
+      "expression": "relaxed, joyful"
     }
   ]
 }

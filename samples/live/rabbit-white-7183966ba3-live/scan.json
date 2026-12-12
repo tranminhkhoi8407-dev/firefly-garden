@@ -1,13 +1,13 @@
 {
   "species": "rabbit",
   "color": "white",
-  "confidence": 0.99,
-  "reason": "A white rabbit is the clearly dominant animal in the foreground.",
+  "confidence": 0.96,
+  "reason": "There is a single clearly visible rabbit in the foreground. Its fur is predominantly white, with darker markings only on the ears, so white is the dominant coat color.; identity/color reviewed against photo reference",
   "ambiguous_color": false,
   "bbox": [
-    0.517,
-    0.345,
-    0.999,
-    0.999
+    0.55,
+    0.43,
+    0.96,
+    0.98
   ]
 }

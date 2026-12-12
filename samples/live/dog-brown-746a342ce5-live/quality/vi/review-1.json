@@ -1,28 +1,15 @@
 {
   "round": 1,
-  "version": "version-1.json",
   "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
     "passed": false,
     "issues": [
       {
-        "code": "faithful",
-        "page": 5,
-        "detail": "“đặt nó gọn bên cạnh cây cầu” omits the source nuance that the vine is placed beside the bridge after being cleared from the boards. Please keep the location explicit as just off the bridge deck.",
-        "group": "faithful"
-      },
-      {
-        "code": "faithful",
-        "page": 6,
-        "detail": "“là lối đi nhẹ nhàng và an toàn đến góc đọc sách” weakens the source emphasis on a straight, safe route. Add the straight-path idea.",
-        "group": "faithful"
-      },
-      {
-        "code": "faithful",
-        "page": 8,
-        "detail": "“vẫy tay tạm biệt lối đi trong vườn” changes the meaning of leaving the garden path; the source says Bobo waves goodbye to the garden path while returning home. Please restore the homeward departure sense.",
-        "group": "faithful"
+        "code": "natural_p7s1_1",
+        "page": 7,
+        "detail": "Câu mở đầu hơi cụt và thiếu đối tượng cho động từ \"rủ\", không tự nhiên với trẻ nhỏ: \"Chó Bobo rủ mang Đường Nút đến Cây Đèn…\". Đề xuất sửa thành: \"Chó Bobo rủ Nhím Uma mang Đường Nút đến Cây Đèn…\" để câu đầy đủ và dễ hiểu.",
+        "group": "natural"
       }
     ],
     "notes": ""

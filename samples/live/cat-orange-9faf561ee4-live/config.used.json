@@ -1,55 +1,97 @@
 {
   "mode": "live",
+  "area_ids": [
+    "leaf_gate",
+    "flower_meadow",
+    "brook_bridge",
+    "windy_hill",
+    "lantern_tree"
+  ],
   "text": {
     "provider": "openai",
-    "model": "gpt-5.4-mini",
+    "model": "gpt-5.1",
     "max_output_tokens": 6000,
     "reasoning_effort": "none",
-    "input_per_million": 0.75,
-    "output_per_million": 4.5
+    "input_per_million": 1.5,
+    "output_per_million": 12.0,
+    "review_reasoning_effort": "low",
+    "review_model": "gpt-4.1-mini",
+    "review_input_per_million": 0.48,
+    "review_output_per_million": 1.92,
+    "review_model_reasoning_effort": null,
+    "review_model_steps": [
+      "back_translate_",
+      "character_identity",
+      "sprite_identity",
+      "scene_identity"
+    ]
   },
   "image": {
     "provider": "openai",
-    "model": "gpt-image-2.6-flare",
-    "quality": "low",
-    "size": "1536x1024",
+    "model": "gpt-image-2.6-sunburst-1k",
+    "quality": "high",
+    "size": "1024x1024",
     "seed": null,
     "input_per_million": 8.0,
     "text_input_per_million": 5.0,
     "output_per_million": 30.0,
-    "reserve_per_call_usd": 0.22,
-    "max_output_tokens_estimate": 6000
+    "reserve_per_call_usd": 0.26,
+    "max_output_tokens_estimate": 6000,
+    "complexity": "medium",
+    "usd_per_image": 0.24
   },
   "voice": {
-    "provider": "openai_realtime",
-    "model": "gpt-realtime-2.1-mini",
+    "provider": "edge_tts",
+    "model": "edge-neural",
     "speed": 0.85,
     "sample_rate": 24000,
     "voices": {
-      "en": "marin",
-      "vi": "marin",
-      "fr-FR": "marin",
-      "es-ES": "marin"
+      "en": "en-US-AnaNeural",
+      "vi": "vi-VN-HoaiMyNeural",
+      "fr-FR": "fr-FR-EloiseNeural",
+      "es-ES": "es-ES-XimenaNeural"
     },
     "supporting_voices": {
-      "en": "cedar",
-      "vi": "cedar",
-      "fr-FR": "cedar",
-      "es-ES": "cedar"
+      "en": "en-US-AndrewNeural",
+      "vi": "vi-VN-NamMinhNeural",
+      "fr-FR": "fr-FR-HenriNeural",
+      "es-ES": "es-ES-AlvaroNeural"
     },
     "text_input_per_million": 0.6,
     "text_output_per_million": 2.4,
     "audio_output_per_million": 20.0,
-    "reserve_per_call_usd": 0.09,
-    "max_output_tokens": 4096
+    "reserve_per_call_usd": 0,
+    "max_output_tokens": 1600,
+    "usd_per_call_estimate": 0,
+    "min_transcript_similarity": 0,
+    "voice_maps": {
+      "openai": {
+        "marin": "nova",
+        "cedar": "echo",
+        "coral": "shimmer",
+        "shimmer": "alloy",
+        "ash": "onyx",
+        "verse": "fable",
+        "sage": "onyx"
+      },
+      "google": {
+        "marin": "Sulafat",
+        "cedar": "Achird",
+        "coral": "Leda",
+        "shimmer": "Zephyr",
+        "ash": "Umbriel",
+        "verse": "Puck",
+        "sage": "Gacrux"
+      }
+    },
+    "route": "openai"
   },
   "alignment": {
-    "provider": "whisper",
-    "model": "small",
+    "provider": "tts_events",
+    "model": "base",
     "cache_dir": "outputs/.cache/whisper",
     "device": "cpu",
-    "required": true,
-    "fallback_model": "base"
+    "required": true
   },
   "languages": [
     "en",
@@ -64,9 +106,9 @@
     "es-ES"
   ],
   "max_repairs": 2,
-  "max_retries": 3,
-  "timeout_seconds": 180,
-  "max_cost_usd": 4.0,
+  "max_retries": 5,
+  "timeout_seconds": 120,
+  "max_cost_usd": 12.0,
   "budget_ledger": "outputs/budget-ledger.json",
   "unknown_threshold": 0.75,
   "bonuses": {
@@ -78,7 +120,27 @@
     "back_translation": true,
     "all_language_audio": true,
     "character_voices": true,
-    "word_timing": true,
-    "companion_narration": false
-  }
+    "word_timing": true
+  },
+  "scan": {
+    "provider": "vision_api",
+    "model": "outputs/.cache/models/yolov8s-oiv7.pt",
+    "confidence": 0.28
+  },
+  "reference_photo": true,
+  "companion_narration": false,
+  "story_topic": "auto",
+  "max_character_repairs": 1,
+  "max_scene_repairs": 1,
+  "scene_image": {
+    "size": "1536x1024"
+  },
+  "animation_image": {
+    "size": "1536x1024"
+  },
+  "keep_unresolved_reviews": true,
+  "keep_flagged_character": true,
+  "retry_base_seconds": 5,
+  "max_retry_wait_seconds": 60,
+  "model_overlay": "config/models/shopaikey.json"
 }

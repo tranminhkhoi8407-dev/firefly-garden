@@ -1,81 +1,63 @@
 {
   "language": "es-ES",
   "pages": [
-    "At Leaf Gate, orange Cat Nori looks among the broad leaves, sees glittering pollen on the path, and adjusts her little explorer bag. She smiles, ready to set off.\n\"Look closely and discover!\"",
-    "In Flower Meadow, Cat Nori notices that one stone in the path has been turned and finds a torn page with a lantern picture. Squirrel Pip waits beside the flowers and points at the stone.\n\"A little knot helps us!\"",
-    "At Brook Bridge, they find a curly vine ribbon caught on the railing. The torn page slips, so Squirrel Pip wraps the pieces together so they won’t get away.",
-    "On Breezy Hill, Cat Nori watches leaves flutter and little scraps of paper. They all point toward Lantern Tree, so she knows the lost page may have gone there, and the book can be put in order.",
-    "Squirrel Pip uses the fallen vine to make a safe loop around the torn page pieces. The tidy fastener keeps the pieces together as they walk toward Lantern Tree.\n\"A little knot helps us!\"",
-    "At Lantern Tree, Cat Nori sees the missing page between two warm lantern cushions. She matches the torn edges with Squirrel Pip’s vine fastener, and the pieces fit exactly.\n\"Look closely and discover!\"",
-    "Cat Nori and Squirrel Pip sit under the lantern light and read the repaired picture book together. All the pages are in the correct order, and the nook feels happier.",
-    "Back at Leaf Gate, Cat Nori keeps her bag close and Squirrel Pip smooths his woven belt. They wave to the garden, happy that teamwork helped them find the missing page."
+    "On a quiet afternoon by Leaf Gate, Cat Nori watches little lights while Mouse Teo polishes his acorn pendant on his vest until it shines.",
+    "Mouse Teo hangs the pendant on a twig and returns to play; when it disappears, Cat Nori suppresses her worry and carefully searches leaves and ground for clues.",
+    "Cat Nori sees a faint sparkle and dragged leaves leading from the twig along the safe path toward Brook Bridge, and they follow this shiny trail searching for Mouse Teo's pendant.",
+    "On Brook Bridge, they find small wet footprints and a dusty line leading to a crack; Cat Nori studies every mark while Mouse Teo watches silently; Nori urges 'Look closely and discover!'",
+    "Cat Nori spots the pendant under the bridge; Mouse Teo examines the narrow crack, feels his little vest, and knows he can carefully slip through to get it; Mouse Teo says 'Little paws help!'",
+    "Carefully, Mouse Teo slips through the crack, grabs the acorn string, and backs out; Cat Nori helps him climb up and they celebrate the pendant safely back on his neck.",
+    "With the mystery solved, Cat Nori suggests resting; they follow the safe path to Lantern Tree, admiring Mouse Teo's pendant and chatting about how clues, not guesses, guided every step together.",
+    "In the nook of Lantern Tree, they curl up; Mouse Teo hangs the pendant; Cat Nori feels calm and proud that her careful observation and little paws solved the shiny trail mystery."
   ],
   "differences": [
     {
-      "code": "C1",
+      "code": "page1",
       "page": 1,
-      "detail": "Translatees the invitation as a different slogan: original says 'Look closely, find wonders!' while back translation says 'Look closely and discover!'",
-      "group": "wording"
+      "detail": "Back translation uses 'looks at tiny lights' and 'polishes a small acorn pendant on the vest until it shines', matching original meaning. Wording differs but no meaningful change.",
+      "group": "Wording"
     },
     {
-      "code": "C2",
-      "page": 1,
-      "detail": "Adds 'set off' for readiness; harmless elaboration.",
-      "group": "wording"
-    },
-    {
-      "code": "C3",
+      "code": "page2",
       "page": 2,
-      "detail": "'find the torn page with a lantern picture' slightly weakens 'finds a torn page with a lantern drawing'; no meaningful change.",
-      "group": "wording"
+      "detail": "Back translation says Teo 'hangs pendant on a twig then returns to play', and Nori holds back worry and searches leaves and ground carefully. The original says 'swallows her worry and scans leaves for clues.' Overall same meaning; 'carefully scans' vs 'examines' slight wording difference; no meaningful change.",
+      "group": "Wording"
     },
     {
-      "code": "C4",
-      "page": 2,
-      "detail": "Dialogue is paraphrased from 'A little knot helps a lot!' to 'A little knot helps us!' which changes the saying but not the intent.",
-      "group": "wording"
-    },
-    {
-      "code": "C5",
+      "code": "page3",
       "page": 3,
-      "detail": "'keeps them from getting away' is a mild paraphrase of 'keep them from sliding away'; no meaningful change.",
-      "group": "wording"
+      "detail": "Back translation says Nori sees faint shine and dragged leaves from twig toward safe path to Brook Bridge, and both follow the shiny trail searching for pendant. Original states similar. Secondary detail: Nori points with paw in illustration but not in text; no contradiction. Wording differs: 'dragged leaves' vs 'leaves arrastradas'; same sense. No meaningful change.",
+      "group": "Wording"
     },
     {
-      "code": "C6",
+      "code": "page4",
       "page": 4,
-      "detail": "'book can be put in order' is a paraphrase of 'the book can be fixed in order'; no meaningful change.",
-      "group": "wording"
+      "detail": "Back translation: on Brook Bridge find wet little footprints and dusty line toward a gap; Nori studies marks, Teo watches quietly; Nori says 'Look well and discover!' Original page has 'wet pawprints and dusty line', Nori says 'Look closely, find wonders!' The invitation phrase varies, but intent is same. No meaningful change.",
+      "group": "Wording"
     },
     {
-      "code": "C7",
+      "code": "page5",
       "page": 5,
-      "detail": "'safe loop' / 'tidy fastener' are paraphrases of 'secure loop' / 'neat holder'; no substantive change.",
-      "group": "wording"
+      "detail": "Back translation: Nori spots pendant under bridge; Teo checks narrow gap, feels vest, knows he can carefully slip through to get pendant; Teo says 'Little paws help!' Original similar except Teo says 'Small paws can help!'. No agent or action changes; meaning preserved. No meaningful change.",
+      "group": "Wording"
     },
     {
-      "code": "C8",
-      "page": 5,
-      "detail": "Dialogue again paraphrases the repeated line from 'A little knot helps a lot!' to 'A little knot helps us!'; meaning remains close but wording differs.",
-      "group": "wording"
-    },
-    {
-      "code": "C9",
+      "code": "page6",
       "page": 6,
-      "detail": "'vines fastener' corresponds to 'vine holder'; no meaningful change.",
-      "group": "wording"
+      "detail": "Back translation: Teo slips carefully through gap, grabs cord, backs out; Nori helps him up; they celebrate when pendant is secure on neck. Original matches closely. No meaningful difference in agent, action, or location.",
+      "group": "None"
     },
     {
-      "code": "C10",
+      "code": "page7",
       "page": 7,
-      "detail": "'happier' is a mild paraphrase of 'extra cheerful'; no meaningful change.",
-      "group": "wording"
+      "detail": "Back translation: with mystery solved, Nori suggests resting; follow safe path to Lantern Tree; admire pendant; talk about how clues, not guesses, guided every step together. Original similar meaning. Slight wording variation, but no agent, action, location or gender changes. No meaningful change.",
+      "group": "Wording"
     },
     {
-      "code": "C11",
+      "code": "page8",
       "page": 8,
-      "detail": "'keeps her bag close' is a paraphrase of 'tucks her satchel close'; no meaningful change.",
-      "group": "wording"
+      "detail": "Back translation: in nook of Lantern Tree, they curl up; Teo hangs pendant; Nori feels calm and proud their attentive looking and small paws solved the shining trail mystery. Original says 'Mouse Teo hangs the pendant', Nori proud their careful looking and small paws solved shiny trail mystery. Same meaning; wording different. No meaningful change.",
+      "group": "Wording"
     }
   ]
 }

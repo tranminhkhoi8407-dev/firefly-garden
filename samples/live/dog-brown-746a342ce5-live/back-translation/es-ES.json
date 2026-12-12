@@ -1,63 +1,63 @@
 {
   "language": "es-ES",
   "pages": [
-    "At Leaf Gate, brown Dog Bobo, with floppy ears and a soft muted green kerchief with a heart, finds Squirrel Pip beside the wooden gate under large leaves. Bobo smiles. \"I’m here to help!\"",
-    "They follow the smooth stones through Flower Meadow, the safest and clearest route to the bridge. The little flowers shine like tiny stars while Bobo carefully carries the book and Pip hops along beside him, quiet and content.",
-    "At Brook Bridge, a fallen vine lies across the walkway and seems to block it. Bobo stops, listens closely, and hears a soft tap-tap where the vine rubs the railing.",
-    "They go to Breezy Hill along the gentle grass path, because the wind can help them gather up the vine safely. The vine keeps slipping away, so Pip crouches down and studies it carefully. \"A little knot helps a lot!\"",
-    "Back at Brook Bridge, Bobo holds the vine steady while Pip places the loop in the right spot. The vine lifts off the boards of the bridge, and they set it neatly beside it. \"I’m here to help!\"",
-    "With the bridge clear, they follow the straight path to Lantern Tree, the gentle and safe route to the reading nook. \"I’m here to help!\"",
-    "Bobo and Pip sit beneath the warm lanterns and share the storybook together. The nook looks brighter and cozier, and their teamwork makes the quiet place glow.",
-    "At Leaf Gate, Bobo says goodbye to the garden path. \"I’m here to help!\" \"A little knot helps a lot!\""
+    "At Leaf Gate, Dog Bobo waits. Hedgehog Uma arrives carrying a basket full of shiny buttons to make a pretty Button Path together.",
+    "Eriza Uma's buttons roll and get mixed. She worries. Dog Bobo comes to help, listening for lost buttons while she sorts them by shape. Bobo says, 'Here I am to help!'",
+    "Dog Bobo and Eriza Uma think the Flower Meadow will keep buttons still. They go there to find a wide, flat stone where their Button Path stays neat and easy to see.",
+    "On the smooth stone, Eriza Uma pours out the buttons. A gentle breeze pushes some toward flowers. She furrows her brow, fearing her collection will spill. Dog Bobo sees this and promises to watch every button.",
+    "Eriza Uma sorts round, square, and star buttons on the stone. Nearby, Dog Bobo listens to each click in the grass and fetches stray buttons back. Uma says, 'Every piece in its place!'",
+    "Working together, Eriza Uma arranges neat shape groups. A breeze jingles one last star button under a flower. Dog Bobo fetches it, and they proudly finish their curved Button Path.",
+    "Dog Bobo suggests taking their Button Path to Lantern Tree to enjoy it later while resting or reading. Eriza Uma puts the ordered buttons back into the basket, and they walk there, holding it carefully.",
+    "At Lantern Tree, Eriza Uma places each button group in a curved path on the shelf. Dog Bobo listens to their soft clicks. They curl up together in the nook, enjoying the light and the picture."
   ],
   "differences": [
     {
-      "code": "NO_CHANGE",
+      "code": "Added detail",
       "page": 1,
-      "detail": "The content is equivalent; only minor wording differences such as 'I am here to help' vs 'I’m here to help' and 'muted green heart kerchief' vs 'soft muted green kerchief with a heart'.",
-      "group": "verbatim"
+      "detail": "The back translation adds that the basket is full of shiny buttons 'to make a pretty Button Path together' instead of 'hoping they'll make a bright Button Path picture together'. The phrase 'hoping' is changed to a more certain plan to make the path 'bonito'.",
+      "group": "meaning"
     },
     {
-      "code": "NO_CHANGE",
+      "code": "Change of phrasing",
       "page": 2,
-      "detail": "Equivalent meaning; wording is slightly compressed ('smooth stepping stones' vs 'smooth stones', 'quiet and happy' vs 'quiet and content').",
-      "group": "verbatim"
+      "detail": "The original 'Hedgehog Uma’s buttons roll and mix' becomes 'The buttons of Eriza Uma roll and mix', which is equivalent. However, Bobo's quote changes from 'I am here to help!' to 'Here I am to help!' - a minor wording difference, harmless.",
+      "group": "wording"
     },
     {
-      "code": "NO_CHANGE",
+      "code": "Simplified agent decision",
       "page": 3,
-      "detail": "Equivalent meaning; 'rail' vs 'railing' and 'blocked' vs 'block it' are harmless wording shifts.",
-      "group": "verbatim"
+      "detail": "The original says 'decide the Flower Meadow will keep the buttons from rolling', while the back translation says 'think the Flower Meadow will keep the buttons still.' This is slightly less decisive but similar in meaning.",
+      "group": "meaning nuance"
     },
     {
-      "code": "NO_CHANGE",
+      "code": "Omission of agent's fear emotion",
       "page": 4,
-      "detail": "Equivalent meaning; 'gather the vine' vs 'gather up the vine' and 'studies it' vs 'observes it' are harmless wording differences.",
-      "group": "verbatim"
+      "detail": "The original notes that Hedgehog Uma 'frowns, afraid her collection will scatter.' The back translation says she 'furrows her brow, fearing the collection will spill' which is close but uses 'furrows the brow' rather than 'frowns'. This is a minor wording difference.",
+      "group": "wording"
     },
     {
-      "code": "NO_CHANGE",
+      "code": "Expanded detail on button sorting",
       "page": 5,
-      "detail": "Equivalent meaning; 'pulls the loop into place' vs 'places the loop in the right spot' and 'walking boards' vs 'boards of the bridge' are harmless.",
-      "group": "verbatim"
+      "detail": "The back translation explicitly notes buttons are sorted by shapes 'round, square, and star' on the stone, matching the original, but adds that Bobo 'follows each click in the grass' as well as fetching buttons. The original uses 'clink' and the back translation 'click' - harmless wording difference.",
+      "group": "meaning and wording"
     },
     {
-      "code": "NO_CHANGE",
+      "code": "Added descriptive imagery",
       "page": 6,
-      "detail": "Equivalent meaning; 'Lantern Tree' and 'reading nook' are preserved, with only minor rephrasing.",
-      "group": "verbatim"
+      "detail": "The back translation adds that the breeze makes a button 'jingle' under a flower versus 'jingling' in the original. Also, the path is described as 'curvy' rather than 'curving.' Bobo is said to 'fetch' the button instead of 'find' and 'bring'. These are minor wording differences with the same meaning.",
+      "group": "wording"
     },
     {
-      "code": "NO_CHANGE",
+      "code": "Expanded reason for moving",
       "page": 7,
-      "detail": "Equivalent meaning; 'picture book' vs 'storybook' and 'bright and snug' vs 'brighter and cozier' are harmless wording changes.",
-      "group": "verbatim"
+      "detail": "The back translation includes 'to enjoy it later while resting or reading,' which is also in the original but less prominently. The description that Uma 'places buttons orderly in the basket' is 'slides sorted buttons back into the basket' in the original. These are equivalent, with different phrasing.",
+      "group": "meaning wording"
     },
     {
-      "code": "NO_CHANGE",
+      "code": "More explicit description of final placement",
       "page": 8,
-      "detail": "Equivalent meaning overall; the farewell wording is compressed, but no meaningful content is added or omitted.",
-      "group": "verbatim"
+      "detail": "Back translation says 'puts each group on a curved path on the shelf,' original says 'shelves each button group in a curvy path.' Bobo 'listens to their soft clicks' vs 'soft clinks,' both onomatopoeic expressions. The back translation says they 'curl up' and 'enjoy light and drawing,' matching original 'snuggle' and 'enjoy lantern light and picture.' Harmless wording differences in tone.",
+      "group": "wording"
     }
   ]
 }
