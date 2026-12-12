@@ -77,5 +77,10 @@
     "all_language_audio": true,
     "word_timing": true
   },
-  "_voice": "Speech: this gateway's speech routes (/v1/audio/speech, /tts/openai/speech, /tts/google/generations) answered 429/504 for this key on every attempt (2026-12-12, outputs/smoke/report.json), so the toy voice uses free Microsoft Edge neural voices (edge-tts, no key). One fixed toy voice per language at 0.85 speed (-15%), a different voice for the supporting character, and the engine's own WordBoundary events give measured word timing, so FR/ES audio and word timing cost nothing extra. To retry the gateway's own speech route later, set voice.provider to gateway_tts and voice.model to tts-1-hd; voice_maps then map the cast onto that route's voices."
+  "_voice": "Speech: this gateway's speech routes (/v1/audio/speech, /tts/openai/speech, /tts/google/generations) answered 429/504 for this key on every attempt (2026-12-12, outputs/smoke/report.json), so the toy voice uses free Microsoft Edge neural voices (edge-tts, no key). One fixed toy voice per language at 0.85 speed (-15%), a different voice for the supporting character, and the engine's own WordBoundary events give measured word timing, so FR/ES audio and word timing cost nothing extra. To retry the gateway's own speech route later, set voice.provider to gateway_tts and voice.model to tts-1-hd; voice_maps then map the cast onto that route's voices.",
+  "max_retries": 5,
+  "retry_base_seconds": 5,
+  "max_retry_wait_seconds": 60,
+  "timeout_seconds": 120,
+  "_retries": "The gateway returned short-lived HTTP 500 'Database error' bursts and a 180 s hang on 2026-12-12, so requests wait 5, 10, 20, 40 s between up to five attempts and time out after 120 s instead of 180 s."
 }

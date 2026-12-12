@@ -163,3 +163,40 @@ def test_translation_canonical_slogans_and_identity_are_code_owned(tmp_path):
 
     result = checked_story(translated, w, Stub(), tmp_path, 0, source)
     assert result == fixture_story("mimi", "white", "fr-FR", w)
+
+
+def test_translation_repair_that_returns_english_source_is_rejected(tmp_path):
+    w = world()
+    source = fixture_story("mimi", "white", "en", w)
+    vi = fixture_story("mimi", "white", "vi", w)
+    reviews = [Review(passed=False, issues=[Issue(code="natural-phrase", page=1, detail="TEST ONLY",
+                                                  group="natural")], notes="TEST ONLY"),
+               Review(passed=True, issues=[], notes="TEST ONLY")]
+    prompts = []
+
+    class Stub:
+        def generate(self, instruction, kind, step):
+            if kind is Review:
+                return reviews.pop(0)
+            prompts.append(instruction)
+            return source.model_copy(deep=True)  # The repair wrongly answers with the English source.
+
+    result = checked_story(vi.model_copy(deep=True), w, Stub(), tmp_path, 2, source)
+    assert result.language == "vi" and result == vi
+    assert (tmp_path / "rejected-repair-1.json").exists()
+    assert 'keep "language": "vi"' in prompts[0] and "never return or copy it" in prompts[0]
+
+
+def test_repeated_english_slogan_is_cut_from_the_extra_line():
+    from firefly.content import dedupe_slogans
+
+    w = world()
+    story = fixture_story("mimi", "white", "en", w)
+    slogan = next(c for c in w["characters"] if c["id"] == "mimi")["locales"]["en"]["slogan"]
+    lines = [s for p in story.pages for s in p.segments if s.speaker == "mimi" and slogan in s.text]
+    assert len(lines) == 1
+    extra = next(s for p in story.pages for s in p.segments if s.speaker == "narrator")
+    extra.speaker, extra.text = "mimi", f"{slogan} Maybe I can make a little light here."
+    dedupe_slogans(story, w, ["mimi", "pip"])
+    assert extra.text == "Maybe I can make a little light here."
+    assert sum(slogan in s.text for p in story.pages for s in p.segments if s.speaker == "mimi") == 1

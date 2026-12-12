@@ -417,3 +417,23 @@ def test_spending_ceiling_comes_from_env(monkeypatch):
         monkeypatch.setenv("FIREFLY_MAX_COST_USD", bad)
         with pytest.raises(ValueError):
             load_config("config/submission-lite.json")
+
+
+def test_gateway_500_bursts_back_off_by_config(gateway, monkeypatch, tmp_path):
+    from firefly import providers
+    from firefly.storage import Budget, EventLog
+
+    waits = []
+    monkeypatch.setattr(providers.time, "sleep", waits.append)
+    monkeypatch.setattr(providers.random, "uniform", lambda a, b: 0)
+    request = httpx.Request("POST", GATEWAY + "/responses")
+    replies = [httpx.Response(500, json={"error": {"message": "Database error"}}, request=request)] * 3
+    replies.append(httpx.Response(200, json={"ok": True}, request=request))
+    monkeypatch.setattr(httpx.Client, "request", lambda self, *a, **k: replies.pop(0))
+    monkeypatch.setenv("FIREFLY_MODELS", "config/models/shopaikey.json")
+    config = load_config(ROOT / "config/submission-lite.json")
+    p = providers.HTTPProvider(config, EventLog(tmp_path / "e.jsonl", "t"), Budget(tmp_path / "l.json", 4))
+    response, _ = p.request("POST", GATEWAY + "/responses", step="story_api", reserve=0.01)
+    assert response.status_code == 200 and waits == [5, 10, 20]
+    monkeypatch.setenv("FIREFLY_MODELS", "")
+    assert load_config(ROOT / "config/submission-lite.json").get("retry_base_seconds", 1) == 1  # OpenAI default.

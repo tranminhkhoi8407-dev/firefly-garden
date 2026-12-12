@@ -105,6 +105,8 @@ def checked_story(
                         actor = character(segment.speaker, world)
                         if original.text.strip() == actor["locales"][source.language]["slogan"]:
                             segment.text = actor["locales"][story.language]["slogan"]
+        if not source:
+            dedupe_slogans(story, world, [expected.main_id, expected.supporting_id])
         write_json(folder / f"normalized-{round_no}.json", story.model_dump())
         deterministic = validate_story(story, world, source)
         if (story.language, story.main_id, story.supporting_id, story.species, story.color) != identity:
@@ -236,9 +238,53 @@ def checked_story(
             continue
         instruction = prompt("repair", issues=serialized, world=world, story=story.model_dump())
         if source:
-            instruction += "\nPreserve the original English meaning. SOURCE:\n" + source.model_dump_json()
-        story = provider.generate(instruction, Story, f"repair_{story.language}_{round_no + 1}")
+            instruction += (
+                f"\nReturn the corrected {story.language} translation: keep \"language\": \"{story.language}\" and "
+                f"write every title and segment in {story.language}. The English SOURCE below is only a meaning "
+                "reference; never return or copy it.\nSOURCE:\n" + source.model_dump_json()
+            )
+        repaired = provider.generate(instruction, Story, f"repair_{story.language}_{round_no + 1}")
+        if source and copies_source(repaired, source, story.language):
+            # A repair that answers with the English source would erase the translation. Keep the
+            # previous translation; this round still counts toward the limit.
+            write_json(folder / f"rejected-repair-{round_no + 1}.json", repaired.model_dump())
+            continue
+        story = repaired
     raise AssertionError("unreachable")
+
+
+def dedupe_slogans(story: Story, world: dict, cast_ids: list[str]) -> None:
+    """Each character says the slogan once (English draft). Keep the line that is only the slogan.
+
+    A repair sometimes adds the slogan to another line. Later copies are cut out of that line; a line that
+    held nothing else is removed. Nothing new is written, so the story's events stay the model's own.
+    """
+    for cid in cast_ids:
+        slogan = character(cid, world)["locales"][story.language]["slogan"]
+        lines = [(p, s) for p in story.pages for s in p.segments if s.speaker == cid and slogan in s.text]
+        if len(lines) < 2:
+            continue
+        keep = next(((p, s) for p, s in lines if s.text.strip() == slogan), lines[0])
+        for page, segment in lines:
+            if segment is keep[1]:
+                continue
+            rest = re.sub(r"\s{2,}", " ", segment.text.replace(slogan, " ")).strip(" ,;")
+            if any(ch.isalnum() for ch in rest):
+                segment.text = rest[0].upper() + rest[1:]
+            elif len(page.segments) > 1:
+                page.segments.remove(segment)
+            else:
+                segment.text = slogan  # A page keeps at least one segment; validation reports the repeat.
+
+
+def copies_source(candidate: Story, source: Story, language: str) -> bool:
+    """True when a translation repair came back in the source language instead of the target."""
+    if candidate.language != language:
+        return True
+    original = {s.id: s.text.strip() for p in source.pages for s in p.segments}
+    texts = [(s.id, s.text.strip()) for p in candidate.pages for s in p.segments]
+    copied = sum(1 for sid, text in texts if text and original.get(sid) == text)
+    return bool(texts) and copied / len(texts) > 0.5
 
 
 def make_story(

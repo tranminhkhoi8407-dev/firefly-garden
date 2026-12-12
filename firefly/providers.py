@@ -102,7 +102,10 @@ class HTTPProvider:
                         f"{step}: transient API failures exhausted {attempt + 1} attempts"
                         + (f" (last HTTP {status})" if status else "")
                     ) from None
-                wait = min(8, 2**attempt)
+                # Exponential back-off; a flaky gateway can lengthen it by config (retry_base_seconds,
+                # max_retry_wait_seconds) without code changes.
+                base = self.config.get("retry_base_seconds", 1)
+                wait = min(self.config.get("max_retry_wait_seconds", 8), base * 2**attempt)
                 if status == 429:  # Honour the gateway's Retry-After, otherwise back off longer.
                     try:
                         wait = min(30.0, float(exc.response.headers.get("retry-after", "")))
