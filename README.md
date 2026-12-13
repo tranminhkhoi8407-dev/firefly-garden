@@ -56,6 +56,7 @@ python -m firefly evaluate                                # Part A accuracy on d
 python -m firefly run data/photos --config config/submission-scenes.json   # also draw a 2.5D scene per page (main + supporting friend)
 python scripts/add_scenes.py outputs/live/<book> --dry-run  # add those scenes to a finished book; prints the image cost first
 python -m pytest -q                                       # offline tests with fake providers
+python scripts/verify_samples.py                          # check the packaged sample books and decode every clip, no paid request
 ```
 
 ## Web app (optional)

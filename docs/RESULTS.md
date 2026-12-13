@@ -10,6 +10,7 @@ Latest verification: **2026-12-13, Asia/Bangkok**. Environment: Windows x64, Pyt
 | Python static checks | Passed | `ruff check .` |
 | TypeScript + production build | Passed | `npm run lint`, `npm run build` |
 | Node tests | **6 passed** | `npm test` |
+| Packaged samples | The three sample books meet every story rule in all four languages (EN 26–40 words/page); 468 clips decoded, all with word timings | `python scripts/verify_samples.py` → [sample-check.json](sample-check.json) |
 | Key check (free) | Key accepted; all configured models listed by the gateway | `python -m firefly doctor --check-key` |
 
 ## Part A: scan (live, 10 labeled photos)

@@ -1,29 +1,115 @@
 {
   "passed": true,
-  "evidence": "Authored sample books; voice providers reported from the decoded manifests",
-  "books": 5,
-  "friends": [
-    "bobo",
-    "lulu",
-    "mimi",
-    "nori",
-    "tilo"
+  "brief_sample_books": [
+    {
+      "book": "cat-orange-9faf561ee4-live",
+      "species_color": "cat/orange",
+      "main": "nori",
+      "supporting": "mimi",
+      "areas": [
+        "brook_bridge",
+        "lantern_tree",
+        "leaf_gate"
+      ],
+      "english_words_per_page": [
+        28,
+        40
+      ],
+      "audio_clips": 32
+    },
+    {
+      "book": "dog-brown-746a342ce5-live",
+      "species_color": "dog/brown",
+      "main": "bobo",
+      "supporting": "lulu",
+      "areas": [
+        "flower_meadow",
+        "lantern_tree",
+        "leaf_gate"
+      ],
+      "english_words_per_page": [
+        30,
+        38
+      ],
+      "audio_clips": 32
+    },
+    {
+      "book": "rabbit-white-7183966ba3-live",
+      "species_color": "rabbit/white",
+      "main": "mimi",
+      "supporting": "tilo",
+      "areas": [
+        "lantern_tree",
+        "leaf_gate",
+        "windy_hill"
+      ],
+      "english_words_per_page": [
+        26,
+        38
+      ],
+      "audio_clips": 32
+    }
   ],
-  "story_json_files": 20,
-  "audio_files_decoded": 160,
-  "audio_seconds": 1357.19,
-  "audio_files_by_provider": {
-    "espeak_fixture": 160
-  },
   "english_words_per_page": {
-    "min": 17,
-    "max": 24
+    "min": 26,
+    "max": 40
   },
-  "measured_word_coverage": {
-    "min": 0.8333,
-    "mean": 0.9641
+  "showcase_books": [
+    {
+      "book": "live/photo-faithful-2_5d",
+      "mode": "live",
+      "pages": 8,
+      "audio_clips": 32,
+      "note": "showcase: files and audio checked, not the brief's eight-page story rules"
+    },
+    {
+      "book": "demo/cat-orange-9faf561ee4-demo",
+      "mode": "demo",
+      "pages": 11,
+      "audio_clips": 44,
+      "note": "showcase: files and audio checked, not the brief's eight-page story rules"
+    },
+    {
+      "book": "demo/dog-brown-746a342ce5-demo",
+      "mode": "demo",
+      "pages": 11,
+      "audio_clips": 44,
+      "note": "showcase: files and audio checked, not the brief's eight-page story rules"
+    },
+    {
+      "book": "demo/duck-yellow-122055ec91-demo",
+      "mode": "demo",
+      "pages": 11,
+      "audio_clips": 44,
+      "note": "showcase: files and audio checked, not the brief's eight-page story rules"
+    },
+    {
+      "book": "demo/festival-all-stars-demo",
+      "mode": "demo",
+      "pages": 30,
+      "audio_clips": 120,
+      "note": "showcase: files and audio checked, not the brief's eight-page story rules"
+    },
+    {
+      "book": "demo/rabbit-white-7183966ba3-demo",
+      "mode": "demo",
+      "pages": 11,
+      "audio_clips": 44,
+      "note": "showcase: files and audio checked, not the brief's eight-page story rules"
+    },
+    {
+      "book": "demo/turtle-brown-f96488ed3e-demo",
+      "mode": "demo",
+      "pages": 11,
+      "audio_clips": 44,
+      "note": "showcase: files and audio checked, not the brief's eight-page story rules"
+    }
+  ],
+  "audio_files_decoded": 468,
+  "audio_seconds": 6671.23,
+  "timed_words": 14614,
+  "audio_files_by_provider": {
+    "edge_tts": 468
   },
-  "pages_below_80_percent_alignment": [],
-  "alignment_note": "Complete recordings retained; only measured matched words highlighted. ASR is not a human pronunciation assessment.",
   "verification_paid_calls": 0
 }
