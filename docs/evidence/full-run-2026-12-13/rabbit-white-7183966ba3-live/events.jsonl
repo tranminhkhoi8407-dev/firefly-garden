@@ -1,0 +1,58 @@
+{"at": "2026-12-13T07:00:39.456372+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-13T07:00:39.469880+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:00:44.218413+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:00:44.219409+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "end", "duration_seconds": 4.75, "attempt": 1}
+{"at": "2026-12-13T07:00:44.229321+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "end", "duration_seconds": 4.781}
+{"at": "2026-12-13T07:00:44.230515+00:00", "photo": "rabbit-white.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-13T07:00:44.244976+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:00:50.712915+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:00:50.712915+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 6.468, "attempt": 1}
+{"at": "2026-12-13T07:00:50.724466+00:00", "photo": "rabbit-white.jpg", "step": "appearance", "event": "end", "duration_seconds": 6.484}
+{"at": "2026-12-13T07:00:50.728558+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-13T07:00:50.737274+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:01:13.717345+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:01:13.718769+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 22.984, "attempt": 1}
+{"at": "2026-12-13T07:01:14.400093+00:00", "photo": "rabbit-white.jpg", "step": "painted", "event": "ready"}
+{"at": "2026-12-13T07:01:14.414136+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:01:38.745701+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:01:38.745701+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 24.329, "attempt": 1}
+{"at": "2026-12-13T07:01:39.605571+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:01:47.295776+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:01:47.295776+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "end", "duration_seconds": 7.687, "attempt": 1}
+{"at": "2026-12-13T07:01:47.319393+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "end", "duration_seconds": 56.594}
+{"at": "2026-12-13T07:01:47.515705+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-13T07:01:47.531770+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:01:54.320309+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:01:54.320309+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "end", "duration_seconds": 6.782, "attempt": 1}
+{"at": "2026-12-13T07:01:54.337259+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:05.023893+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:05.023893+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "end", "duration_seconds": 10.688, "attempt": 1}
+{"at": "2026-12-13T07:02:05.045749+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:14.362711+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:14.362711+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 9.313, "attempt": 1}
+{"at": "2026-12-13T07:02:14.382580+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_3", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:17.814450+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_3", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:17.814450+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_3", "event": "end", "duration_seconds": 3.438, "attempt": 1}
+{"at": "2026-12-13T07:02:17.834382+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_4", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:20.936391+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_4", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:20.936391+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_4", "event": "end", "duration_seconds": 3.11, "attempt": 1}
+{"at": "2026-12-13T07:02:20.952129+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_5", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:23.722299+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_5", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:23.723378+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_5", "event": "end", "duration_seconds": 2.766, "attempt": 1}
+{"at": "2026-12-13T07:02:23.739118+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_6", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:26.466196+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_6", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:26.466196+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_6", "event": "end", "duration_seconds": 2.734, "attempt": 1}
+{"at": "2026-12-13T07:02:26.488668+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:38.346017+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:38.346017+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 11.859, "attempt": 1}
+{"at": "2026-12-13T07:02:38.360139+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2_page_3", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:40.701151+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2_page_3", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:40.701151+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2_page_3", "event": "end", "duration_seconds": 2.343, "attempt": 1}
+{"at": "2026-12-13T07:02:40.727272+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2_page_5", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:42.758822+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2_page_5", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:42.758822+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_2_page_5", "event": "end", "duration_seconds": 2.047, "attempt": 1}
+{"at": "2026-12-13T07:02:42.779622+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:51.568441+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:51.568441+00:00", "photo": "rabbit-white.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 8.782, "attempt": 1}
+{"at": "2026-12-13T07:02:51.578484+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "error", "duration_seconds": 64.078, "error_type": "ValueError"}
+{"at": "2026-12-13T07:02:51.578484+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "photo_failed", "error_type": "ValueError"}

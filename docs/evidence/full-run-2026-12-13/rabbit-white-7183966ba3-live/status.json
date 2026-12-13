@@ -1,0 +1,26 @@
+{
+  "id": "rabbit-white-7183966ba3-live",
+  "mode": "live",
+  "input_name": "rabbit-white.jpg",
+  "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+  "status": "failed",
+  "step": "story",
+  "started_at": "2026-12-13T07:00:39.441349+00:00",
+  "error": "en quality checks failed after 2 repair rounds; see en/result.json",
+  "error_type": "ValueError",
+  "problem": {
+    "step": "story",
+    "retry_helps": true,
+    "code": "story_rules",
+    "language": "en",
+    "issues": [
+      {
+        "code": "word_limit",
+        "page": 3,
+        "words": 46,
+        "max": 40
+      }
+    ]
+  },
+  "finished_at": "2026-12-13T07:02:51.578484+00:00"
+}

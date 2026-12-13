@@ -1,0 +1,212 @@
+{"at": "2026-12-13T07:02:51.602969+00:00", "photo": "cat-orange.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-13T07:02:51.637109+00:00", "photo": "cat-orange.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:02:57.240395+00:00", "photo": "cat-orange.jpg", "step": "scan_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:02:57.240395+00:00", "photo": "cat-orange.jpg", "step": "scan_api", "event": "end", "duration_seconds": 5.594, "attempt": 1}
+{"at": "2026-12-13T07:02:57.250029+00:00", "photo": "cat-orange.jpg", "step": "scan", "event": "end", "duration_seconds": 5.64}
+{"at": "2026-12-13T07:02:57.256099+00:00", "photo": "cat-orange.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-13T07:02:57.288072+00:00", "photo": "cat-orange.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:03:02.802592+00:00", "photo": "cat-orange.jpg", "step": "appearance_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:03:02.802592+00:00", "photo": "cat-orange.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 5.516, "attempt": 1}
+{"at": "2026-12-13T07:03:02.817693+00:00", "photo": "cat-orange.jpg", "step": "appearance", "event": "end", "duration_seconds": 5.563}
+{"at": "2026-12-13T07:03:02.817693+00:00", "photo": "cat-orange.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-13T07:03:02.832394+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:03:25.854849+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:03:25.854849+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "end", "duration_seconds": 23.032, "attempt": 1}
+{"at": "2026-12-13T07:03:26.612569+00:00", "photo": "cat-orange.jpg", "step": "painted", "event": "ready"}
+{"at": "2026-12-13T07:03:26.630261+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:03:48.923381+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:03:48.923381+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "end", "duration_seconds": 22.297, "attempt": 1}
+{"at": "2026-12-13T07:03:49.687413+00:00", "photo": "cat-orange.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:04:00.343699+00:00", "photo": "cat-orange.jpg", "step": "character_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:04:00.343699+00:00", "photo": "cat-orange.jpg", "step": "character_identity", "event": "end", "duration_seconds": 10.657, "attempt": 1}
+{"at": "2026-12-13T07:04:00.361151+00:00", "photo": "cat-orange.jpg", "step": "character", "event": "end", "duration_seconds": 57.562}
+{"at": "2026-12-13T07:04:00.551387+00:00", "photo": "cat-orange.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-13T07:04:00.554627+00:00", "photo": "cat-orange.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:04:10.127332+00:00", "photo": "cat-orange.jpg", "step": "outline_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:04:10.127332+00:00", "photo": "cat-orange.jpg", "step": "outline_api", "event": "end", "duration_seconds": 9.578, "attempt": 1}
+{"at": "2026-12-13T07:04:10.140290+00:00", "photo": "cat-orange.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:04:25.528833+00:00", "photo": "cat-orange.jpg", "step": "story_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:04:25.528833+00:00", "photo": "cat-orange.jpg", "step": "story_api", "event": "end", "duration_seconds": 15.391, "attempt": 1}
+{"at": "2026-12-13T07:04:25.550403+00:00", "photo": "cat-orange.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:04:38.494641+00:00", "photo": "cat-orange.jpg", "step": "review_en_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:04:38.495638+00:00", "photo": "cat-orange.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 12.953, "attempt": 1}
+{"at": "2026-12-13T07:04:38.508712+00:00", "photo": "cat-orange.jpg", "step": "repair_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:04:47.743803+00:00", "photo": "cat-orange.jpg", "step": "repair_en_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:04:47.743803+00:00", "photo": "cat-orange.jpg", "step": "repair_en_1", "event": "end", "duration_seconds": 9.235, "attempt": 1}
+{"at": "2026-12-13T07:04:47.769949+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:04:50.741862+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "http", "status": 429, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:04:50.741862+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "error_detail", "status": 429, "message": "Yêu cầu vượt quá giới hạn tần suất, vui lòng thử lại sau. / Rate limit exceeded, please try again later. Nếu vẫn lỗi, có thể thêm gói khác đang có model gpt-5.1 vào key: Cheap API S2 (x3), OpenAI Medium (x3) (Tài khoản > API Key). / If it keeps failing, add another group that has gpt-5.1 to your key"}
+{"at": "2026-12-13T07:04:50.751736+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "error", "duration_seconds": 2.985, "error_type": "HTTPStatusError", "attempt": 1}
+{"at": "2026-12-13T07:04:50.751736+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "retry", "attempt": 1, "outcome": "refused_not_billed"}
+{"at": "2026-12-13T07:04:55.831821+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "start", "attempt": 2}
+{"at": "2026-12-13T07:04:58.991036+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "http", "status": 429, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:04:58.991036+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "error_detail", "status": 429, "message": "Yêu cầu vượt quá giới hạn tần suất, vui lòng thử lại sau. / Rate limit exceeded, please try again later. Nếu vẫn lỗi, có thể thêm gói khác đang có model gpt-5.1 vào key: Cheap API S2 (x3), OpenAI Medium (x3) (Tài khoản > API Key). / If it keeps failing, add another group that has gpt-5.1 to your key"}
+{"at": "2026-12-13T07:04:59.000973+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "error", "duration_seconds": 3.172, "error_type": "HTTPStatusError", "attempt": 2}
+{"at": "2026-12-13T07:04:59.000973+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "retry", "attempt": 2, "outcome": "refused_not_billed"}
+{"at": "2026-12-13T07:05:09.273558+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "start", "attempt": 3}
+{"at": "2026-12-13T07:05:20.505238+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:20.505238+00:00", "photo": "cat-orange.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 11.234, "attempt": 3}
+{"at": "2026-12-13T07:05:20.533104+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_3", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:05:22.382325+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_3", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:22.382325+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_3", "event": "end", "duration_seconds": 1.859, "attempt": 1}
+{"at": "2026-12-13T07:05:22.405050+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_4", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:05:25.251876+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_4", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:25.251876+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_4", "event": "end", "duration_seconds": 2.859, "attempt": 1}
+{"at": "2026-12-13T07:05:25.272244+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:05:28.333717+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "http", "status": 429, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:28.333717+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "error_detail", "status": 429, "message": "Yêu cầu vượt quá giới hạn tần suất, vui lòng thử lại sau. / Rate limit exceeded, please try again later. Nếu vẫn lỗi, có thể thêm gói khác đang có model gpt-5.1 vào key: Cheap API S2 (x3), OpenAI Medium (x3) (Tài khoản > API Key). / If it keeps failing, add another group that has gpt-5.1 to your key"}
+{"at": "2026-12-13T07:05:28.341649+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "error", "duration_seconds": 3.063, "error_type": "HTTPStatusError", "attempt": 1}
+{"at": "2026-12-13T07:05:28.341649+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "retry", "attempt": 1, "outcome": "refused_not_billed"}
+{"at": "2026-12-13T07:05:33.473196+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "start", "attempt": 2}
+{"at": "2026-12-13T07:05:37.029551+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:37.030551+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_5", "event": "end", "duration_seconds": 3.547, "attempt": 2}
+{"at": "2026-12-13T07:05:37.050616+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_6", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:05:39.810657+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_6", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:39.810657+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_6", "event": "end", "duration_seconds": 2.75, "attempt": 1}
+{"at": "2026-12-13T07:05:39.830635+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_7", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:05:42.986967+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_7", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:42.986967+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_7", "event": "end", "duration_seconds": 3.156, "attempt": 1}
+{"at": "2026-12-13T07:05:43.005266+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_8", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:05:45.366060+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_8", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:45.366581+00:00", "photo": "cat-orange.jpg", "step": "repair_en_2_page_8", "event": "end", "duration_seconds": 2.36, "attempt": 1}
+{"at": "2026-12-13T07:05:45.384793+00:00", "photo": "cat-orange.jpg", "step": "review_en_2", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:05:55.958905+00:00", "photo": "cat-orange.jpg", "step": "review_en_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:05:55.958905+00:00", "photo": "cat-orange.jpg", "step": "review_en_2", "event": "end", "duration_seconds": 10.579, "attempt": 1}
+{"at": "2026-12-13T07:05:55.977787+00:00", "photo": "cat-orange.jpg", "step": "story", "event": "end", "duration_seconds": 115.437}
+{"at": "2026-12-13T07:05:55.978792+00:00", "photo": "cat-orange.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-13T07:05:55.990389+00:00", "photo": "cat-orange.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:06:03.408890+00:00", "photo": "cat-orange.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:06:03.409893+00:00", "photo": "cat-orange.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 7.422, "attempt": 1}
+{"at": "2026-12-13T07:06:03.428896+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_0", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:06:14.416732+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:06:14.416732+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_0", "event": "end", "duration_seconds": 11.0, "attempt": 1}
+{"at": "2026-12-13T07:06:14.449054+00:00", "photo": "cat-orange.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:06:23.425935+00:00", "photo": "cat-orange.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:06:23.425935+00:00", "photo": "cat-orange.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 8.968, "attempt": 1}
+{"at": "2026-12-13T07:06:23.455731+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:06:29.550910+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:06:29.550910+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 6.093, "attempt": 1}
+{"at": "2026-12-13T07:06:29.573026+00:00", "photo": "cat-orange.jpg", "step": "repair_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:06:36.214495+00:00", "photo": "cat-orange.jpg", "step": "repair_fr-FR_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:06:36.214495+00:00", "photo": "cat-orange.jpg", "step": "repair_fr-FR_2", "event": "end", "duration_seconds": 6.64, "attempt": 1}
+{"at": "2026-12-13T07:06:36.237762+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:06:46.433368+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:06:46.433368+00:00", "photo": "cat-orange.jpg", "step": "review_fr-FR_2", "event": "end", "duration_seconds": 10.203, "attempt": 1}
+{"at": "2026-12-13T07:06:46.453144+00:00", "photo": "cat-orange.jpg", "step": "back_translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:06:57.224016+00:00", "photo": "cat-orange.jpg", "step": "back_translate_fr-FR", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:06:57.224016+00:00", "photo": "cat-orange.jpg", "step": "back_translate_fr-FR", "event": "end", "duration_seconds": 10.781, "attempt": 1}
+{"at": "2026-12-13T07:06:57.238418+00:00", "photo": "cat-orange.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 61.266}
+{"at": "2026-12-13T07:06:57.240483+00:00", "photo": "cat-orange.jpg", "step": "translate_es-ES", "event": "start"}
+{"at": "2026-12-13T07:06:57.244086+00:00", "photo": "cat-orange.jpg", "step": "translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:07:05.574152+00:00", "photo": "cat-orange.jpg", "step": "translate_es-ES", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:07:05.574152+00:00", "photo": "cat-orange.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 8.329, "attempt": 1}
+{"at": "2026-12-13T07:07:05.608697+00:00", "photo": "cat-orange.jpg", "step": "review_es-ES_0", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:07:10.535909+00:00", "photo": "cat-orange.jpg", "step": "review_es-ES_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:07:10.535909+00:00", "photo": "cat-orange.jpg", "step": "review_es-ES_0", "event": "end", "duration_seconds": 4.937, "attempt": 1}
+{"at": "2026-12-13T07:07:10.550597+00:00", "photo": "cat-orange.jpg", "step": "repair_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:07:17.697794+00:00", "photo": "cat-orange.jpg", "step": "repair_es-ES_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:07:17.697794+00:00", "photo": "cat-orange.jpg", "step": "repair_es-ES_1", "event": "end", "duration_seconds": 7.141, "attempt": 1}
+{"at": "2026-12-13T07:07:17.719629+00:00", "photo": "cat-orange.jpg", "step": "review_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:07:24.319358+00:00", "photo": "cat-orange.jpg", "step": "review_es-ES_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:07:24.320365+00:00", "photo": "cat-orange.jpg", "step": "review_es-ES_1", "event": "end", "duration_seconds": 6.61, "attempt": 1}
+{"at": "2026-12-13T07:07:24.339329+00:00", "photo": "cat-orange.jpg", "step": "back_translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:07:34.668078+00:00", "photo": "cat-orange.jpg", "step": "back_translate_es-ES", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:07:34.672353+00:00", "photo": "cat-orange.jpg", "step": "back_translate_es-ES", "event": "end", "duration_seconds": 10.344, "attempt": 1}
+{"at": "2026-12-13T07:07:34.685528+00:00", "photo": "cat-orange.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 37.438}
+{"at": "2026-12-13T07:07:34.687692+00:00", "photo": "cat-orange.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-13T07:07:34.698934+00:00", "photo": "cat-orange.jpg", "step": "translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:07:43.427296+00:00", "photo": "cat-orange.jpg", "step": "translate_vi", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:07:43.427296+00:00", "photo": "cat-orange.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 8.734, "attempt": 1}
+{"at": "2026-12-13T07:07:43.449209+00:00", "photo": "cat-orange.jpg", "step": "review_vi_0", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:07:59.125209+00:00", "photo": "cat-orange.jpg", "step": "review_vi_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:07:59.125209+00:00", "photo": "cat-orange.jpg", "step": "review_vi_0", "event": "end", "duration_seconds": 15.687, "attempt": 1}
+{"at": "2026-12-13T07:07:59.159568+00:00", "photo": "cat-orange.jpg", "step": "repair_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:08:06.997971+00:00", "photo": "cat-orange.jpg", "step": "repair_vi_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:08:06.997971+00:00", "photo": "cat-orange.jpg", "step": "repair_vi_1", "event": "end", "duration_seconds": 7.844, "attempt": 1}
+{"at": "2026-12-13T07:08:07.021469+00:00", "photo": "cat-orange.jpg", "step": "review_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:08:15.717623+00:00", "photo": "cat-orange.jpg", "step": "review_vi_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:08:15.717623+00:00", "photo": "cat-orange.jpg", "step": "review_vi_1", "event": "end", "duration_seconds": 8.703, "attempt": 1}
+{"at": "2026-12-13T07:08:15.735578+00:00", "photo": "cat-orange.jpg", "step": "repair_vi_2", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:08:23.524810+00:00", "photo": "cat-orange.jpg", "step": "repair_vi_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:08:23.524810+00:00", "photo": "cat-orange.jpg", "step": "repair_vi_2", "event": "end", "duration_seconds": 7.797, "attempt": 1}
+{"at": "2026-12-13T07:08:23.547629+00:00", "photo": "cat-orange.jpg", "step": "review_vi_2", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:08:33.371857+00:00", "photo": "cat-orange.jpg", "step": "review_vi_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:08:33.371857+00:00", "photo": "cat-orange.jpg", "step": "review_vi_2", "event": "end", "duration_seconds": 9.828, "attempt": 1}
+{"at": "2026-12-13T07:08:33.397576+00:00", "photo": "cat-orange.jpg", "step": "back_translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:08:44.562954+00:00", "photo": "cat-orange.jpg", "step": "back_translate_vi", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:08:44.570242+00:00", "photo": "cat-orange.jpg", "step": "back_translate_vi", "event": "end", "duration_seconds": 11.172, "attempt": 1}
+{"at": "2026-12-13T07:08:44.584983+00:00", "photo": "cat-orange.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 69.906}
+{"at": "2026-12-13T07:08:44.589654+00:00", "photo": "cat-orange.jpg", "step": "animation", "event": "start"}
+{"at": "2026-12-13T07:08:44.600197+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:09:16.004701+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:09:16.004701+00:00", "photo": "cat-orange.jpg", "step": "image_api", "event": "end", "duration_seconds": 31.407, "attempt": 1}
+{"at": "2026-12-13T07:09:17.212104+00:00", "photo": "cat-orange.jpg", "step": "sprite_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-13T07:09:25.071188+00:00", "photo": "cat-orange.jpg", "step": "sprite_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-13T07:09:25.072380+00:00", "photo": "cat-orange.jpg", "step": "sprite_identity", "event": "end", "duration_seconds": 7.859, "attempt": 1}
+{"at": "2026-12-13T07:09:25.313793+00:00", "photo": "cat-orange.jpg", "step": "animation", "event": "end", "duration_seconds": 40.734}
+{"at": "2026-12-13T07:09:25.322923+00:00", "photo": "cat-orange.jpg", "step": "audio", "event": "start"}
+{"at": "2026-12-13T07:09:25.705615+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 205}
+{"at": "2026-12-13T07:09:27.957927+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.25, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 205}
+{"at": "2026-12-13T07:09:27.970256+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 201}
+{"at": "2026-12-13T07:09:34.167460+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.188, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 201}
+{"at": "2026-12-13T07:09:34.177567+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 169}
+{"at": "2026-12-13T07:09:37.350659+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.171, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 169}
+{"at": "2026-12-13T07:09:37.360110+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 181}
+{"at": "2026-12-13T07:09:43.902962+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.531, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 181}
+{"at": "2026-12-13T07:09:43.911517+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 160}
+{"at": "2026-12-13T07:09:46.419607+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.516, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 160}
+{"at": "2026-12-13T07:09:46.427112+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 27}
+{"at": "2026-12-13T07:09:47.282149+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.859, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 27}
+{"at": "2026-12-13T07:09:47.293793+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AndrewNeural", "language": "en", "characters": 20}
+{"at": "2026-12-13T07:09:47.880001+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.578, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AndrewNeural", "language": "en", "characters": 20}
+{"at": "2026-12-13T07:09:47.887570+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 137}
+{"at": "2026-12-13T07:09:49.185469+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.297, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 137}
+{"at": "2026-12-13T07:09:49.194349+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 162}
+{"at": "2026-12-13T07:09:50.481596+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.297, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 162}
+{"at": "2026-12-13T07:09:50.491610+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 159}
+{"at": "2026-12-13T07:09:52.160448+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.672, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 159}
+{"at": "2026-12-13T07:09:52.170358+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 201}
+{"at": "2026-12-13T07:10:03.540211+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.359, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 201}
+{"at": "2026-12-13T07:10:03.540211+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:10:06.541859+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 201}
+{"at": "2026-12-13T07:10:18.094149+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.546, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 201}
+{"at": "2026-12-13T07:10:18.094149+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:10:28.094451+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 201}
+{"at": "2026-12-13T07:10:52.704995+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 24.61, "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 201}
+{"at": "2026-12-13T07:10:52.714767+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:11:04.147461+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.438, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:11:04.147461+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:11:07.148647+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:11:18.186142+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.031, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:11:18.186142+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:11:28.185827+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:11:39.115129+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 10.922, "error_type": "ConnectionClosedBeforeAudio", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:11:39.115129+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 3, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:12:09.112427+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:12:20.413423+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.312, "error_type": "ConnectionClosedBeforeAudio", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:12:20.413423+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 4, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:13:20.406166+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 5, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:13:31.670456+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.266, "error_type": "ConnectionClosedBeforeAudio", "attempt": 5, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:13:31.671455+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 5, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:15:01.662972+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 6, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:15:21.923964+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "end", "duration_seconds": 20.265, "attempt": 6, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 168}
+{"at": "2026-12-13T07:15:21.931191+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:15:33.284679+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.36, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:15:33.285208+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:15:36.285671+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:15:47.287695+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.0, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:15:47.287695+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:15:57.287803+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:16:08.440344+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.156, "error_type": "ConnectionClosedBeforeAudio", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:16:08.440344+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 3, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:16:38.438464+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:16:49.562496+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.125, "error_type": "ConnectionClosedBeforeAudio", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:16:49.562496+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 4, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:17:49.558517+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 5, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:18:00.695736+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.141, "error_type": "ConnectionClosedBeforeAudio", "attempt": 5, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:18:00.695736+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 5, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:19:30.689049+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "start", "attempt": 6, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:19:42.199034+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.515, "error_type": "ConnectionClosedBeforeAudio", "attempt": 6, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 151}
+{"at": "2026-12-13T07:19:42.199034+00:00", "photo": "cat-orange.jpg", "step": "tts_api", "event": "retry", "attempt": 6, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-13T07:19:42.206782+00:00", "photo": "cat-orange.jpg", "step": "audio", "event": "error", "duration_seconds": 616.953, "error_type": "ProviderError"}
+{"at": "2026-12-13T07:19:42.206782+00:00", "photo": "cat-orange.jpg", "step": "audio", "event": "photo_failed", "error_type": "ProviderError"}

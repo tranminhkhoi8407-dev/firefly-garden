@@ -1,0 +1,66 @@
+{
+  "mode": "live",
+  "finished_at": "2026-12-13T07:35:21.080738+00:00",
+  "photos": [
+    {
+      "id": "rabbit-white-7183966ba3-live",
+      "mode": "live",
+      "input_name": "rabbit-white.jpg",
+      "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+      "status": "failed",
+      "step": "story",
+      "started_at": "2026-12-13T07:00:39.441349+00:00",
+      "error": "en quality checks failed after 2 repair rounds; see en/result.json",
+      "error_type": "ValueError",
+      "problem": {
+        "step": "story",
+        "retry_helps": true,
+        "code": "story_rules",
+        "language": "en",
+        "issues": [
+          {
+            "code": "word_limit",
+            "page": 3,
+            "words": 46,
+            "max": 40
+          }
+        ]
+      },
+      "finished_at": "2026-12-13T07:02:51.578484+00:00"
+    },
+    {
+      "id": "cat-orange-9faf561ee4-live",
+      "mode": "live",
+      "input_name": "cat-orange.jpg",
+      "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
+      "status": "failed",
+      "step": "audio",
+      "started_at": "2026-12-13T07:02:51.589474+00:00",
+      "error": "tts_api: edge voice failed after 6 attempts (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o)",
+      "error_type": "ProviderError",
+      "problem": {
+        "step": "audio",
+        "retry_helps": true,
+        "code": "voice_service"
+      },
+      "finished_at": "2026-12-13T07:19:42.206782+00:00"
+    },
+    {
+      "id": "dog-brown-746a342ce5-live",
+      "mode": "live",
+      "input_name": "dog-brown.jpg",
+      "input_sha256": "746a342ce5d95168ba353cc0ad0fc19eb6de130216fe5cbf39dc27c6c08750c5",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-13T07:19:42.212956+00:00",
+      "finished_at": "2026-12-13T07:35:21.080738+00:00",
+      "bonus_failures": {
+        "translation_review_fr-FR": "unresolved_review_findings"
+      }
+    }
+  ],
+  "completed": 1,
+  "failed": 2,
+  "unknown": 0,
+  "interrupted": 0
+}

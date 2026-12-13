@@ -1,0 +1,13 @@
+{
+  "id": "dog-brown-746a342ce5-live",
+  "mode": "live",
+  "input_name": "dog-brown.jpg",
+  "input_sha256": "746a342ce5d95168ba353cc0ad0fc19eb6de130216fe5cbf39dc27c6c08750c5",
+  "status": "complete",
+  "step": "complete",
+  "started_at": "2026-12-13T07:19:42.212956+00:00",
+  "finished_at": "2026-12-13T07:35:21.080738+00:00",
+  "bonus_failures": {
+    "translation_review_fr-FR": "unresolved_review_findings"
+  }
+}
