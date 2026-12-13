@@ -440,9 +440,6 @@ export default function Home(p: Props) {
   const inspectedMeta = inspectedFriend
     ? friendMeta(inspectedFriend.id, p.locale)
     : null;
-  const inspectedReady = inspectedFriend
-    ? !p.demo || p.demoReady?.includes(inspectedFriend.id)
-    : false;
   const safeLocale = (
     p.locale in FRIEND_GREETINGS.mimi ? p.locale : "vi"
   ) as LocaleCode;
@@ -617,15 +614,6 @@ export default function Home(p: Props) {
                 <ArrowRight size={18} />
               </button>
             </div>
-            <p className="friend-spotlight-note">
-              <span>
-                {inspectedReady ? ui.gardenReadyDemo : ui.gardenUnavailableDemo}{" "}
-                · {ui.gardenGreetingNotice}
-              </span>
-              <a href="/voice-studio.html" className="spotlight-studio-link">
-                {ui.gardenStudioVoiceLink}
-              </a>
-            </p>
           </aside>
         )}
       </div>

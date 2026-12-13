@@ -38,8 +38,6 @@ export type TranslationBundle = {
   gardenPlayGreeting: string;
   gardenStopGreeting: string;
   gardenOpenStory: string;
-  gardenGreetingNotice: string;
-  gardenStudioVoiceLink: string;
   gardenReadyDemo: string;
   gardenUnavailableDemo: string;
   gardenReadyLive: string;
@@ -308,8 +306,6 @@ const VI: TranslationBundle = {
   gardenPlayGreeting: "Nghe bạn chào",
   gardenStopGreeting: "Dừng lời chào",
   gardenOpenStory: "Xem & nghe truyện",
-  gardenGreetingNotice: "Lời chào riêng · Giọng kể bản ngữ",
-  gardenStudioVoiceLink: "Nghe thử giọng các bạn nhỏ",
   gardenReadyDemo: "Truyện tương tác 4 ngôn ngữ",
   gardenUnavailableDemo: "Truyện tương tác đang sẵn sàng",
   gardenReadyLive: "Tạo truyện theo ảnh đã chọn",
@@ -608,8 +604,6 @@ const EN: TranslationBundle = {
   gardenPlayGreeting: "Hear greeting",
   gardenStopGreeting: "Stop greeting",
   gardenOpenStory: "Watch & Listen",
-  gardenGreetingNotice: "Personal character greeting · Native voice",
-  gardenStudioVoiceLink: "Try character voices",
   gardenReadyDemo: "Interactive 4-language story",
   gardenUnavailableDemo: "Storybook ready",
   gardenReadyLive: "Create story from selected photo",
@@ -909,8 +903,6 @@ const FR: TranslationBundle = {
   gardenPlayGreeting: "Écouter bonjour",
   gardenStopGreeting: "Arrêter",
   gardenOpenStory: "Regarder & Écouter",
-  gardenGreetingNotice: "Salut personnel · Voix française naturelle",
-  gardenStudioVoiceLink: "Essayer les voix des amis",
   gardenReadyDemo: "Conte interactif en 4 langues",
   sparkLabel: (count) => `${count} XP`,
   shelfBack: "Retour au jardin",
@@ -1083,8 +1075,6 @@ const ES: TranslationBundle = {
   gardenPlayGreeting: "Oír saludo",
   gardenStopGreeting: "Detener",
   gardenOpenStory: "Ver y Escuchar",
-  gardenGreetingNotice: "Saludo personal · Voz española natural",
-  gardenStudioVoiceLink: "Probar voces de los amigos",
   gardenReadyDemo: "Cuento interactivo en 4 idiomas",
   sparkLabel: (count) => `${count} XP`,
   shelfBack: "Volver al jardín",
