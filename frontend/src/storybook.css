@@ -1,9 +1,20 @@
-/* The painted setting spans the viewport. The five touch targets share one centered stage. */
-.firefly-shell.view-home {
+/* Let the active page and its theme reach the bottom of short viewports. */
+.firefly-shell {
   min-height: 100svh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
 }
+.firefly-shell > #main-content {
+  flex: 1;
+}
+:root:has(.firefly-shell.bedtime-shell) {
+  --paper: #121c2a;
+  background: var(--paper);
+  color-scheme: dark;
+}
+
+/* The painted setting spans the viewport. The five touch targets share one centered stage. */
 .view-home #main-content,
 .view-home .garden-home {
   display: flex;
@@ -365,20 +376,69 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 10px;
 }
-.shelf-page .memory-heading h2,
-.shelf-page .memory-heading span {
+.shelf-page .memory-heading h2 {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-}
-.shelf-page .memory-heading h2 {
   font-size: 17px;
   margin: 0;
 }
-.shelf-page .memory-heading span {
+.memory-xp {
+  min-width: 132px;
+  padding: 7px 10px;
+  border: 1px solid #d4bc81;
+  border-radius: 10px;
+  background: #f8edcd;
+  color: #563915;
+}
+.memory-xp-caption,
+.memory-xp-caption strong {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.memory-xp-caption {
+  justify-content: space-between;
   font-size: 13px;
+}
+.memory-xp-caption small {
+  font-size: 12px;
+  font-weight: 700;
+}
+.memory-xp progress {
+  display: block;
+  width: 100%;
+  height: 6px;
+  margin-top: 5px;
+  appearance: none;
+  overflow: hidden;
+  border: 0;
+  border-radius: 6px;
+  background: #e4d3a6;
+  color: #96601f;
+}
+.memory-xp progress::-webkit-progress-bar {
+  background: transparent;
+}
+.memory-xp progress::-webkit-progress-value {
+  background: currentColor;
+  border-radius: 6px;
+}
+.memory-xp progress::-moz-progress-bar {
+  background: currentColor;
+  border-radius: 6px;
+}
+.bedtime-shell .memory-xp {
+  background: #332d21;
+  border-color: #857045;
+  color: #ffe2a0;
+}
+.bedtime-shell .memory-xp progress {
+  background: #50452f;
+  color: #f5c96f;
 }
 .shelf-page .memory-garden > p {
   margin: 6px 0 0;
@@ -592,6 +652,49 @@
 .bedtime-shell .page-dots button.current,
 .bedtime-shell .page-dots button[aria-current="page"] {
   color: #fffaf0;
+}
+.bedtime-shell .reader-controls .page-arrow,
+.bedtime-shell .modal-close {
+  background: #24374e;
+  color: var(--ink);
+  border-color: #587491;
+}
+.bedtime-shell .reader-controls .page-arrow:hover:enabled,
+.bedtime-shell .modal-close:hover {
+  background: #34506b;
+  color: #fffaf0;
+}
+.bedtime-shell .reader-controls .page-arrow:disabled {
+  background: #1a293c;
+  color: #9aadc1;
+  border-color: #415b74;
+  opacity: 1;
+}
+.bedtime-shell .reader-controls .page-arrow:focus-visible,
+.bedtime-shell .modal-close:focus-visible {
+  outline-color: #f5c96f;
+}
+.bedtime-shell .settings-adults .upload-box,
+.bedtime-shell .settings-adults .photo-picker label {
+  background: #24374e;
+  color: var(--ink);
+  border-color: #587491;
+}
+.bedtime-shell .settings-adults .upload-box:hover,
+.bedtime-shell .settings-adults .photo-picker label:hover {
+  background: #2c435a;
+}
+.bedtime-shell .settings-adults .photo-picker label.selected {
+  border-color: var(--leaf);
+  background: #294a49;
+}
+.bedtime-shell .settings-adults .upload-box span,
+.bedtime-shell .settings-adults .small-note {
+  color: var(--soft);
+}
+.bedtime-shell .settings-adults .upload-box svg,
+.bedtime-shell .settings-adults a {
+  color: var(--leaf);
 }
 
 .entry-cover-art {

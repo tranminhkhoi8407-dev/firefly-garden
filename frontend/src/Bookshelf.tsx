@@ -15,6 +15,7 @@ import { storybookCopy } from "./storybookCopy";
 import type { LibraryBook } from "./types";
 
 const speciesList = ["rabbit", "cat", "dog", "duck", "turtle"] as const;
+const xpPerLevel = 10;
 const speciesByFriend: Record<string, string> = {
   mimi: "rabbit",
   nori: "cat",
@@ -310,11 +311,22 @@ export default function Bookshelf(p: Props) {
           <h2>
             <Leaf size={19} /> {ui.shelfMemoryGarden}
           </h2>
-          {p.sparks > 0 && (
-            <span>
-              <Sparkles size={16} /> {ui.sparkLabel(p.sparks)}
-            </span>
-          )}
+          <div className="memory-xp">
+            <div className="memory-xp-caption">
+              <strong>
+                <Sparkles size={15} aria-hidden="true" />{" "}
+                {ui.sparkLabel(p.sparks)}
+              </strong>
+              <small>
+                {copy.xpLevel(Math.floor(p.sparks / xpPerLevel) + 1)}
+              </small>
+            </div>
+            <progress
+              max={xpPerLevel}
+              value={p.sparks % xpPerLevel}
+              aria-label={copy.xpProgress}
+            />
+          </div>
         </div>
         {p.flowers.length > 0 ? (
           <>

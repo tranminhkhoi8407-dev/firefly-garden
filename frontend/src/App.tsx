@@ -1198,7 +1198,7 @@ export default function App() {
               </div>
             </div>
           ) : (
-            <div className="adult-grid">
+            <div className="adult-grid settings-adults">
               <div>
                 <button className="button light" onClick={() => { setAdult(false); setIntro(0); }}>
                   {ui.introModalTitle}

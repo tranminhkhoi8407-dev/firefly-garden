@@ -17,6 +17,22 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def contrast(locator, background):
+    return locator.evaluate("""(el, background) => {
+        const luminance = color => {
+            const channels = color.match(/[\\d.]+/g).slice(0, 3).map(Number);
+            const linear = channels.map(value => {
+                const s = value / 255;
+                return s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+            });
+            return linear[0] * 0.2126 + linear[1] * 0.7152 + linear[2] * 0.0722;
+        };
+        const ink = luminance(getComputedStyle(el).color);
+        const paper = luminance(getComputedStyle(el.closest(background)).backgroundColor);
+        return (Math.max(ink, paper) + 0.05) / (Math.min(ink, paper) + 0.05);
+    }""", background)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", default="http://localhost:8140")
@@ -43,6 +59,10 @@ def main():
         screenshots = []
         for device, width, height in [("desktop", 1440, 1000), ("mobile", 390, 844)]:
             context = browser.new_context(viewport={"width": width, "height": height}, permissions=["camera"])
+            context.add_init_script("""if (!localStorage.getItem('firefly-sparks-v1')) {
+                localStorage.setItem('firefly-sparks-v1',
+                    JSON.stringify(Array.from({length: 33}, (_, i) => 'seed-' + i)));
+            }""")
             page = context.new_page()
             created_requests = []
             page.on(
@@ -83,11 +103,15 @@ def main():
             assert page.locator(".site-footer").count() == 0
             assert page.locator(".garden-world").evaluate("(el) => el.clientWidth === document.documentElement.clientWidth")
             shot("night-garden")
-            page.get_by_role("button", name="Tắt chế độ đọc trước giờ ngủ", exact=True).click()
             page.get_by_role("button", name="Cài đặt", exact=True).click()
-            expect(page.get_by_role("dialog", name="Cài đặt")).to_be_visible()
-            page.get_by_role("checkbox", name="Phát lời hướng dẫn tự động").uncheck()
-            page.get_by_role("button", name="Đóng", exact=True).click()
+            settings = page.get_by_role("dialog", name="Cài đặt")
+            expect(settings).to_be_visible()
+            settings.get_by_role("checkbox", name="Phát lời hướng dẫn tự động").uncheck()
+            settings.get_by_role("button", name="Dành cho phụ huynh").click()
+            assert contrast(settings.locator(".upload-box strong"), ".upload-box") >= 4.5
+            assert contrast(settings.locator(".photo-picker span").first, "label") >= 4.5
+            assert contrast(settings.get_by_role("button", name="Đóng", exact=True), "button") >= 4.5
+            settings.get_by_role("button", name="Đóng", exact=True).click()
             page.get_by_role("button", name="Nghe Đom Đóm", exact=True).click()
             expect(page.get_by_role("button", name="Dừng lời chào", exact=True)).to_be_visible()
             page.get_by_role("button", name="Dừng lời chào", exact=True).click()
@@ -95,9 +119,26 @@ def main():
             page.get_by_role("button", name="Tủ sách", exact=True).click()
             expect(page.get_by_role("heading", name="Tạo cuốn truyện đầu tiên")).to_be_visible()
             assert page.locator(".story-card").count() == 0
-            page.get_by_role("group", name="Tủ sách").get_by_role("button", name="Truyện có sẵn").click()
+            expect(page.locator(".memory-xp")).to_contain_text("33 XP")
+            expect(page.locator(".memory-xp")).to_contain_text("Cấp 4")
+            assert page.locator(".memory-xp progress").evaluate("(meter) => meter.value === 3 && meter.max === 10")
+            page.get_by_role("group", name="Tủ sách").get_by_role("button", name="Thư viện").click()
             assert page.locator(".story-card img[src*='/api/books/book-']").count() == 0
             page.get_by_role("button", name="Bộ Sưu Tập Đom Đóm của Chó Bobo và Vịt Lulu", exact=True).click()
+            prev = page.get_by_role("button", name="Cảnh trước", exact=True)
+            next_page = page.get_by_role("button", name="Cảnh sau", exact=True)
+            expect(prev).to_be_disabled()
+            assert contrast(prev, "button") >= 4.5 and contrast(next_page, "button") >= 4.5
+            next_page.click()
+            expect(prev).to_be_enabled()
+            assert contrast(prev, "button") >= 4.5
+            prev.click()
+            assert page.locator(".firefly-shell").evaluate("""el =>
+                el.getBoundingClientRect().bottom >= innerHeight &&
+                getComputedStyle(document.documentElement).backgroundColor === getComputedStyle(el).backgroundColor
+            """)
+            shot("night-reader")
+            page.get_by_role("button", name="Tắt chế độ đọc trước giờ ngủ", exact=True).click()
             page.get_by_role("button", name="Vườn từ vựng", exact=True).click()
             expect(page.locator(".vocab-card")).to_have_count(3)
             page.get_by_role("combobox", name="Xem thêm bằng").select_option("en")
@@ -262,7 +303,8 @@ def main():
             "standalone landing",
             "full-bleed night garden and ten fireflies",
             "manual guide playback while automatic guidance is off",
-            "empty personal shelf and independent prepared collection",
+            "empty personal shelf, Library tab and preserved XP count with level progress",
+            "night reader background, navigation arrows and adult panel contrast",
             "vocabulary cards, language comparison and recorded excerpt playback",
             "ready book cover and optional vocabulary after finishing",
             "camera capture",

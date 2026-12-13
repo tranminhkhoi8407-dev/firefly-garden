@@ -3,7 +3,9 @@ import type { LocaleCode } from "./types";
 const vi = {
   shelf: "Tủ sách",
   mine: "Truyện của bé",
-  prepared: "Truyện có sẵn",
+  prepared: "Thư viện",
+  xpLevel: (level: number) => `Cấp ${level}`,
+  xpProgress: "Tiến độ đến cấp tiếp theo",
   firstBook: "Tạo cuốn truyện đầu tiên",
   firstBookNote: "Chọn ảnh để bạn thú của bé có một chuyến phiêu lưu riêng.",
   choosePhoto: "Chọn ảnh bạn thú",
@@ -36,7 +38,9 @@ type Copy = typeof vi;
 const en: Copy = {
   shelf: "Bookshelf",
   mine: "My stories",
-  prepared: "Ready-to-read stories",
+  prepared: "Library",
+  xpLevel: (level) => `Level ${level}`,
+  xpProgress: "Progress to the next level",
   firstBook: "Make your first story",
   firstBookNote:
     "Choose a photo to send your animal friend on a new adventure.",
@@ -68,7 +72,9 @@ const en: Copy = {
 const fr: Copy = {
   shelf: "Bibliothèque",
   mine: "Mes histoires",
-  prepared: "Histoires à découvrir",
+  prepared: "Bibliothèque",
+  xpLevel: (level) => `Niveau ${level}`,
+  xpProgress: "Progression vers le niveau suivant",
   firstBook: "Crée ta première histoire",
   firstBookNote:
     "Choisis une photo pour faire vivre une aventure à ton ami animal.",
@@ -100,7 +106,9 @@ const fr: Copy = {
 const es: Copy = {
   shelf: "Estantería",
   mine: "Mis cuentos",
-  prepared: "Cuentos para descubrir",
+  prepared: "Biblioteca",
+  xpLevel: (level) => `Nivel ${level}`,
+  xpProgress: "Progreso al siguiente nivel",
   firstBook: "Crea tu primer cuento",
   firstBookNote: "Elige una foto para que tu amigo animal viva una aventura.",
   choosePhoto: "Elegir una foto de un animal",
