@@ -47,6 +47,8 @@ Each book has a real scan, a 3D portrait with a four-pose sprite sheet, an eight
 
 On 2026-12-13 the one command ran once from scratch for the three photos into a fresh folder (no resume): [run.log, batch summary and every photo's events](evidence/full-run-2026-12-13/README.md). 35 minutes. **1 of 3 complete**: the dog book finished (four languages, 32 clips); the rabbit stopped at its story because page 3 still had 46 words after two repair rounds; the cat stopped at its audio because the free Edge voice service refused about half of the requests. The batch carried on after each failure and each error names the photo and the step. The three finished books in `samples/live` are the earlier books, finished by resuming.
 
+**Three books that finished in one go.** Besides the dog in that log, two more books ran from the photo to the last audio clip without any resumed or manual step on the same day, in other runs: the white rabbit in the 01:02 three-photo batch (13 minutes; it is the rabbit in `samples/live`) and a white dog from the web app (11 minutes, all four languages passing review, 1218 timed words; the child named it "Fry" instead of the canonical "Bobo"). They are separate runs, not one three-photo run: [table, logs and files](evidence/successful-runs-2026-12-13/README.md).
+
 After this run (same day) the page repair changed: the model is now told the page's word count and how many words to cut; code counts the rewrite and sends it back with its own count, up to three times; and when length is the only problem left after the last repair round, the story gets one extra shortening round and a full recheck. The 40-word rule itself is unchanged, and a page that stays too long still stops the book. Tested offline with fake providers only; not yet measured on live runs.
 
 ## Inputs (world bible)
@@ -56,6 +58,8 @@ After this run (same day) the page repair changed: the model is now told the pag
 ## Part B: chosen species/color pairs
 
 `python -m firefly character duck:black turtle:white rabbit:orange cat:yellow dog:white --yes` produced five portraits, and all **5/5 passed** the identity check (made on 2026-12-12 with the earlier 2.5D picture-book style; the current portraits use the 3D clay style): [contact sheet](evidence/part-b/grid.png), [summary](evidence/part-b/summary.json), one folder per pair with prompt, metadata and check.
+
+**Current 3D clay style.** Every portrait made with the current prompt in a real run (2026-12-13), five species/color pairs over four species: cat/orange, dog/brown, rabbit/white, dog/white, duck/brown. Species and color were right in **5/5**; the full identity check passed **4/5** (the white rabbit's check flagged a grey nose and a plush finish). These were made from photos, which serve as the reference; the text-only `firefly character species:color` command has not been re-measured with the 3D style. [Contact sheet](evidence/part-b-3d-clay/grid.png), [summary with each check](evidence/part-b-3d-clay/summary.json).
 
 ## Bookshelf voice, highlighting and friend chat
 

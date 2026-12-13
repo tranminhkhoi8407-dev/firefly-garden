@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 4,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "The four panels are arranged in a single horizontal row, depicting a medium-large dog with a broad head and sturdy build, matching the reference species (dog). The dominant color is consistent pale cream/white across all panels, matching the reference coat color. No visible accessories are present, consistent with the reference image. The dog's ears droop downward with rounded tips, and the nose is dark, consistent throughout. The eyes are dark and provide appropriate contrast with the light coat. Facial patches and anatomy remain consistent with the reference in all panels. The style matches the reference's friendly and smooth digital rendering style, maintaining the cute and gentle expression typical of the reference dog. The poses in each panel align with the described story contexts: Panel 1 shows the dog standing focused, with a gentle smile (first panel's dog has a calm standing pose with a mild gentle expression); Panel 2 depicts walking carefully (the dog is shown lifting a paw, indicating walking or careful movement), alert expression is visible; Panel 3 presents the dog standing still and calm, head slightly lowered as if listening; Panel 4 shows the dog sitting contentedly with a warm, excited expression, consistent with the expected pose and demeanor. Overall, the sprite sheet successfully captures the reference identity, color, anatomy, style, and story-driven poses without adding any invented accessories, changing nose color, or shifting facial patches. The background is suitably plain, not invalidating the poses. Single row layout confirmed.",
+  "accessories_match": true,
+  "style_matches": true,
+  "single_row": true
+}

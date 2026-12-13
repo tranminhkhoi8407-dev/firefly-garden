@@ -1,0 +1,96 @@
+{
+  "id": "book-1699f3bb70d95d021f16756c",
+  "mode": "live",
+  "input_name": "upload-183ed3807e43c807.jpg",
+  "input_sha256": "183ed3807e43c807a3833a75a991257e2098b087166f6a59714f50be20ba1838",
+  "status": "complete",
+  "step": "audio",
+  "started_at": "2026-12-13T05:18:48.954549+00:00",
+  "readable": true,
+  "finished_at": "2026-12-13T05:27:10.100128+00:00",
+  "main_id": "bobo",
+  "supporting_id": "tilo",
+  "scan": {
+    "species": "dog",
+    "color": "white",
+    "confidence": 0.7224,
+    "reason": "YOLO detected 'dog' (conf=0.72) with dominant brown coat/shell.; identity/color reviewed against photo reference",
+    "ambiguous_color": false,
+    "bbox": [
+      0.1383,
+      0.1946,
+      0.7715,
+      0.6899
+    ]
+  },
+  "character_file": "character.png",
+  "character_painted_file": "character-painted.png",
+  "character_cutout_file": "character-cutout.png",
+  "animation_file": "character.gif",
+  "pose_frames": {
+    "1": "poses/page-01.png",
+    "3": "poses/page-03.png",
+    "5": "poses/page-05.png",
+    "8": "poses/page-08.png"
+  },
+  "timing_file": "timing-check.json",
+  "bonus_failures": {},
+  "illustrations": {},
+  "story_files": {
+    "en": "stories/en.json",
+    "vi": "stories/vi.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 17.0,
+    "estimated_committed_usd": 15.82886402,
+    "calls": 415,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "personalization": {
+    "character_name": "Fry",
+    "child": {
+      "name": "Danny",
+      "age": 6
+    },
+    "topic_id": "courage",
+    "reader_language": "vi"
+  },
+  "world_file": "world.used.json",
+  "topic": {
+    "id": "courage",
+    "helper_ids": [
+      "tilo",
+      "bobo",
+      "nori",
+      "lulu",
+      "mimi"
+    ],
+    "labels": {
+      "vi": "Dũng cảm thử điều mới",
+      "en": "Trying something new",
+      "fr-FR": "Oser essayer",
+      "es-ES": "Atreverse a intentar"
+    },
+    "supporting_id": "pip",
+    "purpose": "Take a small safe first step and ask for help when trying something unfamiliar.",
+    "situation_id": "courage-3",
+    "premise": "Find a safe way to bring a handmade gift to the reading corner.",
+    "page_areas": [
+      "leaf_gate",
+      "leaf_gate",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "scene_plan_file": "scene-plan.json",
+  "supporting_character_file": null,
+  "provenance": "live API outputs"
+}

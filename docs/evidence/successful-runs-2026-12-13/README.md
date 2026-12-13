@@ -1,0 +1,16 @@
+# Three books that finished end to end, 2026-12-13
+
+The [log of one full run](../full-run-2026-12-13/README.md) finished **1 of 3** photos (the brown dog). This folder adds the two other books that ran **from the photo to the last audio clip in one go** on the same day, with the same code: no resumed step, no manual step. They come from **different runs**; this is not a single three-photo run, and the full-run log is unchanged.
+
+| Book | Run | Time (Asia/Bangkok) | Result | Evidence |
+|---|---|---|---|---|
+| dog / brown | the full run, `python -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg --output outputs/full-run` (`config/submission-lite.json`) | 14:00–14:35, this photo 16 min | **complete**: 8 pages (25–40 English words), 4 languages, 32 clips, 1225 timed words; French review findings left after the repair limit | [full-run log](../full-run-2026-12-13/README.md) |
+| rabbit / white | the same three-photo command into `outputs/live` (`config/submission-lite.json`) | 01:02–01:29, this photo 01:02–01:15 (13 min) | **complete**: 8 pages (26–38 words), 4 languages, 32 clips, 1164 timed words; flags: portrait details (grey nose, plush finish) and French review findings after the repair limit. In that run the cat stopped at its Vietnamese review and the dog at the Edge voice service | [run.log](rabbit-white/run.log), book: [`samples/live/rabbit-white-7183966ba3-live`](../../../samples/live/rabbit-white-7183966ba3-live/result.json) (its `events.jsonl` has no `resume_hit` in that run: scan, portrait, story, translations and every TTS call were made fresh) |
+| dog / white ("Fry") | the web app (`npm run dev`), photo upload, `config/web.json`: local YOLO scan, same story, translation, review and voice steps | 12:16–12:27 (11 min) | **complete**: 8 pages (29–40 words), 4 languages all passing review (EN 1, FR 2, ES 1, VI 0 repair rounds), 32 clips, 529 s, 1218 timed words, portrait and pose sheet passed their checks | [dog-white-web/](dog-white-web/): `events.jsonl`, `status.json`, `result.json`, `character-check.json`, `sprites-check.json`, `audio-manifest.json`, `character.png` |
+
+Notes, so the numbers can be checked:
+
+- **Fry is a web book.** The web flow pauses after the portrait so the child can name the animal, then continues; that is why `events.jsonl` shows `resume_hit` for scan, appearance and character once the name was given (the same run's own results, not an earlier run's). The child named the dog "Fry", so the main character is "Fry" instead of the brief's canonical "Bobo"; the brief-sample check (`scripts/verify_samples.py` rules) reports exactly that `canonical_name` difference and nothing else. The uploaded photo is the user's own and is not copied here.
+- **The cat** finished only by resuming (Vietnamese repair, then Edge voice refusals); it is the third sample book but not counted here.
+- Since these runs, a too-long page gets a counted shortening round and the Edge client waits up to 90 s between attempts (see `docs/RESULTS.md`). Those two fixes target the two failures of the full run; they are tested offline and have not yet been measured in a new live full run.
+- The only change to `rabbit-white/run.log` is that the absolute path of the local checkout was removed. Fry's files are copied unchanged.

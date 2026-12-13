@@ -1,0 +1,12 @@
+{
+  "id": "book-1699f3bb70d95d021f16756c",
+  "mode": "live",
+  "input_name": "upload-183ed3807e43c807.jpg",
+  "input_sha256": "183ed3807e43c807a3833a75a991257e2098b087166f6a59714f50be20ba1838",
+  "status": "complete",
+  "step": "complete",
+  "started_at": "2026-12-13T05:18:48.954549+00:00",
+  "readable": true,
+  "finished_at": "2026-12-13T05:27:10.113014+00:00",
+  "bonus_failures": {}
+}

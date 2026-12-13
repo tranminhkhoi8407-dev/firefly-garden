@@ -1,0 +1,93 @@
+{
+  "about": "Every portrait made with the current 3D clay prompt (2026-12-13) in a real run, with its identity check. These portraits were made from photos (the photo is the reference), not by `firefly character species:color` from text only; that command was last measured with the earlier 2.5D style (docs/evidence/part-b/).",
+  "portraits": 5,
+  "species_and_color_correct": 5,
+  "identity_check_passed": 4,
+  "rows": [
+    {
+      "species": "cat",
+      "color": "orange",
+      "source": "one-command batch (sample book)",
+      "book": "cat-orange-9faf561ee4-live",
+      "model": "gpt-image-2.6-sunburst-1k",
+      "size": "1024x1024",
+      "seed": null,
+      "seed_supported": false,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "consistent_features": true
+      },
+      "check_notes": "Species: Both source and candidate clearly depict a domestic cat.\n\nColors: Dominant orange coat matches; no strong secondary patches are visible on the source orange cat, and the candidate keeps a uniform orange coat, which is consistent.\n\nFace details: The source cat’s face is not visible, so nose color, eye color, and facial markings cannot be checked; the candidate’s added facial features (large dark brown eyes, light pink nose, simple muzzle) are acceptable given the uncertainty.\n\nEars: Source ears are small, upright, with a triangular outline; candidate keeps upright triangular ears with light inner color, which aligns well.\n\nBody & tail: Source cat appears stocky/rounded with a very large fluffy tail that curls along the sofa; candidate preserves a compact, rounded body and an oversized fluffy tail curled beside the body, matching the key distinguishing silhouette.\n\nAccessories: Source orange cat has no visible collar, bow, clothing, or other accessories; candidate correctly shows no accessories.\n\nStyle & material: Candidate is a single character in an eye-level, three-quarter view on a simple background. It is clearly a stylized 3D, toy-like figure, but the rendering leans toward soft, furry CG rather than explicitly matte-clay with visible tiny clay grain and sculpted tufts. However, the fur is simplified and volumetric and reads as smooth modeled forms rather than realistic strands, close enough to the requested clay-like storybook style.\n\nPose/context: Candidate uses a neutral sitting pose with a friendly expression, which is appropriate and safe for children 5–7 and acceptable as a different but compatible stance.\n\nOverall: All identity-related checks (species, color, ear shape, tail/body proportions, lack of accessories) are consistent with the source. Frame contains exactly one animal. Style is dimensional and storybook-3D and reasonably close to the matte-clay requirement, so all criteria are met."
+    },
+    {
+      "species": "dog",
+      "color": "brown",
+      "source": "one-command batch (sample book)",
+      "book": "dog-brown-746a342ce5-live",
+      "model": "gpt-image-2.6-sunburst-1k",
+      "size": "1024x1024",
+      "seed": null,
+      "seed_supported": false,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "consistent_features": true
+      },
+      "check_notes": "Species: clearly a dog in both images.\nDominant color: warm medium brown matches the source; lighter cream/white areas under muzzle and chest are preserved. Darker shading around muzzle and eyes is present as a simplified dark mask, consistent with the photo.\nNose: black nose matches the source.\nEyes: large stylized amber-brown eyes; position and general shape (round, forward-facing) correspond to the source dog’s eyes, though enlarged for the child-friendly style.\nEars: medium-length, upright with tips flopping outward, closely matching the outline and attitude of the source dog’s ears.\nFace patches: white blaze from snout up between the eyes and white around lower muzzle/chest are kept; dark mask around muzzle and eyes is also maintained, just smoothed and slightly idealized. Tongue visible and extended to the side matches the source.\nProportions: cute storybook-style (larger rounded head, short sturdy legs, full body) but still recognizably the same dog due to markings, colors, nose, eyes, and ears.\nStyle: rendered as a dimensional 3D character with soft sculpted forms, not a photo or realistic painting. Material reads as soft matte clay/stop-motion style; fur is simplified into an overall textured surface with no individual hairs. Lighting is even and warm, acceptable for the requested animated-film look.\nAccessories: none added; matches the accessory-free source.\nPose/context: single friendly standing pose, neutral and child-safe; one character only, clean background.\nAll checks pass for recognition and child-appropriate design."
+    },
+    {
+      "species": "rabbit",
+      "color": "white",
+      "source": "one-command batch (sample book)",
+      "book": "rabbit-white-7183966ba3-live",
+      "model": "gpt-image-2.6-sunburst-1k",
+      "size": "1024x1024",
+      "seed": null,
+      "seed_supported": false,
+      "check": {
+        "passed": false,
+        "species_matches": true,
+        "color_matches": true,
+        "consistent_features": false
+      },
+      "check_notes": "Species: Both images clearly show a rabbit; species matches.\n\nColors: Dominant coat color is white in both. The source rabbit has dark gray to black coloring along the outer edges and tips of the ears and a subtle darker patch around the eye area; the candidate keeps white body fur and dark ear edges/tips, so dominant and secondary colors are consistent overall.\n\nNose color: The source rabbit’s nose is small and pinkish; the candidate’s nose is clearly gray, not pink. This is a visible mismatch and breaks identity requirements.\n\nEyes: Source rabbit has dark eyes; the candidate has large round dark brown eyes in a stylized form. Eye placement and color are reasonably consistent with a simplified, cute style.\n\nEar outline and markings: In the photo, the ears are upright, relatively long, with darker outer edges and tips, and lighter inner ear. The candidate’s ears match this general shape and pattern, though rendered more rounded and stylized. This is acceptable.\n\nFace patches and body proportions: The photo shows a mostly white face with some subtle darker shading near one eye; the candidate is mostly white-faced without a strong eye patch, which is acceptable because the original marking is faint and not strongly defining. The body is compact with a rounded face; the candidate uses garden-friend proportions (larger rounded head, short legs) in a way that still feels recognizably like the same rabbit.\n\nAccessories: No accessories are visible on the original rabbit, and none are added in the candidate, so this passes.\n\nStyle & material: The candidate is rendered as a soft, stylized 3D character but appears more like plush/fuzzy fur rather than a matte clay figure with visible clay grain and sculpted tufts. The material does not meet the specified “hand-sculpted matte-clay” requirement, so style_matches fails.\n\nPose & context: The candidate stands in a friendly neutral stance at eye-level with a three-quarter view, which is acceptable; poses_match_context passes.\n\nFrame count and character count: The candidate image contains exactly one rabbit character and a simple background; frame_count=1 is correct.\n\nBecause the nose color is changed and the rendering material does not match the required clay style, consistent_features and style_matches both fail. Therefore, the overall review does not pass."
+    },
+    {
+      "species": "dog",
+      "color": "white",
+      "source": "web app (photo upload)",
+      "book": "book-1699f3bb70d95d021f16756c",
+      "model": "gpt-image-2.6-sunburst-1k",
+      "size": "1024x1024",
+      "seed": null,
+      "seed_supported": false,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "consistent_features": true
+      },
+      "check_notes": "Species: The candidate clearly shows a dog with a Labrador‑like build, matching the source dog.\n\nColors: Dominant coat color is a pale cream/white, consistent with the source. Slight warm tint on ears and body is within expected stylized variation. No additional colored patches are introduced.\n\nNose & eyes: Nose is dark gray/black and eyes are dark, matching the high contrast of the source dog’s facial features.\n\nEars & face: Ears droop downward with rounded tips, mirroring the source. Face shape is simplified but retains the broad head and gentle expression.\n\nBody & proportions: Medium–large sturdy body is interpreted into a slightly younger, cuter proportion (larger head, shorter legs) appropriate for the intended children’s storybook style, while still recognizably the same type of dog.\n\nAccessories: No collar, bow, clothing, or other accessories are visible, matching the unadorned source animal.\n\nStyle: The rendering is a dimensional stylized 3D figure with a matte, clay‑like look and smoothed forms, not a photo or realistic painting. It fits the requested animated‑film/Firefly Garden‑style world.\n\nPose & context: Single friendly dog character in a neutral seated pose on a simple background; this is acceptable as a safe, neutral stance for the context and age group.\n\nAll required checks pass for this character depiction."
+    },
+    {
+      "species": "duck",
+      "color": "brown",
+      "source": "web app (photo upload)",
+      "book": "book-879528851c96a05fda9e77e4",
+      "model": "gpt-image-2.6-sunburst-1k",
+      "size": "1024x1024",
+      "seed": null,
+      "seed_supported": false,
+      "check": {
+        "passed": true,
+        "species_matches": true,
+        "color_matches": true,
+        "consistent_features": true
+      },
+      "check_notes": "Species: Clearly a duck in both images, with similar body shape, bill, and posture. Dominant color: Both show a mainly brown duck with mottled medium-brown body plumage and slightly lighter head/neck, matching the description. Bill: Pale orange bill with a darker tip is preserved, just slightly brightened for stylization but still accurate. Head/face: Light-colored head and neck with a distinct dark eye stripe from bill through eye is kept; dark eye on a light face matches well. Body/markings: Brown, mottled plumage with darker feather edges forming a patterned look is simplified into stylized spots/tufts but follows the same arrangement, including darker upper-wing area and slightly upturned tail. No visible accessories in either source or candidate. Proportions & pose: Candidate uses cute children’s-story proportions (larger rounded head, short legs, standing on ground instead of water) which is acceptable and still reads as the same duck. Style: Candidate is a single, toy-like 3D figure with smooth sculpted forms and a soft matte look, matching the requested Firefly Garden–style world, with warm key light and gentle shadow. No extra characters; neutral friendly stance is appropriate for context. All key identity features appear preserved; no clear mismatches detected."
+    }
+  ]
+}

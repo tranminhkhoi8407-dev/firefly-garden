@@ -1,0 +1,7866 @@
+{
+  "mode": "live",
+  "provider": "edge_tts",
+  "pages": [
+    {
+      "page": 1,
+      "language": "en",
+      "text": "Under Leaf Gate, Dog Fry, a white dog, folds big leaves into a little present. Turtle Tilo watches closely as Dog Fry ties it with grass string. The gift is for a reading friend at Lantern Tree.",
+      "spoken_text": "Under Leaf Gate, Dog Fry, a white dog, folds big leaves into a little present. Turtle Tee-loh watches closely as Dog Fry ties it with grass string. The gift is for a reading friend at Lantern Tree.",
+      "file": "audio/en/page-01.wav",
+      "duration": 19.272,
+      "voices": [
+        "en-US-AnaNeural"
+      ],
+      "words": [
+        {
+          "word": "Under",
+          "start": 0.109,
+          "end": 0.535,
+          "index": 0
+        },
+        {
+          "word": "Leaf",
+          "start": 0.55,
+          "end": 0.932,
+          "index": 1
+        },
+        {
+          "word": "Gate,",
+          "start": 0.947,
+          "end": 1.359,
+          "index": 2
+        },
+        {
+          "word": "Dog",
+          "start": 1.638,
+          "end": 2.035,
+          "index": 3
+        },
+        {
+          "word": "Fry,",
+          "start": 2.05,
+          "end": 2.535,
+          "index": 4
+        },
+        {
+          "word": "a",
+          "start": 2.888,
+          "end": 2.947,
+          "index": 5
+        },
+        {
+          "word": "white",
+          "start": 2.962,
+          "end": 3.359,
+          "index": 6
+        },
+        {
+          "word": "dog,",
+          "start": 3.374,
+          "end": 3.815,
+          "index": 7
+        },
+        {
+          "word": "folds",
+          "start": 4.168,
+          "end": 4.624,
+          "index": 8
+        },
+        {
+          "word": "big",
+          "start": 4.638,
+          "end": 5.006,
+          "index": 9
+        },
+        {
+          "word": "leaves",
+          "start": 5.021,
+          "end": 5.447,
+          "index": 10
+        },
+        {
+          "word": "into",
+          "start": 5.462,
+          "end": 5.873,
+          "index": 11
+        },
+        {
+          "word": "a",
+          "start": 5.888,
+          "end": 5.976,
+          "index": 12
+        },
+        {
+          "word": "little",
+          "start": 5.991,
+          "end": 6.359,
+          "index": 13
+        },
+        {
+          "word": "present.",
+          "start": 6.374,
+          "end": 7.065,
+          "index": 14
+        },
+        {
+          "word": "Turtle",
+          "start": 8.088,
+          "end": 8.574,
+          "index": 15
+        },
+        {
+          "word": "Tilo",
+          "start": 8.588,
+          "end": 9.162,
+          "index": 16
+        },
+        {
+          "word": "watches",
+          "start": 9.176,
+          "end": 9.765,
+          "index": 17
+        },
+        {
+          "word": "closely",
+          "start": 9.779,
+          "end": 10.485,
+          "index": 18
+        },
+        {
+          "word": "as",
+          "start": 10.5,
+          "end": 10.735,
+          "index": 19
+        },
+        {
+          "word": "Dog",
+          "start": 10.75,
+          "end": 11.176,
+          "index": 20
+        },
+        {
+          "word": "Fry",
+          "start": 11.191,
+          "end": 11.544,
+          "index": 21
+        },
+        {
+          "word": "ties",
+          "start": 11.559,
+          "end": 12.074,
+          "index": 22
+        },
+        {
+          "word": "it",
+          "start": 12.088,
+          "end": 12.25,
+          "index": 23
+        },
+        {
+          "word": "with",
+          "start": 12.265,
+          "end": 12.485,
+          "index": 24
+        },
+        {
+          "word": "grass",
+          "start": 12.5,
+          "end": 12.926,
+          "index": 25
+        },
+        {
+          "word": "string.",
+          "start": 12.941,
+          "end": 13.515,
+          "index": 26
+        },
+        {
+          "word": "The",
+          "start": 14.529,
+          "end": 14.735,
+          "index": 27
+        },
+        {
+          "word": "gift",
+          "start": 14.75,
+          "end": 15.235,
+          "index": 28
+        },
+        {
+          "word": "is",
+          "start": 15.25,
+          "end": 15.456,
+          "index": 29
+        },
+        {
+          "word": "for",
+          "start": 15.471,
+          "end": 15.735,
+          "index": 30
+        },
+        {
+          "word": "a",
+          "start": 15.75,
+          "end": 15.853,
+          "index": 31
+        },
+        {
+          "word": "reading",
+          "start": 15.868,
+          "end": 16.368,
+          "index": 32
+        },
+        {
+          "word": "friend",
+          "start": 16.382,
+          "end": 16.897,
+          "index": 33
+        },
+        {
+          "word": "at",
+          "start": 16.912,
+          "end": 17.162,
+          "index": 34
+        },
+        {
+          "word": "Lantern",
+          "start": 17.176,
+          "end": 17.779,
+          "index": 35
+        },
+        {
+          "word": "Tree.",
+          "start": 17.794,
+          "end": 18.265,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "en",
+      "text": "Turtle Tilo hugs a leaf-wrapped gift, nervous about a new path. Dog Fry smiles, walks beside him, and promises to help keep it safe. One step at a time!",
+      "spoken_text": "Turtle Tee-loh hugs a leaf-wrapped gift, nervous about a new path. Dog Fry smiles, walks beside him, and promises to help keep it safe. One step at a time!",
+      "file": "audio/en/page-02.wav",
+      "duration": 15.696,
+      "voices": [
+        "en-US-AnaNeural",
+        "en-US-AndrewNeural"
+      ],
+      "words": [
+        {
+          "word": "Turtle",
+          "start": 0.109,
+          "end": 0.579,
+          "index": 0
+        },
+        {
+          "word": "Tilo",
+          "start": 0.594,
+          "end": 1.168,
+          "index": 1
+        },
+        {
+          "word": "hugs",
+          "start": 1.182,
+          "end": 1.653,
+          "index": 2
+        },
+        {
+          "word": "a",
+          "start": 1.668,
+          "end": 1.785,
+          "index": 3
+        },
+        {
+          "word": "leaf-wrapped",
+          "start": 1.8,
+          "end": 2.653,
+          "index": 4
+        },
+        {
+          "word": "gift,",
+          "start": 2.668,
+          "end": 3.182,
+          "index": 5
+        },
+        {
+          "word": "nervous",
+          "start": 3.521,
+          "end": 4.153,
+          "index": 6
+        },
+        {
+          "word": "about",
+          "start": 4.168,
+          "end": 4.55,
+          "index": 7
+        },
+        {
+          "word": "a",
+          "start": 4.565,
+          "end": 4.609,
+          "index": 8
+        },
+        {
+          "word": "new",
+          "start": 4.624,
+          "end": 4.903,
+          "index": 9
+        },
+        {
+          "word": "path.",
+          "start": 4.918,
+          "end": 5.462,
+          "index": 10
+        },
+        {
+          "word": "Dog",
+          "start": 6.485,
+          "end": 6.926,
+          "index": 11
+        },
+        {
+          "word": "Fry",
+          "start": 6.941,
+          "end": 7.323,
+          "index": 12
+        },
+        {
+          "word": "smiles,",
+          "start": 7.338,
+          "end": 8.118,
+          "index": 13
+        },
+        {
+          "word": "walks",
+          "start": 8.456,
+          "end": 8.912,
+          "index": 14
+        },
+        {
+          "word": "beside",
+          "start": 8.926,
+          "end": 9.471,
+          "index": 15
+        },
+        {
+          "word": "him,",
+          "start": 9.485,
+          "end": 9.824,
+          "index": 16
+        },
+        {
+          "word": "and",
+          "start": 10.206,
+          "end": 10.368,
+          "index": 17
+        },
+        {
+          "word": "promises",
+          "start": 10.382,
+          "end": 11.176,
+          "index": 18
+        },
+        {
+          "word": "to",
+          "start": 11.191,
+          "end": 11.338,
+          "index": 19
+        },
+        {
+          "word": "help",
+          "start": 11.353,
+          "end": 11.75,
+          "index": 20
+        },
+        {
+          "word": "keep",
+          "start": 11.765,
+          "end": 12.059,
+          "index": 21
+        },
+        {
+          "word": "it",
+          "start": 12.074,
+          "end": 12.235,
+          "index": 22
+        },
+        {
+          "word": "safe.",
+          "start": 12.25,
+          "end": 12.809,
+          "index": 23
+        },
+        {
+          "word": "One",
+          "start": 13.924,
+          "end": 14.218,
+          "index": 24
+        },
+        {
+          "word": "step",
+          "start": 14.233,
+          "end": 14.527,
+          "index": 25
+        },
+        {
+          "word": "at",
+          "start": 14.542,
+          "end": 14.629999999999999,
+          "index": 26
+        },
+        {
+          "word": "a",
+          "start": 14.645,
+          "end": 14.703,
+          "index": 27
+        },
+        {
+          "word": "time!",
+          "start": 14.718,
+          "end": 15.145,
+          "index": 28
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "en",
+      "text": "They carry the gift together toward Breezy Hill, because crossing the hill is the only way to reach Lantern Tree. But wind whooshes around them, tossing leaves and hiding the little safe trail ahead.",
+      "spoken_text": "They carry the gift together toward Breezy Hill, because crossing the hill is the only way to reach Lantern Tree. But wind whooshes around them, tossing leaves and hiding the little safe trail ahead.",
+      "file": "audio/en/page-03.wav",
+      "duration": 16.752,
+      "voices": [
+        "en-US-AnaNeural"
+      ],
+      "words": [
+        {
+          "word": "They",
+          "start": 0.109,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "carry",
+          "start": 0.359,
+          "end": 0.844,
+          "index": 1
+        },
+        {
+          "word": "the",
+          "start": 0.859,
+          "end": 1.021,
+          "index": 2
+        },
+        {
+          "word": "gift",
+          "start": 1.035,
+          "end": 1.418,
+          "index": 3
+        },
+        {
+          "word": "together",
+          "start": 1.432,
+          "end": 2.006,
+          "index": 4
+        },
+        {
+          "word": "toward",
+          "start": 2.021,
+          "end": 2.462,
+          "index": 5
+        },
+        {
+          "word": "Breezy",
+          "start": 2.476,
+          "end": 2.962,
+          "index": 6
+        },
+        {
+          "word": "Hill,",
+          "start": 2.976,
+          "end": 3.388,
+          "index": 7
+        },
+        {
+          "word": "because",
+          "start": 3.741,
+          "end": 4.197,
+          "index": 8
+        },
+        {
+          "word": "crossing",
+          "start": 4.212,
+          "end": 4.844,
+          "index": 9
+        },
+        {
+          "word": "the",
+          "start": 4.859,
+          "end": 4.962,
+          "index": 10
+        },
+        {
+          "word": "hill",
+          "start": 4.976,
+          "end": 5.447,
+          "index": 11
+        },
+        {
+          "word": "is",
+          "start": 5.462,
+          "end": 5.668,
+          "index": 12
+        },
+        {
+          "word": "the",
+          "start": 5.682,
+          "end": 5.859,
+          "index": 13
+        },
+        {
+          "word": "only",
+          "start": 5.874,
+          "end": 6.329,
+          "index": 14
+        },
+        {
+          "word": "way",
+          "start": 6.344,
+          "end": 6.638,
+          "index": 15
+        },
+        {
+          "word": "to",
+          "start": 6.653,
+          "end": 6.859,
+          "index": 16
+        },
+        {
+          "word": "reach",
+          "start": 6.874,
+          "end": 7.226,
+          "index": 17
+        },
+        {
+          "word": "Lantern",
+          "start": 7.241,
+          "end": 7.888,
+          "index": 18
+        },
+        {
+          "word": "Tree.",
+          "start": 7.903,
+          "end": 8.374,
+          "index": 19
+        },
+        {
+          "word": "But",
+          "start": 9.397,
+          "end": 9.676,
+          "index": 20
+        },
+        {
+          "word": "wind",
+          "start": 9.691,
+          "end": 10.132,
+          "index": 21
+        },
+        {
+          "word": "whooshes",
+          "start": 10.147,
+          "end": 10.721,
+          "index": 22
+        },
+        {
+          "word": "around",
+          "start": 10.735,
+          "end": 11.25,
+          "index": 23
+        },
+        {
+          "word": "them,",
+          "start": 11.265,
+          "end": 11.588,
+          "index": 24
+        },
+        {
+          "word": "tossing",
+          "start": 11.912,
+          "end": 12.529,
+          "index": 25
+        },
+        {
+          "word": "leaves",
+          "start": 12.544,
+          "end": 13.015,
+          "index": 26
+        },
+        {
+          "word": "and",
+          "start": 13.029,
+          "end": 13.191,
+          "index": 27
+        },
+        {
+          "word": "hiding",
+          "start": 13.206,
+          "end": 13.75,
+          "index": 28
+        },
+        {
+          "word": "the",
+          "start": 13.765,
+          "end": 13.912,
+          "index": 29
+        },
+        {
+          "word": "little",
+          "start": 13.926,
+          "end": 14.279,
+          "index": 30
+        },
+        {
+          "word": "safe",
+          "start": 14.294,
+          "end": 14.75,
+          "index": 31
+        },
+        {
+          "word": "trail",
+          "start": 14.765,
+          "end": 15.221,
+          "index": 32
+        },
+        {
+          "word": "ahead.",
+          "start": 15.235,
+          "end": 15.735,
+          "index": 33
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "en",
+      "text": "At the top of Breezy Hill, the wind blasts harder. More leaves scatter and cover the trail marks. Turtle Tilo gasps, afraid they might step off the safe route and drop the leaf-wrapped present.",
+      "spoken_text": "At the top of Breezy Hill, the wind blasts harder. More leaves scatter and cover the trail marks. Turtle Tee-loh gasps, afraid they might step off the safe route and drop the leaf-wrapped present.",
+      "file": "audio/en/page-04.wav",
+      "duration": 18.24,
+      "voices": [
+        "en-US-AnaNeural"
+      ],
+      "words": [
+        {
+          "word": "At",
+          "start": 0.109,
+          "end": 0.315,
+          "index": 0
+        },
+        {
+          "word": "the",
+          "start": 0.329,
+          "end": 0.462,
+          "index": 1
+        },
+        {
+          "word": "top",
+          "start": 0.476,
+          "end": 0.859,
+          "index": 2
+        },
+        {
+          "word": "of",
+          "start": 0.874,
+          "end": 1.094,
+          "index": 3
+        },
+        {
+          "word": "Breezy",
+          "start": 1.109,
+          "end": 1.624,
+          "index": 4
+        },
+        {
+          "word": "Hill,",
+          "start": 1.638,
+          "end": 2.065,
+          "index": 5
+        },
+        {
+          "word": "the",
+          "start": 2.403,
+          "end": 2.579,
+          "index": 6
+        },
+        {
+          "word": "wind",
+          "start": 2.594,
+          "end": 3.035,
+          "index": 7
+        },
+        {
+          "word": "blasts",
+          "start": 3.05,
+          "end": 3.653,
+          "index": 8
+        },
+        {
+          "word": "harder.",
+          "start": 3.668,
+          "end": 4.329,
+          "index": 9
+        },
+        {
+          "word": "More",
+          "start": 5.353,
+          "end": 5.75,
+          "index": 10
+        },
+        {
+          "word": "leaves",
+          "start": 5.765,
+          "end": 6.206,
+          "index": 11
+        },
+        {
+          "word": "scatter",
+          "start": 6.221,
+          "end": 6.926,
+          "index": 12
+        },
+        {
+          "word": "and",
+          "start": 6.941,
+          "end": 7.147,
+          "index": 13
+        },
+        {
+          "word": "cover",
+          "start": 7.162,
+          "end": 7.603,
+          "index": 14
+        },
+        {
+          "word": "the",
+          "start": 7.618,
+          "end": 7.735,
+          "index": 15
+        },
+        {
+          "word": "trail",
+          "start": 7.75,
+          "end": 8.206,
+          "index": 16
+        },
+        {
+          "word": "marks.",
+          "start": 8.221,
+          "end": 8.897,
+          "index": 17
+        },
+        {
+          "word": "Turtle",
+          "start": 9.912,
+          "end": 10.382,
+          "index": 18
+        },
+        {
+          "word": "Tilo",
+          "start": 10.397,
+          "end": 10.941,
+          "index": 19
+        },
+        {
+          "word": "gasps,",
+          "start": 10.956,
+          "end": 11.647,
+          "index": 20
+        },
+        {
+          "word": "afraid",
+          "start": 11.985,
+          "end": 12.529,
+          "index": 21
+        },
+        {
+          "word": "they",
+          "start": 12.544,
+          "end": 12.691,
+          "index": 22
+        },
+        {
+          "word": "might",
+          "start": 12.706,
+          "end": 13.074,
+          "index": 23
+        },
+        {
+          "word": "step",
+          "start": 13.088,
+          "end": 13.529,
+          "index": 24
+        },
+        {
+          "word": "off",
+          "start": 13.544,
+          "end": 13.838,
+          "index": 25
+        },
+        {
+          "word": "the",
+          "start": 13.853,
+          "end": 13.985,
+          "index": 26
+        },
+        {
+          "word": "safe",
+          "start": 14.0,
+          "end": 14.426,
+          "index": 27
+        },
+        {
+          "word": "route",
+          "start": 14.441,
+          "end": 14.882,
+          "index": 28
+        },
+        {
+          "word": "and",
+          "start": 14.897,
+          "end": 15.073,
+          "index": 29
+        },
+        {
+          "word": "drop",
+          "start": 15.088,
+          "end": 15.515,
+          "index": 30
+        },
+        {
+          "word": "the",
+          "start": 15.529,
+          "end": 15.691,
+          "index": 31
+        },
+        {
+          "word": "leaf-wrapped",
+          "start": 15.706,
+          "end": 16.544,
+          "index": 32
+        },
+        {
+          "word": "present.",
+          "start": 16.559,
+          "end": 17.221,
+          "index": 33
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "en",
+      "text": "Dog Fry closes his eyes and listens. Some leaf piles roar loudly, but one thin line of leaves makes a soft crunch where the safe trail lies. He points his paw toward that gentle rustle. I am here to help!",
+      "spoken_text": "Dog Fry closes his eyes and listens. Some leaf piles roar loudly, but one thin line of leaves makes a soft crunch where the safe trail lies. He points his paw toward that gentle rustle. I am here to help!",
+      "file": "audio/en/page-05.wav",
+      "duration": 21.0,
+      "voices": [
+        "en-US-AnaNeural",
+        "en-US-AnaNeural"
+      ],
+      "words": [
+        {
+          "word": "Dog",
+          "start": 0.109,
+          "end": 0.55,
+          "index": 0
+        },
+        {
+          "word": "Fry",
+          "start": 0.565,
+          "end": 0.976,
+          "index": 1
+        },
+        {
+          "word": "closes",
+          "start": 0.991,
+          "end": 1.638,
+          "index": 2
+        },
+        {
+          "word": "his",
+          "start": 1.653,
+          "end": 1.932,
+          "index": 3
+        },
+        {
+          "word": "eyes",
+          "start": 1.947,
+          "end": 2.388,
+          "index": 4
+        },
+        {
+          "word": "and",
+          "start": 2.403,
+          "end": 2.668,
+          "index": 5
+        },
+        {
+          "word": "listens.",
+          "start": 2.682,
+          "end": 3.462,
+          "index": 6
+        },
+        {
+          "word": "Some",
+          "start": 4.485,
+          "end": 4.941,
+          "index": 7
+        },
+        {
+          "word": "leaf",
+          "start": 4.956,
+          "end": 5.294,
+          "index": 8
+        },
+        {
+          "word": "piles",
+          "start": 5.309,
+          "end": 5.897,
+          "index": 9
+        },
+        {
+          "word": "roar",
+          "start": 5.912,
+          "end": 6.279,
+          "index": 10
+        },
+        {
+          "word": "loudly,",
+          "start": 6.294,
+          "end": 6.971,
+          "index": 11
+        },
+        {
+          "word": "but",
+          "start": 7.338,
+          "end": 7.559,
+          "index": 12
+        },
+        {
+          "word": "one",
+          "start": 7.574,
+          "end": 7.956,
+          "index": 13
+        },
+        {
+          "word": "thin",
+          "start": 7.971,
+          "end": 8.382,
+          "index": 14
+        },
+        {
+          "word": "line",
+          "start": 8.397,
+          "end": 8.779,
+          "index": 15
+        },
+        {
+          "word": "of",
+          "start": 8.794,
+          "end": 8.971,
+          "index": 16
+        },
+        {
+          "word": "leaves",
+          "start": 8.985,
+          "end": 9.471,
+          "index": 17
+        },
+        {
+          "word": "makes",
+          "start": 9.485,
+          "end": 9.809,
+          "index": 18
+        },
+        {
+          "word": "a",
+          "start": 9.824,
+          "end": 9.912,
+          "index": 19
+        },
+        {
+          "word": "soft",
+          "start": 9.926,
+          "end": 10.441,
+          "index": 20
+        },
+        {
+          "word": "crunch",
+          "start": 10.456,
+          "end": 11.029,
+          "index": 21
+        },
+        {
+          "word": "where",
+          "start": 11.044,
+          "end": 11.25,
+          "index": 22
+        },
+        {
+          "word": "the",
+          "start": 11.265,
+          "end": 11.382,
+          "index": 23
+        },
+        {
+          "word": "safe",
+          "start": 11.397,
+          "end": 11.838,
+          "index": 24
+        },
+        {
+          "word": "trail",
+          "start": 11.853,
+          "end": 12.353,
+          "index": 25
+        },
+        {
+          "word": "lies.",
+          "start": 12.368,
+          "end": 12.941,
+          "index": 26
+        },
+        {
+          "word": "He",
+          "start": 13.956,
+          "end": 14.176,
+          "index": 27
+        },
+        {
+          "word": "points",
+          "start": 14.191,
+          "end": 14.662,
+          "index": 28
+        },
+        {
+          "word": "his",
+          "start": 14.676,
+          "end": 14.897,
+          "index": 29
+        },
+        {
+          "word": "paw",
+          "start": 14.912,
+          "end": 15.294,
+          "index": 30
+        },
+        {
+          "word": "toward",
+          "start": 15.309,
+          "end": 15.838,
+          "index": 31
+        },
+        {
+          "word": "that",
+          "start": 15.853,
+          "end": 16.103,
+          "index": 32
+        },
+        {
+          "word": "gentle",
+          "start": 16.118,
+          "end": 16.662,
+          "index": 33
+        },
+        {
+          "word": "rustle.",
+          "start": 16.676,
+          "end": 17.294,
+          "index": 34
+        },
+        {
+          "word": "I",
+          "start": 18.419,
+          "end": 18.669,
+          "index": 35
+        },
+        {
+          "word": "am",
+          "start": 18.683,
+          "end": 18.889000000000003,
+          "index": 36
+        },
+        {
+          "word": "here",
+          "start": 18.904,
+          "end": 19.272000000000002,
+          "index": 37
+        },
+        {
+          "word": "to",
+          "start": 19.286,
+          "end": 19.389000000000003,
+          "index": 38
+        },
+        {
+          "word": "help!",
+          "start": 19.404,
+          "end": 19.963,
+          "index": 39
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "en",
+      "text": "With the sound found, Turtle Tilo remembers the safe route. He guides them, step by step, along the soft-crunching leaves. Dog Fry keeps listening, and together they protect the gift as they cross Breezy Hill.",
+      "spoken_text": "With the sound found, Turtle Tee-loh remembers the safe route. He guides them, step by step, along the soft-crunching leaves. Dog Fry keeps listening, and together they protect the gift as they cross Breezy Hill.",
+      "file": "audio/en/page-06.wav",
+      "duration": 19.656,
+      "voices": [
+        "en-US-AnaNeural"
+      ],
+      "words": [
+        {
+          "word": "With",
+          "start": 0.109,
+          "end": 0.388,
+          "index": 0
+        },
+        {
+          "word": "the",
+          "start": 0.403,
+          "end": 0.535,
+          "index": 1
+        },
+        {
+          "word": "sound",
+          "start": 0.55,
+          "end": 1.021,
+          "index": 2
+        },
+        {
+          "word": "found,",
+          "start": 1.035,
+          "end": 1.594,
+          "index": 3
+        },
+        {
+          "word": "Turtle",
+          "start": 1.903,
+          "end": 2.359,
+          "index": 4
+        },
+        {
+          "word": "Tilo",
+          "start": 2.374,
+          "end": 2.991,
+          "index": 5
+        },
+        {
+          "word": "remembers",
+          "start": 3.006,
+          "end": 3.726,
+          "index": 6
+        },
+        {
+          "word": "the",
+          "start": 3.741,
+          "end": 3.888,
+          "index": 7
+        },
+        {
+          "word": "safe",
+          "start": 3.903,
+          "end": 4.315,
+          "index": 8
+        },
+        {
+          "word": "route.",
+          "start": 4.329,
+          "end": 4.815,
+          "index": 9
+        },
+        {
+          "word": "He",
+          "start": 5.838,
+          "end": 6.074,
+          "index": 10
+        },
+        {
+          "word": "guides",
+          "start": 6.088,
+          "end": 6.588,
+          "index": 11
+        },
+        {
+          "word": "them,",
+          "start": 6.603,
+          "end": 6.941,
+          "index": 12
+        },
+        {
+          "word": "step",
+          "start": 7.279,
+          "end": 7.75,
+          "index": 13
+        },
+        {
+          "word": "by",
+          "start": 7.765,
+          "end": 7.971,
+          "index": 14
+        },
+        {
+          "word": "step,",
+          "start": 7.985,
+          "end": 8.544,
+          "index": 15
+        },
+        {
+          "word": "along",
+          "start": 8.897,
+          "end": 9.309,
+          "index": 16
+        },
+        {
+          "word": "the",
+          "start": 9.324,
+          "end": 9.441,
+          "index": 17
+        },
+        {
+          "word": "soft-crunching",
+          "start": 9.456,
+          "end": 10.574,
+          "index": 18
+        },
+        {
+          "word": "leaves.",
+          "start": 10.588,
+          "end": 11.221,
+          "index": 19
+        },
+        {
+          "word": "Dog",
+          "start": 12.235,
+          "end": 12.662,
+          "index": 20
+        },
+        {
+          "word": "Fry",
+          "start": 12.676,
+          "end": 13.103,
+          "index": 21
+        },
+        {
+          "word": "keeps",
+          "start": 13.118,
+          "end": 13.515,
+          "index": 22
+        },
+        {
+          "word": "listening,",
+          "start": 13.529,
+          "end": 14.221,
+          "index": 23
+        },
+        {
+          "word": "and",
+          "start": 14.574,
+          "end": 14.75,
+          "index": 24
+        },
+        {
+          "word": "together",
+          "start": 14.765,
+          "end": 15.353,
+          "index": 25
+        },
+        {
+          "word": "they",
+          "start": 15.368,
+          "end": 15.529,
+          "index": 26
+        },
+        {
+          "word": "protect",
+          "start": 15.544,
+          "end": 16.147,
+          "index": 27
+        },
+        {
+          "word": "the",
+          "start": 16.162,
+          "end": 16.294,
+          "index": 28
+        },
+        {
+          "word": "gift",
+          "start": 16.309,
+          "end": 16.809,
+          "index": 29
+        },
+        {
+          "word": "as",
+          "start": 16.824,
+          "end": 16.985,
+          "index": 30
+        },
+        {
+          "word": "they",
+          "start": 17.0,
+          "end": 17.176,
+          "index": 31
+        },
+        {
+          "word": "cross",
+          "start": 17.191,
+          "end": 17.676,
+          "index": 32
+        },
+        {
+          "word": "Breezy",
+          "start": 17.691,
+          "end": 18.206,
+          "index": 33
+        },
+        {
+          "word": "Hill.",
+          "start": 18.221,
+          "end": 18.647,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "en",
+      "text": "Past Breezy Hill, the same gentle path leads straight to Lantern Tree. Lanterns glow softly. Dog Fry and Turtle Tilo carefully carry the leaf-wrapped present into the cozy reading nook, glad they tried the new way together.",
+      "spoken_text": "Past Breezy Hill, the same gentle path leads straight to Lantern Tree. Lanterns glow softly. Dog Fry and Turtle Tee-loh carefully carry the leaf-wrapped present into the cozy reading nook, glad they tried the new way together.",
+      "file": "audio/en/page-07.wav",
+      "duration": 20.688,
+      "voices": [
+        "en-US-AnaNeural"
+      ],
+      "words": [
+        {
+          "word": "Past",
+          "start": 0.109,
+          "end": 0.624,
+          "index": 0
+        },
+        {
+          "word": "Breezy",
+          "start": 0.638,
+          "end": 1.138,
+          "index": 1
+        },
+        {
+          "word": "Hill,",
+          "start": 1.153,
+          "end": 1.579,
+          "index": 2
+        },
+        {
+          "word": "the",
+          "start": 1.932,
+          "end": 2.065,
+          "index": 3
+        },
+        {
+          "word": "same",
+          "start": 2.079,
+          "end": 2.506,
+          "index": 4
+        },
+        {
+          "word": "gentle",
+          "start": 2.521,
+          "end": 3.05,
+          "index": 5
+        },
+        {
+          "word": "path",
+          "start": 3.065,
+          "end": 3.55,
+          "index": 6
+        },
+        {
+          "word": "leads",
+          "start": 3.565,
+          "end": 4.006,
+          "index": 7
+        },
+        {
+          "word": "straight",
+          "start": 4.021,
+          "end": 4.506,
+          "index": 8
+        },
+        {
+          "word": "to",
+          "start": 4.521,
+          "end": 4.668,
+          "index": 9
+        },
+        {
+          "word": "Lantern",
+          "start": 4.682,
+          "end": 5.3,
+          "index": 10
+        },
+        {
+          "word": "Tree.",
+          "start": 5.315,
+          "end": 5.785,
+          "index": 11
+        },
+        {
+          "word": "Lanterns",
+          "start": 6.809,
+          "end": 7.588,
+          "index": 12
+        },
+        {
+          "word": "glow",
+          "start": 7.603,
+          "end": 7.985,
+          "index": 13
+        },
+        {
+          "word": "softly.",
+          "start": 8.0,
+          "end": 8.868,
+          "index": 14
+        },
+        {
+          "word": "Dog",
+          "start": 9.882,
+          "end": 10.309,
+          "index": 15
+        },
+        {
+          "word": "Fry",
+          "start": 10.324,
+          "end": 10.779,
+          "index": 16
+        },
+        {
+          "word": "and",
+          "start": 10.794,
+          "end": 11.015,
+          "index": 17
+        },
+        {
+          "word": "Turtle",
+          "start": 11.029,
+          "end": 11.5,
+          "index": 18
+        },
+        {
+          "word": "Tilo",
+          "start": 11.515,
+          "end": 12.074,
+          "index": 19
+        },
+        {
+          "word": "carefully",
+          "start": 12.088,
+          "end": 12.779,
+          "index": 20
+        },
+        {
+          "word": "carry",
+          "start": 12.794,
+          "end": 13.265,
+          "index": 21
+        },
+        {
+          "word": "the",
+          "start": 13.279,
+          "end": 13.456,
+          "index": 22
+        },
+        {
+          "word": "leaf-wrapped",
+          "start": 13.471,
+          "end": 14.294,
+          "index": 23
+        },
+        {
+          "word": "present",
+          "start": 14.309,
+          "end": 14.853,
+          "index": 24
+        },
+        {
+          "word": "into",
+          "start": 14.868,
+          "end": 15.176,
+          "index": 25
+        },
+        {
+          "word": "the",
+          "start": 15.191,
+          "end": 15.323,
+          "index": 26
+        },
+        {
+          "word": "cozy",
+          "start": 15.338,
+          "end": 15.912,
+          "index": 27
+        },
+        {
+          "word": "reading",
+          "start": 15.926,
+          "end": 16.382,
+          "index": 28
+        },
+        {
+          "word": "nook,",
+          "start": 16.397,
+          "end": 16.779,
+          "index": 29
+        },
+        {
+          "word": "glad",
+          "start": 17.132,
+          "end": 17.544,
+          "index": 30
+        },
+        {
+          "word": "they",
+          "start": 17.559,
+          "end": 17.721,
+          "index": 31
+        },
+        {
+          "word": "tried",
+          "start": 17.735,
+          "end": 18.206,
+          "index": 32
+        },
+        {
+          "word": "the",
+          "start": 18.221,
+          "end": 18.324,
+          "index": 33
+        },
+        {
+          "word": "new",
+          "start": 18.338,
+          "end": 18.632,
+          "index": 34
+        },
+        {
+          "word": "way",
+          "start": 18.647,
+          "end": 18.926,
+          "index": 35
+        },
+        {
+          "word": "together.",
+          "start": 18.941,
+          "end": 19.662,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "en",
+      "text": "Under the warm lanterns, they open the leaf-wrapped surprise together. As they rest in the reading nook, they feel proud they tried something new, with one careful listen and one safe step at a time.",
+      "spoken_text": "Under the warm lanterns, they open the leaf-wrapped surprise together. As they rest in the reading nook, they feel proud they tried something new, with one careful listen and one safe step at a time.",
+      "file": "audio/en/page-08.wav",
+      "duration": 17.04,
+      "voices": [
+        "en-US-AnaNeural"
+      ],
+      "words": [
+        {
+          "word": "Under",
+          "start": 0.109,
+          "end": 0.491,
+          "index": 0
+        },
+        {
+          "word": "the",
+          "start": 0.506,
+          "end": 0.668,
+          "index": 1
+        },
+        {
+          "word": "warm",
+          "start": 0.682,
+          "end": 1.138,
+          "index": 2
+        },
+        {
+          "word": "lanterns,",
+          "start": 1.153,
+          "end": 1.962,
+          "index": 3
+        },
+        {
+          "word": "they",
+          "start": 2.329,
+          "end": 2.535,
+          "index": 4
+        },
+        {
+          "word": "open",
+          "start": 2.55,
+          "end": 2.962,
+          "index": 5
+        },
+        {
+          "word": "the",
+          "start": 2.976,
+          "end": 3.123,
+          "index": 6
+        },
+        {
+          "word": "leaf-wrapped",
+          "start": 3.138,
+          "end": 3.932,
+          "index": 7
+        },
+        {
+          "word": "surprise",
+          "start": 3.947,
+          "end": 4.609,
+          "index": 8
+        },
+        {
+          "word": "together.",
+          "start": 4.624,
+          "end": 5.315,
+          "index": 9
+        },
+        {
+          "word": "As",
+          "start": 6.338,
+          "end": 6.603,
+          "index": 10
+        },
+        {
+          "word": "they",
+          "start": 6.618,
+          "end": 6.824,
+          "index": 11
+        },
+        {
+          "word": "rest",
+          "start": 6.838,
+          "end": 7.294,
+          "index": 12
+        },
+        {
+          "word": "in",
+          "start": 7.309,
+          "end": 7.441,
+          "index": 13
+        },
+        {
+          "word": "the",
+          "start": 7.456,
+          "end": 7.588,
+          "index": 14
+        },
+        {
+          "word": "reading",
+          "start": 7.603,
+          "end": 8.074,
+          "index": 15
+        },
+        {
+          "word": "nook,",
+          "start": 8.088,
+          "end": 8.485,
+          "index": 16
+        },
+        {
+          "word": "they",
+          "start": 8.853,
+          "end": 9.044,
+          "index": 17
+        },
+        {
+          "word": "feel",
+          "start": 9.059,
+          "end": 9.426,
+          "index": 18
+        },
+        {
+          "word": "proud",
+          "start": 9.441,
+          "end": 9.956,
+          "index": 19
+        },
+        {
+          "word": "they",
+          "start": 9.971,
+          "end": 10.132,
+          "index": 20
+        },
+        {
+          "word": "tried",
+          "start": 10.147,
+          "end": 10.618,
+          "index": 21
+        },
+        {
+          "word": "something",
+          "start": 10.632,
+          "end": 11.147,
+          "index": 22
+        },
+        {
+          "word": "new,",
+          "start": 11.162,
+          "end": 11.5,
+          "index": 23
+        },
+        {
+          "word": "with",
+          "start": 11.868,
+          "end": 12.088,
+          "index": 24
+        },
+        {
+          "word": "one",
+          "start": 12.103,
+          "end": 12.515,
+          "index": 25
+        },
+        {
+          "word": "careful",
+          "start": 12.529,
+          "end": 13.103,
+          "index": 26
+        },
+        {
+          "word": "listen",
+          "start": 13.118,
+          "end": 13.721,
+          "index": 27
+        },
+        {
+          "word": "and",
+          "start": 13.735,
+          "end": 13.985,
+          "index": 28
+        },
+        {
+          "word": "one",
+          "start": 14.0,
+          "end": 14.353,
+          "index": 29
+        },
+        {
+          "word": "safe",
+          "start": 14.368,
+          "end": 14.735,
+          "index": 30
+        },
+        {
+          "word": "step",
+          "start": 14.75,
+          "end": 15.206,
+          "index": 31
+        },
+        {
+          "word": "at",
+          "start": 15.221,
+          "end": 15.397,
+          "index": 32
+        },
+        {
+          "word": "a",
+          "start": 15.412,
+          "end": 15.485,
+          "index": 33
+        },
+        {
+          "word": "time.",
+          "start": 15.5,
+          "end": 16.029,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "vi",
+      "text": "Dưới Cổng Lá, Chó Fry, một chú chó trắng, gấp những chiếc lá to thành một món quà nhỏ. Rùa Tilo nhìn rất chăm chú khi Chó Fry buộc quà lại bằng sợi cỏ. Món quà là để tặng người bạn đọc sách ở Cây Đèn.",
+      "spoken_text": "Dưới Cổng Lá, Chó Fry, một chú chó trắng, gấp những chiếc lá to thành một món quà nhỏ. Rùa Ti Lô nhìn rất chăm chú khi Chó Fry buộc quà lại bằng sợi cỏ. Món quà là để tặng người bạn đọc sách ở Cây Đèn.",
+      "file": "audio/vi/page-01.wav",
+      "duration": 16.512,
+      "voices": [
+        "vi-VN-HoaiMyNeural"
+      ],
+      "words": [
+        {
+          "word": "Dưới",
+          "start": 0.138,
+          "end": 0.388,
+          "index": 0
+        },
+        {
+          "word": "Cổng",
+          "start": 0.388,
+          "end": 0.638,
+          "index": 1
+        },
+        {
+          "word": "Lá,",
+          "start": 0.638,
+          "end": 1.094,
+          "index": 2
+        },
+        {
+          "word": "Chó",
+          "start": 1.3,
+          "end": 1.535,
+          "index": 3
+        },
+        {
+          "word": "Fry,",
+          "start": 1.535,
+          "end": 2.035,
+          "index": 4
+        },
+        {
+          "word": "một",
+          "start": 2.3,
+          "end": 2.535,
+          "index": 5
+        },
+        {
+          "word": "chú",
+          "start": 2.535,
+          "end": 2.726,
+          "index": 6
+        },
+        {
+          "word": "chó",
+          "start": 2.726,
+          "end": 2.976,
+          "index": 7
+        },
+        {
+          "word": "trắng,",
+          "start": 2.976,
+          "end": 3.359,
+          "index": 8
+        },
+        {
+          "word": "gấp",
+          "start": 3.624,
+          "end": 3.829,
+          "index": 9
+        },
+        {
+          "word": "những",
+          "start": 3.829,
+          "end": 4.035,
+          "index": 10
+        },
+        {
+          "word": "chiếc",
+          "start": 4.035,
+          "end": 4.256,
+          "index": 11
+        },
+        {
+          "word": "lá",
+          "start": 4.256,
+          "end": 4.535,
+          "index": 12
+        },
+        {
+          "word": "to",
+          "start": 4.535,
+          "end": 4.756,
+          "index": 13
+        },
+        {
+          "word": "thành",
+          "start": 4.756,
+          "end": 5.006,
+          "index": 14
+        },
+        {
+          "word": "một",
+          "start": 5.006,
+          "end": 5.226,
+          "index": 15
+        },
+        {
+          "word": "món",
+          "start": 5.226,
+          "end": 5.506,
+          "index": 16
+        },
+        {
+          "word": "quà",
+          "start": 5.506,
+          "end": 5.726,
+          "index": 17
+        },
+        {
+          "word": "nhỏ.",
+          "start": 5.726,
+          "end": 6.197,
+          "index": 18
+        },
+        {
+          "word": "Rùa",
+          "start": 7.221,
+          "end": 7.426,
+          "index": 19
+        },
+        {
+          "word": "Tilo",
+          "start": 7.426,
+          "end": 7.868,
+          "index": 20
+        },
+        {
+          "word": "nhìn",
+          "start": 7.868,
+          "end": 8.191,
+          "index": 21
+        },
+        {
+          "word": "rất",
+          "start": 8.191,
+          "end": 8.397,
+          "index": 22
+        },
+        {
+          "word": "chăm",
+          "start": 8.397,
+          "end": 8.647,
+          "index": 23
+        },
+        {
+          "word": "chú",
+          "start": 8.647,
+          "end": 8.912,
+          "index": 24
+        },
+        {
+          "word": "khi",
+          "start": 8.912,
+          "end": 9.132,
+          "index": 25
+        },
+        {
+          "word": "Chó",
+          "start": 9.132,
+          "end": 9.382,
+          "index": 26
+        },
+        {
+          "word": "Fry",
+          "start": 9.382,
+          "end": 9.662,
+          "index": 27
+        },
+        {
+          "word": "buộc",
+          "start": 9.662,
+          "end": 9.897,
+          "index": 28
+        },
+        {
+          "word": "quà",
+          "start": 9.897,
+          "end": 10.118,
+          "index": 29
+        },
+        {
+          "word": "lại",
+          "start": 10.118,
+          "end": 10.412,
+          "index": 30
+        },
+        {
+          "word": "bằng",
+          "start": 10.412,
+          "end": 10.662,
+          "index": 31
+        },
+        {
+          "word": "sợi",
+          "start": 10.662,
+          "end": 10.941,
+          "index": 32
+        },
+        {
+          "word": "cỏ.",
+          "start": 10.941,
+          "end": 11.412,
+          "index": 33
+        },
+        {
+          "word": "Món",
+          "start": 12.426,
+          "end": 12.691,
+          "index": 34
+        },
+        {
+          "word": "quà",
+          "start": 12.691,
+          "end": 12.956,
+          "index": 35
+        },
+        {
+          "word": "là",
+          "start": 12.956,
+          "end": 13.162,
+          "index": 36
+        },
+        {
+          "word": "để",
+          "start": 13.162,
+          "end": 13.368,
+          "index": 37
+        },
+        {
+          "word": "tặng",
+          "start": 13.368,
+          "end": 13.647,
+          "index": 38
+        },
+        {
+          "word": "người",
+          "start": 13.647,
+          "end": 13.868,
+          "index": 39
+        },
+        {
+          "word": "bạn",
+          "start": 13.868,
+          "end": 14.147,
+          "index": 40
+        },
+        {
+          "word": "đọc",
+          "start": 14.147,
+          "end": 14.338,
+          "index": 41
+        },
+        {
+          "word": "sách",
+          "start": 14.338,
+          "end": 14.691,
+          "index": 42
+        },
+        {
+          "word": "ở",
+          "start": 14.691,
+          "end": 14.882,
+          "index": 43
+        },
+        {
+          "word": "Cây",
+          "start": 14.882,
+          "end": 15.118,
+          "index": 44
+        },
+        {
+          "word": "Đèn.",
+          "start": 15.118,
+          "end": 15.515,
+          "index": 45
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "vi",
+      "text": "Rùa Tilo ôm món quà bọc lá, thấy hồi hộp vì đường mới. Chó Fry mỉm cười, đi bên cạnh cậu bé và hứa sẽ giúp giữ quà an toàn. Từng bước, mình tới!",
+      "spoken_text": "Rùa Ti Lô ôm món quà bọc lá, thấy hồi hộp vì đường mới. Chó Fry mỉm cười, đi bên cạnh cậu bé và hứa sẽ giúp giữ quà an toàn. Từng bước, mình tới!",
+      "file": "audio/vi/page-02.wav",
+      "duration": 13.872,
+      "voices": [
+        "vi-VN-HoaiMyNeural",
+        "vi-VN-NamMinhNeural"
+      ],
+      "words": [
+        {
+          "word": "Rùa",
+          "start": 0.138,
+          "end": 0.359,
+          "index": 0
+        },
+        {
+          "word": "Tilo",
+          "start": 0.359,
+          "end": 0.829,
+          "index": 1
+        },
+        {
+          "word": "ôm",
+          "start": 0.829,
+          "end": 1.094,
+          "index": 2
+        },
+        {
+          "word": "món",
+          "start": 1.094,
+          "end": 1.374,
+          "index": 3
+        },
+        {
+          "word": "quà",
+          "start": 1.374,
+          "end": 1.609,
+          "index": 4
+        },
+        {
+          "word": "bọc",
+          "start": 1.609,
+          "end": 1.844,
+          "index": 5
+        },
+        {
+          "word": "lá,",
+          "start": 1.844,
+          "end": 2.271,
+          "index": 6
+        },
+        {
+          "word": "thấy",
+          "start": 2.506,
+          "end": 2.726,
+          "index": 7
+        },
+        {
+          "word": "hồi",
+          "start": 2.726,
+          "end": 2.991,
+          "index": 8
+        },
+        {
+          "word": "hộp",
+          "start": 2.991,
+          "end": 3.271,
+          "index": 9
+        },
+        {
+          "word": "vì",
+          "start": 3.271,
+          "end": 3.565,
+          "index": 10
+        },
+        {
+          "word": "đường",
+          "start": 3.565,
+          "end": 3.815,
+          "index": 11
+        },
+        {
+          "word": "mới.",
+          "start": 3.815,
+          "end": 4.241,
+          "index": 12
+        },
+        {
+          "word": "Chó",
+          "start": 5.265,
+          "end": 5.456,
+          "index": 13
+        },
+        {
+          "word": "Fry",
+          "start": 5.456,
+          "end": 5.721,
+          "index": 14
+        },
+        {
+          "word": "mỉm",
+          "start": 5.721,
+          "end": 6.0,
+          "index": 15
+        },
+        {
+          "word": "cười,",
+          "start": 6.0,
+          "end": 6.441,
+          "index": 16
+        },
+        {
+          "word": "đi",
+          "start": 6.721,
+          "end": 6.897,
+          "index": 17
+        },
+        {
+          "word": "bên",
+          "start": 6.897,
+          "end": 7.147,
+          "index": 18
+        },
+        {
+          "word": "cạnh",
+          "start": 7.147,
+          "end": 7.412,
+          "index": 19
+        },
+        {
+          "word": "cậu",
+          "start": 7.412,
+          "end": 7.632,
+          "index": 20
+        },
+        {
+          "word": "bé",
+          "start": 7.632,
+          "end": 7.971,
+          "index": 21
+        },
+        {
+          "word": "và",
+          "start": 7.971,
+          "end": 8.25,
+          "index": 22
+        },
+        {
+          "word": "hứa",
+          "start": 8.25,
+          "end": 8.471,
+          "index": 23
+        },
+        {
+          "word": "sẽ",
+          "start": 8.471,
+          "end": 8.706,
+          "index": 24
+        },
+        {
+          "word": "giúp",
+          "start": 8.706,
+          "end": 8.941,
+          "index": 25
+        },
+        {
+          "word": "giữ",
+          "start": 8.941,
+          "end": 9.176,
+          "index": 26
+        },
+        {
+          "word": "quà",
+          "start": 9.176,
+          "end": 9.515,
+          "index": 27
+        },
+        {
+          "word": "an",
+          "start": 9.515,
+          "end": 9.735,
+          "index": 28
+        },
+        {
+          "word": "toàn.",
+          "start": 9.735,
+          "end": 10.132,
+          "index": 29
+        },
+        {
+          "word": "Từng",
+          "start": 11.212,
+          "end": 11.55,
+          "index": 30
+        },
+        {
+          "word": "bước,",
+          "start": 11.55,
+          "end": 11.859,
+          "index": 31
+        },
+        {
+          "word": "mình",
+          "start": 12.065,
+          "end": 12.388,
+          "index": 32
+        },
+        {
+          "word": "tới!",
+          "start": 12.388,
+          "end": 12.859,
+          "index": 33
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "vi",
+      "text": "Hai bạn cùng mang món quà đi lên Đồi Gió, vì phải qua đồi mới tới được Cây Đèn. Nhưng gió “vù vù” quanh hai bạn, tung lá lên và che mất lối đi nhỏ an toàn phía trước.",
+      "spoken_text": "Hai bạn cùng mang món quà đi lên Đồi Gió, vì phải qua đồi mới tới được Cây Đèn. Nhưng gió “vù vù” quanh hai bạn, tung lá lên và che mất lối đi nhỏ an toàn phía trước.",
+      "file": "audio/vi/page-03.wav",
+      "duration": 13.272,
+      "voices": [
+        "vi-VN-HoaiMyNeural"
+      ],
+      "words": [
+        {
+          "word": "Hai",
+          "start": 0.124,
+          "end": 0.3,
+          "index": 0
+        },
+        {
+          "word": "bạn",
+          "start": 0.3,
+          "end": 0.594,
+          "index": 1
+        },
+        {
+          "word": "cùng",
+          "start": 0.594,
+          "end": 0.829,
+          "index": 2
+        },
+        {
+          "word": "mang",
+          "start": 0.829,
+          "end": 1.05,
+          "index": 3
+        },
+        {
+          "word": "món",
+          "start": 1.05,
+          "end": 1.329,
+          "index": 4
+        },
+        {
+          "word": "quà",
+          "start": 1.329,
+          "end": 1.609,
+          "index": 5
+        },
+        {
+          "word": "đi",
+          "start": 1.609,
+          "end": 1.756,
+          "index": 6
+        },
+        {
+          "word": "lên",
+          "start": 1.756,
+          "end": 2.035,
+          "index": 7
+        },
+        {
+          "word": "Đồi",
+          "start": 2.035,
+          "end": 2.256,
+          "index": 8
+        },
+        {
+          "word": "Gió,",
+          "start": 2.256,
+          "end": 2.712,
+          "index": 9
+        },
+        {
+          "word": "vì",
+          "start": 2.976,
+          "end": 3.153,
+          "index": 10
+        },
+        {
+          "word": "phải",
+          "start": 3.153,
+          "end": 3.374,
+          "index": 11
+        },
+        {
+          "word": "qua",
+          "start": 3.374,
+          "end": 3.668,
+          "index": 12
+        },
+        {
+          "word": "đồi",
+          "start": 3.668,
+          "end": 3.874,
+          "index": 13
+        },
+        {
+          "word": "mới",
+          "start": 3.874,
+          "end": 4.197,
+          "index": 14
+        },
+        {
+          "word": "tới",
+          "start": 4.197,
+          "end": 4.491,
+          "index": 15
+        },
+        {
+          "word": "được",
+          "start": 4.491,
+          "end": 4.726,
+          "index": 16
+        },
+        {
+          "word": "Cây",
+          "start": 4.726,
+          "end": 4.918,
+          "index": 17
+        },
+        {
+          "word": "Đèn.",
+          "start": 4.918,
+          "end": 5.285,
+          "index": 18
+        },
+        {
+          "word": "Nhưng",
+          "start": 6.309,
+          "end": 6.559,
+          "index": 19
+        },
+        {
+          "word": "gió",
+          "start": 6.559,
+          "end": 6.868,
+          "index": 20
+        },
+        {
+          "word": "“vù",
+          "start": 7.074,
+          "end": 7.338,
+          "index": 21
+        },
+        {
+          "word": "vù”",
+          "start": 7.338,
+          "end": 7.618,
+          "index": 22
+        },
+        {
+          "word": "quanh",
+          "start": 7.765,
+          "end": 8.029,
+          "index": 23
+        },
+        {
+          "word": "hai",
+          "start": 8.029,
+          "end": 8.235,
+          "index": 24
+        },
+        {
+          "word": "bạn,",
+          "start": 8.235,
+          "end": 8.632,
+          "index": 25
+        },
+        {
+          "word": "tung",
+          "start": 8.941,
+          "end": 9.147,
+          "index": 26
+        },
+        {
+          "word": "lá",
+          "start": 9.147,
+          "end": 9.353,
+          "index": 27
+        },
+        {
+          "word": "lên",
+          "start": 9.353,
+          "end": 9.676,
+          "index": 28
+        },
+        {
+          "word": "và",
+          "start": 9.676,
+          "end": 9.897,
+          "index": 29
+        },
+        {
+          "word": "che",
+          "start": 9.897,
+          "end": 10.103,
+          "index": 30
+        },
+        {
+          "word": "mất",
+          "start": 10.103,
+          "end": 10.324,
+          "index": 31
+        },
+        {
+          "word": "lối",
+          "start": 10.324,
+          "end": 10.632,
+          "index": 32
+        },
+        {
+          "word": "đi",
+          "start": 10.632,
+          "end": 10.809,
+          "index": 33
+        },
+        {
+          "word": "nhỏ",
+          "start": 10.809,
+          "end": 11.162,
+          "index": 34
+        },
+        {
+          "word": "an",
+          "start": 11.162,
+          "end": 11.412,
+          "index": 35
+        },
+        {
+          "word": "toàn",
+          "start": 11.412,
+          "end": 11.691,
+          "index": 36
+        },
+        {
+          "word": "phía",
+          "start": 11.691,
+          "end": 11.941,
+          "index": 37
+        },
+        {
+          "word": "trước.",
+          "start": 11.941,
+          "end": 12.294,
+          "index": 38
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "vi",
+      "text": "Trên đỉnh Đồi Gió, gió thổi mạnh hơn. Lá bay tứ phía, phủ kín dấu lối đi. Rùa Tilo thở hổn hển, lo hai bạn sẽ bước lệch khỏi đường an toàn và làm rơi món quà bọc lá.",
+      "spoken_text": "Trên đỉnh Đồi Gió, gió thổi mạnh hơn. Lá bay tứ phía, phủ kín dấu lối đi. Rùa Ti Lô thở hổn hển, lo hai bạn sẽ bước lệch khỏi đường an toàn và làm rơi món quà bọc lá.",
+      "file": "audio/vi/page-04.wav",
+      "duration": 15.024,
+      "voices": [
+        "vi-VN-HoaiMyNeural"
+      ],
+      "words": [
+        {
+          "word": "Trên",
+          "start": 0.138,
+          "end": 0.359,
+          "index": 0
+        },
+        {
+          "word": "đỉnh",
+          "start": 0.359,
+          "end": 0.653,
+          "index": 1
+        },
+        {
+          "word": "Đồi",
+          "start": 0.653,
+          "end": 0.918,
+          "index": 2
+        },
+        {
+          "word": "Gió,",
+          "start": 0.918,
+          "end": 1.388,
+          "index": 3
+        },
+        {
+          "word": "gió",
+          "start": 1.609,
+          "end": 1.888,
+          "index": 4
+        },
+        {
+          "word": "thổi",
+          "start": 1.888,
+          "end": 2.168,
+          "index": 5
+        },
+        {
+          "word": "mạnh",
+          "start": 2.168,
+          "end": 2.506,
+          "index": 6
+        },
+        {
+          "word": "hơn.",
+          "start": 2.506,
+          "end": 2.874,
+          "index": 7
+        },
+        {
+          "word": "Lá",
+          "start": 3.897,
+          "end": 4.132,
+          "index": 8
+        },
+        {
+          "word": "bay",
+          "start": 4.132,
+          "end": 4.441,
+          "index": 9
+        },
+        {
+          "word": "tứ",
+          "start": 4.441,
+          "end": 4.691,
+          "index": 10
+        },
+        {
+          "word": "phía,",
+          "start": 4.691,
+          "end": 5.176,
+          "index": 11
+        },
+        {
+          "word": "phủ",
+          "start": 5.368,
+          "end": 5.588,
+          "index": 12
+        },
+        {
+          "word": "kín",
+          "start": 5.588,
+          "end": 5.912,
+          "index": 13
+        },
+        {
+          "word": "dấu",
+          "start": 5.912,
+          "end": 6.191,
+          "index": 14
+        },
+        {
+          "word": "lối",
+          "start": 6.191,
+          "end": 6.485,
+          "index": 15
+        },
+        {
+          "word": "đi.",
+          "start": 6.485,
+          "end": 6.824,
+          "index": 16
+        },
+        {
+          "word": "Rùa",
+          "start": 7.838,
+          "end": 8.044,
+          "index": 17
+        },
+        {
+          "word": "Tilo",
+          "start": 8.044,
+          "end": 8.5,
+          "index": 18
+        },
+        {
+          "word": "thở",
+          "start": 8.5,
+          "end": 8.809,
+          "index": 19
+        },
+        {
+          "word": "hổn",
+          "start": 8.809,
+          "end": 9.059,
+          "index": 20
+        },
+        {
+          "word": "hển,",
+          "start": 9.059,
+          "end": 9.485,
+          "index": 21
+        },
+        {
+          "word": "lo",
+          "start": 9.75,
+          "end": 9.971,
+          "index": 22
+        },
+        {
+          "word": "hai",
+          "start": 9.971,
+          "end": 10.191,
+          "index": 23
+        },
+        {
+          "word": "bạn",
+          "start": 10.191,
+          "end": 10.456,
+          "index": 24
+        },
+        {
+          "word": "sẽ",
+          "start": 10.456,
+          "end": 10.662,
+          "index": 25
+        },
+        {
+          "word": "bước",
+          "start": 10.662,
+          "end": 10.897,
+          "index": 26
+        },
+        {
+          "word": "lệch",
+          "start": 10.897,
+          "end": 11.132,
+          "index": 27
+        },
+        {
+          "word": "khỏi",
+          "start": 11.132,
+          "end": 11.353,
+          "index": 28
+        },
+        {
+          "word": "đường",
+          "start": 11.353,
+          "end": 11.662,
+          "index": 29
+        },
+        {
+          "word": "an",
+          "start": 11.662,
+          "end": 11.853,
+          "index": 30
+        },
+        {
+          "word": "toàn",
+          "start": 11.853,
+          "end": 12.221,
+          "index": 31
+        },
+        {
+          "word": "và",
+          "start": 12.221,
+          "end": 12.382,
+          "index": 32
+        },
+        {
+          "word": "làm",
+          "start": 12.382,
+          "end": 12.647,
+          "index": 33
+        },
+        {
+          "word": "rơi",
+          "start": 12.647,
+          "end": 12.868,
+          "index": 34
+        },
+        {
+          "word": "món",
+          "start": 12.868,
+          "end": 13.162,
+          "index": 35
+        },
+        {
+          "word": "quà",
+          "start": 13.162,
+          "end": 13.426,
+          "index": 36
+        },
+        {
+          "word": "bọc",
+          "start": 13.426,
+          "end": 13.662,
+          "index": 37
+        },
+        {
+          "word": "lá.",
+          "start": 13.662,
+          "end": 14.044,
+          "index": 38
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "vi",
+      "text": "Chó Fry nhắm mắt lại và lắng nghe. Có đống lá kêu rất to, nhưng một vệt lá mỏng lại khẽ kêu lạo xạo, đó là chỗ lối an toàn nằm. Cậu bé giơ chân trước chỉ vào tiếng lá kêu êm đó. Có mình giúp đây!",
+      "spoken_text": "Chó Fry nhắm mắt lại và lắng nghe. Có đống lá kêu rất to, nhưng một vệt lá mỏng lại khẽ kêu lạo xạo, đó là chỗ lối an toàn nằm. Cậu bé giơ chân trước chỉ vào tiếng lá kêu êm đó. Có mình giúp đây!",
+      "file": "audio/vi/page-05.wav",
+      "duration": 17.688,
+      "voices": [
+        "vi-VN-HoaiMyNeural",
+        "vi-VN-HoaiMyNeural"
+      ],
+      "words": [
+        {
+          "word": "Chó",
+          "start": 0.153,
+          "end": 0.329,
+          "index": 0
+        },
+        {
+          "word": "Fry",
+          "start": 0.329,
+          "end": 0.638,
+          "index": 1
+        },
+        {
+          "word": "nhắm",
+          "start": 0.638,
+          "end": 0.932,
+          "index": 2
+        },
+        {
+          "word": "mắt",
+          "start": 0.932,
+          "end": 1.123,
+          "index": 3
+        },
+        {
+          "word": "lại",
+          "start": 1.124,
+          "end": 1.462,
+          "index": 4
+        },
+        {
+          "word": "và",
+          "start": 1.462,
+          "end": 1.756,
+          "index": 5
+        },
+        {
+          "word": "lắng",
+          "start": 1.756,
+          "end": 2.006,
+          "index": 6
+        },
+        {
+          "word": "nghe.",
+          "start": 2.006,
+          "end": 2.418,
+          "index": 7
+        },
+        {
+          "word": "Có",
+          "start": 3.456,
+          "end": 3.603,
+          "index": 8
+        },
+        {
+          "word": "đống",
+          "start": 3.603,
+          "end": 3.824,
+          "index": 9
+        },
+        {
+          "word": "lá",
+          "start": 3.824,
+          "end": 4.103,
+          "index": 10
+        },
+        {
+          "word": "kêu",
+          "start": 4.103,
+          "end": 4.397,
+          "index": 11
+        },
+        {
+          "word": "rất",
+          "start": 4.397,
+          "end": 4.618,
+          "index": 12
+        },
+        {
+          "word": "to,",
+          "start": 4.618,
+          "end": 5.059,
+          "index": 13
+        },
+        {
+          "word": "nhưng",
+          "start": 5.309,
+          "end": 5.544,
+          "index": 14
+        },
+        {
+          "word": "một",
+          "start": 5.544,
+          "end": 5.721,
+          "index": 15
+        },
+        {
+          "word": "vệt",
+          "start": 5.721,
+          "end": 5.926,
+          "index": 16
+        },
+        {
+          "word": "lá",
+          "start": 5.926,
+          "end": 6.162,
+          "index": 17
+        },
+        {
+          "word": "mỏng",
+          "start": 6.162,
+          "end": 6.426,
+          "index": 18
+        },
+        {
+          "word": "lại",
+          "start": 6.426,
+          "end": 6.706,
+          "index": 19
+        },
+        {
+          "word": "khẽ",
+          "start": 6.706,
+          "end": 6.956,
+          "index": 20
+        },
+        {
+          "word": "kêu",
+          "start": 6.956,
+          "end": 7.191,
+          "index": 21
+        },
+        {
+          "word": "lạo",
+          "start": 7.191,
+          "end": 7.441,
+          "index": 22
+        },
+        {
+          "word": "xạo,",
+          "start": 7.441,
+          "end": 7.912,
+          "index": 23
+        },
+        {
+          "word": "đó",
+          "start": 8.162,
+          "end": 8.412,
+          "index": 24
+        },
+        {
+          "word": "là",
+          "start": 8.412,
+          "end": 8.662,
+          "index": 25
+        },
+        {
+          "word": "chỗ",
+          "start": 8.662,
+          "end": 8.897,
+          "index": 26
+        },
+        {
+          "word": "lối",
+          "start": 8.897,
+          "end": 9.221,
+          "index": 27
+        },
+        {
+          "word": "an",
+          "start": 9.221,
+          "end": 9.515,
+          "index": 28
+        },
+        {
+          "word": "toàn",
+          "start": 9.515,
+          "end": 9.779,
+          "index": 29
+        },
+        {
+          "word": "nằm.",
+          "start": 9.779,
+          "end": 10.118,
+          "index": 30
+        },
+        {
+          "word": "Cậu",
+          "start": 11.147,
+          "end": 11.353,
+          "index": 31
+        },
+        {
+          "word": "bé",
+          "start": 11.353,
+          "end": 11.632,
+          "index": 32
+        },
+        {
+          "word": "giơ",
+          "start": 11.632,
+          "end": 11.868,
+          "index": 33
+        },
+        {
+          "word": "chân",
+          "start": 11.868,
+          "end": 12.176,
+          "index": 34
+        },
+        {
+          "word": "trước",
+          "start": 12.176,
+          "end": 12.412,
+          "index": 35
+        },
+        {
+          "word": "chỉ",
+          "start": 12.412,
+          "end": 12.603,
+          "index": 36
+        },
+        {
+          "word": "vào",
+          "start": 12.603,
+          "end": 12.882,
+          "index": 37
+        },
+        {
+          "word": "tiếng",
+          "start": 12.882,
+          "end": 13.147,
+          "index": 38
+        },
+        {
+          "word": "lá",
+          "start": 13.147,
+          "end": 13.485,
+          "index": 39
+        },
+        {
+          "word": "kêu",
+          "start": 13.485,
+          "end": 13.794,
+          "index": 40
+        },
+        {
+          "word": "êm",
+          "start": 13.794,
+          "end": 14.044,
+          "index": 41
+        },
+        {
+          "word": "đó.",
+          "start": 14.044,
+          "end": 14.441,
+          "index": 42
+        },
+        {
+          "word": "Có",
+          "start": 15.585,
+          "end": 15.747,
+          "index": 43
+        },
+        {
+          "word": "mình",
+          "start": 15.747,
+          "end": 16.1,
+          "index": 44
+        },
+        {
+          "word": "giúp",
+          "start": 16.1,
+          "end": 16.335,
+          "index": 45
+        },
+        {
+          "word": "đây!",
+          "start": 16.335,
+          "end": 16.688,
+          "index": 46
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "vi",
+      "text": "Nhờ nghe thấy tiếng lá, Rùa Tilo nhớ lại đường an toàn. Cậu bé dẫn cả hai đi từng bước trên vệt lá kêu lạo xạo nhẹ. Chó Fry vẫn lắng nghe, và hai bạn cùng giữ món quà thật cẩn thận khi băng qua Đồi Gió.",
+      "spoken_text": "Nhờ nghe thấy tiếng lá, Rùa Ti Lô nhớ lại đường an toàn. Cậu bé dẫn cả hai đi từng bước trên vệt lá kêu lạo xạo nhẹ. Chó Fry vẫn lắng nghe, và hai bạn cùng giữ món quà thật cẩn thận khi băng qua Đồi Gió.",
+      "file": "audio/vi/page-06.wav",
+      "duration": 16.704,
+      "voices": [
+        "vi-VN-HoaiMyNeural"
+      ],
+      "words": [
+        {
+          "word": "Nhờ",
+          "start": 0.138,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "nghe",
+          "start": 0.344,
+          "end": 0.594,
+          "index": 1
+        },
+        {
+          "word": "thấy",
+          "start": 0.594,
+          "end": 0.874,
+          "index": 2
+        },
+        {
+          "word": "tiếng",
+          "start": 0.874,
+          "end": 1.124,
+          "index": 3
+        },
+        {
+          "word": "lá,",
+          "start": 1.124,
+          "end": 1.594,
+          "index": 4
+        },
+        {
+          "word": "Rùa",
+          "start": 1.859,
+          "end": 2.094,
+          "index": 5
+        },
+        {
+          "word": "Tilo",
+          "start": 2.094,
+          "end": 2.535,
+          "index": 6
+        },
+        {
+          "word": "nhớ",
+          "start": 2.535,
+          "end": 2.859,
+          "index": 7
+        },
+        {
+          "word": "lại",
+          "start": 2.859,
+          "end": 3.138,
+          "index": 8
+        },
+        {
+          "word": "đường",
+          "start": 3.138,
+          "end": 3.506,
+          "index": 9
+        },
+        {
+          "word": "an",
+          "start": 3.506,
+          "end": 3.712,
+          "index": 10
+        },
+        {
+          "word": "toàn.",
+          "start": 3.712,
+          "end": 4.094,
+          "index": 11
+        },
+        {
+          "word": "Cậu",
+          "start": 5.132,
+          "end": 5.338,
+          "index": 12
+        },
+        {
+          "word": "bé",
+          "start": 5.338,
+          "end": 5.647,
+          "index": 13
+        },
+        {
+          "word": "dẫn",
+          "start": 5.647,
+          "end": 5.912,
+          "index": 14
+        },
+        {
+          "word": "cả",
+          "start": 5.912,
+          "end": 6.132,
+          "index": 15
+        },
+        {
+          "word": "hai",
+          "start": 6.132,
+          "end": 6.412,
+          "index": 16
+        },
+        {
+          "word": "đi",
+          "start": 6.412,
+          "end": 6.618,
+          "index": 17
+        },
+        {
+          "word": "từng",
+          "start": 6.618,
+          "end": 6.882,
+          "index": 18
+        },
+        {
+          "word": "bước",
+          "start": 6.882,
+          "end": 7.147,
+          "index": 19
+        },
+        {
+          "word": "trên",
+          "start": 7.147,
+          "end": 7.382,
+          "index": 20
+        },
+        {
+          "word": "vệt",
+          "start": 7.382,
+          "end": 7.603,
+          "index": 21
+        },
+        {
+          "word": "lá",
+          "start": 7.603,
+          "end": 7.897,
+          "index": 22
+        },
+        {
+          "word": "kêu",
+          "start": 7.897,
+          "end": 8.147,
+          "index": 23
+        },
+        {
+          "word": "lạo",
+          "start": 8.147,
+          "end": 8.426,
+          "index": 24
+        },
+        {
+          "word": "xạo",
+          "start": 8.426,
+          "end": 8.721,
+          "index": 25
+        },
+        {
+          "word": "nhẹ.",
+          "start": 8.721,
+          "end": 9.147,
+          "index": 26
+        },
+        {
+          "word": "Chó",
+          "start": 10.176,
+          "end": 10.353,
+          "index": 27
+        },
+        {
+          "word": "Fry",
+          "start": 10.353,
+          "end": 10.691,
+          "index": 28
+        },
+        {
+          "word": "vẫn",
+          "start": 10.691,
+          "end": 10.926,
+          "index": 29
+        },
+        {
+          "word": "lắng",
+          "start": 10.926,
+          "end": 11.147,
+          "index": 30
+        },
+        {
+          "word": "nghe,",
+          "start": 11.147,
+          "end": 11.573,
+          "index": 31
+        },
+        {
+          "word": "và",
+          "start": 11.868,
+          "end": 12.059,
+          "index": 32
+        },
+        {
+          "word": "hai",
+          "start": 12.059,
+          "end": 12.25,
+          "index": 33
+        },
+        {
+          "word": "bạn",
+          "start": 12.25,
+          "end": 12.544,
+          "index": 34
+        },
+        {
+          "word": "cùng",
+          "start": 12.544,
+          "end": 12.794,
+          "index": 35
+        },
+        {
+          "word": "giữ",
+          "start": 12.794,
+          "end": 13.0,
+          "index": 36
+        },
+        {
+          "word": "món",
+          "start": 13.0,
+          "end": 13.324,
+          "index": 37
+        },
+        {
+          "word": "quà",
+          "start": 13.324,
+          "end": 13.544,
+          "index": 38
+        },
+        {
+          "word": "thật",
+          "start": 13.544,
+          "end": 13.794,
+          "index": 39
+        },
+        {
+          "word": "cẩn",
+          "start": 13.794,
+          "end": 14.015,
+          "index": 40
+        },
+        {
+          "word": "thận",
+          "start": 14.015,
+          "end": 14.338,
+          "index": 41
+        },
+        {
+          "word": "khi",
+          "start": 14.338,
+          "end": 14.559,
+          "index": 42
+        },
+        {
+          "word": "băng",
+          "start": 14.559,
+          "end": 14.809,
+          "index": 43
+        },
+        {
+          "word": "qua",
+          "start": 14.809,
+          "end": 15.074,
+          "index": 44
+        },
+        {
+          "word": "Đồi",
+          "start": 15.074,
+          "end": 15.279,
+          "index": 45
+        },
+        {
+          "word": "Gió.",
+          "start": 15.279,
+          "end": 15.706,
+          "index": 46
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "vi",
+      "text": "Qua Đồi Gió, lối nhỏ êm dẫn thẳng tới Cây Đèn. Những chiếc đèn treo sáng ấm áp. Chó Fry và Rùa Tilo nhẹ nhàng mang món quà bọc lá vào góc đọc sách ấm cúng, vui vì cả hai đã thử đi đường mới cùng nhau.",
+      "spoken_text": "Qua Đồi Gió, lối nhỏ êm dẫn thẳng tới Cây Đèn. Những chiếc đèn treo sáng ấm áp. Chó Fry và Rùa Ti Lô nhẹ nhàng mang món quà bọc lá vào góc đọc sách ấm cúng, vui vì cả hai đã thử đi đường mới cùng nhau.",
+      "file": "audio/vi/page-07.wav",
+      "duration": 16.464,
+      "voices": [
+        "vi-VN-HoaiMyNeural"
+      ],
+      "words": [
+        {
+          "word": "Qua",
+          "start": 0.138,
+          "end": 0.359,
+          "index": 0
+        },
+        {
+          "word": "Đồi",
+          "start": 0.359,
+          "end": 0.624,
+          "index": 1
+        },
+        {
+          "word": "Gió,",
+          "start": 0.624,
+          "end": 1.094,
+          "index": 2
+        },
+        {
+          "word": "lối",
+          "start": 1.359,
+          "end": 1.624,
+          "index": 3
+        },
+        {
+          "word": "nhỏ",
+          "start": 1.624,
+          "end": 1.962,
+          "index": 4
+        },
+        {
+          "word": "êm",
+          "start": 1.962,
+          "end": 2.285,
+          "index": 5
+        },
+        {
+          "word": "dẫn",
+          "start": 2.285,
+          "end": 2.55,
+          "index": 6
+        },
+        {
+          "word": "thẳng",
+          "start": 2.55,
+          "end": 2.815,
+          "index": 7
+        },
+        {
+          "word": "tới",
+          "start": 2.815,
+          "end": 3.153,
+          "index": 8
+        },
+        {
+          "word": "Cây",
+          "start": 3.153,
+          "end": 3.388,
+          "index": 9
+        },
+        {
+          "word": "Đèn.",
+          "start": 3.388,
+          "end": 3.785,
+          "index": 10
+        },
+        {
+          "word": "Những",
+          "start": 4.809,
+          "end": 5.059,
+          "index": 11
+        },
+        {
+          "word": "chiếc",
+          "start": 5.059,
+          "end": 5.309,
+          "index": 12
+        },
+        {
+          "word": "đèn",
+          "start": 5.309,
+          "end": 5.618,
+          "index": 13
+        },
+        {
+          "word": "treo",
+          "start": 5.618,
+          "end": 5.897,
+          "index": 14
+        },
+        {
+          "word": "sáng",
+          "start": 5.897,
+          "end": 6.309,
+          "index": 15
+        },
+        {
+          "word": "ấm",
+          "start": 6.309,
+          "end": 6.559,
+          "index": 16
+        },
+        {
+          "word": "áp.",
+          "start": 6.559,
+          "end": 6.824,
+          "index": 17
+        },
+        {
+          "word": "Chó",
+          "start": 7.853,
+          "end": 8.029,
+          "index": 18
+        },
+        {
+          "word": "Fry",
+          "start": 8.029,
+          "end": 8.382,
+          "index": 19
+        },
+        {
+          "word": "và",
+          "start": 8.382,
+          "end": 8.618,
+          "index": 20
+        },
+        {
+          "word": "Rùa",
+          "start": 8.618,
+          "end": 8.838,
+          "index": 21
+        },
+        {
+          "word": "Tilo",
+          "start": 8.838,
+          "end": 9.294,
+          "index": 22
+        },
+        {
+          "word": "nhẹ",
+          "start": 9.294,
+          "end": 9.544,
+          "index": 23
+        },
+        {
+          "word": "nhàng",
+          "start": 9.544,
+          "end": 9.853,
+          "index": 24
+        },
+        {
+          "word": "mang",
+          "start": 9.853,
+          "end": 10.059,
+          "index": 25
+        },
+        {
+          "word": "món",
+          "start": 10.059,
+          "end": 10.324,
+          "index": 26
+        },
+        {
+          "word": "quà",
+          "start": 10.324,
+          "end": 10.5,
+          "index": 27
+        },
+        {
+          "word": "bọc",
+          "start": 10.5,
+          "end": 10.721,
+          "index": 28
+        },
+        {
+          "word": "lá",
+          "start": 10.721,
+          "end": 11.0,
+          "index": 29
+        },
+        {
+          "word": "vào",
+          "start": 11.0,
+          "end": 11.25,
+          "index": 30
+        },
+        {
+          "word": "góc",
+          "start": 11.25,
+          "end": 11.456,
+          "index": 31
+        },
+        {
+          "word": "đọc",
+          "start": 11.456,
+          "end": 11.618,
+          "index": 32
+        },
+        {
+          "word": "sách",
+          "start": 11.618,
+          "end": 11.926,
+          "index": 33
+        },
+        {
+          "word": "ấm",
+          "start": 11.926,
+          "end": 12.088,
+          "index": 34
+        },
+        {
+          "word": "cúng,",
+          "start": 12.088,
+          "end": 12.471,
+          "index": 35
+        },
+        {
+          "word": "vui",
+          "start": 12.779,
+          "end": 12.985,
+          "index": 36
+        },
+        {
+          "word": "vì",
+          "start": 12.985,
+          "end": 13.206,
+          "index": 37
+        },
+        {
+          "word": "cả",
+          "start": 13.206,
+          "end": 13.426,
+          "index": 38
+        },
+        {
+          "word": "hai",
+          "start": 13.426,
+          "end": 13.721,
+          "index": 39
+        },
+        {
+          "word": "đã",
+          "start": 13.721,
+          "end": 13.882,
+          "index": 40
+        },
+        {
+          "word": "thử",
+          "start": 13.882,
+          "end": 14.176,
+          "index": 41
+        },
+        {
+          "word": "đi",
+          "start": 14.176,
+          "end": 14.353,
+          "index": 42
+        },
+        {
+          "word": "đường",
+          "start": 14.353,
+          "end": 14.618,
+          "index": 43
+        },
+        {
+          "word": "mới",
+          "start": 14.618,
+          "end": 14.897,
+          "index": 44
+        },
+        {
+          "word": "cùng",
+          "start": 14.897,
+          "end": 15.118,
+          "index": 45
+        },
+        {
+          "word": "nhau.",
+          "start": 15.118,
+          "end": 15.471,
+          "index": 46
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "vi",
+      "text": "Dưới ánh đèn ấm áp, hai bạn cùng mở món quà bọc lá. Khi ngồi nghỉ trong góc đọc sách, cả hai thấy rất tự hào vì đã thử điều mới, chỉ bằng một lần lắng nghe thật kỹ và từng bước an toàn.",
+      "spoken_text": "Dưới ánh đèn ấm áp, hai bạn cùng mở món quà bọc lá. Khi ngồi nghỉ trong góc đọc sách, cả hai thấy rất tự hào vì đã thử điều mới, chỉ bằng một lần lắng nghe thật kỹ và từng bước an toàn.",
+      "file": "audio/vi/page-08.wav",
+      "duration": 14.064,
+      "voices": [
+        "vi-VN-HoaiMyNeural"
+      ],
+      "words": [
+        {
+          "word": "Dưới",
+          "start": 0.138,
+          "end": 0.359,
+          "index": 0
+        },
+        {
+          "word": "ánh",
+          "start": 0.359,
+          "end": 0.594,
+          "index": 1
+        },
+        {
+          "word": "đèn",
+          "start": 0.594,
+          "end": 0.918,
+          "index": 2
+        },
+        {
+          "word": "ấm",
+          "start": 0.918,
+          "end": 1.138,
+          "index": 3
+        },
+        {
+          "word": "áp,",
+          "start": 1.138,
+          "end": 1.403,
+          "index": 4
+        },
+        {
+          "word": "hai",
+          "start": 1.668,
+          "end": 1.874,
+          "index": 5
+        },
+        {
+          "word": "bạn",
+          "start": 1.874,
+          "end": 2.153,
+          "index": 6
+        },
+        {
+          "word": "cùng",
+          "start": 2.153,
+          "end": 2.418,
+          "index": 7
+        },
+        {
+          "word": "mở",
+          "start": 2.418,
+          "end": 2.624,
+          "index": 8
+        },
+        {
+          "word": "món",
+          "start": 2.624,
+          "end": 2.962,
+          "index": 9
+        },
+        {
+          "word": "quà",
+          "start": 2.962,
+          "end": 3.241,
+          "index": 10
+        },
+        {
+          "word": "bọc",
+          "start": 3.241,
+          "end": 3.476,
+          "index": 11
+        },
+        {
+          "word": "lá.",
+          "start": 3.476,
+          "end": 3.873,
+          "index": 12
+        },
+        {
+          "word": "Khi",
+          "start": 4.897,
+          "end": 5.029,
+          "index": 13
+        },
+        {
+          "word": "ngồi",
+          "start": 5.029,
+          "end": 5.279,
+          "index": 14
+        },
+        {
+          "word": "nghỉ",
+          "start": 5.279,
+          "end": 5.574,
+          "index": 15
+        },
+        {
+          "word": "trong",
+          "start": 5.574,
+          "end": 5.809,
+          "index": 16
+        },
+        {
+          "word": "góc",
+          "start": 5.809,
+          "end": 6.015,
+          "index": 17
+        },
+        {
+          "word": "đọc",
+          "start": 6.015,
+          "end": 6.176,
+          "index": 18
+        },
+        {
+          "word": "sách,",
+          "start": 6.176,
+          "end": 6.456,
+          "index": 19
+        },
+        {
+          "word": "cả",
+          "start": 6.706,
+          "end": 6.882,
+          "index": 20
+        },
+        {
+          "word": "hai",
+          "start": 6.882,
+          "end": 7.103,
+          "index": 21
+        },
+        {
+          "word": "thấy",
+          "start": 7.103,
+          "end": 7.412,
+          "index": 22
+        },
+        {
+          "word": "rất",
+          "start": 7.412,
+          "end": 7.632,
+          "index": 23
+        },
+        {
+          "word": "tự",
+          "start": 7.632,
+          "end": 7.868,
+          "index": 24
+        },
+        {
+          "word": "hào",
+          "start": 7.868,
+          "end": 8.176,
+          "index": 25
+        },
+        {
+          "word": "vì",
+          "start": 8.176,
+          "end": 8.382,
+          "index": 26
+        },
+        {
+          "word": "đã",
+          "start": 8.382,
+          "end": 8.544,
+          "index": 27
+        },
+        {
+          "word": "thử",
+          "start": 8.544,
+          "end": 8.824,
+          "index": 28
+        },
+        {
+          "word": "điều",
+          "start": 8.824,
+          "end": 9.029,
+          "index": 29
+        },
+        {
+          "word": "mới,",
+          "start": 9.029,
+          "end": 9.5,
+          "index": 30
+        },
+        {
+          "word": "chỉ",
+          "start": 9.721,
+          "end": 9.897,
+          "index": 31
+        },
+        {
+          "word": "bằng",
+          "start": 9.897,
+          "end": 10.118,
+          "index": 32
+        },
+        {
+          "word": "một",
+          "start": 10.118,
+          "end": 10.294,
+          "index": 33
+        },
+        {
+          "word": "lần",
+          "start": 10.294,
+          "end": 10.515,
+          "index": 34
+        },
+        {
+          "word": "lắng",
+          "start": 10.515,
+          "end": 10.721,
+          "index": 35
+        },
+        {
+          "word": "nghe",
+          "start": 10.721,
+          "end": 11.015,
+          "index": 36
+        },
+        {
+          "word": "thật",
+          "start": 11.015,
+          "end": 11.265,
+          "index": 37
+        },
+        {
+          "word": "kỹ",
+          "start": 11.265,
+          "end": 11.632,
+          "index": 38
+        },
+        {
+          "word": "và",
+          "start": 11.632,
+          "end": 11.956,
+          "index": 39
+        },
+        {
+          "word": "từng",
+          "start": 11.956,
+          "end": 12.221,
+          "index": 40
+        },
+        {
+          "word": "bước",
+          "start": 12.221,
+          "end": 12.5,
+          "index": 41
+        },
+        {
+          "word": "an",
+          "start": 12.5,
+          "end": 12.691,
+          "index": 42
+        },
+        {
+          "word": "toàn.",
+          "start": 12.691,
+          "end": 13.073,
+          "index": 43
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "fr-FR",
+      "text": "Sous la Porte des Feuilles, Chien Fry plie de grandes feuilles en cadeau. Tortue Tilo regarde pendant que Chien Fry l’attache avec une ficelle d’herbe pour un ami lecteur à l’Arbre aux Lanternes.",
+      "spoken_text": "Sous la Porte des Feuilles, Chien Fry plie de grandes feuilles en cadeau. Tortue Ti-lo regarde pendant que Chien Fry l’attache avec une ficelle d’herbe pour un ami lecteur à l’Arbre aux Lanternes.",
+      "file": "audio/fr-FR/page-01.wav",
+      "duration": 13.2,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Sous",
+          "start": 0.109,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "la",
+          "start": 0.359,
+          "end": 0.521,
+          "index": 1
+        },
+        {
+          "word": "Porte",
+          "start": 0.535,
+          "end": 0.903,
+          "index": 2
+        },
+        {
+          "word": "des",
+          "start": 0.918,
+          "end": 1.065,
+          "index": 3
+        },
+        {
+          "word": "Feuilles,",
+          "start": 1.079,
+          "end": 1.579,
+          "index": 4
+        },
+        {
+          "word": "Chien",
+          "start": 1.874,
+          "end": 2.168,
+          "index": 5
+        },
+        {
+          "word": "Fry",
+          "start": 2.182,
+          "end": 2.462,
+          "index": 6
+        },
+        {
+          "word": "plie",
+          "start": 2.476,
+          "end": 2.741,
+          "index": 7
+        },
+        {
+          "word": "de",
+          "start": 2.756,
+          "end": 2.888,
+          "index": 8
+        },
+        {
+          "word": "grandes",
+          "start": 2.903,
+          "end": 3.212,
+          "index": 9
+        },
+        {
+          "word": "feuilles",
+          "start": 3.226,
+          "end": 3.535,
+          "index": 10
+        },
+        {
+          "word": "en",
+          "start": 3.55,
+          "end": 3.638,
+          "index": 11
+        },
+        {
+          "word": "cadeau.",
+          "start": 3.653,
+          "end": 4.182,
+          "index": 12
+        },
+        {
+          "word": "Tortue",
+          "start": 5.221,
+          "end": 5.676,
+          "index": 13
+        },
+        {
+          "word": "Tilo",
+          "start": 5.691,
+          "end": 6.162,
+          "index": 14
+        },
+        {
+          "word": "regarde",
+          "start": 6.176,
+          "end": 6.823,
+          "index": 15
+        },
+        {
+          "word": "pendant",
+          "start": 6.838,
+          "end": 7.103,
+          "index": 16
+        },
+        {
+          "word": "que",
+          "start": 7.118,
+          "end": 7.279,
+          "index": 17
+        },
+        {
+          "word": "Chien",
+          "start": 7.294,
+          "end": 7.529,
+          "index": 18
+        },
+        {
+          "word": "Fry",
+          "start": 7.544,
+          "end": 7.75,
+          "index": 19
+        },
+        {
+          "word": "l’attache",
+          "start": 7.765,
+          "end": 8.382,
+          "index": 20
+        },
+        {
+          "word": "avec",
+          "start": 8.397,
+          "end": 8.676,
+          "index": 21
+        },
+        {
+          "word": "une",
+          "start": 8.691,
+          "end": 8.809,
+          "index": 22
+        },
+        {
+          "word": "ficelle",
+          "start": 8.824,
+          "end": 9.25,
+          "index": 23
+        },
+        {
+          "word": "d’herbe",
+          "start": 9.265,
+          "end": 9.721,
+          "index": 24
+        },
+        {
+          "word": "pour",
+          "start": 9.735,
+          "end": 9.971,
+          "index": 25
+        },
+        {
+          "word": "un",
+          "start": 9.985,
+          "end": 10.044,
+          "index": 26
+        },
+        {
+          "word": "ami",
+          "start": 10.059,
+          "end": 10.368,
+          "index": 27
+        },
+        {
+          "word": "lecteur",
+          "start": 10.382,
+          "end": 10.971,
+          "index": 28
+        },
+        {
+          "word": "à",
+          "start": 10.985,
+          "end": 11.029,
+          "index": 29
+        },
+        {
+          "word": "l’Arbre",
+          "start": 11.044,
+          "end": 11.412,
+          "index": 30
+        },
+        {
+          "word": "aux",
+          "start": 11.426,
+          "end": 11.471,
+          "index": 31
+        },
+        {
+          "word": "Lanternes.",
+          "start": 11.485,
+          "end": 12.176,
+          "index": 32
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "fr-FR",
+      "text": "Tortue Tilo serre le cadeau emballé de feuilles, inquiet du nouveau chemin. Chien Fry sourit, marche à ses côtés et promet de l’aider à le garder bien en sécurité. Un pas à la fois !",
+      "spoken_text": "Tortue Ti-lo serre le cadeau emballé de feuilles, inquiet du nouveau chemin. Chien Fry sourit, marche à ses côtés et promet de l’aider à le garder bien en sécurité. Un pas à la fois !",
+      "file": "audio/fr-FR/page-02.wav",
+      "duration": 14.256,
+      "voices": [
+        "fr-FR-EloiseNeural",
+        "fr-FR-HenriNeural"
+      ],
+      "words": [
+        {
+          "word": "Tortue",
+          "start": 0.109,
+          "end": 0.624,
+          "index": 0
+        },
+        {
+          "word": "Tilo",
+          "start": 0.638,
+          "end": 1.182,
+          "index": 1
+        },
+        {
+          "word": "serre",
+          "start": 1.197,
+          "end": 1.432,
+          "index": 2
+        },
+        {
+          "word": "le",
+          "start": 1.447,
+          "end": 1.565,
+          "index": 3
+        },
+        {
+          "word": "cadeau",
+          "start": 1.579,
+          "end": 1.947,
+          "index": 4
+        },
+        {
+          "word": "emballé",
+          "start": 1.962,
+          "end": 2.329,
+          "index": 5
+        },
+        {
+          "word": "de",
+          "start": 2.344,
+          "end": 2.491,
+          "index": 6
+        },
+        {
+          "word": "feuilles,",
+          "start": 2.506,
+          "end": 2.888,
+          "index": 7
+        },
+        {
+          "word": "inquiet",
+          "start": 3.285,
+          "end": 3.55,
+          "index": 8
+        },
+        {
+          "word": "du",
+          "start": 3.565,
+          "end": 3.682,
+          "index": 9
+        },
+        {
+          "word": "nouveau",
+          "start": 3.697,
+          "end": 4.021,
+          "index": 10
+        },
+        {
+          "word": "chemin.",
+          "start": 4.035,
+          "end": 4.55,
+          "index": 11
+        },
+        {
+          "word": "Chien",
+          "start": 5.588,
+          "end": 5.926,
+          "index": 12
+        },
+        {
+          "word": "Fry",
+          "start": 5.941,
+          "end": 6.206,
+          "index": 13
+        },
+        {
+          "word": "sourit,",
+          "start": 6.221,
+          "end": 6.647,
+          "index": 14
+        },
+        {
+          "word": "marche",
+          "start": 7.074,
+          "end": 7.412,
+          "index": 15
+        },
+        {
+          "word": "à",
+          "start": 7.426,
+          "end": 7.485,
+          "index": 16
+        },
+        {
+          "word": "ses",
+          "start": 7.5,
+          "end": 7.676,
+          "index": 17
+        },
+        {
+          "word": "côtés",
+          "start": 7.691,
+          "end": 8.176,
+          "index": 18
+        },
+        {
+          "word": "et",
+          "start": 8.191,
+          "end": 8.279,
+          "index": 19
+        },
+        {
+          "word": "promet",
+          "start": 8.294,
+          "end": 8.691,
+          "index": 20
+        },
+        {
+          "word": "de",
+          "start": 8.706,
+          "end": 8.853,
+          "index": 21
+        },
+        {
+          "word": "l’aider",
+          "start": 8.868,
+          "end": 9.221,
+          "index": 22
+        },
+        {
+          "word": "à",
+          "start": 9.235,
+          "end": 9.279,
+          "index": 23
+        },
+        {
+          "word": "le",
+          "start": 9.294,
+          "end": 9.412,
+          "index": 24
+        },
+        {
+          "word": "garder",
+          "start": 9.426,
+          "end": 9.809,
+          "index": 25
+        },
+        {
+          "word": "bien",
+          "start": 9.824,
+          "end": 10.044,
+          "index": 26
+        },
+        {
+          "word": "en",
+          "start": 10.059,
+          "end": 10.176,
+          "index": 27
+        },
+        {
+          "word": "sécurité.",
+          "start": 10.191,
+          "end": 11.073,
+          "index": 28
+        },
+        {
+          "word": "Un",
+          "start": 12.205,
+          "end": 12.411,
+          "index": 29
+        },
+        {
+          "word": "pas",
+          "start": 12.425,
+          "end": 12.631,
+          "index": 30
+        },
+        {
+          "word": "à",
+          "start": 12.646,
+          "end": 12.69,
+          "index": 31
+        },
+        {
+          "word": "la",
+          "start": 12.705,
+          "end": 12.822,
+          "index": 32
+        },
+        {
+          "word": "fois",
+          "start": 12.837,
+          "end": 13.234,
+          "index": 33
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "fr-FR",
+      "text": "Ils portent le cadeau ensemble vers la Colline du Vent, seul moyen d’aller jusqu’à l’Arbre aux Lanternes. Le vent souffle, fait danser les feuilles et cache le petit chemin sûr devant eux.",
+      "spoken_text": "Ils portent le cadeau ensemble vers la Colline du Vent, seul moyen d’aller jusqu’à l’Arbre aux Lanternes. Le vent souffle, fait danser les feuilles et cache le petit chemin sûr devant eux.",
+      "file": "audio/fr-FR/page-03.wav",
+      "duration": 12.792,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Ils",
+          "start": 0.109,
+          "end": 0.329,
+          "index": 0
+        },
+        {
+          "word": "portent",
+          "start": 0.344,
+          "end": 0.697,
+          "index": 1
+        },
+        {
+          "word": "le",
+          "start": 0.712,
+          "end": 0.844,
+          "index": 2
+        },
+        {
+          "word": "cadeau",
+          "start": 0.859,
+          "end": 1.197,
+          "index": 3
+        },
+        {
+          "word": "ensemble",
+          "start": 1.212,
+          "end": 1.771,
+          "index": 4
+        },
+        {
+          "word": "vers",
+          "start": 1.785,
+          "end": 1.962,
+          "index": 5
+        },
+        {
+          "word": "la",
+          "start": 1.976,
+          "end": 2.094,
+          "index": 6
+        },
+        {
+          "word": "Colline",
+          "start": 2.109,
+          "end": 2.491,
+          "index": 7
+        },
+        {
+          "word": "du",
+          "start": 2.506,
+          "end": 2.638,
+          "index": 8
+        },
+        {
+          "word": "Vent,",
+          "start": 2.653,
+          "end": 2.903,
+          "index": 9
+        },
+        {
+          "word": "seul",
+          "start": 3.374,
+          "end": 3.653,
+          "index": 10
+        },
+        {
+          "word": "moyen",
+          "start": 3.668,
+          "end": 4.006,
+          "index": 11
+        },
+        {
+          "word": "d’aller",
+          "start": 4.021,
+          "end": 4.329,
+          "index": 12
+        },
+        {
+          "word": "jusqu’à",
+          "start": 4.344,
+          "end": 4.712,
+          "index": 13
+        },
+        {
+          "word": "l’Arbre",
+          "start": 4.726,
+          "end": 5.138,
+          "index": 14
+        },
+        {
+          "word": "aux",
+          "start": 5.153,
+          "end": 5.197,
+          "index": 15
+        },
+        {
+          "word": "Lanternes.",
+          "start": 5.212,
+          "end": 5.903,
+          "index": 16
+        },
+        {
+          "word": "Le",
+          "start": 6.941,
+          "end": 7.221,
+          "index": 17
+        },
+        {
+          "word": "vent",
+          "start": 7.235,
+          "end": 7.456,
+          "index": 18
+        },
+        {
+          "word": "souffle,",
+          "start": 7.471,
+          "end": 8.0,
+          "index": 19
+        },
+        {
+          "word": "fait",
+          "start": 8.25,
+          "end": 8.456,
+          "index": 20
+        },
+        {
+          "word": "danser",
+          "start": 8.471,
+          "end": 8.897,
+          "index": 21
+        },
+        {
+          "word": "les",
+          "start": 8.912,
+          "end": 9.073,
+          "index": 22
+        },
+        {
+          "word": "feuilles",
+          "start": 9.088,
+          "end": 9.529,
+          "index": 23
+        },
+        {
+          "word": "et",
+          "start": 9.544,
+          "end": 9.632,
+          "index": 24
+        },
+        {
+          "word": "cache",
+          "start": 9.647,
+          "end": 10.0,
+          "index": 25
+        },
+        {
+          "word": "le",
+          "start": 10.015,
+          "end": 10.162,
+          "index": 26
+        },
+        {
+          "word": "petit",
+          "start": 10.176,
+          "end": 10.559,
+          "index": 27
+        },
+        {
+          "word": "chemin",
+          "start": 10.574,
+          "end": 10.912,
+          "index": 28
+        },
+        {
+          "word": "sûr",
+          "start": 10.926,
+          "end": 11.132,
+          "index": 29
+        },
+        {
+          "word": "devant",
+          "start": 11.147,
+          "end": 11.529,
+          "index": 30
+        },
+        {
+          "word": "eux.",
+          "start": 11.544,
+          "end": 11.779,
+          "index": 31
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "fr-FR",
+      "text": "En haut de la Colline du Vent, le vent souffle plus fort. Les feuilles couvrent les marques du sentier. Tortue Tilo halète, de peur qu’ils quittent la route sûre et fassent tomber le cadeau emballé de feuilles.",
+      "spoken_text": "En haut de la Colline du Vent, le vent souffle plus fort. Les feuilles couvrent les marques du sentier. Tortue Ti-lo halète, de peur qu’ils quittent la route sûre et fassent tomber le cadeau emballé de feuilles.",
+      "file": "audio/fr-FR/page-04.wav",
+      "duration": 14.832,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "En",
+          "start": 0.109,
+          "end": 0.315,
+          "index": 0
+        },
+        {
+          "word": "haut",
+          "start": 0.329,
+          "end": 0.447,
+          "index": 1
+        },
+        {
+          "word": "de",
+          "start": 0.462,
+          "end": 0.594,
+          "index": 2
+        },
+        {
+          "word": "la",
+          "start": 0.609,
+          "end": 0.741,
+          "index": 3
+        },
+        {
+          "word": "Colline",
+          "start": 0.756,
+          "end": 1.182,
+          "index": 4
+        },
+        {
+          "word": "du",
+          "start": 1.197,
+          "end": 1.329,
+          "index": 5
+        },
+        {
+          "word": "Vent,",
+          "start": 1.344,
+          "end": 1.624,
+          "index": 6
+        },
+        {
+          "word": "le",
+          "start": 2.035,
+          "end": 2.153,
+          "index": 7
+        },
+        {
+          "word": "vent",
+          "start": 2.168,
+          "end": 2.359,
+          "index": 8
+        },
+        {
+          "word": "souffle",
+          "start": 2.374,
+          "end": 2.756,
+          "index": 9
+        },
+        {
+          "word": "plus",
+          "start": 2.771,
+          "end": 2.991,
+          "index": 10
+        },
+        {
+          "word": "fort.",
+          "start": 3.006,
+          "end": 3.535,
+          "index": 11
+        },
+        {
+          "word": "Les",
+          "start": 4.559,
+          "end": 4.824,
+          "index": 12
+        },
+        {
+          "word": "feuilles",
+          "start": 4.838,
+          "end": 5.118,
+          "index": 13
+        },
+        {
+          "word": "couvrent",
+          "start": 5.132,
+          "end": 5.529,
+          "index": 14
+        },
+        {
+          "word": "les",
+          "start": 5.544,
+          "end": 5.676,
+          "index": 15
+        },
+        {
+          "word": "marques",
+          "start": 5.691,
+          "end": 6.029,
+          "index": 16
+        },
+        {
+          "word": "du",
+          "start": 6.044,
+          "end": 6.176,
+          "index": 17
+        },
+        {
+          "word": "sentier.",
+          "start": 6.191,
+          "end": 6.882,
+          "index": 18
+        },
+        {
+          "word": "Tortue",
+          "start": 7.912,
+          "end": 8.397,
+          "index": 19
+        },
+        {
+          "word": "Tilo",
+          "start": 8.412,
+          "end": 8.897,
+          "index": 20
+        },
+        {
+          "word": "halète,",
+          "start": 8.912,
+          "end": 9.353,
+          "index": 21
+        },
+        {
+          "word": "de",
+          "start": 9.735,
+          "end": 9.912,
+          "index": 22
+        },
+        {
+          "word": "peur",
+          "start": 9.926,
+          "end": 10.162,
+          "index": 23
+        },
+        {
+          "word": "qu’ils",
+          "start": 10.176,
+          "end": 10.412,
+          "index": 24
+        },
+        {
+          "word": "quittent",
+          "start": 10.426,
+          "end": 10.706,
+          "index": 25
+        },
+        {
+          "word": "la",
+          "start": 10.721,
+          "end": 10.868,
+          "index": 26
+        },
+        {
+          "word": "route",
+          "start": 10.882,
+          "end": 11.176,
+          "index": 27
+        },
+        {
+          "word": "sûre",
+          "start": 11.191,
+          "end": 11.485,
+          "index": 28
+        },
+        {
+          "word": "et",
+          "start": 11.5,
+          "end": 11.588,
+          "index": 29
+        },
+        {
+          "word": "fassent",
+          "start": 11.603,
+          "end": 11.897,
+          "index": 30
+        },
+        {
+          "word": "tomber",
+          "start": 11.912,
+          "end": 12.235,
+          "index": 31
+        },
+        {
+          "word": "le",
+          "start": 12.25,
+          "end": 12.368,
+          "index": 32
+        },
+        {
+          "word": "cadeau",
+          "start": 12.382,
+          "end": 12.765,
+          "index": 33
+        },
+        {
+          "word": "emballé",
+          "start": 12.779,
+          "end": 13.147,
+          "index": 34
+        },
+        {
+          "word": "de",
+          "start": 13.162,
+          "end": 13.309,
+          "index": 35
+        },
+        {
+          "word": "feuilles.",
+          "start": 13.324,
+          "end": 13.809,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "fr-FR",
+      "text": "Chien Fry ferme les yeux et écoute. Certains tas de feuilles grondent fort, mais une fine ligne de feuilles fait un petit crissement doux là où passe le chemin sûr. Il pointe sa patte vers ce léger bruissement. Je suis là pour aider !",
+      "spoken_text": "Chien Fry ferme les yeux et écoute. Certains tas de feuilles grondent fort, mais une fine ligne de feuilles fait un petit crissement doux là où passe le chemin sûr. Il pointe sa patte vers ce léger bruissement. Je suis là pour aider !",
+      "file": "audio/fr-FR/page-05.wav",
+      "duration": 17.016,
+      "voices": [
+        "fr-FR-EloiseNeural",
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Chien",
+          "start": 0.109,
+          "end": 0.462,
+          "index": 0
+        },
+        {
+          "word": "Fry",
+          "start": 0.476,
+          "end": 0.741,
+          "index": 1
+        },
+        {
+          "word": "ferme",
+          "start": 0.756,
+          "end": 1.079,
+          "index": 2
+        },
+        {
+          "word": "les",
+          "start": 1.094,
+          "end": 1.241,
+          "index": 3
+        },
+        {
+          "word": "yeux",
+          "start": 1.256,
+          "end": 1.579,
+          "index": 4
+        },
+        {
+          "word": "et",
+          "start": 1.594,
+          "end": 1.697,
+          "index": 5
+        },
+        {
+          "word": "écoute.",
+          "start": 1.712,
+          "end": 2.315,
+          "index": 6
+        },
+        {
+          "word": "Certains",
+          "start": 3.353,
+          "end": 3.838,
+          "index": 7
+        },
+        {
+          "word": "tas",
+          "start": 3.853,
+          "end": 4.0,
+          "index": 8
+        },
+        {
+          "word": "de",
+          "start": 4.015,
+          "end": 4.162,
+          "index": 9
+        },
+        {
+          "word": "feuilles",
+          "start": 4.176,
+          "end": 4.426,
+          "index": 10
+        },
+        {
+          "word": "grondent",
+          "start": 4.441,
+          "end": 4.721,
+          "index": 11
+        },
+        {
+          "word": "fort,",
+          "start": 4.735,
+          "end": 5.206,
+          "index": 12
+        },
+        {
+          "word": "mais",
+          "start": 5.676,
+          "end": 5.765,
+          "index": 13
+        },
+        {
+          "word": "une",
+          "start": 5.779,
+          "end": 5.971,
+          "index": 14
+        },
+        {
+          "word": "fine",
+          "start": 5.985,
+          "end": 6.294,
+          "index": 15
+        },
+        {
+          "word": "ligne",
+          "start": 6.309,
+          "end": 6.632,
+          "index": 16
+        },
+        {
+          "word": "de",
+          "start": 6.647,
+          "end": 6.809,
+          "index": 17
+        },
+        {
+          "word": "feuilles",
+          "start": 6.824,
+          "end": 7.132,
+          "index": 18
+        },
+        {
+          "word": "fait",
+          "start": 7.147,
+          "end": 7.309,
+          "index": 19
+        },
+        {
+          "word": "un",
+          "start": 7.324,
+          "end": 7.426,
+          "index": 20
+        },
+        {
+          "word": "petit",
+          "start": 7.441,
+          "end": 7.721,
+          "index": 21
+        },
+        {
+          "word": "crissement",
+          "start": 7.735,
+          "end": 8.265,
+          "index": 22
+        },
+        {
+          "word": "doux",
+          "start": 8.279,
+          "end": 8.471,
+          "index": 23
+        },
+        {
+          "word": "là",
+          "start": 8.485,
+          "end": 8.676,
+          "index": 24
+        },
+        {
+          "word": "où",
+          "start": 8.691,
+          "end": 8.794,
+          "index": 25
+        },
+        {
+          "word": "passe",
+          "start": 8.809,
+          "end": 9.088,
+          "index": 26
+        },
+        {
+          "word": "le",
+          "start": 9.103,
+          "end": 9.235,
+          "index": 27
+        },
+        {
+          "word": "chemin",
+          "start": 9.25,
+          "end": 9.529,
+          "index": 28
+        },
+        {
+          "word": "sûr.",
+          "start": 9.544,
+          "end": 10.029,
+          "index": 29
+        },
+        {
+          "word": "Il",
+          "start": 11.059,
+          "end": 11.309,
+          "index": 30
+        },
+        {
+          "word": "pointe",
+          "start": 11.324,
+          "end": 11.735,
+          "index": 31
+        },
+        {
+          "word": "sa",
+          "start": 11.75,
+          "end": 11.912,
+          "index": 32
+        },
+        {
+          "word": "patte",
+          "start": 11.926,
+          "end": 12.191,
+          "index": 33
+        },
+        {
+          "word": "vers",
+          "start": 12.206,
+          "end": 12.412,
+          "index": 34
+        },
+        {
+          "word": "ce",
+          "start": 12.426,
+          "end": 12.573,
+          "index": 35
+        },
+        {
+          "word": "léger",
+          "start": 12.588,
+          "end": 12.897,
+          "index": 36
+        },
+        {
+          "word": "bruissement.",
+          "start": 12.912,
+          "end": 13.559,
+          "index": 37
+        },
+        {
+          "word": "Je",
+          "start": 14.677,
+          "end": 14.927,
+          "index": 38
+        },
+        {
+          "word": "suis",
+          "start": 14.942,
+          "end": 15.118,
+          "index": 39
+        },
+        {
+          "word": "là",
+          "start": 15.133,
+          "end": 15.28,
+          "index": 40
+        },
+        {
+          "word": "pour",
+          "start": 15.294,
+          "end": 15.53,
+          "index": 41
+        },
+        {
+          "word": "aider",
+          "start": 15.544,
+          "end": 15.971,
+          "index": 42
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "fr-FR",
+      "text": "Grâce au son trouvé, Tortue Tilo se souvient de la route sûre. Il les guide pas après pas, sur les feuilles au petit crissement doux. Chien Fry écoute encore, et ensemble ils protègent le cadeau en traversant la Colline du Vent.",
+      "spoken_text": "Grâce au son trouvé, Tortue Ti-lo se souvient de la route sûre. Il les guide pas après pas, sur les feuilles au petit crissement doux. Chien Fry écoute encore, et ensemble ils protègent le cadeau en traversant la Colline du Vent.",
+      "file": "audio/fr-FR/page-06.wav",
+      "duration": 16.176,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Grâce",
+          "start": 0.109,
+          "end": 0.535,
+          "index": 0
+        },
+        {
+          "word": "au",
+          "start": 0.55,
+          "end": 0.624,
+          "index": 1
+        },
+        {
+          "word": "son",
+          "start": 0.638,
+          "end": 0.829,
+          "index": 2
+        },
+        {
+          "word": "trouvé,",
+          "start": 0.844,
+          "end": 1.344,
+          "index": 3
+        },
+        {
+          "word": "Tortue",
+          "start": 1.726,
+          "end": 2.197,
+          "index": 4
+        },
+        {
+          "word": "Tilo",
+          "start": 2.212,
+          "end": 2.756,
+          "index": 5
+        },
+        {
+          "word": "se",
+          "start": 2.771,
+          "end": 2.932,
+          "index": 6
+        },
+        {
+          "word": "souvient",
+          "start": 2.947,
+          "end": 3.344,
+          "index": 7
+        },
+        {
+          "word": "de",
+          "start": 3.359,
+          "end": 3.476,
+          "index": 8
+        },
+        {
+          "word": "la",
+          "start": 3.491,
+          "end": 3.594,
+          "index": 9
+        },
+        {
+          "word": "route",
+          "start": 3.609,
+          "end": 3.859,
+          "index": 10
+        },
+        {
+          "word": "sûre.",
+          "start": 3.874,
+          "end": 4.285,
+          "index": 11
+        },
+        {
+          "word": "Il",
+          "start": 5.309,
+          "end": 5.5,
+          "index": 12
+        },
+        {
+          "word": "les",
+          "start": 5.515,
+          "end": 5.662,
+          "index": 13
+        },
+        {
+          "word": "guide",
+          "start": 5.676,
+          "end": 6.0,
+          "index": 14
+        },
+        {
+          "word": "pas",
+          "start": 6.015,
+          "end": 6.191,
+          "index": 15
+        },
+        {
+          "word": "après",
+          "start": 6.206,
+          "end": 6.529,
+          "index": 16
+        },
+        {
+          "word": "pas,",
+          "start": 6.544,
+          "end": 6.794,
+          "index": 17
+        },
+        {
+          "word": "sur",
+          "start": 7.0,
+          "end": 7.176,
+          "index": 18
+        },
+        {
+          "word": "les",
+          "start": 7.191,
+          "end": 7.323,
+          "index": 19
+        },
+        {
+          "word": "feuilles",
+          "start": 7.338,
+          "end": 7.632,
+          "index": 20
+        },
+        {
+          "word": "au",
+          "start": 7.647,
+          "end": 7.691,
+          "index": 21
+        },
+        {
+          "word": "petit",
+          "start": 7.706,
+          "end": 7.985,
+          "index": 22
+        },
+        {
+          "word": "crissement",
+          "start": 8.0,
+          "end": 8.485,
+          "index": 23
+        },
+        {
+          "word": "doux.",
+          "start": 8.5,
+          "end": 8.735,
+          "index": 24
+        },
+        {
+          "word": "Chien",
+          "start": 9.75,
+          "end": 10.103,
+          "index": 25
+        },
+        {
+          "word": "Fry",
+          "start": 10.118,
+          "end": 10.397,
+          "index": 26
+        },
+        {
+          "word": "écoute",
+          "start": 10.412,
+          "end": 10.765,
+          "index": 27
+        },
+        {
+          "word": "encore,",
+          "start": 10.779,
+          "end": 11.294,
+          "index": 28
+        },
+        {
+          "word": "et",
+          "start": 11.706,
+          "end": 11.794,
+          "index": 29
+        },
+        {
+          "word": "ensemble",
+          "start": 11.809,
+          "end": 12.279,
+          "index": 30
+        },
+        {
+          "word": "ils",
+          "start": 12.294,
+          "end": 12.397,
+          "index": 31
+        },
+        {
+          "word": "protègent",
+          "start": 12.412,
+          "end": 12.897,
+          "index": 32
+        },
+        {
+          "word": "le",
+          "start": 12.912,
+          "end": 13.029,
+          "index": 33
+        },
+        {
+          "word": "cadeau",
+          "start": 13.044,
+          "end": 13.426,
+          "index": 34
+        },
+        {
+          "word": "en",
+          "start": 13.441,
+          "end": 13.529,
+          "index": 35
+        },
+        {
+          "word": "traversant",
+          "start": 13.544,
+          "end": 14.103,
+          "index": 36
+        },
+        {
+          "word": "la",
+          "start": 14.118,
+          "end": 14.235,
+          "index": 37
+        },
+        {
+          "word": "Colline",
+          "start": 14.25,
+          "end": 14.662,
+          "index": 38
+        },
+        {
+          "word": "du",
+          "start": 14.676,
+          "end": 14.809,
+          "index": 39
+        },
+        {
+          "word": "Vent.",
+          "start": 14.824,
+          "end": 15.147,
+          "index": 40
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "fr-FR",
+      "text": "Après la Colline du Vent, le même doux sentier mène à l’Arbre aux Lanternes. Les lanternes brillent doucement. Chien Fry et Tortue Tilo portent le cadeau emballé de feuilles jusqu’au coin lecture bien chaud, contents d’avoir essayé ensemble ce chemin.",
+      "spoken_text": "Après la Colline du Vent, le même doux sentier mène à l’Arbre aux Lanternes. Les lanternes brillent doucement. Chien Fry et Tortue Ti-lo portent le cadeau emballé de feuilles jusqu’au coin lecture bien chaud, contents d’avoir essayé ensemble ce chemin.",
+      "file": "audio/fr-FR/page-07.wav",
+      "duration": 17.712,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Après",
+          "start": 0.109,
+          "end": 0.491,
+          "index": 0
+        },
+        {
+          "word": "la",
+          "start": 0.506,
+          "end": 0.638,
+          "index": 1
+        },
+        {
+          "word": "Colline",
+          "start": 0.653,
+          "end": 1.079,
+          "index": 2
+        },
+        {
+          "word": "du",
+          "start": 1.094,
+          "end": 1.226,
+          "index": 3
+        },
+        {
+          "word": "Vent,",
+          "start": 1.241,
+          "end": 1.521,
+          "index": 4
+        },
+        {
+          "word": "le",
+          "start": 1.932,
+          "end": 2.065,
+          "index": 5
+        },
+        {
+          "word": "même",
+          "start": 2.079,
+          "end": 2.329,
+          "index": 6
+        },
+        {
+          "word": "doux",
+          "start": 2.344,
+          "end": 2.476,
+          "index": 7
+        },
+        {
+          "word": "sentier",
+          "start": 2.491,
+          "end": 2.932,
+          "index": 8
+        },
+        {
+          "word": "mène",
+          "start": 2.947,
+          "end": 3.212,
+          "index": 9
+        },
+        {
+          "word": "à",
+          "start": 3.226,
+          "end": 3.285,
+          "index": 10
+        },
+        {
+          "word": "l’Arbre",
+          "start": 3.3,
+          "end": 3.682,
+          "index": 11
+        },
+        {
+          "word": "aux",
+          "start": 3.697,
+          "end": 3.741,
+          "index": 12
+        },
+        {
+          "word": "Lanternes.",
+          "start": 3.756,
+          "end": 4.506,
+          "index": 13
+        },
+        {
+          "word": "Les",
+          "start": 5.544,
+          "end": 5.794,
+          "index": 14
+        },
+        {
+          "word": "lanternes",
+          "start": 5.809,
+          "end": 6.397,
+          "index": 15
+        },
+        {
+          "word": "brillent",
+          "start": 6.412,
+          "end": 6.721,
+          "index": 16
+        },
+        {
+          "word": "doucement.",
+          "start": 6.735,
+          "end": 7.324,
+          "index": 17
+        },
+        {
+          "word": "Chien",
+          "start": 8.338,
+          "end": 8.721,
+          "index": 18
+        },
+        {
+          "word": "Fry",
+          "start": 8.735,
+          "end": 9.088,
+          "index": 19
+        },
+        {
+          "word": "et",
+          "start": 9.103,
+          "end": 9.191,
+          "index": 20
+        },
+        {
+          "word": "Tortue",
+          "start": 9.206,
+          "end": 9.691,
+          "index": 21
+        },
+        {
+          "word": "Tilo",
+          "start": 9.706,
+          "end": 10.206,
+          "index": 22
+        },
+        {
+          "word": "portent",
+          "start": 10.221,
+          "end": 10.618,
+          "index": 23
+        },
+        {
+          "word": "le",
+          "start": 10.632,
+          "end": 10.779,
+          "index": 24
+        },
+        {
+          "word": "cadeau",
+          "start": 10.794,
+          "end": 11.162,
+          "index": 25
+        },
+        {
+          "word": "emballé",
+          "start": 11.176,
+          "end": 11.603,
+          "index": 26
+        },
+        {
+          "word": "de",
+          "start": 11.618,
+          "end": 11.765,
+          "index": 27
+        },
+        {
+          "word": "feuilles",
+          "start": 11.779,
+          "end": 12.103,
+          "index": 28
+        },
+        {
+          "word": "jusqu’au",
+          "start": 12.118,
+          "end": 12.515,
+          "index": 29
+        },
+        {
+          "word": "coin",
+          "start": 12.529,
+          "end": 12.735,
+          "index": 30
+        },
+        {
+          "word": "lecture",
+          "start": 12.75,
+          "end": 13.191,
+          "index": 31
+        },
+        {
+          "word": "bien",
+          "start": 13.206,
+          "end": 13.426,
+          "index": 32
+        },
+        {
+          "word": "chaud,",
+          "start": 13.441,
+          "end": 13.765,
+          "index": 33
+        },
+        {
+          "word": "contents",
+          "start": 14.176,
+          "end": 14.559,
+          "index": 34
+        },
+        {
+          "word": "d’avoir",
+          "start": 14.574,
+          "end": 14.956,
+          "index": 35
+        },
+        {
+          "word": "essayé",
+          "start": 14.971,
+          "end": 15.5,
+          "index": 36
+        },
+        {
+          "word": "ensemble",
+          "start": 15.515,
+          "end": 16.015,
+          "index": 37
+        },
+        {
+          "word": "ce",
+          "start": 16.029,
+          "end": 16.191,
+          "index": 38
+        },
+        {
+          "word": "chemin.",
+          "start": 16.206,
+          "end": 16.691,
+          "index": 39
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "fr-FR",
+      "text": "Sous les lanternes chaudes, ils ouvrent ensemble la surprise emballée de feuilles. Ils se reposent dans le coin lecture, fiers d’avoir essayé quelque chose de nouveau, avec une écoute attentive et un pas sûr à la fois.",
+      "spoken_text": "Sous les lanternes chaudes, ils ouvrent ensemble la surprise emballée de feuilles. Ils se reposent dans le coin lecture, fiers d’avoir essayé quelque chose de nouveau, avec une écoute attentive et un pas sûr à la fois.",
+      "file": "audio/fr-FR/page-08.wav",
+      "duration": 14.568,
+      "voices": [
+        "fr-FR-EloiseNeural"
+      ],
+      "words": [
+        {
+          "word": "Sous",
+          "start": 0.109,
+          "end": 0.344,
+          "index": 0
+        },
+        {
+          "word": "les",
+          "start": 0.359,
+          "end": 0.506,
+          "index": 1
+        },
+        {
+          "word": "lanternes",
+          "start": 0.521,
+          "end": 1.05,
+          "index": 2
+        },
+        {
+          "word": "chaudes,",
+          "start": 1.065,
+          "end": 1.506,
+          "index": 3
+        },
+        {
+          "word": "ils",
+          "start": 1.976,
+          "end": 2.079,
+          "index": 4
+        },
+        {
+          "word": "ouvrent",
+          "start": 2.094,
+          "end": 2.462,
+          "index": 5
+        },
+        {
+          "word": "ensemble",
+          "start": 2.476,
+          "end": 2.991,
+          "index": 6
+        },
+        {
+          "word": "la",
+          "start": 3.006,
+          "end": 3.138,
+          "index": 7
+        },
+        {
+          "word": "surprise",
+          "start": 3.153,
+          "end": 3.726,
+          "index": 8
+        },
+        {
+          "word": "emballée",
+          "start": 3.741,
+          "end": 4.094,
+          "index": 9
+        },
+        {
+          "word": "de",
+          "start": 4.109,
+          "end": 4.256,
+          "index": 10
+        },
+        {
+          "word": "feuilles.",
+          "start": 4.271,
+          "end": 4.756,
+          "index": 11
+        },
+        {
+          "word": "Ils",
+          "start": 5.779,
+          "end": 5.985,
+          "index": 12
+        },
+        {
+          "word": "se",
+          "start": 6.0,
+          "end": 6.162,
+          "index": 13
+        },
+        {
+          "word": "reposent",
+          "start": 6.176,
+          "end": 6.632,
+          "index": 14
+        },
+        {
+          "word": "dans",
+          "start": 6.647,
+          "end": 6.779,
+          "index": 15
+        },
+        {
+          "word": "le",
+          "start": 6.794,
+          "end": 6.897,
+          "index": 16
+        },
+        {
+          "word": "coin",
+          "start": 6.912,
+          "end": 7.118,
+          "index": 17
+        },
+        {
+          "word": "lecture,",
+          "start": 7.132,
+          "end": 7.735,
+          "index": 18
+        },
+        {
+          "word": "fiers",
+          "start": 8.074,
+          "end": 8.412,
+          "index": 19
+        },
+        {
+          "word": "d’avoir",
+          "start": 8.426,
+          "end": 8.809,
+          "index": 20
+        },
+        {
+          "word": "essayé",
+          "start": 8.824,
+          "end": 9.221,
+          "index": 21
+        },
+        {
+          "word": "quelque",
+          "start": 9.235,
+          "end": 9.529,
+          "index": 22
+        },
+        {
+          "word": "chose",
+          "start": 9.544,
+          "end": 9.809,
+          "index": 23
+        },
+        {
+          "word": "de",
+          "start": 9.824,
+          "end": 9.941,
+          "index": 24
+        },
+        {
+          "word": "nouveau,",
+          "start": 9.956,
+          "end": 10.382,
+          "index": 25
+        },
+        {
+          "word": "avec",
+          "start": 10.824,
+          "end": 11.103,
+          "index": 26
+        },
+        {
+          "word": "une",
+          "start": 11.118,
+          "end": 11.25,
+          "index": 27
+        },
+        {
+          "word": "écoute",
+          "start": 11.265,
+          "end": 11.603,
+          "index": 28
+        },
+        {
+          "word": "attentive",
+          "start": 11.618,
+          "end": 12.294,
+          "index": 29
+        },
+        {
+          "word": "et",
+          "start": 12.309,
+          "end": 12.397,
+          "index": 30
+        },
+        {
+          "word": "un",
+          "start": 12.412,
+          "end": 12.515,
+          "index": 31
+        },
+        {
+          "word": "pas",
+          "start": 12.529,
+          "end": 12.691,
+          "index": 32
+        },
+        {
+          "word": "sûr",
+          "start": 12.706,
+          "end": 12.941,
+          "index": 33
+        },
+        {
+          "word": "à",
+          "start": 12.956,
+          "end": 12.985,
+          "index": 34
+        },
+        {
+          "word": "la",
+          "start": 13.0,
+          "end": 13.118,
+          "index": 35
+        },
+        {
+          "word": "fois.",
+          "start": 13.132,
+          "end": 13.544,
+          "index": 36
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 1,
+      "language": "es-ES",
+      "text": "Bajo la Puerta de las Hojas, Perrito Fry dobla hojas grandes en un regalito. Tortuga Tilo mira atento mientras Perrito Fry lo ata con una cuerda de hierba para un amigo lector en el Árbol de los Farolillos.",
+      "spoken_text": "Bajo la Puerta de las Hojas, Perrito Fry dobla hojas grandes en un regalito. Tortuga Ti-lo mira atento mientras Perrito Fry lo ata con una cuerda de hierba para un amigo lector en el Árbol de los Farolillos.",
+      "file": "audio/es-ES/page-01.wav",
+      "duration": 15.552,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Bajo",
+          "start": 0.1,
+          "end": 0.512,
+          "index": 0
+        },
+        {
+          "word": "la",
+          "start": 0.526,
+          "end": 0.644,
+          "index": 1
+        },
+        {
+          "word": "Puerta",
+          "start": 0.659,
+          "end": 1.012,
+          "index": 2
+        },
+        {
+          "word": "de",
+          "start": 1.026,
+          "end": 1.115,
+          "index": 3
+        },
+        {
+          "word": "las",
+          "start": 1.129,
+          "end": 1.379,
+          "index": 4
+        },
+        {
+          "word": "Hojas,",
+          "start": 1.394,
+          "end": 1.909,
+          "index": 5
+        },
+        {
+          "word": "Perrito",
+          "start": 2.115,
+          "end": 2.6,
+          "index": 6
+        },
+        {
+          "word": "Fry",
+          "start": 2.615,
+          "end": 2.835,
+          "index": 7
+        },
+        {
+          "word": "dobla",
+          "start": 2.85,
+          "end": 3.247,
+          "index": 8
+        },
+        {
+          "word": "hojas",
+          "start": 3.262,
+          "end": 3.6,
+          "index": 9
+        },
+        {
+          "word": "grandes",
+          "start": 3.615,
+          "end": 4.129,
+          "index": 10
+        },
+        {
+          "word": "en",
+          "start": 4.144,
+          "end": 4.276,
+          "index": 11
+        },
+        {
+          "word": "un",
+          "start": 4.291,
+          "end": 4.409,
+          "index": 12
+        },
+        {
+          "word": "regalito.",
+          "start": 4.424,
+          "end": 5.188,
+          "index": 13
+        },
+        {
+          "word": "Tortuga",
+          "start": 6.212,
+          "end": 6.815,
+          "index": 14
+        },
+        {
+          "word": "Tilo",
+          "start": 6.829,
+          "end": 7.124,
+          "index": 15
+        },
+        {
+          "word": "mira",
+          "start": 7.138,
+          "end": 7.462,
+          "index": 16
+        },
+        {
+          "word": "atento",
+          "start": 7.476,
+          "end": 7.918,
+          "index": 17
+        },
+        {
+          "word": "mientras",
+          "start": 7.932,
+          "end": 8.388,
+          "index": 18
+        },
+        {
+          "word": "Perrito",
+          "start": 8.403,
+          "end": 8.859,
+          "index": 19
+        },
+        {
+          "word": "Fry",
+          "start": 8.874,
+          "end": 9.109,
+          "index": 20
+        },
+        {
+          "word": "lo",
+          "start": 9.124,
+          "end": 9.3,
+          "index": 21
+        },
+        {
+          "word": "ata",
+          "start": 9.315,
+          "end": 9.535,
+          "index": 22
+        },
+        {
+          "word": "con",
+          "start": 9.55,
+          "end": 9.756,
+          "index": 23
+        },
+        {
+          "word": "una",
+          "start": 9.771,
+          "end": 9.962,
+          "index": 24
+        },
+        {
+          "word": "cuerda",
+          "start": 9.976,
+          "end": 10.359,
+          "index": 25
+        },
+        {
+          "word": "de",
+          "start": 10.374,
+          "end": 10.476,
+          "index": 26
+        },
+        {
+          "word": "hierba",
+          "start": 10.491,
+          "end": 10.903,
+          "index": 27
+        },
+        {
+          "word": "para",
+          "start": 10.918,
+          "end": 11.153,
+          "index": 28
+        },
+        {
+          "word": "un",
+          "start": 11.168,
+          "end": 11.315,
+          "index": 29
+        },
+        {
+          "word": "amigo",
+          "start": 11.329,
+          "end": 11.682,
+          "index": 30
+        },
+        {
+          "word": "lector",
+          "start": 11.697,
+          "end": 12.094,
+          "index": 31
+        },
+        {
+          "word": "en",
+          "start": 12.109,
+          "end": 12.226,
+          "index": 32
+        },
+        {
+          "word": "el",
+          "start": 12.241,
+          "end": 12.359,
+          "index": 33
+        },
+        {
+          "word": "Árbol",
+          "start": 12.374,
+          "end": 12.932,
+          "index": 34
+        },
+        {
+          "word": "de",
+          "start": 13.138,
+          "end": 13.432,
+          "index": 35
+        },
+        {
+          "word": "los",
+          "start": 13.447,
+          "end": 13.653,
+          "index": 36
+        },
+        {
+          "word": "Farolillos.",
+          "start": 13.668,
+          "end": 14.506,
+          "index": 37
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 2,
+      "language": "es-ES",
+      "text": "Tortuga Tilo abraza el regalo envuelto en hojas y está nervioso por un camino nuevo. Perrito Fry sonríe, camina a su lado y promete ayudar a mantenerlo a salvo. ¡Un paso cada vez!",
+      "spoken_text": "Tortuga Ti-lo abraza el regalo envuelto en hojas y está nervioso por un camino nuevo. Perrito Fry sonríe, camina a su lado y promete ayudar a mantenerlo a salvo. ¡Un paso cada vez!",
+      "file": "audio/es-ES/page-02.wav",
+      "duration": 15.288,
+      "voices": [
+        "es-ES-XimenaNeural",
+        "es-ES-AlvaroNeural"
+      ],
+      "words": [
+        {
+          "word": "Tortuga",
+          "start": 0.1,
+          "end": 0.732,
+          "index": 0
+        },
+        {
+          "word": "Tilo",
+          "start": 0.747,
+          "end": 1.071,
+          "index": 1
+        },
+        {
+          "word": "abraza",
+          "start": 1.085,
+          "end": 1.556,
+          "index": 2
+        },
+        {
+          "word": "el",
+          "start": 1.571,
+          "end": 1.688,
+          "index": 3
+        },
+        {
+          "word": "regalo",
+          "start": 1.703,
+          "end": 2.1,
+          "index": 4
+        },
+        {
+          "word": "envuelto",
+          "start": 2.115,
+          "end": 2.629,
+          "index": 5
+        },
+        {
+          "word": "en",
+          "start": 2.644,
+          "end": 2.776,
+          "index": 6
+        },
+        {
+          "word": "hojas",
+          "start": 2.791,
+          "end": 3.203,
+          "index": 7
+        },
+        {
+          "word": "y",
+          "start": 3.218,
+          "end": 3.306,
+          "index": 8
+        },
+        {
+          "word": "está",
+          "start": 3.321,
+          "end": 3.6,
+          "index": 9
+        },
+        {
+          "word": "nervioso",
+          "start": 3.615,
+          "end": 4.218,
+          "index": 10
+        },
+        {
+          "word": "por",
+          "start": 4.232,
+          "end": 4.438,
+          "index": 11
+        },
+        {
+          "word": "un",
+          "start": 4.453,
+          "end": 4.585,
+          "index": 12
+        },
+        {
+          "word": "camino",
+          "start": 4.6,
+          "end": 5.012,
+          "index": 13
+        },
+        {
+          "word": "nuevo.",
+          "start": 5.026,
+          "end": 5.541,
+          "index": 14
+        },
+        {
+          "word": "Perrito",
+          "start": 6.579,
+          "end": 7.168,
+          "index": 15
+        },
+        {
+          "word": "Fry",
+          "start": 7.182,
+          "end": 7.403,
+          "index": 16
+        },
+        {
+          "word": "sonríe,",
+          "start": 7.418,
+          "end": 8.035,
+          "index": 17
+        },
+        {
+          "word": "camina",
+          "start": 8.315,
+          "end": 8.771,
+          "index": 18
+        },
+        {
+          "word": "a",
+          "start": 8.785,
+          "end": 8.859,
+          "index": 19
+        },
+        {
+          "word": "su",
+          "start": 8.874,
+          "end": 9.035,
+          "index": 20
+        },
+        {
+          "word": "lado",
+          "start": 9.05,
+          "end": 9.388,
+          "index": 21
+        },
+        {
+          "word": "y",
+          "start": 9.403,
+          "end": 9.476,
+          "index": 22
+        },
+        {
+          "word": "promete",
+          "start": 9.491,
+          "end": 9.962,
+          "index": 23
+        },
+        {
+          "word": "ayudar",
+          "start": 9.976,
+          "end": 10.403,
+          "index": 24
+        },
+        {
+          "word": "a",
+          "start": 10.418,
+          "end": 10.462,
+          "index": 25
+        },
+        {
+          "word": "mantenerlo",
+          "start": 10.476,
+          "end": 11.182,
+          "index": 26
+        },
+        {
+          "word": "a",
+          "start": 11.197,
+          "end": 11.256,
+          "index": 27
+        },
+        {
+          "word": "salvo.",
+          "start": 11.271,
+          "end": 11.844,
+          "index": 28
+        },
+        {
+          "word": "¡Un",
+          "start": 13.002,
+          "end": 13.238000000000001,
+          "index": 29
+        },
+        {
+          "word": "paso",
+          "start": 13.252,
+          "end": 13.591000000000001,
+          "index": 30
+        },
+        {
+          "word": "cada",
+          "start": 13.605,
+          "end": 13.855,
+          "index": 31
+        },
+        {
+          "word": "vez!",
+          "start": 13.870000000000001,
+          "end": 14.252,
+          "index": 32
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 3,
+      "language": "es-ES",
+      "text": "Llevan el regalo juntos hacia la Colina del Viento, porque cruzarla es la única forma de llegar al Árbol de los Farolillos. Pero el viento sopla, lanza hojas y esconde el pequeño sendero seguro delante.",
+      "spoken_text": "Llevan el regalo juntos hacia la Colina del Viento, porque cruzarla es la única forma de llegar al Árbol de los Farolillos. Pero el viento sopla, lanza hojas y esconde el pequeño sendero seguro delante.",
+      "file": "audio/es-ES/page-03.wav",
+      "duration": 15.192,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Llevan",
+          "start": 0.1,
+          "end": 0.615,
+          "index": 0
+        },
+        {
+          "word": "el",
+          "start": 0.629,
+          "end": 0.747,
+          "index": 1
+        },
+        {
+          "word": "regalo",
+          "start": 0.762,
+          "end": 1.159,
+          "index": 2
+        },
+        {
+          "word": "juntos",
+          "start": 1.174,
+          "end": 1.659,
+          "index": 3
+        },
+        {
+          "word": "hacia",
+          "start": 1.674,
+          "end": 1.924,
+          "index": 4
+        },
+        {
+          "word": "la",
+          "start": 1.938,
+          "end": 2.056,
+          "index": 5
+        },
+        {
+          "word": "Colina",
+          "start": 2.071,
+          "end": 2.512,
+          "index": 6
+        },
+        {
+          "word": "del",
+          "start": 2.526,
+          "end": 2.673,
+          "index": 7
+        },
+        {
+          "word": "Viento,",
+          "start": 2.688,
+          "end": 3.232,
+          "index": 8
+        },
+        {
+          "word": "porque",
+          "start": 3.506,
+          "end": 3.903,
+          "index": 9
+        },
+        {
+          "word": "cruzarla",
+          "start": 3.918,
+          "end": 4.55,
+          "index": 10
+        },
+        {
+          "word": "es",
+          "start": 4.565,
+          "end": 4.697,
+          "index": 11
+        },
+        {
+          "word": "la",
+          "start": 4.712,
+          "end": 4.873,
+          "index": 12
+        },
+        {
+          "word": "única",
+          "start": 4.888,
+          "end": 5.315,
+          "index": 13
+        },
+        {
+          "word": "forma",
+          "start": 5.329,
+          "end": 5.712,
+          "index": 14
+        },
+        {
+          "word": "de",
+          "start": 5.726,
+          "end": 5.844,
+          "index": 15
+        },
+        {
+          "word": "llegar",
+          "start": 5.859,
+          "end": 6.197,
+          "index": 16
+        },
+        {
+          "word": "al",
+          "start": 6.212,
+          "end": 6.344,
+          "index": 17
+        },
+        {
+          "word": "Árbol",
+          "start": 6.359,
+          "end": 6.712,
+          "index": 18
+        },
+        {
+          "word": "de",
+          "start": 6.726,
+          "end": 6.815,
+          "index": 19
+        },
+        {
+          "word": "los",
+          "start": 6.829,
+          "end": 7.006,
+          "index": 20
+        },
+        {
+          "word": "Farolillos.",
+          "start": 7.021,
+          "end": 7.859,
+          "index": 21
+        },
+        {
+          "word": "Pero",
+          "start": 8.888,
+          "end": 9.226,
+          "index": 22
+        },
+        {
+          "word": "el",
+          "start": 9.241,
+          "end": 9.344,
+          "index": 23
+        },
+        {
+          "word": "viento",
+          "start": 9.359,
+          "end": 9.726,
+          "index": 24
+        },
+        {
+          "word": "sopla,",
+          "start": 9.741,
+          "end": 10.226,
+          "index": 25
+        },
+        {
+          "word": "lanza",
+          "start": 10.374,
+          "end": 10.829,
+          "index": 26
+        },
+        {
+          "word": "hojas",
+          "start": 10.844,
+          "end": 11.256,
+          "index": 27
+        },
+        {
+          "word": "y",
+          "start": 11.271,
+          "end": 11.359,
+          "index": 28
+        },
+        {
+          "word": "esconde",
+          "start": 11.374,
+          "end": 11.888,
+          "index": 29
+        },
+        {
+          "word": "el",
+          "start": 11.903,
+          "end": 12.021,
+          "index": 30
+        },
+        {
+          "word": "pequeño",
+          "start": 12.035,
+          "end": 12.55,
+          "index": 31
+        },
+        {
+          "word": "sendero",
+          "start": 12.565,
+          "end": 13.05,
+          "index": 32
+        },
+        {
+          "word": "seguro",
+          "start": 13.065,
+          "end": 13.491,
+          "index": 33
+        },
+        {
+          "word": "delante.",
+          "start": 13.506,
+          "end": 14.138,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 4,
+      "language": "es-ES",
+      "text": "En lo alto de la Colina del Viento, el aire sopla más fuerte. Más hojas se esparcen y tapan las marcas del sendero. Tortuga Tilo jadea, con miedo de salirse del camino seguro y perder el regalo envuelto en hojas.",
+      "spoken_text": "En lo alto de la Colina del Viento, el aire sopla más fuerte. Más hojas se esparcen y tapan las marcas del sendero. Tortuga Ti-lo jadea, con miedo de salirse del camino seguro y perder el regalo envuelto en hojas.",
+      "file": "audio/es-ES/page-04.wav",
+      "duration": 16.968,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "En",
+          "start": 0.1,
+          "end": 0.365,
+          "index": 0
+        },
+        {
+          "word": "lo",
+          "start": 0.379,
+          "end": 0.512,
+          "index": 1
+        },
+        {
+          "word": "alto",
+          "start": 0.526,
+          "end": 0.806,
+          "index": 2
+        },
+        {
+          "word": "de",
+          "start": 0.821,
+          "end": 0.909,
+          "index": 3
+        },
+        {
+          "word": "la",
+          "start": 0.924,
+          "end": 1.041,
+          "index": 4
+        },
+        {
+          "word": "Colina",
+          "start": 1.056,
+          "end": 1.497,
+          "index": 5
+        },
+        {
+          "word": "del",
+          "start": 1.512,
+          "end": 1.703,
+          "index": 6
+        },
+        {
+          "word": "Viento,",
+          "start": 1.718,
+          "end": 2.203,
+          "index": 7
+        },
+        {
+          "word": "el",
+          "start": 2.365,
+          "end": 2.526,
+          "index": 8
+        },
+        {
+          "word": "aire",
+          "start": 2.541,
+          "end": 2.835,
+          "index": 9
+        },
+        {
+          "word": "sopla",
+          "start": 2.85,
+          "end": 3.218,
+          "index": 10
+        },
+        {
+          "word": "más",
+          "start": 3.232,
+          "end": 3.468,
+          "index": 11
+        },
+        {
+          "word": "fuerte.",
+          "start": 3.482,
+          "end": 4.056,
+          "index": 12
+        },
+        {
+          "word": "Más",
+          "start": 5.079,
+          "end": 5.462,
+          "index": 13
+        },
+        {
+          "word": "hojas",
+          "start": 5.476,
+          "end": 5.859,
+          "index": 14
+        },
+        {
+          "word": "se",
+          "start": 5.874,
+          "end": 6.006,
+          "index": 15
+        },
+        {
+          "word": "esparcen",
+          "start": 6.021,
+          "end": 6.638,
+          "index": 16
+        },
+        {
+          "word": "y",
+          "start": 6.653,
+          "end": 6.712,
+          "index": 17
+        },
+        {
+          "word": "tapan",
+          "start": 6.726,
+          "end": 7.094,
+          "index": 18
+        },
+        {
+          "word": "las",
+          "start": 7.109,
+          "end": 7.3,
+          "index": 19
+        },
+        {
+          "word": "marcas",
+          "start": 7.315,
+          "end": 7.741,
+          "index": 20
+        },
+        {
+          "word": "del",
+          "start": 7.756,
+          "end": 7.918,
+          "index": 21
+        },
+        {
+          "word": "sendero.",
+          "start": 7.932,
+          "end": 8.565,
+          "index": 22
+        },
+        {
+          "word": "Tortuga",
+          "start": 9.579,
+          "end": 10.197,
+          "index": 23
+        },
+        {
+          "word": "Tilo",
+          "start": 10.212,
+          "end": 10.506,
+          "index": 24
+        },
+        {
+          "word": "jadea,",
+          "start": 10.521,
+          "end": 11.065,
+          "index": 25
+        },
+        {
+          "word": "con",
+          "start": 11.271,
+          "end": 11.476,
+          "index": 26
+        },
+        {
+          "word": "miedo",
+          "start": 11.491,
+          "end": 11.815,
+          "index": 27
+        },
+        {
+          "word": "de",
+          "start": 11.829,
+          "end": 11.947,
+          "index": 28
+        },
+        {
+          "word": "salirse",
+          "start": 11.962,
+          "end": 12.521,
+          "index": 29
+        },
+        {
+          "word": "del",
+          "start": 12.535,
+          "end": 12.712,
+          "index": 30
+        },
+        {
+          "word": "camino",
+          "start": 12.726,
+          "end": 13.153,
+          "index": 31
+        },
+        {
+          "word": "seguro",
+          "start": 13.168,
+          "end": 13.697,
+          "index": 32
+        },
+        {
+          "word": "y",
+          "start": 13.712,
+          "end": 13.785,
+          "index": 33
+        },
+        {
+          "word": "perder",
+          "start": 13.8,
+          "end": 14.182,
+          "index": 34
+        },
+        {
+          "word": "el",
+          "start": 14.197,
+          "end": 14.315,
+          "index": 35
+        },
+        {
+          "word": "regalo",
+          "start": 14.329,
+          "end": 14.726,
+          "index": 36
+        },
+        {
+          "word": "envuelto",
+          "start": 14.741,
+          "end": 15.241,
+          "index": 37
+        },
+        {
+          "word": "en",
+          "start": 15.256,
+          "end": 15.388,
+          "index": 38
+        },
+        {
+          "word": "hojas.",
+          "start": 15.403,
+          "end": 15.947,
+          "index": 39
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 5,
+      "language": "es-ES",
+      "text": "Perrito Fry cierra los ojos y escucha. Algunos montones de hojas rugen fuerte, pero una línea fina cruje suave donde está el sendero seguro. Señala con la pata hacia ese murmullo tranquilo. ¡Aquí estoy para ayudar!",
+      "spoken_text": "Perrito Fry cierra los ojos y escucha. Algunos montones de hojas rugen fuerte, pero una línea fina cruje suave donde está el sendero seguro. Señala con la pata hacia ese murmullo tranquilo. ¡Aquí estoy para ayudar!",
+      "file": "audio/es-ES/page-05.wav",
+      "duration": 18.864,
+      "voices": [
+        "es-ES-XimenaNeural",
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Perrito",
+          "start": 0.1,
+          "end": 0.659,
+          "index": 0
+        },
+        {
+          "word": "Fry",
+          "start": 0.674,
+          "end": 0.894,
+          "index": 1
+        },
+        {
+          "word": "cierra",
+          "start": 0.909,
+          "end": 1.306,
+          "index": 2
+        },
+        {
+          "word": "los",
+          "start": 1.321,
+          "end": 1.556,
+          "index": 3
+        },
+        {
+          "word": "ojos",
+          "start": 1.571,
+          "end": 1.924,
+          "index": 4
+        },
+        {
+          "word": "y",
+          "start": 1.938,
+          "end": 2.026,
+          "index": 5
+        },
+        {
+          "word": "escucha.",
+          "start": 2.041,
+          "end": 2.762,
+          "index": 6
+        },
+        {
+          "word": "Algunos",
+          "start": 3.815,
+          "end": 4.432,
+          "index": 7
+        },
+        {
+          "word": "montones",
+          "start": 4.447,
+          "end": 5.065,
+          "index": 8
+        },
+        {
+          "word": "de",
+          "start": 5.079,
+          "end": 5.212,
+          "index": 9
+        },
+        {
+          "word": "hojas",
+          "start": 5.226,
+          "end": 5.565,
+          "index": 10
+        },
+        {
+          "word": "rugen",
+          "start": 5.579,
+          "end": 5.991,
+          "index": 11
+        },
+        {
+          "word": "fuerte,",
+          "start": 6.006,
+          "end": 6.521,
+          "index": 12
+        },
+        {
+          "word": "pero",
+          "start": 6.829,
+          "end": 7.094,
+          "index": 13
+        },
+        {
+          "word": "una",
+          "start": 7.109,
+          "end": 7.315,
+          "index": 14
+        },
+        {
+          "word": "línea",
+          "start": 7.329,
+          "end": 7.741,
+          "index": 15
+        },
+        {
+          "word": "fina",
+          "start": 7.756,
+          "end": 8.109,
+          "index": 16
+        },
+        {
+          "word": "cruje",
+          "start": 8.124,
+          "end": 8.476,
+          "index": 17
+        },
+        {
+          "word": "suave",
+          "start": 8.491,
+          "end": 8.947,
+          "index": 18
+        },
+        {
+          "word": "donde",
+          "start": 8.962,
+          "end": 9.271,
+          "index": 19
+        },
+        {
+          "word": "está",
+          "start": 9.285,
+          "end": 9.594,
+          "index": 20
+        },
+        {
+          "word": "el",
+          "start": 9.609,
+          "end": 9.741,
+          "index": 21
+        },
+        {
+          "word": "sendero",
+          "start": 9.756,
+          "end": 10.226,
+          "index": 22
+        },
+        {
+          "word": "seguro.",
+          "start": 10.241,
+          "end": 10.859,
+          "index": 23
+        },
+        {
+          "word": "Señala",
+          "start": 11.874,
+          "end": 12.521,
+          "index": 24
+        },
+        {
+          "word": "con",
+          "start": 12.535,
+          "end": 12.712,
+          "index": 25
+        },
+        {
+          "word": "la",
+          "start": 12.726,
+          "end": 12.844,
+          "index": 26
+        },
+        {
+          "word": "pata",
+          "start": 12.859,
+          "end": 13.226,
+          "index": 27
+        },
+        {
+          "word": "hacia",
+          "start": 13.241,
+          "end": 13.55,
+          "index": 28
+        },
+        {
+          "word": "ese",
+          "start": 13.565,
+          "end": 13.785,
+          "index": 29
+        },
+        {
+          "word": "murmullo",
+          "start": 13.8,
+          "end": 14.329,
+          "index": 30
+        },
+        {
+          "word": "tranquilo.",
+          "start": 14.344,
+          "end": 15.065,
+          "index": 31
+        },
+        {
+          "word": "¡Aquí",
+          "start": 16.204,
+          "end": 16.616,
+          "index": 32
+        },
+        {
+          "word": "estoy",
+          "start": 16.63,
+          "end": 16.968999999999998,
+          "index": 33
+        },
+        {
+          "word": "para",
+          "start": 16.983,
+          "end": 17.204,
+          "index": 34
+        },
+        {
+          "word": "ayudar!",
+          "start": 17.218999999999998,
+          "end": 17.822,
+          "index": 35
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 6,
+      "language": "es-ES",
+      "text": "Con ese sonido, Tortuga Tilo recuerda la ruta segura. Les guía, paso a paso, por las hojas que crujen suave. Perrito Fry sigue escuchando, y juntos protegen el regalo mientras cruzan la Colina del Viento.",
+      "spoken_text": "Con ese sonido, Tortuga Ti-lo recuerda la ruta segura. Les guía, paso a paso, por las hojas que crujen suave. Perrito Fry sigue escuchando, y juntos protegen el regalo mientras cruzan la Colina del Viento.",
+      "file": "audio/es-ES/page-06.wav",
+      "duration": 17.28,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Con",
+          "start": 0.1,
+          "end": 0.409,
+          "index": 0
+        },
+        {
+          "word": "ese",
+          "start": 0.424,
+          "end": 0.644,
+          "index": 1
+        },
+        {
+          "word": "sonido,",
+          "start": 0.659,
+          "end": 1.232,
+          "index": 2
+        },
+        {
+          "word": "Tortuga",
+          "start": 1.379,
+          "end": 1.924,
+          "index": 3
+        },
+        {
+          "word": "Tilo",
+          "start": 1.938,
+          "end": 2.247,
+          "index": 4
+        },
+        {
+          "word": "recuerda",
+          "start": 2.262,
+          "end": 2.806,
+          "index": 5
+        },
+        {
+          "word": "la",
+          "start": 2.821,
+          "end": 2.938,
+          "index": 6
+        },
+        {
+          "word": "ruta",
+          "start": 2.953,
+          "end": 3.276,
+          "index": 7
+        },
+        {
+          "word": "segura.",
+          "start": 3.291,
+          "end": 3.894,
+          "index": 8
+        },
+        {
+          "word": "Les",
+          "start": 4.918,
+          "end": 5.329,
+          "index": 9
+        },
+        {
+          "word": "guía,",
+          "start": 5.344,
+          "end": 5.741,
+          "index": 10
+        },
+        {
+          "word": "paso",
+          "start": 5.874,
+          "end": 6.226,
+          "index": 11
+        },
+        {
+          "word": "a",
+          "start": 6.241,
+          "end": 6.3,
+          "index": 12
+        },
+        {
+          "word": "paso,",
+          "start": 6.315,
+          "end": 6.8,
+          "index": 13
+        },
+        {
+          "word": "por",
+          "start": 6.932,
+          "end": 7.138,
+          "index": 14
+        },
+        {
+          "word": "las",
+          "start": 7.153,
+          "end": 7.374,
+          "index": 15
+        },
+        {
+          "word": "hojas",
+          "start": 7.388,
+          "end": 7.771,
+          "index": 16
+        },
+        {
+          "word": "que",
+          "start": 7.785,
+          "end": 7.918,
+          "index": 17
+        },
+        {
+          "word": "crujen",
+          "start": 7.932,
+          "end": 8.373,
+          "index": 18
+        },
+        {
+          "word": "suave.",
+          "start": 8.388,
+          "end": 8.962,
+          "index": 19
+        },
+        {
+          "word": "Perrito",
+          "start": 10.006,
+          "end": 10.579,
+          "index": 20
+        },
+        {
+          "word": "Fry",
+          "start": 10.594,
+          "end": 10.829,
+          "index": 21
+        },
+        {
+          "word": "sigue",
+          "start": 10.844,
+          "end": 11.197,
+          "index": 22
+        },
+        {
+          "word": "escuchando,",
+          "start": 11.212,
+          "end": 12.006,
+          "index": 23
+        },
+        {
+          "word": "y",
+          "start": 12.285,
+          "end": 12.344,
+          "index": 24
+        },
+        {
+          "word": "juntos",
+          "start": 12.359,
+          "end": 12.844,
+          "index": 25
+        },
+        {
+          "word": "protegen",
+          "start": 12.859,
+          "end": 13.432,
+          "index": 26
+        },
+        {
+          "word": "el",
+          "start": 13.447,
+          "end": 13.565,
+          "index": 27
+        },
+        {
+          "word": "regalo",
+          "start": 13.579,
+          "end": 13.976,
+          "index": 28
+        },
+        {
+          "word": "mientras",
+          "start": 13.991,
+          "end": 14.476,
+          "index": 29
+        },
+        {
+          "word": "cruzan",
+          "start": 14.491,
+          "end": 14.932,
+          "index": 30
+        },
+        {
+          "word": "la",
+          "start": 14.947,
+          "end": 15.065,
+          "index": 31
+        },
+        {
+          "word": "Colina",
+          "start": 15.079,
+          "end": 15.521,
+          "index": 32
+        },
+        {
+          "word": "del",
+          "start": 15.535,
+          "end": 15.682,
+          "index": 33
+        },
+        {
+          "word": "Viento.",
+          "start": 15.697,
+          "end": 16.256,
+          "index": 34
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 7,
+      "language": "es-ES",
+      "text": "Tras la Colina del Viento, el sendero suave les lleva al Árbol de los Farolillos. Los farolillos brillan despacito. Perrito Fry y Tortuga Tilo llevan con cuidado el regalo envuelto en hojas al rincón de lectura, contentos de haber probado juntos el camino nuevo.",
+      "spoken_text": "Tras la Colina del Viento, el sendero suave les lleva al Árbol de los Farolillos. Los farolillos brillan despacito. Perrito Fry y Tortuga Ti-lo llevan con cuidado el regalo envuelto en hojas al rincón de lectura, contentos de haber probado juntos el camino nuevo.",
+      "file": "audio/es-ES/page-07.wav",
+      "duration": 19.992,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Tras",
+          "start": 0.1,
+          "end": 0.424,
+          "index": 0
+        },
+        {
+          "word": "la",
+          "start": 0.438,
+          "end": 0.571,
+          "index": 1
+        },
+        {
+          "word": "Colina",
+          "start": 0.585,
+          "end": 0.997,
+          "index": 2
+        },
+        {
+          "word": "del",
+          "start": 1.012,
+          "end": 1.173,
+          "index": 3
+        },
+        {
+          "word": "Viento,",
+          "start": 1.188,
+          "end": 1.674,
+          "index": 4
+        },
+        {
+          "word": "el",
+          "start": 1.865,
+          "end": 2.056,
+          "index": 5
+        },
+        {
+          "word": "sendero",
+          "start": 2.071,
+          "end": 2.556,
+          "index": 6
+        },
+        {
+          "word": "suave",
+          "start": 2.571,
+          "end": 2.982,
+          "index": 7
+        },
+        {
+          "word": "les",
+          "start": 2.997,
+          "end": 3.203,
+          "index": 8
+        },
+        {
+          "word": "lleva",
+          "start": 3.218,
+          "end": 3.541,
+          "index": 9
+        },
+        {
+          "word": "al",
+          "start": 3.556,
+          "end": 3.718,
+          "index": 10
+        },
+        {
+          "word": "Árbol",
+          "start": 3.732,
+          "end": 4.085,
+          "index": 11
+        },
+        {
+          "word": "de",
+          "start": 4.1,
+          "end": 4.188,
+          "index": 12
+        },
+        {
+          "word": "los",
+          "start": 4.203,
+          "end": 4.379,
+          "index": 13
+        },
+        {
+          "word": "Farolillos.",
+          "start": 4.394,
+          "end": 5.218,
+          "index": 14
+        },
+        {
+          "word": "Los",
+          "start": 6.241,
+          "end": 6.638,
+          "index": 15
+        },
+        {
+          "word": "farolillos",
+          "start": 6.653,
+          "end": 7.3,
+          "index": 16
+        },
+        {
+          "word": "brillan",
+          "start": 7.315,
+          "end": 7.756,
+          "index": 17
+        },
+        {
+          "word": "despacito.",
+          "start": 7.771,
+          "end": 8.624,
+          "index": 18
+        },
+        {
+          "word": "Perrito",
+          "start": 9.653,
+          "end": 10.197,
+          "index": 19
+        },
+        {
+          "word": "Fry",
+          "start": 10.212,
+          "end": 10.462,
+          "index": 20
+        },
+        {
+          "word": "y",
+          "start": 10.476,
+          "end": 10.55,
+          "index": 21
+        },
+        {
+          "word": "Tortuga",
+          "start": 10.565,
+          "end": 11.124,
+          "index": 22
+        },
+        {
+          "word": "Tilo",
+          "start": 11.138,
+          "end": 11.491,
+          "index": 23
+        },
+        {
+          "word": "llevan",
+          "start": 11.506,
+          "end": 11.888,
+          "index": 24
+        },
+        {
+          "word": "con",
+          "start": 11.903,
+          "end": 12.109,
+          "index": 25
+        },
+        {
+          "word": "cuidado",
+          "start": 12.124,
+          "end": 12.609,
+          "index": 26
+        },
+        {
+          "word": "el",
+          "start": 12.624,
+          "end": 12.726,
+          "index": 27
+        },
+        {
+          "word": "regalo",
+          "start": 12.741,
+          "end": 13.138,
+          "index": 28
+        },
+        {
+          "word": "envuelto",
+          "start": 13.153,
+          "end": 13.682,
+          "index": 29
+        },
+        {
+          "word": "en",
+          "start": 13.697,
+          "end": 13.829,
+          "index": 30
+        },
+        {
+          "word": "hojas",
+          "start": 13.844,
+          "end": 14.182,
+          "index": 31
+        },
+        {
+          "word": "al",
+          "start": 14.197,
+          "end": 14.329,
+          "index": 32
+        },
+        {
+          "word": "rincón",
+          "start": 14.344,
+          "end": 14.771,
+          "index": 33
+        },
+        {
+          "word": "de",
+          "start": 14.785,
+          "end": 14.874,
+          "index": 34
+        },
+        {
+          "word": "lectura,",
+          "start": 14.888,
+          "end": 15.476,
+          "index": 35
+        },
+        {
+          "word": "contentos",
+          "start": 15.712,
+          "end": 16.476,
+          "index": 36
+        },
+        {
+          "word": "de",
+          "start": 16.491,
+          "end": 16.579,
+          "index": 37
+        },
+        {
+          "word": "haber",
+          "start": 16.594,
+          "end": 16.844,
+          "index": 38
+        },
+        {
+          "word": "probado",
+          "start": 16.859,
+          "end": 17.315,
+          "index": 39
+        },
+        {
+          "word": "juntos",
+          "start": 17.329,
+          "end": 17.844,
+          "index": 40
+        },
+        {
+          "word": "el",
+          "start": 17.859,
+          "end": 17.991,
+          "index": 41
+        },
+        {
+          "word": "camino",
+          "start": 18.006,
+          "end": 18.432,
+          "index": 42
+        },
+        {
+          "word": "nuevo.",
+          "start": 18.447,
+          "end": 18.976,
+          "index": 43
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    },
+    {
+      "page": 8,
+      "language": "es-ES",
+      "text": "Bajo los farolillos calentitos, abren juntos la sorpresa envuelta en hojas. Mientras descansan en el rincón de lectura, se sienten orgullosos de haber probado algo nuevo, escuchando con cuidado y dando un paso seguro cada vez.",
+      "spoken_text": "Bajo los farolillos calentitos, abren juntos la sorpresa envuelta en hojas. Mientras descansan en el rincón de lectura, se sienten orgullosos de haber probado algo nuevo, escuchando con cuidado y dando un paso seguro cada vez.",
+      "file": "audio/es-ES/page-08.wav",
+      "duration": 17.52,
+      "voices": [
+        "es-ES-XimenaNeural"
+      ],
+      "words": [
+        {
+          "word": "Bajo",
+          "start": 0.1,
+          "end": 0.526,
+          "index": 0
+        },
+        {
+          "word": "los",
+          "start": 0.541,
+          "end": 0.732,
+          "index": 1
+        },
+        {
+          "word": "farolillos",
+          "start": 0.747,
+          "end": 1.35,
+          "index": 2
+        },
+        {
+          "word": "calentitos,",
+          "start": 1.365,
+          "end": 2.203,
+          "index": 3
+        },
+        {
+          "word": "abren",
+          "start": 2.438,
+          "end": 2.806,
+          "index": 4
+        },
+        {
+          "word": "juntos",
+          "start": 2.821,
+          "end": 3.262,
+          "index": 5
+        },
+        {
+          "word": "la",
+          "start": 3.276,
+          "end": 3.394,
+          "index": 6
+        },
+        {
+          "word": "sorpresa",
+          "start": 3.409,
+          "end": 3.997,
+          "index": 7
+        },
+        {
+          "word": "envuelta",
+          "start": 4.012,
+          "end": 4.497,
+          "index": 8
+        },
+        {
+          "word": "en",
+          "start": 4.512,
+          "end": 4.659,
+          "index": 9
+        },
+        {
+          "word": "hojas.",
+          "start": 4.674,
+          "end": 5.218,
+          "index": 10
+        },
+        {
+          "word": "Mientras",
+          "start": 6.256,
+          "end": 6.874,
+          "index": 11
+        },
+        {
+          "word": "descansan",
+          "start": 6.888,
+          "end": 7.594,
+          "index": 12
+        },
+        {
+          "word": "en",
+          "start": 7.609,
+          "end": 7.741,
+          "index": 13
+        },
+        {
+          "word": "el",
+          "start": 7.756,
+          "end": 7.874,
+          "index": 14
+        },
+        {
+          "word": "rincón",
+          "start": 7.888,
+          "end": 8.329,
+          "index": 15
+        },
+        {
+          "word": "de",
+          "start": 8.344,
+          "end": 8.432,
+          "index": 16
+        },
+        {
+          "word": "lectura,",
+          "start": 8.447,
+          "end": 9.065,
+          "index": 17
+        },
+        {
+          "word": "se",
+          "start": 9.226,
+          "end": 9.373,
+          "index": 18
+        },
+        {
+          "word": "sienten",
+          "start": 9.388,
+          "end": 9.903,
+          "index": 19
+        },
+        {
+          "word": "orgullosos",
+          "start": 9.918,
+          "end": 10.638,
+          "index": 20
+        },
+        {
+          "word": "de",
+          "start": 10.653,
+          "end": 10.756,
+          "index": 21
+        },
+        {
+          "word": "haber",
+          "start": 10.771,
+          "end": 11.05,
+          "index": 22
+        },
+        {
+          "word": "probado",
+          "start": 11.065,
+          "end": 11.535,
+          "index": 23
+        },
+        {
+          "word": "algo",
+          "start": 11.55,
+          "end": 11.815,
+          "index": 24
+        },
+        {
+          "word": "nuevo,",
+          "start": 11.829,
+          "end": 12.329,
+          "index": 25
+        },
+        {
+          "word": "escuchando",
+          "start": 12.668,
+          "end": 13.535,
+          "index": 26
+        },
+        {
+          "word": "con",
+          "start": 13.55,
+          "end": 13.756,
+          "index": 27
+        },
+        {
+          "word": "cuidado",
+          "start": 13.771,
+          "end": 14.329,
+          "index": 28
+        },
+        {
+          "word": "y",
+          "start": 14.344,
+          "end": 14.403,
+          "index": 29
+        },
+        {
+          "word": "dando",
+          "start": 14.418,
+          "end": 14.771,
+          "index": 30
+        },
+        {
+          "word": "un",
+          "start": 14.785,
+          "end": 14.932,
+          "index": 31
+        },
+        {
+          "word": "paso",
+          "start": 14.947,
+          "end": 15.3,
+          "index": 32
+        },
+        {
+          "word": "seguro",
+          "start": 15.315,
+          "end": 15.785,
+          "index": 33
+        },
+        {
+          "word": "cada",
+          "start": 15.8,
+          "end": 16.065,
+          "index": 34
+        },
+        {
+          "word": "vez.",
+          "start": 16.079,
+          "end": 16.476,
+          "index": 35
+        }
+      ],
+      "timing_source": "tts_word_boundary",
+      "alignment_coverage": 1.0,
+      "transcript_similarity": null,
+      "valid": true
+    }
+  ]
+}

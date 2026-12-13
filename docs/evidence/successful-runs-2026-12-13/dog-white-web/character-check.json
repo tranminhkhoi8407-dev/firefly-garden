@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "Species: The candidate clearly shows a dog with a Labrador‑like build, matching the source dog.\n\nColors: Dominant coat color is a pale cream/white, consistent with the source. Slight warm tint on ears and body is within expected stylized variation. No additional colored patches are introduced.\n\nNose & eyes: Nose is dark gray/black and eyes are dark, matching the high contrast of the source dog’s facial features.\n\nEars & face: Ears droop downward with rounded tips, mirroring the source. Face shape is simplified but retains the broad head and gentle expression.\n\nBody & proportions: Medium–large sturdy body is interpreted into a slightly younger, cuter proportion (larger head, shorter legs) appropriate for the intended children’s storybook style, while still recognizably the same type of dog.\n\nAccessories: No collar, bow, clothing, or other accessories are visible, matching the unadorned source animal.\n\nStyle: The rendering is a dimensional stylized 3D figure with a matte, clay‑like look and smoothed forms, not a photo or realistic painting. It fits the requested animated‑film/Firefly Garden‑style world.\n\nPose & context: Single friendly dog character in a neutral seated pose on a simple background; this is acceptable as a safe, neutral stance for the context and age group.\n\nAll required checks pass for this character depiction.",
+  "accessories_match": true,
+  "style_matches": true
+}

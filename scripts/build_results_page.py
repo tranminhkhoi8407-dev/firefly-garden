@@ -171,7 +171,8 @@ made through the ShopAIKey gateway and finished by resuming; nothing on this pag
 <div class="box"><b>Summary.</b> {len(books)} books · 8 pages × 4 languages each · {min(totals["counts"])}–{max(totals["counts"])}
 English words per page · {totals["clips"]} audio clips · {totals["timed"]} words with measured timings.
 Architecture: <a href="../../docs/ARCHITECTURE.pdf">ARCHITECTURE.pdf</a> · report: <a href="../../docs/RESULTS.md">RESULTS.md</a> ·
-log of one full run: <a href="../../docs/evidence/full-run-2026-12-13/run.log">run.log</a>.</div>
+log of one full run: <a href="../../docs/evidence/full-run-2026-12-13/README.md">full run</a> (1 of 3 finished) ·
+<a href="../../docs/evidence/successful-runs-2026-12-13/README.md">three books finished end to end</a> (separate runs).</div>
 {"".join(sections)}
 <div class="box"><h2>Part A: scan on the labeled test photos</h2>
 <p>Species {m["species_known"]["correct"]}/{m["species_known"]["total"]} · color {m["color_all_known"]["correct"]}/{m["color_all_known"]["total"]}
