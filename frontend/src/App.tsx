@@ -39,6 +39,7 @@ import {
 } from "./shared";
 import { soundscape } from "./soundscape";
 import PhotoJourney from "./PhotoJourney";
+import PoseReview from "./PoseReview";
 import type {
   Book,
   ChildProfile,
@@ -1282,6 +1283,18 @@ export default function App() {
               </button>
               <p className="small-note">{ui.adultBatchHint}</p>
               </div>
+              <PoseReview
+                book={book}
+                locale={locale}
+                token={token}
+                onChanged={() => {
+                  const id = book?.id;
+                  if (!id) return;
+                  void api<Book>("/api/books/" + id, {}, locale)
+                    .then((fresh) => setBook((current) => (current && current.id === id ? fresh : current)))
+                    .catch(() => {});
+                }}
+              />
             </div>
           )}
         </Modal>

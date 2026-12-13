@@ -108,6 +108,14 @@ function readJson<T = unknown>(filePath: string): T {
   return JSON.parse(fs.readFileSync(filePath, "utf-8")) as T;
 }
 
+function readJsonSafe(filePath: string): unknown {
+  try {
+    return fs.existsSync(filePath) ? readJson(filePath) : null;
+  } catch {
+    return null;
+  }
+}
+
 function writeJson(filePath: string, value: unknown): void {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   const temp = `${filePath}.${process.pid}.tmp`;
@@ -627,6 +635,33 @@ async function startServer() {
     return { quality, backTranslations };
   }
 
+  // Pose frames are cut by rules, so an adult may turn one off after looking at it.
+  // The choice lives in pose-review.json beside the frames; the reader only gets frames still on.
+  type PosePanel = { page: number; pose?: string; file?: string; reason?: string };
+  function readPoseReview(folder: string, result: BookResult) {
+    const manifest = readJsonSafe(path.join(folder, "pose-frames.json")) as { panels?: PosePanel[] } | null;
+    const frames = (result.pose_frames || {}) as Record<string, string>;
+    const panels = (manifest?.panels || []).map((panel) => ({
+      page: Number(panel.page),
+      pose: panel.pose || "",
+      file: panel.file && frames[String(panel.page)] === panel.file ? panel.file : null,
+      reason: panel.reason || null,
+    }));
+    const saved = readJsonSafe(path.join(folder, "pose-review.json")) as { off?: unknown } | null;
+    const usable = new Set(panels.filter((panel) => panel.file).map((panel) => panel.page));
+    const off = Array.isArray(saved?.off)
+      ? [...new Set(saved.off.map(Number))].filter((page) => usable.has(page)).sort((a, b) => a - b)
+      : [];
+    return { panels, off };
+  }
+
+  function activePoseFrames(folder: string, result: BookResult): Record<string, string> | null {
+    const frames = result.pose_frames as Record<string, string> | null | undefined;
+    if (!frames) return frames ?? null;
+    const { off } = readPoseReview(folder, result);
+    return Object.fromEntries(Object.entries(frames).filter(([page]) => !off.includes(Number(page))));
+  }
+
   function readBookPerformance(folder: string): Record<string, unknown> | null {
     const perfFile = path.join(folder, "performance-manifest.json");
     if (fs.existsSync(perfFile)) {
@@ -786,7 +821,7 @@ async function startServer() {
 
     res.json({
       id: req.params.ident,
-      result,
+      result: result.pose_frames ? { ...result, pose_frames: activePoseFrames(folder, result) } : result,
       stories,
       audio: readJson(path.join(folder, "audio-manifest.json")),
       character_audio: companionPath && fs.existsSync(companionPath) ? readJson(companionPath) : null,
@@ -880,6 +915,37 @@ async function startServer() {
       timing_summary: timingSummary,
       artifacts,
     });
+  });
+
+  app.get("/api/books/:ident/poses", (req, res) => {
+    const entry = resolveBook(req.params.ident);
+    if (!entry) {
+      res.status(404).json({ detail: "Unknown book" });
+      return;
+    }
+    res.json(readPoseReview(entry.folder, entry.result));
+  });
+
+  app.put("/api/books/:ident/poses", (req, res) => {
+    if (!authorize(req, res)) return;
+    if (!checkRateLimit(req, res)) return;
+    const entry = resolveBook(req.params.ident);
+    if (!entry) {
+      res.status(404).json({ detail: "Unknown book" });
+      return;
+    }
+    const { panels } = readPoseReview(entry.folder, entry.result);
+    const usable = new Set(panels.filter((panel) => panel.file).map((panel) => panel.page));
+    const off = req.body?.off;
+    if (!Array.isArray(off) || off.length > 64 || !off.every((page) => Number.isInteger(page) && usable.has(page))) {
+      res.status(400).json({ detail: "off must list pages that have a pose frame" });
+      return;
+    }
+    writeJson(path.join(entry.folder, "pose-review.json"), {
+      off: [...new Set(off as number[])].sort((a, b) => a - b),
+      updated_at: new Date().toISOString(),
+    });
+    res.json(readPoseReview(entry.folder, entry.result));
   });
 
   app.get("/api/books/:ident/files/*", (req, res) => {
