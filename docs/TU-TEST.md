@@ -58,4 +58,6 @@ Mỗi cuốn tốn khoảng **$1,25–1,75**: tranh 2.5D, chân dung 3D, dãy 4 
 npm run lint; npm test; npm run build
 ```
 
+Nếu sách dừng lại, màn hình **Mình cùng thử lại nhé** sẽ ghi rõ lý do, ví dụ "Trang 5 có 41 từ, quá giới hạn 40 từ mỗi trang" hoặc "Đã chạm mức giới hạn chi phí". Khi chạm giới hạn chi phí thì bấm tiếp tục cũng không giúp được: phải chạy lại server với `FIREFLY_MAX_COST_USD` cao hơn.
+
 Lưu ý: dịch vụ giọng đọc Edge miễn phí đôi khi từ chối liên tục trong vài phút. App sẽ tự chờ rồi thử lại. Nếu một cuốn vẫn dừng ở bước giọng đọc, bấm **Thử lại**: các bước đã xong được giữ lại và không tốn tiền lần nữa.

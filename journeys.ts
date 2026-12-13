@@ -32,7 +32,27 @@ type State = {
   readable?: boolean;
   error?: string;
   reason?: string;
+  problem?: Record<string, unknown>;
 };
+
+/** Books that stopped before the worker recorded a structured problem still get a clear reason. */
+function legacyProblem(state: State) {
+  const error = state.error || "";
+  const numbers = [...error.matchAll(/\$(\d+(?:\.\d+)?)/g)].map((m) => Number(m[1]));
+  if (error.startsWith("Application budget would exceed"))
+    return {
+      code: "budget",
+      step: state.step,
+      retry_helps: false,
+      limit_usd: numbers[0] ?? null,
+      committed_usd: numbers[1] != null ? Math.round(numbers[1] * 100) / 100 : null,
+    };
+  if (error.includes("Paid API requests are paused"))
+    return { code: "paid_paused", step: state.step, retry_helps: false };
+  if (/edge voice|TTS/i.test(error))
+    return { code: "voice_service", step: state.step, retry_helps: true };
+  return { code: "other", step: state.step, retry_helps: true };
+}
 const read = <T>(file: string): T =>
   JSON.parse(fs.readFileSync(file, "utf8")) as T;
 function write(file: string, value: unknown) {
@@ -234,6 +254,10 @@ export function registerJourneys(app: Express, options: Options) {
       status: state.status,
       step: state.step,
       error: state.error || null,
+      problem:
+        state.status === "failed"
+          ? (state as State).problem || legacyProblem(state as State)
+          : null,
       scan: fs.existsSync(scanPath) ? read(scanPath) : null,
       appearance: fs.existsSync(appearancePath) ? read(appearancePath) : null,
       character_url: fs.existsSync(path.join(folder(id), "character.png"))

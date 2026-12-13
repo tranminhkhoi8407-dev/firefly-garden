@@ -14,6 +14,7 @@ import {
   X,
 } from "lucide-react";
 import { journeyCopy } from "./journeyCopy";
+import { explainProblem, problemWords, type JourneyProblem } from "./journeyProblems";
 import { LANGUAGES, Modal, save, stored } from "./shared";
 import type { ChildProfile, Photo } from "./types";
 import "./entry.css";
@@ -31,6 +32,7 @@ type Journey = {
   character_url: string | null;
   painted_url?: string | null;
   book_id: string | null;
+  problem?: JourneyProblem | null;
   readable?: boolean;
   error?: string;
   scan?: { species: string; color: string };
@@ -480,6 +482,9 @@ export default function PhotoJourney(p: Props) {
       ["queued", "running"].includes(journey.status));
   const isFailed =
     journey && ["failed", "interrupted"].includes(journey.status);
+  // A stopped book says what went wrong (e.g. page 5 has 41 words, the limit is 40).
+  const failure =
+    journey?.status === "failed" ? explainProblem(journey.problem, p.locale) : null;
   const phases = [
     c.scan,
     c.drawing,
@@ -754,14 +759,41 @@ export default function PhotoJourney(p: Props) {
                 {c.change}
               </button>
             ) : isFailed ? (
-              <button
-                className="entry-primary"
-                disabled={busy}
-                onClick={() => void continueStory()}
-              >
-                <RefreshCw size={20} />
-                {c.retry}
-              </button>
+              <>
+                {failure && (
+                  <section className="entry-problem" role="status" aria-live="polite">
+                    <h2>{problemWords(p.locale).why}</h2>
+                    {failure.lines.map((line) => (
+                      <p key={line}>{line}</p>
+                    ))}
+                    <p className="entry-problem-hint">{failure.hint}</p>
+                  </section>
+                )}
+                {journey.readable && journey.book_id && (
+                  <button
+                    className="entry-primary entry-read-now"
+                    disabled={p.opening}
+                    onClick={() => {
+                      if (journey.book_id) void p.onOpenBook(journey.book_id);
+                    }}
+                  >
+                    <BookOpen size={21} />
+                    {problemWords(p.locale).readSoFar}
+                  </button>
+                )}
+                <button
+                  className={
+                    journey.readable && journey.book_id
+                      ? "entry-primary entry-retry-quiet"
+                      : "entry-primary"
+                  }
+                  disabled={busy}
+                  onClick={() => void continueStory()}
+                >
+                  <RefreshCw size={20} />
+                  {c.retry}
+                </button>
+              </>
             ) : canReadNow ? (
               <>
                 <button

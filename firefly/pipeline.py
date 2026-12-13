@@ -797,7 +797,15 @@ def run_photo(
     except Exception as exc:
         # The user sees actionable application errors, never raw HTTP/socket bodies.
         safe = str(exc) if isinstance(exc, (ValueError, RuntimeError)) else type(exc).__name__
-        state.update(status="failed", error=safe, error_type=type(exc).__name__, finished_at=now())
+        from .problems import describe
+
+        state.update(
+            status="failed",
+            error=safe,
+            error_type=type(exc).__name__,
+            problem=describe(exc, state.get("step") or "", folder),
+            finished_at=now(),
+        )
         log.event(state["step"], "photo_failed", error_type=type(exc).__name__)
     write_json(folder / "status.json", state)
     if notify:

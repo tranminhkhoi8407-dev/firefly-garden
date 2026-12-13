@@ -770,3 +770,34 @@
     font-size: 12px;
   }
 }
+/* Why a book stopped: concrete reason, then what the family can do. */
+.entry-problem {
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: #fff4dc;
+  border: 1px solid #ecd29a;
+  color: var(--entry-ink);
+}
+.entry-problem h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 800;
+}
+.entry-problem p {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.entry-problem .entry-problem-hint {
+  margin-top: 10px;
+  color: var(--entry-soft);
+  font-size: 14px;
+}
+.entry-read-now + .entry-retry-quiet {
+  margin-top: 12px;
+  background: #fffaf0;
+  border-color: #e4cf9e;
+  font-size: 16px !important;
+  min-height: 52px;
+}
