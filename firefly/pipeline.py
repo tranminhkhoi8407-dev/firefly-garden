@@ -760,6 +760,12 @@ def run_photo(
             if not decision.get("passed", True):
                 label = "story_review" if review.parent.name == "en" else f"translation_review_{review.parent.name}"
                 bonus_failures[label] = "unresolved_review_findings"
+        pose_frames = None
+        if (folder / "character.gif").exists():
+            try:
+                pose_frames = make_pose_frames(folder)
+            except Exception as exc:  # Presentation only: a finished, paid book never fails over its pose cut-outs.
+                log.event("pose_frames", "skipped", error_type=type(exc).__name__)
         result = {
             **state,
             "status": "complete",
@@ -772,7 +778,7 @@ def run_photo(
             "character_cutout_file": cutout_file,
             "animation_file": "character.gif" if (folder / "character.gif").exists() else None,
             # Local cut-outs of the checked pose sheet, so the reader shows the story's pose on its page.
-            "pose_frames": make_pose_frames(folder) if (folder / "character.gif").exists() else None,
+            "pose_frames": pose_frames,
             "timing_file": timing_file,
             "bonus_failures": bonus_failures,
             "illustrations": illustrations,

@@ -159,6 +159,29 @@ def test_character_style_flag_is_kept_but_wrong_species_fails(tmp_path, monkeypa
         assert result["failed"] == 1 and result["photos"][0]["step"] == "character"
 
 
+def test_a_finished_book_never_fails_over_its_pose_cut_outs(tmp_path, monkeypatch):
+    # A clean install once lacked OpenCV: the paid book then failed at its very last, presentation-only step.
+    fake_providers(monkeypatch)
+    config, photo = lite(tmp_path, monkeypatch)
+
+    def missing_opencv(folder):
+        raise ModuleNotFoundError("No module named 'cv2'")
+
+    monkeypatch.setattr("firefly.pipeline.make_pose_frames", missing_opencv)
+    summary = run_batch([photo], tmp_path / "out", config)
+    assert summary["completed"] == 1, summary
+    folder = tmp_path / "out" / summary["photos"][0]["id"]
+    assert json.loads((folder / "result.json").read_text(encoding="utf-8"))["pose_frames"] is None
+    events = [json.loads(line) for line in (folder / "events.jsonl").read_text(encoding="utf-8").splitlines()]
+    assert any(e["step"] == "pose_frames" and e.get("error_type") == "ModuleNotFoundError" for e in events)
+
+
+def test_the_quickstart_lockfile_has_the_local_image_packages():
+    pins = {line.split("==")[0].lower() for line in (ROOT / "requirements.lock").read_text(encoding="utf-8").splitlines()
+            if "==" in line and not line.startswith("#")}
+    assert {"numpy", "opencv-python"} <= pins
+
+
 def test_auto_topic_follows_main_character_value_and_routes_differ():
     data = world()
     assert {s: auto_topic(s, data, "seed") for s in data["species"]} == {
