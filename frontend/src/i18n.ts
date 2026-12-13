@@ -95,6 +95,8 @@ export type TranslationBundle = {
   readerSceneCaptionFull: string;
   readerSceneCaptionIllustration: string;
   readerSceneCaptionPortrait: string;
+  readerHowDrawn: string;
+  readerHowDrawnSteps: [string, string, string];
   readerSceneCaptionSingle: string;
   readerPipPlay: string;
   readerPipPause: string;
@@ -373,6 +375,8 @@ const VI: TranslationBundle = {
   readerSceneCaptionFull: "Cảnh phim cổ tích tương tác",
   readerSceneCaptionIllustration: "Tranh minh họa cổ tích",
   readerSceneCaptionPortrait: "Sân khấu hoạt hình hai người bạn",
+  readerHowDrawn: "Bạn thú được vẽ thế nào",
+  readerHowDrawnSteps: ["Ảnh của bé", "Tranh vẽ 2.5D", "Bạn 3D"],
   readerSceneCaptionSingle: "Nhân vật truyện cổ tích",
   readerPipPlay: "Xem Pip thắt vòng",
   readerPipPause: "Dừng động tác",
@@ -671,6 +675,8 @@ const EN: TranslationBundle = {
   readerSceneCaptionFull: "Animated fairy-tale stage",
   readerSceneCaptionIllustration: "Storybook illustration",
   readerSceneCaptionPortrait: "Animated two-friend woodland stage",
+  readerHowDrawn: "How your friend was drawn",
+  readerHowDrawnSteps: ["Your photo", "2.5D painting", "3D friend"],
   readerSceneCaptionSingle: "Character portrait",
   readerPipPlay: "Watch Pip tie the loop",
   readerPipPause: "Pause action",
@@ -954,6 +960,8 @@ const FR: TranslationBundle = {
   readerVoiceLangBadge: "Voix française douce",
   readerSceneCaptionFull: "Scène animée féerique",
   readerSceneCaptionPortrait: "Scène animée des deux amis",
+  readerHowDrawn: "Comment ton ami a été dessiné",
+  readerHowDrawnSteps: ["Ta photo", "Peinture 2.5D", "Ami en 3D"],
   readerSceneCaptionIllustration: "Illustration du conte",
   readerSceneCaptionSingle: "Personnage du conte",
   readerTalkTogether: "Faire discuter les amis",
@@ -1126,6 +1134,8 @@ const ES: TranslationBundle = {
   readerVoiceLangBadge: "Voz española cálida",
   readerSceneCaptionFull: "Escena animada mágica",
   readerSceneCaptionPortrait: "Escenario animado de dos amigos",
+  readerHowDrawn: "Cómo se dibujó tu amigo",
+  readerHowDrawnSteps: ["Tu foto", "Pintura 2.5D", "Amigo en 3D"],
   readerSceneCaptionIllustration: "Ilustración del cuento",
   readerSceneCaptionSingle: "Personaje del cuento",
   readerTalkTogether: "¡Que hablen los amigos!",

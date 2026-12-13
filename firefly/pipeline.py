@@ -15,6 +15,7 @@ from .config import ROOT, budget_path, world
 from .content import make_story, scan_photo, story_characters, translate_story
 from .demo import fixture_story
 from .models import Appearance, Scan, Story
+from .painted import PAINTED, PAINTED_META, create_painted, painted_direction, painted_recipe
 from .personalization import personalize
 from .providers import ImageProvider, ProviderError, TextProvider
 from .render import render_viewer
@@ -252,6 +253,26 @@ def run_photo(
                 main if actor["id"] == main["id"] else actor for actor in data["characters"]
             ]
 
+        def paint_step(reference):
+            """Photo -> 2.5D painting, shown to the child and used for the 3D portrait. Never fails the book."""
+            (folder / PAINTED).unlink(missing_ok=True)
+            if not (config.get("painted_step") and reference):
+                return None
+            instruction_key = painted_recipe(scan, main, config, reference, appearance)[1]
+            shared = output / ".cache/painted" / instruction_key
+            shared.mkdir(parents=True, exist_ok=True)
+            try:
+                with FileLock(str(shared / "cache.lock")):
+                    image = create_painted(scan, main, images, shared, config, reference, appearance)
+            except (ProviderError, ValueError, OSError) as exc:  # The 3D portrait can still use the photo alone.
+                log.event("painted", "skipped", error=str(exc)[:300])
+                bonus_failures["painted_step"] = type(exc).__name__
+                return None
+            for name in [PAINTED, PAINTED_META]:
+                shutil.copy2(shared / name, folder / name)
+            log.event("painted", "ready")
+            return image
+
         def character_action():
             if config["mode"] == "demo":
                 shutil.copy2(ROOT / f"frontend/public/art/{main['id']}.png", folder / "character.png")
@@ -266,7 +287,8 @@ def run_photo(
             else:
                 cached = output / ".cache/characters" / char_key
                 reference = input_copy if config.get("reference_photo") else None
-                _, generation_key = character_recipe(scan, main, config, reference, appearance)
+                painted = paint_step(reference)
+                _, generation_key = character_recipe(scan, main, config, reference, appearance, painted)
                 # Re-audit an unchanged candidate after a checker update without buying another image.
                 if cached.parent.exists():
                     for old in cached.parent.glob("*/character-meta.json"):
@@ -304,6 +326,7 @@ def run_photo(
                                     config,
                                     input_copy if config.get("reference_photo") else None,
                                     appearance,
+                                    painted,
                                 )
                             except ValueError as exc:
                                 # Species and colour are the core Part B requirement. A portrait whose
@@ -345,6 +368,15 @@ def run_photo(
                 "mode": config["mode"],
                 "prompts": prompt_hash("character"),
                 "art_direction": direction(),
+                "painted": (
+                    {
+                        "prompt": prompt_hash("painted"),
+                        "direction": painted_direction(),
+                        "implementation": digest((ROOT / "firefly/painted.py").read_bytes()),
+                    }
+                    if config.get("painted_step")
+                    else None
+                ),
                 "character_implementation": digest((ROOT / "firefly/character_generation.py").read_bytes()),
                 "appearance": appearance,
                 "reference": sha if config.get("reference_photo") else None,
@@ -459,6 +491,7 @@ def run_photo(
                     "supporting_id": stories["en"].supporting_id,
                     "scan": scan.model_dump(),
                     "character_file": "character.png",
+                    "character_painted_file": PAINTED if (folder / PAINTED).exists() else None,
                     "character_cutout_file": cutout_file,
                     "animation_file": None,
                     "timing_file": None,
@@ -734,6 +767,7 @@ def run_photo(
             "supporting_id": stories["en"].supporting_id,
             "scan": scan.model_dump(),
             "character_file": "character.png",
+            "character_painted_file": PAINTED if (folder / PAINTED).exists() else None,
             "character_cutout_file": cutout_file,
             "animation_file": "character.gif" if (folder / "character.gif").exists() else None,
             "timing_file": timing_file,

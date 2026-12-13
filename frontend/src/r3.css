@@ -3720,3 +3720,56 @@ body {
 .runtime-chat-free .runtime-friend.actor-speech-glow img {
   box-shadow: none;
 }
+/* Page 1: photo -> 2.5D painting -> 3D friend, so families see how the portrait was made. */
+.how-drawn {
+  margin: 12px 0 0;
+  padding: 10px 14px 12px;
+  border-radius: 14px;
+  background: #f6f0de;
+}
+.how-drawn figcaption {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5b6b4f;
+  margin-bottom: 8px;
+}
+.how-drawn ol {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.how-drawn li {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #6c7562;
+}
+.how-drawn li {
+  position: relative;
+}
+.how-drawn li + li::before {
+  content: "→";
+  position: absolute;
+  left: -11px;
+  top: 38%;
+  transform: translateX(-50%);
+  color: #8a9a78;
+  font-size: 16px;
+}
+.how-drawn img {
+  width: 100%;
+  max-width: 132px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #fcf6e5;
+}
+.how-drawn li:not(:first-child) img {
+  object-fit: contain;
+}

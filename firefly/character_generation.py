@@ -9,8 +9,8 @@ from .providers import prompt
 from .storage import digest, write_json
 
 
-def character_recipe(scan, main, config, reference=None, appearance=None):
-    variables = art_variables(bool(reference))
+def character_recipe(scan, main, config, reference=None, appearance=None, painted=None):
+    variables = art_variables(bool(reference), bool(painted))
     instruction = prompt(
         "character",
         species=scan.species,
@@ -27,13 +27,15 @@ def character_recipe(scan, main, config, reference=None, appearance=None):
             "image_config": config["image"],
             "source": digest(reference.read_bytes()) if reference else None,
             "style_reference": digest(style.read_bytes()) if style else None,
+            "painted": digest(painted.read_bytes()) if painted else None,
         }
     )
     return instruction, key
 
 
-def create_character(scan, main, images, text, folder, config, reference=None, appearance=None):
-    instruction, key = character_recipe(scan, main, config, reference, appearance)
+def create_character(scan, main, images, text, folder, config, reference=None, appearance=None, painted=None):
+    """Draw the 3D portrait from the photo, the optional 2.5D painting step and a garden friend's style."""
+    instruction, key = character_recipe(scan, main, config, reference, appearance, painted)
     portrait, meta = folder / "character.png", folder / "character-meta.json"
     check_file = folder / "character-check.json"
     context_file = folder / "character-check-context.json"
@@ -80,7 +82,7 @@ def create_character(scan, main, images, text, folder, config, reference=None, a
             generation_prompt = instruction + (f"\nCORRECT THESE DEFECTS: {feedback}" if feedback else "")
             (folder / "character.prompt.txt").write_text(generation_prompt, encoding="utf8")
             style = style_reference(scan.species)
-            refs = [r for r in (reference, style) if r]
+            refs = [r for r in (reference, painted, style) if r]
             metadata = (
                 images.generate(generation_prompt, portrait, refs[0] if len(refs) == 1 else refs)
                 if refs
@@ -88,6 +90,8 @@ def create_character(scan, main, images, text, folder, config, reference=None, a
             )
             if style:
                 metadata = {**metadata, "style_reference": style.name}
+            if painted:
+                metadata = {**metadata, "painted_reference": painted.name}
             receipt = {
                 **metadata,
                 "generation_key": key,

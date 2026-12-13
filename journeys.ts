@@ -239,6 +239,10 @@ export function registerJourneys(app: Express, options: Options) {
       character_url: fs.existsSync(path.join(folder(id), "character.png"))
         ? `/api/journeys/${id}/character`
         : null,
+      // Photo -> 2.5D painting -> 3D figure: the painting appears first.
+      painted_url: fs.existsSync(path.join(folder(id), "character-painted.png"))
+        ? `/api/journeys/${id}/painted`
+        : null,
       // The child's own language is readable before the other languages finish.
       readable: state.status === "complete" || Boolean((state as State).readable),
       book_id:
@@ -348,16 +352,21 @@ export function registerJourneys(app: Express, options: Options) {
     }
     res.json(snapshot(req.params.id));
   });
-  app.get("/api/journeys/:id/character", (req, res) => {
-    if (
-      !exists(req.params.id) ||
-      !fs.existsSync(path.join(folder(req.params.id), "character.png"))
-    ) {
-      res.status(404).json({ detail: "Character not ready" });
-      return;
-    }
-    res.sendFile(path.join(folder(req.params.id), "character.png"));
-  });
+  for (const [route, file] of [
+    ["character", "character.png"],
+    ["painted", "character-painted.png"],
+  ] as const) {
+    app.get(`/api/journeys/:id/${route}`, (req, res) => {
+      if (
+        !exists(req.params.id) ||
+        !fs.existsSync(path.join(folder(req.params.id), file))
+      ) {
+        res.status(404).json({ detail: "Character not ready" });
+        return;
+      }
+      res.sendFile(path.join(folder(req.params.id), file));
+    });
+  }
   app.post("/api/journeys/:id/continue", (req, res) => {
     if (!options.authorize(req, res) || !options.rateLimit(req, res)) return;
     if (paidApiPaused(root) && capabilities?.mode !== "demo") {

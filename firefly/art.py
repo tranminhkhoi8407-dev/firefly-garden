@@ -10,9 +10,10 @@ def direction() -> dict:
     return json.loads((ROOT / "config/art-direction.json").read_text(encoding="utf8"))
 
 
-def art_variables(reference=False) -> dict:
+def art_variables(reference=False, painted=False) -> dict:
     art = direction()
     return {
+        "painted_policy": art.get("painted_reference_policy", "None.") if painted else "None.",
         "style": art["style"],
         "background": art["background"],
         "negative": art["negative"],

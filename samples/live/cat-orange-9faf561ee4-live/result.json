@@ -79,5 +79,6 @@
   "scene_plan_file": "scene-plan.json",
   "supporting_character_file": null,
   "provenance": "live API outputs",
+  "character_painted_file": "character-painted.png",
   "companion_audio_file": null
 }

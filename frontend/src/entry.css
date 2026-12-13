@@ -743,3 +743,30 @@
     transition: none !important;
   }
 }
+/* Photo -> 2.5D painting -> 3D friend: three steps the child can follow. */
+.entry-transformation.three-steps {
+  grid-template-columns: minmax(0, 1fr) 18px minmax(0, 1fr) 18px minmax(0, 1fr);
+  gap: 8px;
+}
+.entry-transformation.three-steps figure > img,
+.entry-transformation.three-steps .entry-drawing-placeholder {
+  height: clamp(118px, 13vw, 200px);
+}
+.entry-transformation.three-steps figure > img {
+  animation: entry-step-in 0.6s ease-out both;
+}
+@keyframes entry-step-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+@media (max-width: 650px) {
+  .entry-transformation.three-steps figure > img,
+  .entry-transformation.three-steps .entry-drawing-placeholder {
+    height: 118px;
+  }
+  .entry-transformation.three-steps figcaption {
+    font-size: 12px;
+  }
+}

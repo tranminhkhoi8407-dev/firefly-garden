@@ -74,7 +74,12 @@ def test_photo_reference_survives_naming_without_regenerating_character(tmp_path
 
     def image(self, instruction, destination, reference=None):
         calls["image"] += 1
-        reference = reference[0] if isinstance(reference, list) else reference  # Photo, then style reference.
+        if calls["image"] == 1:  # Photo -> 2.5D painting.
+            assert destination.name == "character-painted.png" and reference.name == "input.jpg"
+        else:  # Photo + painting + garden friend style -> 3D portrait.
+            assert [r.name for r in reference[:2]] == ["input.jpg", "character-painted.png"]
+            assert "PAINTED STEP: When a second image" in instruction
+        reference = reference[0] if isinstance(reference, list) else reference
         assert reference.name == "input.jpg" and "red nose" in instruction
         Image.new("RGB", (32, 32), "yellow").save(destination)
         return {"provider": "TEST ONLY", "reference": reference.name}
@@ -96,18 +101,19 @@ def test_photo_reference_survives_naming_without_regenerating_character(tmp_path
     )
     identifier = "a" * 24
     prepared = run_photo(photo, tmp_path, config, stop_after="character", instance_id=identifier)
-    assert prepared["status"] == "interrupted" and calls == {"image": 1, "story": 0}
+    assert prepared["status"] == "interrupted" and calls == {"image": 2, "story": 0}
     folder = tmp_path / f"book-{identifier}"
     character_hash = digest((folder / "character.png").read_bytes())
     finished = run_photo(
         photo, tmp_path, config, personalization={"character_name": "Bắp"}, instance_id=identifier
     )
     assert finished["status"] == "complete", finished
-    assert calls == {"image": 1, "story": 1}
+    assert calls == {"image": 2, "story": 1}
     assert digest((folder / "character.png").read_bytes()) == character_hash
     assert "resume_hit" in (folder / "events.jsonl").read_text(encoding="utf8")
     saved = json.loads((folder / "result.json").read_text(encoding="utf8"))
     assert saved["input_sha256"] == digest(photo.read_bytes())
+    assert saved["character_painted_file"] == "character-painted.png"
     assert saved["scan"]["color"] == "yellow"
     assert saved["personalization"]["character_name"] == "Bắp"
     for locale in ["en", "vi", "fr-FR", "es-ES"]:

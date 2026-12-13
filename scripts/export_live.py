@@ -55,6 +55,9 @@ def export_book(source: Path, destination: Path, result: dict):
         "timing-check.json",
         "character-cutout.png",
         "character-cutout.json",
+        "character-painted.png",
+        "character-painted-meta.json",
+        "character-painted.prompt.txt",
     }
     if result.get("animation_file"):
         files.update(

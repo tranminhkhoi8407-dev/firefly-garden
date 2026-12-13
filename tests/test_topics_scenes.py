@@ -174,10 +174,10 @@ def test_eight_two_reference_scenes_resume_with_same_identity(tmp_path, monkeypa
     )
     first = run_photo(photo, tmp_path / "out", stop_after="illustration_3", **params)
     assert first["status"] == "interrupted", first
-    assert len(calls) == 5  # Main, four-frame sheet, three scenes; Pip reuses its 3D art.
+    assert len(calls) == 6  # 2.5D painting, 3D main, four-frame sheet, three scenes; Pip reuses its 3D art.
     second = run_photo(photo, tmp_path / "out", stop_after="illustration_8", **params)
     assert second["status"] == "interrupted", second
-    assert len(calls) == 10  # Main, four-frame sheet, eight scene requests (no supporting portrait).
+    assert len(calls) == 11  # Painting, 3D main, four-frame sheet, eight scenes (no supporting portrait).
     book = tmp_path / "out" / f"book-{ident}"
     plan = json.loads((book / "scene-plan.json").read_text(encoding="utf8"))
     assert len(plan["pages"]) == 8 and plan["topic"]["id"] == "perseverance"
@@ -187,7 +187,7 @@ def test_eight_two_reference_scenes_resume_with_same_identity(tmp_path, monkeypa
     params["personalization"]["topic_id"] = "curiosity"
     another = run_photo(photo, tmp_path / "out", stop_after="character", **params)
     assert another["status"] == "interrupted"
-    assert len(calls) == 10  # A new adventure keeps the already-approved portrait.
+    assert len(calls) == 11  # A new adventure keeps the already-approved painting and portrait.
 
 
 def test_garden_friend_as_second_character_is_valid_only_for_another_species():

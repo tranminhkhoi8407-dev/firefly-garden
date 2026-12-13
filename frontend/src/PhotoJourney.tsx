@@ -29,6 +29,7 @@ type Journey = {
   photo_url: string;
   photo_id: string;
   character_url: string | null;
+  painted_url?: string | null;
   book_id: string | null;
   readable?: boolean;
   error?: string;
@@ -471,6 +472,12 @@ export default function PhotoJourney(p: Props) {
     Boolean(journey?.readable && journey.book_id) &&
     ["queued", "running"].includes(journey?.status || "");
   const isUnknown = journey?.status === "skipped_unknown";
+  // Live portraits are drawn in two steps (photo -> 2.5D painting -> 3D); demo art has one.
+  const showPainted =
+    Boolean(journey?.painted_url) ||
+    (journey?.mode === "live" &&
+      !journey.character_url &&
+      ["queued", "running"].includes(journey.status));
   const isFailed =
     journey && ["failed", "interrupted"].includes(journey.status);
   const phases = [
@@ -594,7 +601,7 @@ export default function PhotoJourney(p: Props) {
             </p>
             {!isUnknown && (
               <div
-                className={`entry-transformation ${journey.character_url ? "has-character" : ""}`}
+                className={`entry-transformation ${journey.character_url ? "has-character" : ""} ${showPainted ? "three-steps" : ""}`}
               >
                 <figure>
                   <img src={journey.photo_url} alt={c.original} />
@@ -605,6 +612,25 @@ export default function PhotoJourney(p: Props) {
                   size={24}
                   aria-hidden="true"
                 />
+                {showPainted && (
+                  <>
+                    <figure className="entry-painted">
+                      {journey.painted_url ? (
+                        <img src={journey.painted_url} alt={c.painted} />
+                      ) : (
+                        <div className="entry-drawing-placeholder">
+                          <Leaf size={48} aria-hidden="true" />
+                        </div>
+                      )}
+                      <figcaption>{c.painted}</figcaption>
+                    </figure>
+                    <ArrowRight
+                      className="entry-transform-arrow"
+                      size={24}
+                      aria-hidden="true"
+                    />
+                  </>
+                )}
                 <figure className="entry-character">
                   {journey.character_url ? (
                     <img src={journey.character_url} alt={c.character} />
@@ -614,7 +640,9 @@ export default function PhotoJourney(p: Props) {
                     </div>
                   )}
                   <figcaption>
-                    {journey.character_name || c.character}
+                    {showPainted
+                      ? `${journey.character_name || c.character} · ${c.figure3d}`
+                      : journey.character_name || c.character}
                   </figcaption>
                 </figure>
               </div>

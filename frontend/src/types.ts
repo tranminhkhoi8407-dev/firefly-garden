@@ -198,6 +198,8 @@ export type Book = {
     character_file: string;
     /** Transparent figure framed like the friends' 3D art, made locally from the portrait. */
     character_cutout_file?: string | null;
+    /** First portrait step: the 2.5D painting the 3D figure was drawn from (photo -> painting -> 3D). */
+    character_painted_file?: string | null;
     scene_plan_file?: string;
     supporting_character_file?: string | null;
     topic?: {

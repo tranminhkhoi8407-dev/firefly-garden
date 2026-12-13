@@ -880,6 +880,23 @@ export default function StoryScene({
         )}
       </div>
 
+      {current.number === 1 && book.result.character_painted_file && (
+        <figure className="how-drawn" aria-label={ui.readerHowDrawn}>
+          <figcaption>{ui.readerHowDrawn}</figcaption>
+          <ol>
+            {[
+              "input.jpg",
+              book.result.character_painted_file,
+              book.result.character_file,
+            ].map((file, step) => (
+              <li key={file}>
+                <img src={book.files_url + file} alt="" draggable={false} />
+                <span>{ui.readerHowDrawnSteps[step]}</span>
+              </li>
+            ))}
+          </ol>
+        </figure>
+      )}
       <div className="art-caption">
         <span className="art-caption-note">
           {full && !failed

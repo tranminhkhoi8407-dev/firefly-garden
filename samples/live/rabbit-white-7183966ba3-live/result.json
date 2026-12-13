@@ -80,5 +80,6 @@
   "supporting_character_file": null,
   "provenance": "live API outputs",
   "character_cutout_file": "character-cutout.png",
+  "character_painted_file": "character-painted.png",
   "companion_audio_file": null
 }

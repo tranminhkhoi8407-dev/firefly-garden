@@ -13,5 +13,6 @@
       "bobo"
     ],
     "policy": "The LAST attached image is a STYLE REFERENCE ONLY, a different garden friend: copy its 3D clay material, lighting, rendering finish, cute proportions and cream background. NEVER copy its species, face, colors, markings, pose or accessories (no bandana, bag, scarf or flower)."
-  }
+  },
+  "painted_reference_policy": "When a second image is attached before the style reference, it is the 2.5D picture-book painting of the SAME animal made from the photo in the previous step: follow its face, markings, colors and friendly expression, and turn it into the 3D clay figure. The photo stays the authority when the two disagree."
 }
