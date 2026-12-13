@@ -7,8 +7,6 @@ export type JourneyProblem = {
   code: string;
   step?: string;
   retry_helps?: boolean;
-  limit_usd?: number | null;
-  committed_usd?: number | null;
   language?: string;
   issues?: { code: string; page?: number; words?: number; max?: number }[];
   failed_checks?: string[];
@@ -20,8 +18,7 @@ type Words = {
   languages: Record<string, string>;
   issue: (code: string, page: number, words?: number, max?: number) => string;
   checks: Record<string, string>;
-  budget: (limit: string, used: string) => string;
-  budgetHint: string;
+  resumable: string;
   paused: string;
   pausedHint: string;
   story: (part: string) => string;
@@ -67,10 +64,7 @@ const vi: Words = {
     species_matches: "loài", color_matches: "màu lông", consistent_features: "đặc điểm trên mặt",
     accessories_match: "phụ kiện", style_matches: "phong cách 3D",
   },
-  budget: (limit, used) =>
-    `Đã chạm mức giới hạn chi phí đặt cho máy này (${limit}; sổ chi phí đã ghi ${used}).`,
-  budgetHint:
-    "Bấm tiếp tục lúc này sẽ không giúp được. Người lớn cần tăng FIREFLY_MAX_COST_USD khi chạy server rồi bấm tiếp tục.",
+  resumable: "Lần trước sách dừng giữa chừng. Mọi phần đã xong vẫn được giữ.",
   paused: "Khóa an toàn của API trả phí đang bật.",
   pausedHint: "Người lớn chạy “python -m firefly paid on” rồi bấm tiếp tục.",
   storyPart: "phần truyện",
@@ -116,9 +110,7 @@ const en: Words = {
     species_matches: "species", color_matches: "coat colour", consistent_features: "face markings",
     accessories_match: "accessories", style_matches: "3D style",
   },
-  budget: (limit, used) => `The spending ceiling set on this computer was reached (${limit}; ledger at ${used}).`,
-  budgetHint:
-    "Continuing now will not help. An adult needs to raise FIREFLY_MAX_COST_USD when starting the server, then continue.",
+  resumable: "Last time the book stopped part-way. Everything finished is kept.",
   paused: "The paid-API safety lock is on.",
   pausedHint: "An adult runs “python -m firefly paid on”, then continues.",
   storyPart: "the story",
@@ -155,8 +147,7 @@ const fr: Words = {
     species_matches: "l’espèce", color_matches: "la couleur", consistent_features: "les marques du visage",
     accessories_match: "les accessoires", style_matches: "le style 3D",
   },
-  budget: (limit, used) => `Le plafond de dépenses de cet ordinateur est atteint (${limit} ; registre à ${used}).`,
-  budgetHint: "Continuer ne suffit pas : un adulte doit augmenter FIREFLY_MAX_COST_USD au démarrage du serveur.",
+  resumable: "La dernière fois, le livre s’est arrêté en route. Tout ce qui est fini est gardé.",
   paused: "Le verrou de sécurité de l’API payante est activé.",
   pausedHint: "Un adulte lance « python -m firefly paid on », puis continue.",
   storyPart: "l’histoire",
@@ -193,8 +184,7 @@ const es: Words = {
     species_matches: "la especie", color_matches: "el color", consistent_features: "las marcas de la cara",
     accessories_match: "los accesorios", style_matches: "el estilo 3D",
   },
-  budget: (limit, used) => `Se alcanzó el límite de gasto de este ordenador (${limit}; registro en ${used}).`,
-  budgetHint: "Continuar ahora no ayuda: un adulto debe subir FIREFLY_MAX_COST_USD al iniciar el servidor.",
+  resumable: "La última vez el libro se detuvo a mitad. Todo lo terminado se conserva.",
   paused: "El bloqueo de seguridad de la API de pago está activado.",
   pausedHint: "Un adulto ejecuta «python -m firefly paid on» y luego continúa.",
   storyPart: "la historia",
@@ -222,10 +212,9 @@ export function explainProblem(problem: JourneyProblem | null | undefined, local
   const p = problem || { code: "other" };
   const stepKey = (p.step || "").replace(/_.*$/, "");
   const step = w.steps[stepKey] || w.steps[p.step || ""] || p.step || "";
-  const dollars = (value?: number | null) => (value == null ? "?" : `$${value.toFixed(2)}`);
   switch (p.code) {
-    case "budget":
-      return { lines: [w.budget(dollars(p.limit_usd), dollars(p.committed_usd))], hint: w.budgetHint, retry: false };
+    case "resumable":
+      return { lines: [w.resumable], hint: w.retryHint, retry: true };
     case "paid_paused":
       return { lines: [w.paused], hint: w.pausedHint, retry: false };
     case "story_rules": {

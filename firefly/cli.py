@@ -238,7 +238,7 @@ def main():
             return 0
         entries = json.loads(ledger.read_text(encoding="utf-8")).get("entries", [])
         used = sum(e["charged_usd"] for e in entries)
-        print(f"{ledger}: {len(entries)} calls, estimated ${used:.2f} of ${config['max_cost_usd']:.2f} ceiling")
+        print(f"{ledger}: {len(entries)} calls, estimated ${used:.2f} (no application ceiling; provider billing is authoritative)")
         if args.archive:
             stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
             target = ledger.with_name(f"{ledger.stem}-{stamp}{ledger.suffix}")

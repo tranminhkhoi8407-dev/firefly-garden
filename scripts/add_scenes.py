@@ -9,7 +9,7 @@ check after the bounded repair is left out, and that page keeps the portrait sta
     python scripts/add_scenes.py outputs/live/*-live --reuse-cast samples/live/photo-faithful-2_5d
 
 Paid: up to (1 + max_scene_repairs) images per page plus one supporting portrait per new character.
-Requires `python -m firefly paid on`; the shared ledger ceiling still applies (FIREFLY_MAX_COST_USD).
+Requires `python -m firefly paid on`; every call is recorded in the shared cost ledger.
 """
 
 from __future__ import annotations
@@ -69,7 +69,7 @@ def add_scenes(folder: Path, config: dict, reuse: list[Path], dry_run: bool) -> 
         return plan
 
     log = EventLog(folder / "events.jsonl", folder.name)
-    budget = Budget(budget_path(config, folder.parent), config["max_cost_usd"])
+    budget = Budget(budget_path(config, folder.parent))
     text = TextProvider(config, log, budget)
     images = ImageProvider(config, log, budget)
     provenance = {}

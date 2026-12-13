@@ -38,15 +38,10 @@ type State = {
 /** Books that stopped before the worker recorded a structured problem still get a clear reason. */
 function legacyProblem(state: State) {
   const error = state.error || "";
-  const numbers = [...error.matchAll(/\$(\d+(?:\.\d+)?)/g)].map((m) => Number(m[1]));
-  if (error.startsWith("Application budget would exceed"))
-    return {
-      code: "budget",
-      step: state.step,
-      retry_helps: false,
-      limit_usd: numbers[0] ?? null,
-      committed_usd: numbers[1] != null ? Math.round(numbers[1] * 100) / 100 : null,
-    };
+  // The application spending ceiling no longer exists: a book it stopped simply continues
+  // (whether the stop was recorded as text or as the short-lived "budget" problem code).
+  if (state.problem?.code === "budget" || error.startsWith("Application budget would exceed"))
+    return { code: "resumable", step: state.step, retry_helps: true };
   if (error.includes("Paid API requests are paused"))
     return { code: "paid_paused", step: state.step, retry_helps: false };
   if (/edge voice|TTS/i.test(error))
@@ -256,7 +251,9 @@ export function registerJourneys(app: Express, options: Options) {
       error: state.error || null,
       problem:
         state.status === "failed"
-          ? (state as State).problem || legacyProblem(state as State)
+          ? (state as State).problem?.code === "budget"
+            ? legacyProblem(state as State)
+            : (state as State).problem || legacyProblem(state as State)
           : null,
       scan: fs.existsSync(scanPath) ? read(scanPath) : null,
       appearance: fs.existsSync(appearancePath) ? read(appearancePath) : null,

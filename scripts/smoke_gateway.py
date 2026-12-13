@@ -100,7 +100,7 @@ def main() -> int:
     events.unlink(missing_ok=True)
     log = EventLog(events, "smoke")
     ledger = budget_path(config, OUT)
-    budget = Budget(ledger, config["max_cost_usd"])
+    budget = Budget(ledger)
     had_flag, old_env = FLAG.exists(), os.environ.get("FIREFLY_PAID_API_PAUSED")
     FLAG.unlink(missing_ok=True)
     os.environ["FIREFLY_PAID_API_PAUSED"] = "0"

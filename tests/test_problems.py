@@ -4,13 +4,11 @@ import json
 
 from firefly.problems import describe
 from firefly.providers import ProviderError
-from firefly.storage import BudgetExceeded
 
 
-def test_spending_ceiling_names_the_numbers_and_says_retry_will_not_help(tmp_path):
-    exc = BudgetExceeded("Application budget would exceed $17.00; estimated committed $16.7595. Resume after ...")
-    problem = describe(exc, "animation", tmp_path)
-    assert problem == {"step": "animation", "retry_helps": False, "code": "budget", "limit_usd": 17.0, "committed_usd": 16.76}
+def test_there_is_no_spending_reason_any_more(tmp_path):
+    # Production stops a book only on a content rule; there is no application spending ceiling.
+    assert "budget" not in describe(RuntimeError("anything"), "animation", tmp_path)["code"]
 
 
 def test_story_rule_lists_the_page_and_word_count(tmp_path):

@@ -124,7 +124,7 @@ def stage2(args) -> dict:
 
 
 def book_stage(name: str, species: list[str], args) -> dict:
-    cmd = ["scripts/rebuild_library.py", "--species", *species, "--yes", "--max-cost", str(args.max_cost)]
+    cmd = ["scripts/rebuild_library.py", "--species", *species, "--yes"]
     if args.profile != "full":
         cmd += ["--profile", args.profile]
     code, out = run(name, *cmd)
@@ -190,7 +190,6 @@ def main() -> int:
     parser.add_argument("--stages", nargs="+", type=int, required=True, choices=sorted(STAGES))
     parser.add_argument("--profile", choices=["full", "lite"], default="lite",
                         help="Book profile for stage 4 (full adds 8 scene paintings: ~$1.7 more per book)")
-    parser.add_argument("--max-cost", type=float, default=4.5, help="Application ceiling for the book stages")
     parser.add_argument("--skip-tests", action="store_true")
     args = parser.parse_args()
     if hasattr(sys.stdout, "reconfigure"):

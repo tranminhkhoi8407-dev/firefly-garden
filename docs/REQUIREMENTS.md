@@ -43,4 +43,4 @@ Bonuses require >=60% of core points in their own part. No score is promised.
 - Each finished story plants a flower in a local garden bookshelf. No pressure, timers or loss mechanics.
 - Each generated story contains only one main and one supporting character, even though all five friends may appear in the separate app introduction.
 - Completion milestones are committed separately and pushed as authorization permits; never fabricate history or treat fixtures as live results.
-- The user has about $5 API credit. Application estimated ceiling $4, with a $1 reserve; actual provider billing is authoritative. All bonuses are implemented, but the expensive profile is explicit and budget-limited.
+- The user had about $5 API credit at the start. Actual provider billing is authoritative. All bonuses are implemented; the expensive profile is explicit. On 2026-12-13 the application spending ceiling was removed at the user's request: a book stops only on a content-rule violation, and the ledger only records estimates.

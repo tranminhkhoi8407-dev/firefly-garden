@@ -154,7 +154,7 @@ class NeuralSynth:
         )
         self.config["max_retries"] = 2
         self.provider = VoiceProvider(
-            self.config, log, Budget(budget_path(self.config, ROOT / "outputs"), self.config["max_cost_usd"])
+            self.config, log, Budget(budget_path(self.config, ROOT / "outputs"))
         )
         self.aligner = Aligner(self.config["alignment"])
         self.aligner_lock = threading.Lock()

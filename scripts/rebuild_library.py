@@ -105,7 +105,6 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="Print the plan and estimate; no requests")
     parser.add_argument("--yes", action="store_true", help="Skip the paid-request confirmation")
     parser.add_argument("--no-export", action="store_true", help="Generate only; leave samples/live unchanged")
-    parser.add_argument("--max-cost", type=float, help="Override the application ceiling (USD) for this run")
     args = parser.parse_args()
 
     from firefly.storage import digest
@@ -113,8 +112,6 @@ def main() -> int:
     photos = [ROOT / "data/photos" / PHOTOS[s] for s in args.species]
     config = load_config(PROFILES[args.profile])
     config["story_topic"] = "auto"
-    if args.max_cost:
-        config["max_cost_usd"] = args.max_cost
     low, high = (len(photos) * v for v in book_estimate(config, args.profile))
     log = RunLog(args.output)
     log(f"Rebuild {', '.join(args.species)} with profile '{args.profile}' ({PROFILES[args.profile].name})")
@@ -126,12 +123,8 @@ def main() -> int:
         if ledger.exists()
         else 0.0
     )
-    remaining = config["max_cost_usd"] - used
-    log(f"Estimated cost ${low:.2f}-${high:.2f} plus retries; ceiling ${config['max_cost_usd']:.2f}, "
-        f"already estimated ${used:.2f}, remaining ${remaining:.2f}")
-    if high > remaining:
-        log("WARNING: the run can stop with BudgetExceeded. After topping up, archive the old estimate with "
-            "`python -m firefly budget --archive` and/or pass --max-cost.")
+    log(f"Estimated cost ${low:.2f}-${high:.2f} plus retries; ledger already estimates ${used:.2f}. "
+        "There is no application ceiling: check the provider balance first.")
     shas = {digest(p.read_bytes())[:10] for p in photos}
     old = stale_samples(ROOT / "samples/live", shas)
     if old:

@@ -234,7 +234,7 @@ def _realtime(tmp_path, monkeypatch, attempts):
 
     monkeypatch.setattr("websockets.sync.client.connect", lambda *a, **kw: Socket())
     log = tmp_path / "log.jsonl"
-    return VoiceProvider(cfg, EventLog(log, "t"), Budget(tmp_path / "b.json", 4)), queue, log
+    return VoiceProvider(cfg, EventLog(log, "t"), Budget(tmp_path / "b.json")), queue, log
 
 
 def test_tts_retries_when_the_voice_does_not_read_verbatim(tmp_path, monkeypatch):

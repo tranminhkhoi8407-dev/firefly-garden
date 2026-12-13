@@ -312,7 +312,6 @@ def create_app(config: dict, output: Path) -> FastAPI:
             "text_model": config["text"]["model"],
             "image_model": config["image"]["model"],
             "voice_model": config["voice"]["model"],
-            "budget_limit_usd": config["max_cost_usd"],
             "audio_languages": config["audio_languages"],
             "bonuses": config["bonuses"],
             "alignment": config["alignment"],

@@ -69,7 +69,6 @@ type Config = {
   languages: string[];
   audio_languages: string[];
   max_repairs: number;
-  max_cost_usd: number;
   bonuses: Record<string, boolean>;
   [k: string]: unknown;
 };
@@ -182,9 +181,6 @@ function loadConfig(configPath?: string, seen = new Set<string>()): Config {
   }
   if (config.max_repairs < 0 || config.max_repairs > 5) {
     throw new Error("max_repairs must be between 0 and 5");
-  }
-  if (config.max_cost_usd <= 0) {
-    throw new Error("max_cost_usd must be positive");
   }
   const langs = new Set(config.languages);
   if (langs.size !== 4 || ![...LOCALES].every((l) => langs.has(l))) {
@@ -1307,7 +1303,6 @@ async function startServer() {
   app.get("/api/voices/providers", (_req, res) => {
     res.json({
       spend_policy: "confirmation_required",
-      budget_limit_usd: config.max_cost_usd,
       language_specialties: {
         vi: {
           label: "Tiếng Việt",
@@ -1382,7 +1377,6 @@ async function startServer() {
     }
     res.json({
       ...estimateVoiceAuditionCost(provider, model, text),
-      budget_limit_usd: config.max_cost_usd,
       confirmation_required: true,
     });
   });
@@ -1697,7 +1691,6 @@ async function startServer() {
       text_model: config.text?.model,
       image_model: config.image?.model,
       voice_model: config.voice?.model,
-      budget_limit_usd: config.max_cost_usd,
       audio_languages: config.audio_languages,
       bonuses: config.bonuses,
       alignment: config.alignment,

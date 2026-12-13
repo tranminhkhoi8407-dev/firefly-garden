@@ -18,7 +18,7 @@ def main():
     public = ROOT / "frontend/public/narration"
     cache.mkdir(parents=True, exist_ok=True)
     public.mkdir(parents=True, exist_ok=True)
-    budget = Budget(budget_path(config, ROOT / "outputs"), config["max_cost_usd"])
+    budget = Budget(budget_path(config, ROOT / "outputs"))
     text = "Trong khu vườn Đom Đóm, mỗi người bạn đều có một điều tuyệt vời để sẻ chia. Mình cùng mở trang sách nhé!"
     clips = []
     for ident, profile in cast()["profiles"].items():

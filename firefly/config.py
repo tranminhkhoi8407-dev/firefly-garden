@@ -35,8 +35,6 @@ def load_config(path: str | Path | None = None, _seen: set[Path] | None = None) 
         raise ValueError("mode must be live or demo")
     if not 0 <= config["max_repairs"] <= 5:
         raise ValueError("max_repairs must be between 0 and 5")
-    if config["max_cost_usd"] <= 0:
-        raise ValueError("max_cost_usd must be positive")
     for key in ["max_character_repairs", "max_scene_repairs", "max_sprite_repairs"]:
         if not 0 <= config.get(key, 1) <= 2:
             raise ValueError(f"{key} must be between 0 and 2")
@@ -44,15 +42,8 @@ def load_config(path: str | Path | None = None, _seen: set[Path] | None = None) 
         raise ValueError("All four story languages are required")
     if _seen is None:
         config = apply_model_overlay(config)
-        ceiling = (os.getenv("FIREFLY_MAX_COST_USD") or "").strip()
-        if ceiling:
-            # The spending ceiling is the user's budget, not a property of a profile: .env sets it.
-            try:
-                config["max_cost_usd"] = float(ceiling)
-            except ValueError:
-                raise ValueError("FIREFLY_MAX_COST_USD must be a number of US dollars") from None
-            if config["max_cost_usd"] <= 0:
-                raise ValueError("FIREFLY_MAX_COST_USD must be positive")
+        # No application spending ceiling (removed 2026-12-13): a book stops only on a content rule.
+        config.pop("max_cost_usd", None)
     return config
 
 

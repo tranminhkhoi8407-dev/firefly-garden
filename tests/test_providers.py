@@ -19,7 +19,7 @@ def test_pause_blocks_text_image_and_voice_before_network_or_reservation(tmp_pat
 
     monkeypatch.setattr("firefly.config.paid_api_paused", lambda: True)
     cfg = load_config()
-    budget = Budget(tmp_path / "ledger.json", 4)
+    budget = Budget(tmp_path / "ledger.json")
     log = EventLog(tmp_path / "events.jsonl", "TEST")
     with pytest.raises(RuntimeError, match="paused locally"):
         TextProvider(cfg, log, budget).generate("TEST", Scan, "scan")
@@ -42,7 +42,7 @@ def test_schema_request_and_usage_reconciliation(tmp_path, monkeypatch, step, ef
     monkeypatch.setenv("OPENAI_API_KEY", "test-only-not-a-real-key")
     cfg = load_config()
     cfg["text"].update(reasoning_effort="low", review_reasoning_effort="medium")
-    p = TextProvider(cfg, EventLog(tmp_path / "log.jsonl", "test"), Budget(tmp_path / "budget.json", 4))
+    p = TextProvider(cfg, EventLog(tmp_path / "log.jsonl", "test"), Budget(tmp_path / "budget.json"))
     scan = Scan(
         species="rabbit",
         color="white",
@@ -105,7 +105,7 @@ def test_low_confidence_rejected(tmp_path):
 
 def test_retries_are_bounded_and_redacted(tmp_path, monkeypatch):
     cfg = load_config()
-    p = TextProvider(cfg, EventLog(tmp_path / "log.jsonl", "test"), Budget(tmp_path / "budget.json", 4))
+    p = TextProvider(cfg, EventLog(tmp_path / "log.jsonl", "test"), Budget(tmp_path / "budget.json"))
     calls = []
 
     class Client:
@@ -141,7 +141,7 @@ def test_image_edits_keep_ordered_replayable_reference_bytes(tmp_path, monkeypat
     monkeypatch.setenv("OPENAI_API_KEY", "TEST-ONLY")
     cfg = load_config()
     provider = ImageProvider(
-        cfg, EventLog(tmp_path / "events.jsonl", "TEST"), Budget(tmp_path / "budget.json", 4)
+        cfg, EventLog(tmp_path / "events.jsonl", "TEST"), Budget(tmp_path / "budget.json")
     )
     refs = [tmp_path / "main.png", tmp_path / "support.png"]
     for ref in refs:

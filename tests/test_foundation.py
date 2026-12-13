@@ -1,7 +1,6 @@
-import pytest
 
 from firefly.config import ROOT, load_config, world
-from firefly.storage import Budget, BudgetExceeded, Checkpoints
+from firefly.storage import Budget, Checkpoints
 
 
 def test_atomic_json_retries_transient_windows_file_lock(tmp_path, monkeypatch):
@@ -56,23 +55,23 @@ def test_checkpoint_detects_corruption(tmp_path):
     assert not cp.valid("story", "abc")
 
 
-def test_budget_reserves_uncertain_calls(tmp_path):
-    budget = Budget(tmp_path / "ledger.json", 0.1)
-    first = budget.reserve(0.06, "one")
-    with pytest.raises(BudgetExceeded):
-        budget.reserve(0.06, "two")
+def test_ledger_records_every_call_and_never_stops_a_book(tmp_path):
+    # No application spending ceiling: a book stops only when its content breaks a rule.
+    budget = Budget(tmp_path / "ledger.json")
+    first = budget.reserve(60.0, "one")
+    budget.reserve(60.0, "two")
     budget.settle(first, 0.01, {"input_tokens": 100})
-    budget.reserve(0.06, "two")
-    assert budget.summary()["calls"] == 2
+    summary = budget.summary()
+    assert summary["calls"] == 2 and round(summary["estimated_committed_usd"], 2) == 60.01
+    assert "limit_usd" not in summary
 
 
-def test_live_ceiling_is_shared_across_output_directories(tmp_path, monkeypatch):
+def test_ledger_is_shared_across_output_directories(tmp_path, monkeypatch):
     from firefly.config import budget_path
 
     monkeypatch.delenv("FIREFLY_BUDGET_LEDGER", raising=False)
     config = {"budget_ledger": str(tmp_path / "shared.json")}
-    first = Budget(budget_path(config, tmp_path / "batch"), 0.1)
-    evaluation = Budget(budget_path(config, tmp_path / "evaluation"), 0.1)
-    first.reserve(0.06, "batch-request")
-    with pytest.raises(BudgetExceeded):
-        evaluation.reserve(0.06, "evaluation-request")
+    Budget(budget_path(config, tmp_path / "batch")).reserve(0.06, "batch-request")
+    evaluation = Budget(budget_path(config, tmp_path / "evaluation"))
+    evaluation.reserve(0.06, "evaluation-request")
+    assert evaluation.summary()["calls"] == 2

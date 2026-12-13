@@ -97,19 +97,17 @@ class Checkpoints:
         write_json(self.path, self.data)
 
 
-class BudgetExceeded(RuntimeError):
-    pass
-
-
 class Budget:
-    """Conservative application ledger, not an account-wide billing limit.
+    """Conservative application cost ledger. It records; it never stops a book.
 
-    Use a process lock on the ledger; reserve before a request. Unknown outcomes
-    remain charged at the reservation. Usage reconciliation only releases known excess.
+    A book stops only when its content breaks a rule (and after bounded repairs), never because of
+    an application spending ceiling: that ceiling was removed on 2026-12-13. The provider's own
+    billing limits remain the authority. Use a process lock on the ledger; reserve before a request.
+    Unknown outcomes remain charged at the reservation. Usage reconciliation only releases known excess.
     """
 
-    def __init__(self, path: Path, limit: float):
-        self.path, self.limit = path, limit
+    def __init__(self, path: Path):
+        self.path = path
         self.path.parent.mkdir(parents=True, exist_ok=True)
 
     @contextmanager
@@ -127,11 +125,6 @@ class Budget:
         import uuid
 
         with self.locked() as data:
-            used = sum(e["charged_usd"] for e in data["entries"])
-            if used + amount > self.limit + 1e-9:
-                raise BudgetExceeded(
-                    f"Application budget would exceed ${self.limit:.2f}; estimated committed ${used:.4f}. Resume after reviewing budget-ledger.json."
-                )
             uid = uuid.uuid4().hex
             data["entries"].append(
                 {
@@ -155,7 +148,6 @@ class Budget:
     def summary(self):
         with self.locked() as data:
             return {
-                "limit_usd": self.limit,
                 "estimated_committed_usd": sum(e["charged_usd"] for e in data["entries"]),
                 "calls": len(data["entries"]),
                 "billing_authority": "provider dashboard; this app cannot observe other applications",

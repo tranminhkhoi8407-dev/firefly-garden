@@ -345,7 +345,7 @@ def test_429_is_settled_at_zero_and_reports_status(gateway, monkeypatch, tmp_pat
                            request=httpx.Request("POST", GATEWAY + "/audio/speech"))
     monkeypatch.setattr(httpx.Client, "request", lambda self, *a, **k: reply)
     config = load_config(ROOT / "config/submission-lite.json")
-    budget = Budget(tmp_path / "ledger.json", 4)
+    budget = Budget(tmp_path / "ledger.json")
     log = EventLog(tmp_path / "events.jsonl", "t")
     p = providers.HTTPProvider(config, log, budget)
     with pytest.raises(ProviderError, match="last HTTP 429"):
@@ -411,16 +411,12 @@ def test_gateway_voice_maps_keep_each_book_cast_distinct():
             assert len({mapping["marin"], mapping["cedar"], mapping[main]}) == 3, (route, main)
 
 
-def test_spending_ceiling_comes_from_env(monkeypatch):
+def test_there_is_no_spending_ceiling_even_if_the_old_variable_is_set(monkeypatch):
     from firefly.config import load_config
 
-    assert load_config("config/submission-lite.json")["max_cost_usd"] == 4.0
-    monkeypatch.setenv("FIREFLY_MAX_COST_USD", "9.5")
-    assert load_config("config/submission-lite.json")["max_cost_usd"] == 9.5
-    for bad in ["0", "-1", "ten"]:
-        monkeypatch.setenv("FIREFLY_MAX_COST_USD", bad)
-        with pytest.raises(ValueError):
-            load_config("config/submission-lite.json")
+    assert "max_cost_usd" not in load_config("config/submission-lite.json")
+    monkeypatch.setenv("FIREFLY_MAX_COST_USD", "1")
+    assert "max_cost_usd" not in load_config("config/web.json")
 
 
 def test_gateway_500_bursts_back_off_by_config(gateway, monkeypatch, tmp_path):
@@ -436,7 +432,7 @@ def test_gateway_500_bursts_back_off_by_config(gateway, monkeypatch, tmp_path):
     monkeypatch.setattr(httpx.Client, "request", lambda self, *a, **k: replies.pop(0))
     monkeypatch.setenv("FIREFLY_MODELS", "config/models/shopaikey.json")
     config = load_config(ROOT / "config/submission-lite.json")
-    p = providers.HTTPProvider(config, EventLog(tmp_path / "e.jsonl", "t"), Budget(tmp_path / "l.json", 4))
+    p = providers.HTTPProvider(config, EventLog(tmp_path / "e.jsonl", "t"), Budget(tmp_path / "l.json"))
     response, _ = p.request("POST", GATEWAY + "/responses", step="story_api", reserve=0.01)
     assert response.status_code == 200 and waits == [5, 10, 20]
     monkeypatch.setenv("FIREFLY_MODELS", "")

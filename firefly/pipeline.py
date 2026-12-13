@@ -80,7 +80,7 @@ def run_photo(
     folder = output / ident
     folder.mkdir(parents=True, exist_ok=True)
     log = EventLog(folder / "events.jsonl", path.name)
-    budget = Budget(budget_path(config, output), config["max_cost_usd"])
+    budget = Budget(budget_path(config, output))
     text = TextProvider(config, log, budget)
     images = ImageProvider(config, log, budget)
     checkpoints = Checkpoints(folder, config)

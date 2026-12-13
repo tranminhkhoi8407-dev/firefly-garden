@@ -771,7 +771,6 @@ const result = {
   audio_file: "audio-manifest.json",
   viewer_file: "viewer.html",
   budget: {
-    limit_usd: 4.0,
     estimated_committed_usd: 0,
     calls: 0,
     billing_authority: "provider dashboard; this app cannot observe other applications"

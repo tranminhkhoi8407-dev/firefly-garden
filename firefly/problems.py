@@ -2,7 +2,7 @@
 
 `describe` turns the exception that stopped a book into a small structured record: a stable `code`,
 the step, whether pressing "try again" can help, and the concrete facts behind it (which page broke
-the 40-word rule and by how much, which spending ceiling was reached, ...). The frontend words it
+the 40-word rule and by how much, which portrait checks failed, ...). The frontend words it
 for the family; nothing here contains a key, a request body or a raw provider response.
 """
 
@@ -13,7 +13,6 @@ import re
 from pathlib import Path
 
 from .providers import ProviderError
-from .storage import BudgetExceeded
 
 # Steps that write a story or translation quality report in quality/<language>/result.json.
 _STORY_STEPS = re.compile(r"^(story|translate_(?P<lang>[a-zA-Z-]+))$")
@@ -41,15 +40,6 @@ def _story_issues(folder: Path, language: str) -> list[dict]:
 def describe(exc: Exception, step: str, folder: Path) -> dict:
     message = str(exc)
     base = {"step": step, "retry_helps": True}
-    if isinstance(exc, BudgetExceeded):
-        numbers = re.findall(r"\$(\d+(?:\.\d+)?)", message)
-        return {
-            **base,
-            "code": "budget",
-            "retry_helps": False,
-            "limit_usd": float(numbers[0]) if numbers else None,
-            "committed_usd": round(float(numbers[1]), 2) if len(numbers) > 1 else None,
-        }
     if "Paid API requests are paused" in message:
         return {**base, "code": "paid_paused", "retry_helps": False}
     story = _STORY_STEPS.match(step)

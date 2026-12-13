@@ -20,7 +20,7 @@ def evaluate(manifest: Path, output: Path, config: dict) -> dict:
     if not images:
         raise ValueError("No held-out test images")
     output.mkdir(parents=True, exist_ok=True)
-    budget = Budget(budget_path(config, output), config["max_cost_usd"])
+    budget = Budget(budget_path(config, output))
     rows = []
     for row in images:
         path = manifest.parent / row["file"]

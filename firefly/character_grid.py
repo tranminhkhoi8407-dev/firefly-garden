@@ -37,7 +37,7 @@ def parse_pairs(values: list[str], all_pairs: bool, data: dict) -> list[tuple[st
 def generate_pairs(pairs: list[tuple[str, str]], output: Path, config: dict, progress=print) -> dict:
     data = world()
     output.mkdir(parents=True, exist_ok=True)
-    budget = Budget(budget_path(config, output), config["max_cost_usd"])
+    budget = Budget(budget_path(config, output))
     rows = []
     for index, (species, color) in enumerate(pairs, 1):
         label = f"{species}-{color}"

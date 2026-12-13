@@ -41,7 +41,7 @@ def provider(tmp_path, monkeypatch, raw):
             return json.dumps(events.pop(0))
 
     monkeypatch.setattr("websockets.sync.client.connect", lambda *a, **kw: Socket())
-    voice = VoiceProvider(cfg, EventLog(tmp_path / "log.jsonl", "test"), Budget(tmp_path / "budget.json", 4))
+    voice = VoiceProvider(cfg, EventLog(tmp_path / "log.jsonl", "test"), Budget(tmp_path / "budget.json"))
     return voice, sent
 
 

@@ -164,7 +164,7 @@ def main() -> int:
             print(f"  {friend} [{locale}]{' + ' + CALLS[friend] + ' sound' if friend in CALLS else ''}: {text}")
         return 0
 
-    budget = Budget(budget_path(config, ROOT / "outputs"), config["max_cost_usd"])
+    budget = Budget(budget_path(config, ROOT / "outputs"))
     for locale in args.locales:
         wav, key = record(DEFAULT_HELLO[locale], locale, f"hello-{locale}", voice, config, budget, data)
         manifest.setdefault("hello", {})[locale] = {

@@ -79,7 +79,6 @@ type EstimateResult = {
   characters: number;
   estimated_usd: number;
   confirmation_required: boolean;
-  budget_limit_usd: number;
 };
 
 const storageKey = "firefly-voice-studio-v1";
