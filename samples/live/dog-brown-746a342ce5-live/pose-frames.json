@@ -10,29 +10,29 @@
     {
       "page": 1,
       "pose": "Bobo standing, ears perked, eyes closed; Lulu peeking from gate",
-      "figure_area": 0.404,
-      "main_component_share": 1.0,
+      "figure_area": 0.399,
+      "main_component_share": 0.998,
       "reason": "figure touches the panel border"
     },
     {
       "page": 3,
       "pose": "Both walking forward together",
-      "figure_area": 0.319,
+      "figure_area": 0.316,
       "main_component_share": 0.984,
       "file": "poses/page-03.png"
     },
     {
       "page": 5,
       "pose": "Bobo crouching and listening; Lulu kneeling, crafting leaf tool",
-      "figure_area": 0.303,
-      "main_component_share": 0.982,
+      "figure_area": 0.3,
+      "main_component_share": 0.981,
       "file": "poses/page-05.png"
     },
     {
       "page": 8,
       "pose": "Both sitting close, each reaching for a bundle",
-      "figure_area": 0.376,
-      "main_component_share": 1.0,
+      "figure_area": 0.375,
+      "main_component_share": 0.999,
       "reason": "figure touches the panel border"
     }
   ]

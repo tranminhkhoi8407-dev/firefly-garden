@@ -28,7 +28,8 @@
   "pose_frames": {
     "1": "poses/page-01.png",
     "3": "poses/page-03.png",
-    "5": "poses/page-05.png"
+    "5": "poses/page-05.png",
+    "8": "poses/page-08.png"
   },
   "timing_file": "timing-check.json",
   "bonus_failures": {

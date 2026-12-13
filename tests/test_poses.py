@@ -46,3 +46,37 @@ def test_no_frames_from_a_sheet_that_failed_its_check(tmp_path):
     _sheet(tmp_path, passed=False)
     assert make_pose_frames(tmp_path) is None
     assert not (tmp_path / "poses").exists()
+
+
+def _pale_panel():
+    """Cream animal on cream paper: a far leg in soft shade (paper colour, darker, fur texture, no firm
+    edge) and a smooth floor shadow under it, like the cream Labrador sheet that lost its leg."""
+    import cv2
+    import numpy as np
+
+    rng = np.random.default_rng(7)
+    paper = np.array([220, 240, 250], np.float64)  # BGR
+    panel = np.tile(paper, (600, 300, 1))
+    yy, xx = np.mgrid[:600, :300]
+    body = ((xx - 150) / 80) ** 2 + ((yy - 300) / 160) ** 2 <= 1
+    panel[body] = (np.array([200, 225, 240]) + rng.normal(0, 6, (600, 300, 1)))[body]
+    leg = cv2.GaussianBlur(((xx >= 175) & (xx <= 205) & (yy >= 380) & (yy <= 530)).astype(float), (0, 0), 9)
+    panel = panel - 20 * leg[..., None] + leg[..., None] * rng.normal(0, 2.5, (600, 300, 1))
+    floor = cv2.GaussianBlur(((yy >= 531) & (yy <= 545) & (xx >= 90) & (xx <= 230)).astype(float), (0, 0), 3)
+    panel = panel - 18 * floor[..., None]
+    return np.clip(panel, 0, 255).astype(np.uint8)
+
+
+def test_pale_animal_keeps_its_shaded_leg_and_loses_the_floor_shadow():
+    from firefly.cutout import _mask
+    from firefly.poses import _pale_safe_mask
+
+    panel = _pale_panel()
+    old = _mask(panel)[0] > 0
+    assert old[420:520, 184:196].mean() < 0.5  # the portrait rule takes the shaded leg for shadow
+
+    figure, share, _ = _pale_safe_mask(panel)
+    kept = figure > 0
+    assert share > 0.97
+    assert kept[420:520, 184:196].mean() > 0.9  # the leg stays
+    assert kept[535:542, 100:170].mean() < 0.1  # the floor shadow still goes

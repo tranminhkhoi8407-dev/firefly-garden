@@ -39,8 +39,13 @@ def _outside(free):
     return np.isin(labels, list(border))
 
 
-def _mask(image):
-    """Figure mask (0/255), share of the largest shape and the paper colour (BGR)."""
+def _mask(image, shadow_max_texture: float | None = None):
+    """Figure mask (0/255), share of the largest shape and the paper colour (BGR).
+
+    ``shadow_max_texture``: when set, a "floor shadow" pixel must also be smooth (local grey standard
+    deviation below this value). A floor shadow on paper is smooth; a pale animal's far leg in shade is
+    the same colour but keeps its fur texture, so it is no longer taken for shadow (used for pose frames).
+    """
     import cv2
     import numpy as np
 
@@ -64,6 +69,10 @@ def _mask(image):
     paper_like = ((np.abs(lab[..., 1] - paper[1]) <= 8) & (np.abs(lab[..., 2] - paper[2]) <= 14)
                   & (lab[..., 0] <= paper[0] + 4) & (lab[..., 0] >= paper[0] - 90))
     shadow = (figure > 0) & lower & paper_like & ~_edges(lab8, 12, 36)
+    if shadow_max_texture is not None:
+        grey = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY).astype(float)
+        texture = np.sqrt(np.maximum(cv2.blur(grey * grey, (7, 7)) - cv2.blur(grey, (7, 7)) ** 2, 0))
+        shadow &= texture < shadow_max_texture
     figure[_outside(shadow | (figure == 0)) & shadow] = 0
     # 3. Paper seen between legs but closed off by them: a solid, smooth, exactly paper-coloured
     #    patch in the lower part. Fur that happens to match the paper is speckled, never solid.

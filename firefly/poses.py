@@ -20,7 +20,51 @@ from .cutout import FIGURE, FLOOR, FRAME, _defringe, _mask
 from .storage import write_json
 
 POSE_DIR = "poses"
+# A floor shadow is smooth paper; a pale animal's shaded leg keeps fur texture (measured: about 0.15 vs 1.4).
+SHADOW_MAX_TEXTURE = 0.7
+# What the texture rule gives back is kept only if it is tall like a leg (shaded legs measured at about 40%
+# of the figure height); flat bits near the floor (under 45 px, about 8%) are still shadow.
+RESTORE_MIN_HEIGHT = 0.15
 REPORT = "pose-frames.json"
+
+
+def _pale_safe_mask(panel):
+    """The portrait mask, plus any shaded part of a pale animal that the floor-shadow rule took away.
+
+    The portrait rule removes paper-coloured, slightly darker pixels low in the figure as floor shadow.
+    For a cream or white animal on cream paper that also removes a far leg in shade (holes in the legs,
+    stray bits by the paws). Masking again with a smooth-only shadow rule keeps those legs; of what it
+    adds, only tall, leg-like parts are kept, so the real floor shadow stays removed.
+    """
+    import cv2
+    import numpy as np
+
+    strict, _, paper = _mask(panel)
+    gentle, gentle_share, _ = _mask(panel, shadow_max_texture=SHADOW_MAX_TEXTURE)
+    figure = strict > 0
+    rows = np.nonzero((gentle > 0).any(axis=1))[0]
+    if len(rows):
+        height = rows[-1] - rows[0] + 1
+        added = ((gentle > 0) & ~figure).astype(np.uint8)
+        count, labels, stats, _ = cv2.connectedComponentsWithStats(added)
+        for index in range(1, count):
+            if stats[index, cv2.CC_STAT_HEIGHT] >= RESTORE_MIN_HEIGHT * height:
+                figure |= labels == index
+    figure = cv2.morphologyEx(figure.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+    rows = np.nonzero(figure.any(axis=1))[0]
+    if len(rows):
+        # Thin floor-shadow strips still stuck to the paws: flat, so a tall opening removes them only
+        # in the bottom band, while paws (much taller than the strips) stay whole.
+        top, bottom = int(rows[0]), int(rows[-1])
+        band = slice(bottom - int(0.12 * (bottom - top)), bottom + 1)
+        opened = cv2.morphologyEx(figure, cv2.MORPH_OPEN, np.ones((31, 3), np.uint8))
+        figure[band] = opened[band]
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(figure)
+    if count < 2:
+        return figure * 255, 0.0, paper
+    largest = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+    # The gentle mask's share tells "one animal" from "two" (the strict one can split a pale body).
+    return np.where(labels == largest, 255, 0).astype(np.uint8), gentle_share, paper
 
 
 def _figure(panel):
@@ -30,7 +74,7 @@ def _figure(panel):
     from PIL import Image
 
     try:
-        figure, share, paper = _mask(panel)
+        figure, share, paper = _pale_safe_mask(panel)
     except cv2.error:
         return None, {"reason": "no figure separable from the background"}
     area = float((figure > 0).mean())
