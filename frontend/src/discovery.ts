@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-/** Features listed in the grown-ups' "Explore Firefly Garden" checklist, in the order shown. */
+/** Features on the child's Explore page, in the order shown. */
 export const CHILD_FEATURES = [
   "create",
   "friends",
@@ -15,12 +15,11 @@ export const CHILD_FEATURES = [
   "finish",
   "shelf",
 ] as const;
-export const ADULT_FEATURES = ["poses", "voiceStudio"] as const;
-export type FeatureId = (typeof CHILD_FEATURES)[number] | (typeof ADULT_FEATURES)[number];
+export type FeatureId = (typeof CHILD_FEATURES)[number];
 
 const KEY = "firefly-discovered-v1";
 const EVENT = "firefly-discovered";
-const ALL = new Set<string>([...CHILD_FEATURES, ...ADULT_FEATURES]);
+const ALL = new Set<string>(CHILD_FEATURES);
 
 export function discoveredFeatures(): FeatureId[] {
   try {
@@ -40,7 +39,7 @@ function write(ids: FeatureId[]) {
   window.dispatchEvent(new Event(EVENT));
 }
 
-/** Records that a feature was really used (called from the control itself, not from the checklist). */
+/** Records that a feature was really used (called from the control itself, not from the Explore page). */
 export function markFeature(id: FeatureId) {
   const current = discoveredFeatures();
   if (!current.includes(id)) write([...current, id]);

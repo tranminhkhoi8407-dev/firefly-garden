@@ -25,4 +25,4 @@ Each book also links to its own `viewer.html` (page-by-page reading with word hi
 
 ## Optional: the interactive app
 
-The local web app (`npm run dev`, then http://localhost:3000; see the README) shows the same kind of book with a camera or photo upload, the bookshelf, the reader and the adult inspector. Settings → Explore & setup → “Explore Firefly Garden” lists every feature with a “Try it” button and ticks what has been used, so nothing is missed. Generating a new book there makes paid API calls. The books marked "demo" in the app are authored demo books, kept apart from the live samples.
+The local web app (`npm run dev`, then http://localhost:3000; see the README) shows the same kind of book with a camera or photo upload, the bookshelf, the reader and the adult inspector. “Explore” in the top bar shows one card per feature; a tap goes there and a card lights up once the feature has been used, so nothing is missed. Generating a new book there makes paid API calls. The books marked "demo" in the app are authored demo books, kept apart from the live samples.

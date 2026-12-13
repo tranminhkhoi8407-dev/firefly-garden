@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { markFeature } from "./discovery";
 import { api } from "./shared";
 import { storybookCopy } from "./storybookCopy";
 import type { Book } from "./types";
@@ -54,7 +53,6 @@ export default function PoseReview({
         locale,
       );
       setReview(saved);
-      markFeature("poses");
       onChanged();
     } catch (err) {
       setError((err as Error).message);

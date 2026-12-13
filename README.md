@@ -63,7 +63,7 @@ python scripts/verify_samples.py                          # check the packaged s
 
 ## Web app (optional)
 
-The same pipeline also powers a local picture-book app (Node.js + Express + React/Vite) with a bookshelf, reader and adult area. It is not needed for the pipeline above. To try every feature, open **Settings → Explore & setup → Explore Firefly Garden**: a checklist of fourteen features, each with a “Try it” button that goes to the right place and a tick that appears once the feature has really been used (kept in the browser only).
+The same pipeline also powers a local picture-book app (Node.js + Express + React/Vite) with a bookshelf, reader and adult area. It is not needed for the pipeline above. To try every feature, press **Explore** in the top bar (it shows how many have been tried, e.g. 3/12): one big picture card per feature for the child, a tap goes to the right place, and a card lights up with a star once the feature has really been used (kept in the browser only).
 
 ![Firefly Garden home page: the child types a name, picks an age and takes or chooses a photo of an animal friend](docs/screenshots/home-desktop.webp)
 

@@ -4,6 +4,7 @@ import {
   BookOpen,
   Camera,
   Check,
+  Compass,
   ChevronDown,
   Flower2,
   Globe2,
@@ -41,7 +42,9 @@ import { soundscape } from "./soundscape";
 import PhotoJourney from "./PhotoJourney";
 import PoseReview from "./PoseReview";
 import DiscoveryChecklist from "./DiscoveryChecklist";
-import { type FeatureId, markFeature } from "./discovery";
+import Discover from "./Discover";
+import { CHILD_FEATURES, type FeatureId, markFeature, useDiscovered } from "./discovery";
+import { discoveryCopy } from "./discoveryCopy";
 import type {
   Book,
   ChildProfile,
@@ -74,7 +77,7 @@ export default function App() {
     }),
   );
   const [view, setView] = useState<
-      "welcome" | "scan" | "home" | "shelf" | "reader"
+      "welcome" | "scan" | "home" | "shelf" | "reader" | "discover"
     >("welcome"),
     [book, setBook] = useState<Book | null>(null),
     [locale, setLocale] = useState<string>(() =>
@@ -147,6 +150,8 @@ export default function App() {
 
   const ui = getUi(locale);
   const copy = storybookCopy(locale);
+  const discovery = discoveryCopy(locale);
+  const discovered = useDiscovered();
 
   const rememberPersonalBook = useCallback((id: string) => {
     setPersonalBookIds((ids) => {
@@ -652,11 +657,16 @@ export default function App() {
   const lastBookId = stored<string>("firefly-last-book-v1", "");
 
   // "Try it" in the grown-ups' checklist: go to the place where the feature is used.
+  function showDiscover() {
+    stopGuidance();
+    setAdult(false);
+    setView("discover");
+    setBook(null);
+    window.scrollTo({ top: 0 });
+  }
+
+  // A card on the Explore page: go to the place where the feature is used.
   function tryFeature(id: FeatureId) {
-    if (id === "poses") {
-      document.getElementById("pose-review-title")?.scrollIntoView({ behavior: "smooth", block: "start" });
-      return;
-    }
     setAdult(false);
     if (id === "create") return showPhotoEntry();
     if (id === "friends") return friends();
@@ -761,6 +771,17 @@ export default function App() {
             >
               {copy.shelf}
             </button>
+            <button
+              className={"discover-entry" + (view === "discover" ? " active" : "")}
+              aria-label={discovery.navAria(discovered.length, CHILD_FEATURES.length)}
+              onClick={showDiscover}
+            >
+              <Compass size={16} />
+              <span>{discovery.nav}</span>
+              <span className="discover-count" aria-hidden="true">
+                {discovered.length}/{CHILD_FEATURES.length}
+              </span>
+            </button>
           </nav>
           <div className="nav-tools">
             <div className="language-menu">
@@ -839,6 +860,13 @@ export default function App() {
             onAwardSpark={handleAwardSpark}
             initialPage={readingProgress[book.id] || 0}
             suspended={adult || intro !== null || completed}
+          />
+        ) : view === "discover" ? (
+          <Discover
+            locale={locale}
+            backLabel={ui.shelfBack}
+            onBack={() => setView("home")}
+            onTry={tryFeature}
           />
         ) : view === "home" ? (
           <Home
@@ -1232,7 +1260,7 @@ export default function App() {
             </div>
           ) : (
             <div className="adult-grid settings-adults">
-              <DiscoveryChecklist locale={locale} onTry={tryFeature} />
+              <DiscoveryChecklist locale={locale} onOpen={showDiscover} />
               <div>
                 <button className="button light" onClick={() => { setAdult(false); setIntro(0); }}>
                   {ui.introModalTitle}

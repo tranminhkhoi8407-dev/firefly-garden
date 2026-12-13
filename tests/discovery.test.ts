@@ -27,7 +27,7 @@ test("the grown-ups' checklist ticks each feature once and can be cleared", asyn
   store.set("firefly-discovered-v1", "not json");
   assert.deepEqual(discoveredFeatures(), []);
 
-  markFeature("poses");
+  markFeature("bedtime");
   resetDiscovered();
   assert.deepEqual(discoveredFeatures(), []);
 });
