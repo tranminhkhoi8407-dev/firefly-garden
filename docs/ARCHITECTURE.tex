@@ -1,0 +1,472 @@
+% Firefly Garden architecture. Compile with XeLaTeX or Tectonic.
+% Change \brieffalse to \brieftrue for the two-page submission version.
+% Both versions are standalone. File references are relative to the repo root.
+\documentclass[11pt,a4paper]{article}
+\newif\ifbrief
+\brieffalse
+
+\usepackage[a4paper,margin=19mm,headheight=15pt,headsep=7mm,footskip=9mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyrepagella-regular.otf}[
+  BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,
+  BoldItalicFont=texgyrepagella-bolditalic.otf]
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{xcolor}
+\usepackage{array,booktabs,tabularx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hidelinks,pdfencoding=auto]{hyperref}
+
+\definecolor{ink}{HTML}{223730}
+\definecolor{leaf}{HTML}{2E5B49}
+\definecolor{muted}{HTML}{4B6258}
+\definecolor{rulegreen}{HTML}{A6B8AA}
+\definecolor{paper}{HTML}{F1F5EE}
+\definecolor{warm}{HTML}{FCF3DD}
+
+\hypersetup{
+  pdftitle={Firefly Garden: Architecture},
+  pdfauthor={Trần Minh Khôi},
+  pdfsubject={Photo-to-story pipeline and technical evidence}
+}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{leaf} Firefly Garden / Đom Đóm}
+\fancyhead[R]{\small\sffamily\color{muted}\ifbrief Architecture brief\else Technical architecture\fi}
+\fancyfoot[L]{\small\sffamily\color{muted} Trần Minh Khôi \quad | \quad 13 December 2026}
+\fancyfoot[R]{\small\sffamily\color{muted}\thepage\ /\ \pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\vbox to 0pt{\color{rulegreen}\hrule width\headwidth height\headrulewidth\vss}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\setlist{leftmargin=1.4em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlength{\emergencystretch}{2em}
+\urlstyle{tt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\newcommand{\pageheading}[2]{%
+  {\sffamily\small\bfseries\color{leaf}#1\par}%
+  \vspace{2pt}%
+  {\sffamily\bfseries\fontsize{26}{29}\selectfont\color{ink}#2\par}%
+  \vspace{6pt}%
+}
+\newcommand{\subhead}[1]{%
+  \par\addvspace{8pt}{\sffamily\bfseries\color{leaf}#1\par}\nobreak
+}
+\newcommand{\callout}[2][paper]{%
+  \par\addvspace{6pt}\begingroup\setlength{\fboxsep}{9pt}%
+  \noindent\colorbox{#1}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#2}}%
+  \endgroup\par\addvspace{4pt}%
+}
+\newcommand{\trace}[1]{%
+  \par\addvspace{6pt}{\small\color{muted}\textbf{In the repository.} #1\par}%
+}
+\newcommand{\pipelinefigure}{%
+  \par\smallskip\noindent\hfil
+  \begin{tikzpicture}[
+    pipelinestage/.style={draw=rulegreen,fill=paper,rounded corners=3pt,
+      font=\small\sffamily,align=center,text width=32mm,minimum height=13mm,inner sep=2.5mm},
+    flow/.style={-{Stealth[length=2mm]},draw=leaf,line width=0.75pt},
+    node distance=6mm and 5mm
+  ]
+    \node[pipelinestage] (input) {\textbf{Input}\\Batch or upload};
+    \node[pipelinestage,right=of input] (scan) {\textbf{Scan}\\Species and color};
+    \node[pipelinestage,right=of scan] (portrait) {\textbf{Character}\\Reference portrait};
+    \node[pipelinestage,right=of portrait] (story) {\textbf{English story}\\Outline and review};
+    \node[pipelinestage,below=of story] (translate) {\textbf{Translations}\\FR, ES and VI};
+    \node[pipelinestage,left=of translate] (presentation) {\textbf{Story visuals}\\Sprites and prompts};
+    \node[pipelinestage,left=of presentation] (speech) {\textbf{Speech}\\Audio and timing};
+    \node[pipelinestage,left=of speech] (book) {\textbf{Result}\\Artifacts and reader};
+    \draw[flow] (input) -- (scan);
+    \draw[flow] (scan) -- (portrait);
+    \draw[flow] (portrait) -- (story);
+    \draw[flow] (story) -- (translate);
+    \draw[flow] (translate) -- (presentation);
+    \draw[flow] (presentation) -- (speech);
+    \draw[flow] (speech) -- (book);
+  \end{tikzpicture}\hfil\par
+  {\small\color{muted}Figure 1. Standard batch path. Unknown inputs exit at scan.
+  The web journey can publish one readable language before the rest of the book.}
+  \par
+}
+
+\begin{document}
+\color{ink}
+\raggedright
+\ifbrief
+
+\pageheading{Architecture brief}{From animal photo to narrated story}
+One command processes a batch of photos into separate storybooks for ages 5--7.
+Each supported animal becomes one of two story characters. The book contains eight
+pages in English, French, Spanish and Vietnamese, with EN/VI page audio in the
+baseline submission profile. The verified gateway profile also records FR/ES.
+
+\pipelinefigure
+
+\subhead{System boundaries and tool choices}
+\begin{tabularx}{\linewidth}{@{}L{30mm}YY@{}}
+\toprule
+\textbf{Layer} & \textbf{Decision} & \textbf{Reason and trade-off}\\
+\midrule
+Orchestration & Python CLI and an Express-launched Python worker share \code{run_photo}. React reads book artifacts. &
+One implementation for CLI and web. A local worker and files keep setup small and make failures inspectable.\\
+Vision and art & Vision API for the submission CLI. Web detection adds local YOLO. Reference image editing preserves visible traits. &
+The CLI needs no detector weights. Reference images help preserve markings that a species/color label cannot convey.\\
+Story and translation & JSON-schema text responses, Pydantic, deterministic validation and a bounded semantic review. &
+Stable page/segment IDs support translation and speech. The critic can still miss problems or flag a good passage.\\
+Voice & Edge neural speech in the verified profile, fixed voice pairs by locale, measured word boundaries and cached segments. &
+No model download for timing on this path. The service depends on network availability and can throttle.\\
+\bottomrule
+\end{tabularx}
+
+\subhead{Verified provider profile}
+The ShopAIKey overlay routes vision, writing and main review to GPT-5.1, and
+back-translation and pose/scene checks to GPT-4.1 mini. Image requests use
+\code{gpt-image-2.6-sunburst-1k}. TTS uses Edge after the gateway speech routes
+returned HTTP 429/504. The direct OpenAI profile has offline contract coverage.
+Its first end-to-end live run is still pending.
+
+\trace{\code{config/submission-lite.json}, \code{config/models/shopaikey.json},
+\code{firefly/pipeline.py}, \code{docs/RESULTS.md}.}
+
+\newpage
+\pageheading{Architecture brief}{Quality, recovery and evidence}
+
+\subhead{Acceptance and failure policy}
+\begin{tabularx}{\linewidth}{@{}L{30mm}Y@{}}
+\toprule
+\textbf{Gate} & \textbf{Behavior}\\
+\midrule
+Identity & Reject unsupported or conflicting species. The portrait checker compares the candidate against the photo. The selected profile can retain a flagged portrait when species and dominant color pass.\\
+Story & Enforce eight numbered pages, the English 40-word cap, the configured cast, slogans and safety constraints. The critic asks for prose evidence of skill use and motivated moves. Retain drafts and repair results.\\
+Translation & Preserve page/segment IDs, speakers and story metadata. Review accuracy, faithfulness, naturalness and suitability for children. Store back-translation differences and flag residual semantic issues.\\
+Speech & Apply pronunciation aliases to speech text, select the voice from the speaker ID, then verify each segment's duration and signal. Highlight using measured word intervals mapped to display words.\\
+Recovery & Key checkpoints by stage dependencies and verify file hashes before reuse. Re-run the same CLI command to resume. Retry transient provider errors, isolate failed inputs and preserve timestamped per-photo events.\\
+\bottomrule
+\end{tabularx}
+
+\subhead{Problems observed and changes made}
+An overlong page survived two rewrites. The current writer feeds back the actual
+word count, retries only the flagged page and rechecks the whole story. Edge
+speech disconnected during a live batch, so the gateway overlay now uses longer
+retry delays. A fur-color cutout failed on light fur against cream paper, so the
+reader's portrait cutout now follows the outline. The original portrait remains
+available as a fallback.
+
+\subhead{What the evidence supports}
+\callout{\textbf{Scan.} 8/8 species, 8/8 color and 2/2 unknown on ten labeled
+photos. Both unknowns are horses, and the confidence threshold is uncalibrated.\par
+\textbf{Packaged books.} Three completed live books, 96 clips and 3,657/3,657
+timed lexical words. Two French versions retain review findings.\par
+\textbf{Fresh batch.} One of three books completed in the documented 35-minute
+run. Rabbit failed the English word cap and cat failed at TTS. The three packaged
+books came from earlier runs that used resume.}
+
+The results page and standalone viewer show real recorded samples offline.
+The separately labeled authored demos exercise the experience without live
+generation. Credentials stay in the server environment or ignored \code{.env}.
+The cost ledger records estimates. The provider controls billing and quota.
+
+\trace{\code{docs/RESULTS.md}, \code{docs/evidence/full-run-2026-12-13/README.md},
+\code{samples/live/batch-summary.json}, \code{docs/DEMO.md}, \code{AI_TOOLS.md}.}
+
+\else
+
+\pageheading{System overview}{From animal photo to narrated story}
+Firefly Garden turns animal photos into eight-page narrated books for ages
+5--7 in English, French, Spanish and Vietnamese. A one-command Python batch
+creates the books. The web app adds camera capture, personalization and an
+interactive reader for the same artifacts.
+
+\pipelinefigure
+
+\subhead{Entry points and responsibilities}
+\begin{tabularx}{\linewidth}{@{}L{33mm}Y@{}}
+\toprule
+\textbf{Component} & \textbf{Responsibility}\\
+\midrule
+Python CLI & \code{python -m firefly run} expands inputs, loads configuration, checks prerequisites and invokes the same per-photo function for each item. A failed item returns its own status and the loop continues.\\
+Express and worker & \code{journeys.ts} queues the web job and launches \code{firefly.worker}. Job input and progress travel through local JSON. The worker calls \code{run_photo}, the same pipeline used by the CLI.\\
+Pipeline and adapters & \code{firefly/pipeline.py} coordinates stages. Provider adapters own HTTP, speech and model-specific payloads. Pydantic models define the records exchanged by the stages.\\
+Storage and reader & The filesystem is the source of truth for book artifacts. React loads manifests and media through Express. The standalone \code{viewer.html} uses the same story and audio data alongside its local assets.\\
+\bottomrule
+\end{tabularx}
+
+\subhead{Profiles and reproducibility}
+\code{config/submission-lite.json} runs the vision-API scan and baseline EN/VI
+audio without a local detector. \code{config/journey.json} inherits the web
+profile, uses local YOLO plus visual review, and can publish a partial book.
+The ShopAIKey overlay is applied last. It routes photo inspection, writing,
+translation and the main reviews to \code{gpt-5.1}. The cheaper
+\code{gpt-4.1-mini} handles back-translation and pose/scene checks.
+\code{gpt-image-2.6-sunburst-1k} accepts photo and style references.
+Edge provides four-language speech and engine word boundaries. An authored
+demo profile exercises the interface and file contracts offline.
+
+\callout{\textbf{Design choice.} A local worker and an inspectable artifact
+folder suit a small batch and a reviewer with a clean checkout. This simplifies
+reproduction and troubleshooting. A shared database and multi-worker scheduling
+would address a different deployment scale.}
+
+\trace{\code{firefly/cli.py}, \code{firefly/pipeline.py}, \code{firefly/worker.py},
+\code{journeys.ts}, \code{server.ts}, \code{config/models/shopaikey.json}.}
+
+\newpage
+\pageheading{Parts A and B}{Recognition and character identity}
+
+\subhead{A. Resolve the animal and its dominant color}
+The world configuration defines rabbit, cat, dog, duck and turtle, and the
+shared palette white, black, brown, orange and yellow. A \code{Scan} records
+species, color, confidence, a short explanation, color ambiguity and a bounding
+box when available. The color is the main visible coat, plumage or shell/body
+color. The background and accessories are excluded from that label.
+
+\begin{tabularx}{\linewidth}{@{}L{35mm}Y@{}}
+\toprule
+\textbf{Scan path} & \textbf{How it handles uncertainty}\\
+\midrule
+Submission CLI & The vision model proposes a schema-checked label. The raw vision gate uses the configured 0.75 confidence threshold, which has not been calibrated. The reference-photo profile then reviews the visible animal and color.\\
+Web journey & Local YOLO provides a first species hypothesis. The visual review verifies the animal, refines color and can recover a missed detection. A conflict with a supported raw species, an unsupported review result or a missing color yields final \code{unknown}.\\
+Evaluation & Live evaluation keeps the raw prediction and the reviewed output when review is enabled. Each test image remains in its denominator, including provider failures. Expected labels are used for scoring.\\
+\bottomrule
+\end{tabularx}
+
+\subhead{B. Turn the accepted photo into a reusable reference}
+\begin{enumerate}
+  \item \textbf{Inspect.} Derive visible markings and features, such as ear shape,
+  muzzle and existing accessories. The original photo supplies identity. The
+  configured art direction supplies lighting, proportions and background.
+  \item \textbf{Draw.} Current reference-based profiles can first paint a
+  photo-faithful 2.5D image, then generate a matte-clay portrait from the photo,
+  the painting when available and a garden-friend style reference. If the
+  painting fails, the portrait can proceed without it.
+  \item \textbf{Check.} Compare the portrait with the reference, and regenerate
+  within a bounded repair limit. Save the prompt, provider/model, image size,
+  quality, seed support and checker decision. The reference and check carry
+  consistency because this image route does not expose a usable seed.
+\end{enumerate}
+
+\subhead{Animation and contextual presentation}
+Story pages provide pose and expression cues. The image adapter creates four
+reference-based panels. Code slices them into frames and assembles a GIF.
+The checker reviews species, color, features, panel count and pose fit.
+The four poses demonstrate a contextual sprite sheet. For the dog sheet a
+small extra animal appears in some panels despite the single-character
+instruction, illustrating a limitation of the visual critic.
+
+\callout{\textbf{Evidence.} Five separately chosen species/color portraits
+passed live checks. In the packaged rabbit book the portrait retains white
+coat and rabbit identity but carries a nose-color and material warning.}
+
+\trace{\code{firefly/scan.py}, \code{firefly/evaluation.py},
+\code{firefly/character_generation.py}, \code{firefly/sprites.py},
+\code{data/photos/manifest.json}, \code{docs/evidence/part-b/summary.json}.}
+
+\newpage
+\pageheading{Parts C and D}{Story contracts across four languages}
+
+\subhead{C. Write one canonical English story}
+\code{config/world.json} supplies a main character for each species, a roster of
+supporting friends, five areas, slogans and skills, localized names and
+pronunciation rules. A topic selects a supporting friend of another species.
+The CLI keeps canonical names. The web worker can apply the child's chosen
+animal name in the per-book world.
+
+The text adapter returns an outline and a structured story. The eight pages
+cover beginning, problem, solution and happy ending. A page contains its
+number, area and stage, speaker-tagged text segments, skill-use markers and
+illustration cues. The English story is the source for translation. The visual
+pipeline also reads its per-page prompt, pose and expression.
+
+\subhead{Checks, evidence and repair}
+\begin{tabularx}{\linewidth}{@{}L{31mm}Y@{}}
+\toprule
+\textbf{Check} & \textbf{What it establishes}\\
+\midrule
+Code & Validate the cast and input identity, page order, the English 40-word cap, allowed areas, slogans, known banned words and stable segment IDs.\\
+Semantic critic & Review age suitability, safety, why the characters move and whether each skill actually helps. Validate that cited page/segment IDs exist. The meaning of each citation remains a model judgment.\\
+Bounded repair & Send findings back with the draft and preserve each version. For length-only failures, shorten the affected page using its measured word count. Recheck the full story. Structural and safety failures still block publication after repair.\\
+\bottomrule
+\end{tabularx}
+
+\subhead{D. Translate as a constrained transformation}
+Translate all pages into \code{fr-FR}, \code{es-ES} and \code{vi}. Keep the same
+page numbers, areas, cast, segment IDs and speakers. Apply the localized
+species-before-name form, genders, pronouns, slogans and punctuation rules.
+Review accuracy/consistency, faithfulness, naturalness and child-friendliness,
+then repair and recheck within the configured limit. A separate back-translation
+records page-level meaning differences for inspection.
+
+\callout[warm]{\textbf{Publication policy.} A structurally valid book can retain
+non-safety semantic findings in the selected submission profile, with an
+explicit review flag. For example, French rabbit page 3 omits the wind tossing
+leaves. The French cat book loses source dialogue on page 2. The saved critic
+results and back-translations make these issues visible to a human reviewer.}
+
+\subhead{Page illustration bonus}
+The pipeline saves an identity-linked image prompt for every page. A separate
+profile can render full illustrations from main and supporting references.
+The prompt-only path keeps an eight-page book from requiring eight extra
+image generations.
+
+\trace{\code{firefly/content.py}, \code{firefly/validation.py}, \code{prompts/},
+\code{quality/}, \code{back-translation/}, \code{illustration-prompts.json}.}
+
+\newpage
+\pageheading{Part E and the reader}{Speech, word timing and playback}
+
+\subhead{Voice and pronunciation pipeline}
+\begin{enumerate}
+  \item \textbf{Choose a voice.} The configured toy voice reads the narrator
+  and main character. The supporting character receives a separate voice
+  when its segment carries the corresponding speaker ID. The Edge profile
+  requests 0.85 speed and produces audio for all four languages.
+  \item \textbf{Prepare spoken text.} Apply character and area respellings in
+  the speech layer. Keep a mapping from respelled tokens back to the displayed
+  word indices. The story JSON remains the source for display text.
+  \item \textbf{Reuse or synthesize.} Hash spoken text, language, voice, voice
+  settings and pronunciation version. Verify the cached WAV against its
+  checksum before reuse. Validate segment duration, sample rate and signal,
+  then concatenate the segments in page order.
+  \item \textbf{Align and publish.} Edge WordBoundary events supply measured
+  intervals for the verified profile. Other configured paths can use
+  Whisper alignment. Add preceding segment durations and map the intervals
+  back to display indices. The reader highlights only measured intervals.
+\end{enumerate}
+
+\subhead{Fixed voices in the verified gateway profile}
+\begin{tabularx}{\linewidth}{@{}L{29mm}YY@{}}
+\toprule
+\textbf{Locale} & \textbf{Toy voice} & \textbf{Supporting voice}\\
+\midrule
+EN & \code{en-US-AnaNeural} & \code{en-US-AndrewNeural}\\
+FR & \code{fr-FR-EloiseNeural} & \code{fr-FR-HenriNeural}\\
+ES & \code{es-ES-XimenaNeural} & \code{es-ES-AlvaroNeural}\\
+VI & \code{vi-VN-HoaiMyNeural} & \code{vi-VN-NamMinhNeural}\\
+\bottomrule
+\end{tabularx}
+
+\subhead{Reader and early publication}
+The manifest links each locale/page to its displayed and spoken text, clip
+path, duration, voice IDs and word timings. The reader uses the playing clip's
+time to select the active word, and supports pause, replay, page navigation
+and locale changes. The same result artifacts feed the adult inspector.
+
+In the live web journey, \code{prepare} stops after the portrait and waits
+for the child to name the animal. \code{continue} resumes the same job with
+personalization. The preferred language can publish as \code{partial} once
+its text and audio are ready. The reader polls for the remaining languages.
+A local fixture verified this transition. Live latency for the early
+publication path has not been measured.
+
+\callout[warm]{\textbf{Speaker attribution is a prerequisite.} In the
+packaged cat book, some lines spoken by Mimi sit inside a narrator segment
+and therefore use the toy narration voice. Her separately tagged slogan uses
+the supporting voice. Timing coverage measures alignment, not pronunciation
+or correct dialogue attribution.}
+
+\trace{\code{firefly/audio.py}, \code{firefly/pronunciation.py},
+\code{frontend/src/Reader.tsx}, \code{firefly/render.py}, \code{audio-manifest.json}.}
+
+\newpage
+\pageheading{Part F}{Batch execution and recovery}
+
+\subhead{Per-photo state and durable checkpoints}
+The CLI names each output folder with the input stem, an input SHA-256 prefix
+and the run mode. Web jobs use a separate instance ID. \code{status.json}
+records the current stage, while \code{result.json} describes a readable
+partial or complete book. The batch summary counts complete, failed,
+interrupted and unsupported inputs.
+
+Before a stage runs, the pipeline computes a key from relevant inputs,
+configuration, prompts and upstream data. A checkpoint is reusable only
+when its key matches and every artifact checksum verifies. After a
+successful stage, the pipeline writes the expected outputs and commits
+their checksums to \code{checkpoints.json}. JSON is published by replacing a
+temporary file. A repeated command yields \code{resume_hit} for intact
+stages. A separate segment audio cache can avoid repeat synthesis if a
+later audio step needs to run again.
+
+\subhead{Recovery and observability}
+\begin{tabularx}{\linewidth}{@{}L{41mm}Y@{}}
+\toprule
+\textbf{Condition} & \textbf{Behavior}\\
+\midrule
+Transient provider response & Retry transport failures, HTTP 408/409/429 and 5xx with bounded backoff. Edge has its own delay schedule for failed speech requests.\\
+Required step still fails & Preserve photo, stage and reason in the job record. Continue to the next CLI input. A web job can surface the reason and an already readable partial book.\\
+Optional review or asset fails & Retain findings or failure artifacts for inspection. Some optional stages can complete their checkpoint with a failure record, so a normal resume may reuse that decision.\\
+Interruption or invalid output & Re-run with the same inputs, profile and output directory. Matching verified files are reused. A missing or changed artifact invalidates its checkpoint.\\
+\bottomrule
+\end{tabularx}
+
+\code{events.jsonl} records timestamps, photo, stage, provider attempts,
+duration and end/error state. \code{batch-summary.json} is the batch index.
+Provider calls use server-side configuration. The browser receives job and
+book data rather than credentials. For live generation, the selected
+providers receive the image or text required by their steps.
+
+\subhead{Configuration, pause and cost accounting}
+The profile and model overlay choose tools and models. The overlay takes
+precedence, so model-swap verification must compare the resolved
+configuration. Keys and endpoint settings are supplied via the environment
+or ignored \code{.env}. The application ledger records estimated costs.
+The provider controls actual billing and quota. A local flag or environment
+switch can pause paid calls while saved media stay playable.
+
+\trace{\code{firefly/storage.py}, \code{firefly/providers.py},
+\code{firefly/config.py}, \code{firefly/preflight.py}, \code{paidApi.ts},
+\code{docs/evidence/full-run-2026-12-13/README.md}.}
+
+\newpage
+\pageheading{Part G}{Verification and reviewer handoff}
+
+\subhead{Observed results and their scope}
+\begin{tabularx}{\linewidth}{@{}L{34mm}Y@{}}
+\toprule
+\textbf{Evidence} & \textbf{Result and limit}\\
+\midrule
+Live scan evaluation & On ten labeled photos, species, dominant color and joint accuracy were each 8/8 among known species. Unknown rejection was 2/2, both horses. This small set cannot estimate hidden-set performance.\\
+Packaged live books & Rabbit, cat and dog each have eight pages in four languages, 26--40 English words per page across the set and 96 total clips. All 3,657 lexical words in those clips have measured intervals. The rabbit portrait and two French translations retain flags.\\
+Fresh batch run & In about 35 minutes, one of three photos completed. Rabbit stopped at an English page that still had 46 words after repair. Cat stopped at audio after repeated Edge disconnects. Dog finished with a French review warning.\\
+Later changes & The word-count feedback and additional shortening round were verified with fake providers after the logged batch. The packaged books achieved completion through earlier generation and resume. The end-to-end OpenAI direct profile remains unverified.\\
+\bottomrule
+\end{tabularx}
+
+\subhead{Problems that changed the design}
+\begin{itemize}
+  \item \textbf{Overlong rewrites.} Whole-story repairs could preserve the same
+  bad page. Local page repair now receives the exact count and target reduction.
+  \item \textbf{Speech failures.} Gateway speech requests returned HTTP 429/504.
+  Edge supplied measurable word boundaries but also closed connections during
+  a batch. Longer backoff and the segment cache reduce repeated work.
+  \item \textbf{Portrait cutouts.} A color-based mask erased cream fur against
+  cream paper. Outline-based separation improved the cutout, with the
+  original portrait available if the mask is unsuitable.
+\end{itemize}
+
+\subhead{How to inspect the submission}
+\begin{enumerate}
+  \item Open the dog book's \code{viewer.html} in a browser with its folder of
+  assets intact. Change language, advance a page and play the recorded audio.
+  \item Match the viewer to \code{scan.json}, \code{character.png},
+  \code{stories/} and \code{audio-manifest.json}. Read the raw reviews and
+  back-translations alongside the finished text.
+  \item Run \code{python scripts/verify_samples.py} to check the bundled
+  artifacts offline. For new generation, follow the README's provider setup
+  and compare the resulting per-photo events with the documented batch.
+\end{enumerate}
+
+\trace{\code{docs/RESULTS.md}, \code{docs/sample-check.json},
+\code{samples/live/}, \code{docs/evidence/scan/},
+\code{docs/evidence/full-run-2026-12-13/}, \code{docs/DEMO.md}, \code{AI_TOOLS.md}.}
+
+\fi
+\end{document}
