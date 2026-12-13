@@ -65,7 +65,7 @@ python scripts/verify_samples.py                          # check the packaged s
 
 The same pipeline also powers a local picture-book app (Node.js + Express + React/Vite) with a bookshelf, reader and adult area. It is not needed for the pipeline above.
 
-![Firefly Garden](docs/screenshots/home-desktop.webp)
+![Firefly Garden home page: the child types a name, picks an age and takes or chooses a photo of an animal friend](docs/screenshots/home-desktop.webp)
 
 ### Run the web app locally
 
