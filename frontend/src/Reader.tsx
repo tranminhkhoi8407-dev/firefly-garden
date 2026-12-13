@@ -508,9 +508,28 @@ export default function Reader({
     setSpokenSegmentId(null);
     setSpokenSpeakerId(null);
     if (auto && page < story.pages.length - 1) {
-      pendingPlay.current = true;
-      soundscape.playPageTurn();
-      setPage((p) => p + 1);
+      // On a generated book's stage, a page that ends on one friend's line gets the other
+      // friend's answer bubble before the page turns.
+      const friends = [story.main_id, book.result.supporting_id];
+      const last = current.segments[current.segments.length - 1];
+      const answering =
+        resolveSceneMode(book, current.number) === "runtime-artifact" &&
+        friends.includes(last?.speaker) &&
+        !current.segments.some(
+          (s) => s.speaker !== last.speaker && friends.includes(s.speaker),
+        );
+      const turn = () => {
+        pendingPlay.current = true;
+        soundscape.playPageTurn();
+        setPage((p) => p + 1);
+      };
+      if (!answering) turn();
+      else {
+        const request = attempt.current;
+        window.setTimeout(() => {
+          if (attempt.current === request && !blocked.current) turn();
+        }, 2400);
+      }
     } else if (page === story.pages.length - 1) {
       if (sleepStopAfterBook && ambienceOn) {
         onToggleAmbience?.();
@@ -783,7 +802,9 @@ export default function Reader({
             suspended={suspended}
             locale={storyLocale}
             activeSegment={activeSeg}
-            spokenSpeakerId={spokenSpeakerId}
+            spokenSpeakerId={
+              spokenSpeakerId || (playing ? liveSubtitleSegment?.speaker : null) || null
+            }
             spokenText={liveSubtitleSegment?.text || null}
             spokenSpeakerLabel={getSpeakerDisplayName(
               liveSubtitleSegment?.speaker || activeSeg?.speaker,

@@ -387,7 +387,8 @@ export default function StoryScene({
 
   const effectiveSpeaker = activeSegment?.speaker || spokenSpeakerId;
   const mainSpeaking =
-    effectiveSpeaker === activeFriendId ||
+    // A generated book's main character is its own animal, not the garden's selected friend.
+    (!runtimeChat && effectiveSpeaker === activeFriendId) ||
     effectiveSpeaker === book.result.main_id ||
     hoppingActor === "main" ||
     hoppingActor === "both";
@@ -477,6 +478,65 @@ export default function StoryScene({
     );
   }
 
+  // Generated books: while the story is read aloud the two friends talk in turn by themselves.
+  // The speaker's bubble shows the line being voiced; a friend with no line on this page answers;
+  // on a narration-only page the two start their own short chat. Taps still work as before.
+  const lastSpeaker = useRef<string | null>(null);
+  const chattedPage = useRef<number | null>(null);
+  useEffect(() => {
+    if (!runtimeChat) return;
+    const mainId = book.result.main_id;
+    const lines = (id: string) => current.segments.some((s) => s.speaker === id);
+    const answer = (finished: string) => {
+      const other = finished === mainId ? supportId : mainId;
+      if (!lines(other)) {
+        interactionTimers.current.push(
+          window.setTimeout(() => {
+            soundscape.playHighFiveChime();
+            if (other === mainId) setMainBubble(interaction.pipFirst.mainReply);
+            else setPipBubble(interaction.mainFirst.pipReply);
+            setHoppingActor("both");
+          }, 250),
+        );
+      }
+      interactionTimers.current.push(
+        window.setTimeout(() => setHoppingActor(null), 1800),
+        window.setTimeout(() => {
+          setMainBubble(null);
+          setPipBubble(null);
+        }, 5200),
+      );
+    };
+    if (!playing || suspended) {
+      // The page ended on a friend's line: the other friend still answers (the reader waits).
+      const previous = lastSpeaker.current;
+      lastSpeaker.current = null;
+      const last = current.segments[current.segments.length - 1];
+      if (!suspended && previous && last?.speaker === previous) answer(previous);
+      return;
+    }
+    const speaker =
+      effectiveSpeaker === mainId || effectiveSpeaker === supportId
+        ? effectiveSpeaker
+        : null;
+    const previous = lastSpeaker.current;
+    lastSpeaker.current = speaker;
+    if (!lines(mainId) && !lines(supportId)) {
+      if (chattedPage.current === current.number) return;
+      chattedPage.current = current.number;
+      const timer = window.setTimeout(() => triggerDialogue("main"), 700);
+      return () => window.clearTimeout(timer);
+    }
+    if (speaker && spokenText) {
+      clearInteractionTimers();
+      if (speaker === mainId) setMainBubble(spokenText);
+      else setPipBubble(spokenText);
+      setHoppingActor(speaker === mainId ? "main" : "pip");
+      return;
+    }
+    if (!speaker && previous) answer(previous);
+  }, [runtimeChat, playing, suspended, effectiveSpeaker, spokenText, current.number]);
+
   const isNightGlowArea =
     current.area_id === "old_oak" ||
     current.area_id === "lantern_tree" ||
@@ -521,8 +581,11 @@ export default function StoryScene({
     </>
   );
 
+  const bubbleShowsLine =
+    runtimeChat &&
+    (effectiveSpeaker === book.result.main_id || effectiveSpeaker === supportId);
   const stageSubtitles =
-    playing && !suspended && spokenText ? (
+    playing && !suspended && spokenText && !bubbleShowsLine ? (
       <div className="video-subtitle-bar" aria-live="polite">
         {spokenSpeakerLabel && (
           <span className="video-subtitle-speaker">{spokenSpeakerLabel}</span>

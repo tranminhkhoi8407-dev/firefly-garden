@@ -20,7 +20,7 @@ Những điều cần thấy:
 
 - Nhân vật chính là bản 3D, đứng giữa phong cảnh cạnh bạn 3D thứ hai, không có khung.
 - Dưới sân khấu ở trang 1 có dải **Ảnh của bé → Tranh vẽ 2.5D → Bạn 3D**. Với 3 cuốn này, tranh 2.5D là bản vẽ ngày 12/12. Bản 3D của chúng được vẽ từ ảnh gốc chứ không từ tranh 2.5D; sách tạo mới thì vẽ 3D từ tranh 2.5D.
-- Bấm vào một bạn thì hai bạn nói chuyện bằng bong bóng lời thoại.
+- Bấm **Nghe truyện**: hai bạn tự nói theo lượt. Bạn nào đang nói thì sáng viền và có bong bóng với đúng câu đang đọc. Bạn kia đáp lại nếu trong trang không có câu của mình. Trang chỉ có lời người kể thì hai bạn tự trò chuyện. Bấm vào một bạn vẫn mở cuộc trò chuyện như trước.
 - Bấm **Nghe truyện** thì chữ đang đọc được tô sáng.
 - Đổi ngôn ngữ ở góc trên: có đủ 4 thứ tiếng, thứ tiếng nào cũng có giọng đọc.
 

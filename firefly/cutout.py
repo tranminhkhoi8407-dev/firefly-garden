@@ -1,10 +1,15 @@
 """Stand the generated main character in the painted garden: a local cut-out of the portrait.
 
-Portraits are drawn on a plain cream background, so a background model seeded from the border
-(OpenCV GrabCut) separates the figure without any paid request. The cut-out is framed like the
-garden friends' 3D art (512 px square, figure 440 px tall, feet 32 px above the bottom) so both
-friends stand at the same scale. A result that does not look like one clean figure is refused
-and the stage keeps the cream portrait card.
+Portraits are drawn on a plain cream background. Colour alone cannot separate a cream or white
+animal from cream paper, so the figure is found by its outline instead: the background is what can
+be reached from the image border without crossing an edge (OpenCV Canny on Lab). Everything inside
+the outline stays, however close its colour is to the paper, so a pale face or paw is never cut.
+The soft floor shadow is then removed only where it is paper-coloured, in the lower part of the
+figure, connected to the outside and not behind a firm edge; paper closed off between legs only
+where it forms one solid, smooth patch (matching fur is speckled).
+No paid request is made. The cut-out is framed like the garden friends' 3D art (512 px square,
+figure 440 px tall, feet 32 px above the bottom) so both friends stand at the same scale. A result
+that does not look like one clean figure is refused and the stage keeps the cream portrait card.
 """
 
 from __future__ import annotations
@@ -14,48 +19,93 @@ from pathlib import Path
 FRAME, FIGURE, FLOOR = 512, 440, 32
 
 
+def _edges(lab, low, high, grow=3):
+    import cv2
+    import numpy as np
+
+    edges = np.zeros(lab.shape[:2], np.uint8)
+    for channel in range(3):
+        edges |= cv2.Canny(lab[..., channel], low, high)
+    return cv2.dilate(edges, np.ones((grow, grow), np.uint8)) > 0
+
+
+def _outside(free):
+    """Pixels of `free` connected (4-neighbour) to the image border."""
+    import cv2
+    import numpy as np
+
+    _, labels = cv2.connectedComponents(free.astype(np.uint8), connectivity=4)
+    border = set(np.unique(np.concatenate([labels[0], labels[-1], labels[:, 0], labels[:, -1]]))) - {0}
+    return np.isin(labels, list(border))
+
+
 def _mask(image):
+    """Figure mask (0/255), share of the largest shape and the paper colour (BGR)."""
     import cv2
     import numpy as np
 
     h, w = image.shape[:2]
-    edge = np.concatenate([image[:8].reshape(-1, 3), image[-8:].reshape(-1, 3),
-                           image[:, :8].reshape(-1, 3), image[:, -8:].reshape(-1, 3)])
-    background = np.median(edge, axis=0)
-    distance = np.linalg.norm(image.astype(float) - background, axis=2)
-    mask = np.full((h, w), cv2.GC_PR_BGD, np.uint8)
-    mask[distance > 40] = cv2.GC_PR_FGD
-    mask[:6], mask[-6:], mask[:, :6], mask[:, -6:] = (cv2.GC_BGD,) * 4
-    cv2.grabCut(image, mask, None, np.zeros((1, 65)), np.zeros((1, 65)), 6, cv2.GC_INIT_WITH_MASK)
-    figure = np.where((mask == cv2.GC_FGD) | (mask == cv2.GC_PR_FGD), 255, 0).astype(np.uint8)
+    lab8 = cv2.cvtColor(cv2.GaussianBlur(image, (3, 3), 0), cv2.COLOR_BGR2LAB)
+    lab = lab8.astype(np.int16)
+    # 1. Outline: faint edges (4/12) still close the silhouette of a cream animal on cream paper.
+    figure = (~_outside(~_edges(lab8, 4, 12))).astype(np.uint8)
+    figure = cv2.erode(figure, np.ones((3, 3), np.uint8))
+    edge = np.concatenate([lab[:8].reshape(-1, 3), lab[-8:].reshape(-1, 3),
+                           lab[:, :8].reshape(-1, 3), lab[:, -8:].reshape(-1, 3)])
+    paper = np.median(edge, axis=0)
+    ys = np.nonzero(figure.any(axis=1))[0]
+    if not len(ys):
+        return figure * 255, 0.0, paper
+    top, bottom = int(ys[0]), int(ys[-1])
+    # 2. Floor shadow and leg gaps: paper-coloured (same hue, at most darker), lower 40% of the
+    #    figure, reachable from outside without crossing a firm edge (12/36), so never a paw.
+    lower = np.zeros((h, w), bool)
+    lower[top + int(0.6 * (bottom - top)):] = True
+    paper_like = ((np.abs(lab[..., 1] - paper[1]) <= 8) & (np.abs(lab[..., 2] - paper[2]) <= 14)
+                  & (lab[..., 0] <= paper[0] + 4) & (lab[..., 0] >= paper[0] - 90))
+    shadow = (figure > 0) & lower & paper_like & ~_edges(lab8, 12, 36)
+    figure[_outside(shadow | (figure == 0)) & shadow] = 0
+    # 3. Paper seen between legs but closed off by them: a solid, smooth, exactly paper-coloured
+    #    patch in the lower part. Fur that happens to match the paper is speckled, never solid.
+    gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY).astype(float)
+    smooth = np.sqrt(np.maximum(cv2.blur(gray * gray, (7, 7)) - cv2.blur(gray, (7, 7)) ** 2, 0)) < 2.5
+    bare = ((figure > 0) & smooth & (np.abs(lab[..., 1] - paper[1]) <= 4)
+            & (np.abs(lab[..., 2] - paper[2]) <= 6) & (lab[..., 0] >= paper[0] - 25))
+    bare[: top + int(0.55 * (bottom - top))] = False
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(bare.astype(np.uint8))
+    for index in range(1, count):
+        if stats[index, cv2.CC_STAT_AREA] < 0.003 * h * w:
+            continue
+        patch = (labels == index).astype(np.uint8)
+        contours, _ = cv2.findContours(patch, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        hull = cv2.contourArea(cv2.convexHull(max(contours, key=cv2.contourArea)))
+        if stats[index, cv2.CC_STAT_AREA] >= 0.8 * max(hull, 1):
+            figure[cv2.dilate(patch, np.ones((5, 5), np.uint8)) > 0] = 0
+    figure = cv2.morphologyEx(figure, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
     count, labels, stats, _ = cv2.connectedComponentsWithStats(figure)
     if count < 2:
-        return figure, distance, 0.0, None, (0, h)
+        return figure * 255, 0.0, paper
     largest = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
     share = stats[largest, cv2.CC_STAT_AREA] / max(1, int(stats[1:, cv2.CC_STAT_AREA].sum()))
     figure = np.where(labels == largest, 255, 0).astype(np.uint8)
-    figure = cv2.morphologyEx(figure, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8))
-    # Background showing between legs or under a tail: large near-cream islands in the lower half
-    # become transparent. White faces and chests (upper half) are never touched.
-    ys = np.nonzero(figure.any(axis=1))[0]
-    top, bottom = (int(ys[0]), int(ys[-1])) if len(ys) else (0, h)
-    lower = np.zeros_like(figure, dtype=bool)
-    lower[top + (bottom - top) // 2:] = True
-    # Painted background is flat; fur, felt and clay always carry a little texture.
-    gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY).astype(float)
-    flat = np.sqrt(np.maximum(cv2.blur(gray * gray, (7, 7)) - cv2.blur(gray, (7, 7)) ** 2, 0)) < 2.5
-    gaps = ((figure > 0) & (distance < 14) & flat & lower).astype(np.uint8)
-    count, labels, stats, _ = cv2.connectedComponentsWithStats(gaps)
-    for index in range(1, count):
-        if stats[index, cv2.CC_STAT_AREA] > 0.004 * h * w:  # Paw highlights are small; leg gaps are not.
-            figure[labels == index] = 0
-    # The floor rim around the feet: flat background-coloured pixels in the lowest band.
-    band = np.zeros_like(lower)
-    band[max(top, bottom - max(10, (bottom - top) // 8)):] = True
-    rgb = image[..., ::-1].astype(float)
-    warm = (rgb[..., 0] - rgb[..., 2]) / np.maximum(rgb.mean(axis=2), 1) > 0.06  # Cream, not white fur.
-    figure[(figure > 0) & band & flat & warm & (distance < 32)] = 0
-    return figure, distance, share, background, (top, bottom)
+    paper_bgr = cv2.cvtColor(np.uint8([[paper]]), cv2.COLOR_LAB2BGR)[0, 0]
+    return figure, float(share), paper_bgr
+
+
+def _defringe(image, figure, paper):
+    """Edge pixels still tinted by the cream paper take the colour of the figure just inside."""
+    import cv2
+    import numpy as np
+
+    inside = cv2.erode((figure > 0).astype(np.uint8), np.ones((7, 7), np.uint8)).astype(np.float32)
+    total = cv2.GaussianBlur(image.astype(np.float32) * inside[..., None], (0, 0), 3)
+    weight = cv2.GaussianBlur(inside, (0, 0), 3)
+    nearby = total / np.maximum(weight, 1e-3)[..., None]
+    rim = (figure > 0) & (inside == 0) & (weight > 0.05)
+    tinted = np.linalg.norm(image.astype(float) - paper.astype(float), axis=2) < 45
+    result = image.copy()
+    result[rim & tinted] = nearby[rim & tinted].astype(np.uint8)
+    return result
 
 
 def make_cutout(portrait: Path, destination: Path) -> dict:
@@ -69,34 +119,21 @@ def make_cutout(portrait: Path, destination: Path) -> dict:
         return {"ok": False, "reason": "unreadable portrait"}
     h, w = image.shape[:2]
     try:
-        figure, _, share, _, _ = _mask(image)
+        figure, share, paper = _mask(image)
     except cv2.error:  # A blank or one-colour image has nothing to separate.
         return {"ok": False, "reason": "no figure separable from the background"}
     area = float((figure > 0).mean())
     border = np.concatenate([figure[:4].ravel(), figure[-4:].ravel(), figure[:, :4].ravel(), figure[:, -4:].ravel()])
     report = {"ok": False, "figure_area": round(area, 3), "main_component_share": round(float(share), 3),
-              "touches_border": bool((border > 0).mean() > 0.02), "method": "opencv_grabcut_from_cream_border"}
+              "touches_border": bool((border > 0).mean() > 0.02), "method": "opencv_outline_flood_from_cream_border"}
     if not 0.08 <= area <= 0.8:
         return {**report, "reason": "figure area outside 8-80% of the portrait"}
     if share < 0.97:
         return {**report, "reason": "more than one separate shape"}
     if report["touches_border"]:
         return {**report, "reason": "figure touches the portrait border"}
-    alpha = cv2.GaussianBlur(figure, (3, 3), 0).astype(float)
-    # The painted floor shadow under the feet is warm cream: fade it out over the lowest rows so the
-    # figure stands in the grass instead of on a pale patch. Neutral white fur keeps its opacity.
-    ys = np.nonzero(figure.any(axis=1))[0]
-    if len(ys):
-        top, bottom = int(ys[0]), int(ys[-1])
-        start = bottom - max(12, (bottom - top) // 14)
-        rgb = image[..., ::-1].astype(float)
-        lightness = rgb.mean(axis=2)
-        warm = (rgb[..., 0] - rgb[..., 2]) / np.maximum(lightness, 1)
-        floor = (warm > 0.06) & (lightness > 170)
-        rows = np.arange(h)[:, None]
-        fade = np.clip((bottom - rows) / max(1, bottom - start), 0, 1)
-        alpha = np.where(floor & (rows >= start), alpha * fade, alpha)
-    alpha = alpha.astype(np.uint8)
+    image = _defringe(image, figure, paper)
+    alpha = cv2.GaussianBlur(figure, (3, 3), 0)
     rgba = cv2.cvtColor(image, cv2.COLOR_BGR2RGBA)
     rgba[..., 3] = alpha
     cut = Image.fromarray(rgba)

@@ -32,3 +32,28 @@ def test_empty_portrait_keeps_the_card(tmp_path):
     portrait(tmp_path / "character.png", draw_figure=False)
     report = make_cutout(tmp_path / "character.png", tmp_path / "cut.png")
     assert not report["ok"] and not (tmp_path / "cut.png").exists()
+
+
+def test_cream_animal_on_cream_paper_keeps_its_body_and_loses_its_floor_shadow(tmp_path):
+    """The Fry case: fur the same colour as the paper inside a soft outline, above a floor shadow."""
+    paper = (253, 246, 228)
+    image = Image.new("RGB", (400, 400), paper)
+    shadow = Image.new("L", (400, 400), 0)
+    ImageDraw.Draw(shadow).ellipse((90, 300, 310, 350), fill=255)
+    image.paste(Image.new("RGB", (400, 400), (236, 226, 204)), (0, 0), shadow.filter(ImageFilter.GaussianBlur(14)))
+    # Body = paper colour with the faint grain every clay/fur render has (a leg gap would be flat).
+    body = Image.new("L", (400, 400), 0)
+    ImageDraw.Draw(body).ellipse((140, 70, 260, 325), fill=255)
+    grain = Image.blend(Image.new("RGB", (400, 400), paper), Image.effect_noise((400, 400), 40).convert("RGB"), 0.08)
+    image.paste(grain, (0, 0), body)
+    ImageDraw.Draw(image).ellipse((140, 70, 260, 325), outline=(214, 196, 162), width=3)
+    image.save(tmp_path / "character.png")
+    report = make_cutout(tmp_path / "character.png", tmp_path / "cut.png")
+    assert report["ok"], report
+    with Image.open(tmp_path / "cut.png") as cut:
+        alpha = cut.getchannel("A")
+        box = alpha.point(lambda v: 255 if v > 20 else 0).getbbox()
+        middle = ((box[0] + box[2]) // 2, (box[1] + box[3]) // 2)
+        assert alpha.getpixel(middle) == 255  # No hole where the fur matches the paper.
+        width = box[2] - box[0]
+        assert width < 0.62 * (box[3] - box[1])  # The wide floor shadow is gone, the figure is slim.
