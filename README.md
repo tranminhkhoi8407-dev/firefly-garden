@@ -33,7 +33,7 @@ The results page for the three sample photos is [samples/live/index.html](sample
 | Output (per photo, `outputs/live/<photo-id>/`) | What it is |
 |---|---|
 | `scan.json` | Species and main color (or `unknown`), with the model's reason |
-| `character-painted.png`, `character.png`, `sprites.png`, `character.gif`, `poses/` | Photo-faithful 2.5D painting, the 3D clay character made from it, a four-pose sheet drawn for four story pages, its GIF, and the poses cut out for the reader (`pose-frames.json` says which panels were used; an adult can turn a frame off in Settings → grown-ups, saved in `pose-review.json`) |
+| `character-painted.png`, `character.png`, `sprites.png`, `character.gif`, `poses/` | Photo-faithful 2.5D painting, the 3D clay character made from it, a four-pose sheet drawn for four story pages, its GIF, and the poses cut out for the reader (`pose-frames.json` says which panels were used; an adult can turn a frame off in Settings → Explore & setup, saved in `pose-review.json`) |
 | `stories/{en,fr-FR,es-ES,vi}.json` | Eight pages each; segments mark narration vs. character lines |
 | `quality/`, `back-translation/` | Every draft, review and repair round; back-translation differences |
 | `audio/<language>/page-NN.mp3` or `.wav`, `audio-manifest.json` | One file per page and language, linked to its text, duration and measured word timings |
@@ -63,7 +63,7 @@ python scripts/verify_samples.py                          # check the packaged s
 
 ## Web app (optional)
 
-The same pipeline also powers a local picture-book app (Node.js + Express + React/Vite) with a bookshelf, reader and adult area. It is not needed for the pipeline above. To try every feature, open **Settings → grown-ups → Explore Firefly Garden**: a checklist of fourteen features, each with a “Try it” button that goes to the right place and a tick that appears once the feature has really been used (kept in the browser only).
+The same pipeline also powers a local picture-book app (Node.js + Express + React/Vite) with a bookshelf, reader and adult area. It is not needed for the pipeline above. To try every feature, open **Settings → Explore & setup → Explore Firefly Garden**: a checklist of fourteen features, each with a “Try it” button that goes to the right place and a tick that appears once the feature has really been used (kept in the browser only).
 
 ![Firefly Garden home page: the child types a name, picks an age and takes or chooses a photo of an animal friend](docs/screenshots/home-desktop.webp)
 
