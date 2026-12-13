@@ -1,16 +1,28 @@
-# Demo guide - under five minutes
+# Demo: the results page
 
-The brief accepts a video of up to five minutes **or a page that shows the results**. This project's results page is the local web app (and each book's standalone `viewer.html`). Say clearly whether a book is a live AI run or an authored demo book (demo books are labeled).
+The brief accepts "a demo video (up to 5 minutes) or a results page". This project submits a **results page**, not a video:
 
-Start the app before recording (`npm run dev`, then http://localhost:3000) so the demo does not wait on generation.
+**[samples/live/index.html](../samples/live/index.html)**
 
-| Time | Show | Explain |
+It is one static page for the brief's three sample photos (rabbit, cat and dog). It needs no server, no key and no install: open the file in Chrome, Edge or Firefox. If a browser blocks local audio, serve the repository root with `python -m http.server 8000` and open http://localhost:8000/samples/live/index.html.
+
+Everything on the page comes from the packaged files of each book. `python scripts/build_results_page.py` rebuilds the page from those files; nothing is typed in by hand. The three books are live AI outputs made through the ShopAIKey gateway and finished by resuming, not authored demo books.
+
+## What the page shows
+
+| On the page | Deliverable / part | Read from |
 |---|---|---|
-| 0:00-0:40 | Terminal: `python -m firefly run data/photos/rabbit-white.jpg data/photos/cat-orange.jpg data/photos/dog-brown.jpg` (or its saved `events.jsonl`) | One command, one folder per photo, every step and API/TTS call logged; a failing photo does not stop the others |
-| 0:40-1:20 | A live book from `samples/live` in the bookshelf: page 1 shows photo → 2.5D painting → 3D friend | Part A scan result, Part B portrait and its identity check, pose sheet |
-| 1:20-2:20 | Press listen: narration, highlighted words, the two friends talking in turn, auto page turn | Part E: fixed toy voice, second voice for the supporting character, measured word timings |
-| 2:20-3:00 | Switch VI / EN / FR / ES on the same page | Part D: same pages, names and slogans in each language |
-| 3:00-3:50 | Adult inspector: scan, prompts, review findings, repair versions, back-translation, audio manifest | Parts C and D self-correction; nothing is hidden when a review is left unresolved |
-| 3:50-4:40 | Stop a run and start it again (`resume_hit` in `events.jsonl`); the architecture PDF; `docs/RESULTS.md` numbers | Part F resume and config swap; Part G report with real numbers and known gaps |
+| Species, main color, confidence and the model's reason for each photo | Species and color (Part A) | `scan.json` |
+| Input photo → photo-faithful 2.5D painting → 3D clay character, and the four-pose sheet | Character image (Part B, animation bonus) | `input.jpg`, `character-painted.png`, `character.png`, `sprites.png` |
+| Main and supporting character, areas, English words per page | Story rules (Part C) | `stories/en.json`, `world.used.json` |
+| The full story in English, Vietnamese, French and Spanish, one section per language, with speakers marked | Story in 4 languages (Parts C, D) | `stories/*.json` |
+| A player under every page in every language, with its length and number of timed words | Audio for each page, EN and VI required (Part E) | `audio-manifest.json`, `audio/<language>/page-NN.mp3` |
+| Flags left for a human (for example a French review finding) | Self-check results (Parts C, D) | `result.json` |
+| Part A scan on the ten labeled test photos | Scan results (Part A, Part G) | `docs/evidence/scan/metrics.json` |
+| Links to the architecture PDF, the results report and the log of one full run | Part G and the other deliverables | `docs/` |
 
-Pronunciation checklist for a live book: character and area names in every language, French spacing before ! ? : ;, Spanish ¡ ¿, Vietnamese tones; the narrator voice stays fixed and the supporting character's lines use the other voice. Every page has a non-empty clip with a sensible duration.
+Each book also links to its own `viewer.html` (page-by-page reading with word highlighting), its step log `events.jsonl` and its review rounds in `quality/`.
+
+## Optional: the interactive app
+
+The local web app (`npm run dev`, then http://localhost:3000; see the README) shows the same kind of book with a camera or photo upload, the bookshelf, the reader and the adult inspector. Generating a new book there makes paid API calls. The books marked "demo" in the app are authored demo books, kept apart from the live samples.
