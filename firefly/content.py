@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import itertools
 import re
 import shutil
 import uuid
@@ -10,7 +11,11 @@ from .config import character
 from .models import BackTranslation, Issue, Outline, Page, Review, Scan, Story, StoryReview
 from .providers import TextProvider, prompt
 from .storage import write_json
-from .validation import validate_evidence, validate_story
+from .validation import validate_evidence, validate_story, words
+
+MAX_EN_WORDS = 40  # the brief's hard limit per page (validation.py enforces it)
+PAGE_TARGET_WORDS = 28  # what a page rewrite aims for, well under the limit
+PAGE_SHORTEN_TRIES = 3  # code-checked rewrites of one page inside one repair round
 
 
 def scan_photo(path: Path, provider: TextProvider, world: dict, threshold: float) -> Scan:
@@ -76,7 +81,9 @@ def checked_story(
     # the English source, not the erroneous first translation.
     expected = source or story
     identity = (story.language, expected.main_id, expected.supporting_id, expected.species, expected.color)
-    for round_no in range(max_repairs + 1):
+    last_round = max_repairs
+    shortening_round = False
+    for round_no in itertools.count():
         write_json(folder / f"version-{round_no}.json", story.model_dump())
 
         # Enforce only the exact configured name form, without deleting or inventing story events.
@@ -190,10 +197,18 @@ def checked_story(
                     "version": f"normalized-{round_no}.json",
                     "raw_version": f"version-{round_no}.json",
                     "review": f"review-{round_no}.json",
+                    "extra_shortening_round": shortening_round,
                 },
             )
             return story
-        if round_no == max_repairs:
+        word_only = story.language == "en" and bool(issues) and all(i.code == "word_limit" for i in issues)
+        if round_no == last_round and word_only and not shortening_round:
+            # Everything else already passed (critic included); only page length is left. Give the
+            # flagged pages one more code-checked shortening, then recheck the whole story once more.
+            # The 40-word rule itself is unchanged: the story still fails if a page stays too long.
+            shortening_round = True
+            last_round += 1
+        if round_no == last_round:
             # Structural rules (pages, slogans, names, banned words) and any safety finding are hard
             # failures. Remaining semantic critic findings keep a readable, honestly flagged draft.
             hard = deterministic or any(i.group == "safety" for i in issues)
@@ -209,39 +224,23 @@ def checked_story(
                     "review": f"review-{round_no}.json",
                     "issues": [i.model_dump() for i in issues],
                     "review_passed": review.passed,
+                    "extra_shortening_round": shortening_round,
                 },
             )
             if keep:
                 return story
             raise ValueError(
-                f"{story.language} quality checks failed after {max_repairs} repair rounds; see {folder.name}/result.json"
+                f"{story.language} quality checks failed after {round_no} repair rounds; see {folder.name}/result.json"
             )
         serialized = [i.model_dump() for i in issues] or [
             {"code": "critic_rejected", "detail": review.notes, "page": 0}
         ]
-        if story.language == "en" and issues and all(i.code == "word_limit" for i in issues):
+        if word_only:
             # Rewriting the full eight-page object often repeats an overlong page.
-            # Repair only the flagged page with a small context, then recheck the full story.
+            # Repair only the flagged pages with a small context, then recheck the full story.
+            cast = [character(expected.main_id, world), character(expected.supporting_id, world)]
             for number in sorted({i.page for i in issues}):
-                original = story.pages[number - 1]
-                replacement = provider.generate(
-                    prompt(
-                        "repair_page",
-                        page=original.model_dump(),
-                        characters=[
-                            character(expected.main_id, world),
-                            character(expected.supporting_id, world),
-                        ],
-                    ),
-                    Page,
-                    f"repair_en_{round_no + 1}_page_{number}",
-                )
-                # Keep the outline/illustration/speaker contract; accept only the revised prose.
-                if [(s.id, s.speaker) for s in replacement.segments] != [
-                    (s.id, s.speaker) for s in original.segments
-                ]:
-                    raise ValueError("Page repair changed segment IDs or speakers")
-                original.segments = replacement.segments
+                shorten_page(story.pages[number - 1], cast, provider, folder, f"repair_en_{round_no + 1}_page_{number}")
             continue
         instruction = prompt("repair", issues=serialized, world=world, story=story.model_dump())
         if source:
@@ -258,6 +257,57 @@ def checked_story(
             continue
         story = repaired
     raise AssertionError("unreachable")
+
+
+def shorten_page(page: Page, cast: list[dict], provider: TextProvider, folder: Path, step: str) -> None:
+    """Rewrite one overlong English page, telling the model exactly how many words to cut.
+
+    Words are counted by code after every rewrite. A rewrite that is still over the limit is sent back
+    with its own count, up to PAGE_SHORTEN_TRIES times. Only segment text may change: the segment IDs and
+    speakers (and so the outline, pictures and voices) stay as they are. The shortest rewrite is kept,
+    and the full story is then checked again by the caller, critic included.
+    """
+    original_count = len(words(page.text))
+    best, best_count, tries = None, original_count, []
+    for attempt in range(PAGE_SHORTEN_TRIES):
+        current = best or page
+        count = len(words(current.text))
+        feedback = (
+            ""
+            if attempt == 0
+            else f"Your last rewrite still had {tries[-1]['words']} words, over the hard maximum of "
+            f"{MAX_EN_WORDS}. Cut harder this time: drop a whole descriptive clause, not single words."
+        )
+        replacement = provider.generate(
+            prompt(
+                "repair_page",
+                page=current.model_dump(),
+                characters=cast,
+                words=str(count),
+                cut=str(max(count - PAGE_TARGET_WORDS, 1)),
+                target=str(PAGE_TARGET_WORDS),
+                maximum=str(MAX_EN_WORDS),
+                feedback=feedback,
+            ),
+            Page,
+            step if attempt == 0 else f"{step}_try_{attempt + 1}",
+        )
+        # Keep the outline/illustration/speaker contract; accept only the revised prose.
+        if [(s.id, s.speaker) for s in replacement.segments] != [(s.id, s.speaker) for s in page.segments]:
+            raise ValueError("Page repair changed segment IDs or speakers")
+        new_count = len(words(" ".join(s.text for s in replacement.segments)))
+        tries.append({"attempt": attempt + 1, "words": new_count})
+        if new_count < best_count:
+            best = page.model_copy(update={"segments": replacement.segments}, deep=True)
+            best_count = new_count
+        if best_count <= MAX_EN_WORDS:
+            break
+    write_json(
+        folder / f"{step}.json",
+        {"page": page.number, "words_before": original_count, "tries": tries, "words_kept": best_count},
+    )
+    if best is not None:
+        page.segments = best.segments
 
 
 def dedupe_slogans(story: Story, world: dict, cast_ids: list[str]) -> None:

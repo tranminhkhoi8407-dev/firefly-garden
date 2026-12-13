@@ -207,3 +207,76 @@ def test_french_spaced_punctuation_does_not_lower_word_coverage():
     measured = [{"word": "On", "start": 0.1, "end": 0.3}, {"word": "essaie", "start": 0.3, "end": 0.8}]
     mapped, coverage = map_measured_words(spoken, measured)
     assert coverage == 1 and [m["word"] for m in mapped] == ["On", "essaie"]
+
+
+def _long_page_stub(expected, long_page, short_after: int):
+    """Critic always passes; page rewrites stay too long until the given rewrite number."""
+    from firefly.models import Page
+
+    class Stub:
+        steps: list[str] = []
+        instructions: list[str] = []
+
+        def generate(self, instruction, kind, step):
+            if kind is Review:
+                self.steps.append(step)
+                return Review(passed=True, issues=[], notes="TEST ONLY")
+            assert kind is Page
+            self.steps.append(step)
+            self.instructions.append(instruction)
+            n = sum(1 for s in self.steps if "_page_" in s)
+            return (expected if short_after and n >= short_after else long_page).model_copy(deep=True)
+
+    return Stub()
+
+
+def _story_with_long_page_3():
+    w = world()
+    story = fixture_story("mimi", "white", "en", w)
+    expected = story.model_copy(deep=True)
+    story.pages[2].segments[0].text += " extra" * 27  # 46 words, like the rabbit page in the full run
+    return w, story, expected
+
+
+def test_overlong_page_is_retried_with_its_word_count(tmp_path):
+    import json
+
+    w, story, expected = _story_with_long_page_3()
+    still_long = story.pages[2].model_copy(deep=True)
+    stub = _long_page_stub(expected.pages[2], still_long, short_after=2)
+    result = checked_story(story, w, stub, tmp_path, 2)
+    assert result == expected
+    page_steps = [s for s in stub.steps if "_page_" in s]
+    assert page_steps == ["repair_en_1_page_3", "repair_en_1_page_3_try_2"]
+    count = len(still_long.text.split())
+    assert f"has {count} words" in stub.instructions[0] and f"Cut at least {count - 28} words" in stub.instructions[0]
+    assert f"still had {count} words" in stub.instructions[1]
+    log = json.loads((tmp_path / "repair_en_1_page_3.json").read_text(encoding="utf-8"))
+    assert log["words_before"] == count and log["words_kept"] <= 40 and len(log["tries"]) == 2
+    assert json.loads((tmp_path / "result.json").read_text(encoding="utf-8"))["repairs"] == 1
+
+
+def test_one_extra_shortening_round_when_only_length_is_left(tmp_path):
+    import json
+
+    w, story, expected = _story_with_long_page_3()
+    stub = _long_page_stub(expected.pages[2], story.pages[2], short_after=1)
+    result = checked_story(story, w, stub, tmp_path, 0)  # no ordinary repair round left
+    assert result == expected
+    record = json.loads((tmp_path / "result.json").read_text(encoding="utf-8"))
+    assert record["passed"] and record["repairs"] == 1 and record["extra_shortening_round"]
+
+
+def test_page_that_stays_too_long_still_stops_the_book(tmp_path):
+    import json
+
+    import pytest
+
+    w, story, _ = _story_with_long_page_3()
+    stub = _long_page_stub(story.pages[2], story.pages[2], short_after=0)
+    with pytest.raises(ValueError, match="failed after 2 repair rounds"):
+        checked_story(story, w, stub, tmp_path, 1)
+    record = json.loads((tmp_path / "result.json").read_text(encoding="utf-8"))
+    assert not record["passed"] and record["extra_shortening_round"]
+    assert [i["code"] for i in record["issues"]] == ["word_limit"]
+    assert sum("_page_" in s for s in stub.steps) == 6  # two rounds x three code-checked rewrites
