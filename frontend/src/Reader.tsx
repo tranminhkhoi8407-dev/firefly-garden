@@ -24,6 +24,7 @@ import { FRIENDS, save, stored } from "./shared";
 import { soundscape } from "./soundscape";
 import StoryScene from "./StoryScene";
 import VocabularyGarden from "./VocabularyGarden";
+import { markFeature } from "./discovery";
 import { storybookCopy } from "./storybookCopy";
 import type {
   Book,
@@ -592,6 +593,7 @@ export default function Reader({
     if (blocked.current) return;
     setGuide(false);
     save("firefly-listened", true);
+    markFeature("listen");
     if ((playing || loading) && !force) {
       stop();
       return;
@@ -756,12 +758,16 @@ export default function Reader({
               liveSubtitleSegment?.speaker || activeSeg?.speaker,
             )}
             theaterMode={theaterMode}
-            onToggleTheater={() => setTheaterMode((v) => !v)}
+            onToggleTheater={() => {
+              if (!theaterMode) markFeature("theater");
+              setTheaterMode((v) => !v);
+            }}
             selectedHotspotId={activeHotspot?.id || null}
             onAwardSpark={onAwardSpark}
-            onSelectHotspot={(spot) =>
-              setActiveHotspot((prev) => (prev?.id === spot.id ? null : spot))
-            }
+            onSelectHotspot={(spot) => {
+              markFeature("explore");
+              setActiveHotspot((prev) => (prev?.id === spot.id ? null : spot));
+            }}
             name={charDisplayName}
           />
           {activeHotspot && (
@@ -1091,7 +1097,10 @@ export default function Reader({
             type="button"
             className={"reader-chip " + (learnTab === "vocab" ? "active" : "")}
             aria-expanded={learnTab === "vocab"}
-            onClick={() => setLearnTab((t) => (t === "vocab" ? null : "vocab"))}
+            onClick={() => {
+              markFeature("vocab");
+              setLearnTab((t) => (t === "vocab" ? null : "vocab"));
+            }}
           >
             <BookOpen size={16} />
             {ui.readerVocabLabel}
@@ -1103,9 +1112,10 @@ export default function Reader({
                 "reader-chip " + (learnTab === "reflect" ? "active" : "")
               }
               aria-expanded={learnTab === "reflect"}
-              onClick={() =>
-                setLearnTab((t) => (t === "reflect" ? null : "reflect"))
-              }
+              onClick={() => {
+                markFeature("reflect");
+                setLearnTab((t) => (t === "reflect" ? null : "reflect"));
+              }}
             >
               <Lightbulb size={16} />
               {ui.readerReflectLabel}

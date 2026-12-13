@@ -3804,3 +3804,91 @@ body {
 .pose-review-grid .button[aria-pressed="false"] {
   color: var(--muted, #667);
 }
+
+/* Grown-ups: "Explore Firefly Garden" checklist */
+.settings-adults .discovery {
+  grid-column: 1 / -1;
+}
+.discovery-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.discovery-head h3 {
+  margin: 0;
+}
+.discovery-count {
+  font-weight: 800;
+}
+.discovery-bar {
+  height: 8px;
+  margin: 10px 0 4px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: var(--line);
+}
+.discovery-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #e2a42b;
+  transition: width 0.3s ease;
+}
+.discovery-group {
+  margin: 14px 0 6px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.discovery-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.discovery-list li {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.discovery-list li > div {
+  display: grid;
+  gap: 2px;
+}
+.discovery-list small {
+  font-size: 13px;
+  line-height: 1.35;
+  opacity: 0.8;
+}
+.discovery-mark {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+}
+.discovery-list li.is-done .discovery-mark {
+  border-color: #3f8f5a;
+  background: #3f8f5a;
+  color: #fff;
+}
+.discovery-list .button {
+  min-height: 44px;
+  margin: 0;
+  white-space: nowrap;
+}
+@media (max-width: 520px) {
+  .discovery-list {
+    grid-template-columns: 1fr;
+  }
+}

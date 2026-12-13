@@ -40,6 +40,8 @@ import {
 import { soundscape } from "./soundscape";
 import PhotoJourney from "./PhotoJourney";
 import PoseReview from "./PoseReview";
+import DiscoveryChecklist from "./DiscoveryChecklist";
+import { type FeatureId, markFeature } from "./discovery";
 import type {
   Book,
   ChildProfile,
@@ -151,6 +153,7 @@ export default function App() {
       if (ids.includes(id)) return ids;
       const next = [...ids, id];
       save("firefly-personal-books-v1", next);
+      markFeature("create");
       return next;
     });
   }, []);
@@ -271,6 +274,7 @@ export default function App() {
   }
 
   function toggleBedtime() {
+    if (!bedtime) markFeature("bedtime");
     setBedtime((b) => !b);
   }
 
@@ -292,6 +296,7 @@ export default function App() {
   }
 
   function toggleFavorite(bookId: string) {
+    markFeature("shelf");
     setFavorites((prev) => {
       const next = prev.includes(bookId)
         ? prev.filter((id) => id !== bookId)
@@ -534,6 +539,7 @@ export default function App() {
   }
 
   function chooseFriend(id: string) {
+    markFeature("friends");
     setChosenFriend(id);
     if (!health) {
       refreshWithRecovery();
@@ -585,6 +591,7 @@ export default function App() {
 
   function finishBook() {
     if (!book) return;
+    markFeature("finish");
     const next = [...new Set([...flowers, book.id])];
     setFlowers(next);
     save("firefly-flowers", next);
@@ -643,6 +650,27 @@ export default function App() {
   }
 
   const lastBookId = stored<string>("firefly-last-book-v1", "");
+
+  // "Try it" in the grown-ups' checklist: go to the place where the feature is used.
+  function tryFeature(id: FeatureId) {
+    if (id === "poses") {
+      document.getElementById("pose-review-title")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    setAdult(false);
+    if (id === "create") return showPhotoEntry();
+    if (id === "friends") return friends();
+    if (id === "shelf") return showShelf();
+    if (id === "language") return setLanguages(true);
+    if (id === "bedtime") {
+      if (!bedtime) toggleBedtime();
+      return;
+    }
+    if (book && view === "reader") return;
+    const target = (lastBookId && library.some((b) => b.id === lastBookId) ? lastBookId : "") || library[0]?.id;
+    if (target) void openBook(target);
+    else showShelf();
+  }
   // Reading history also recovers personal books saved before the shelf split.
   const localBooks = new Set([...personalBookIds, ...Object.keys(readingProgress), ...favorites, ...flowers, lastBookId]);
   const completionLanguage = LANGUAGES.find(([code]) => code === locale && book?.stories[code])?.[0]
@@ -754,6 +782,7 @@ export default function App() {
                       lang={id}
                       onClick={() => {
                         setLocale(id);
+                        if (id !== locale) markFeature("language");
                         setLanguages(false);
                       }}
                     >
@@ -1116,7 +1145,10 @@ export default function App() {
                 {ui.adultLanguageLabel}
                 <select
                   value={locale}
-                  onChange={(e) => setLocale(e.target.value)}
+                  onChange={(e) => {
+                    setLocale(e.target.value);
+                    if (e.target.value !== locale) markFeature("language");
+                  }}
                 >
                   {LANGUAGES.map(([id, label]) => (
                     <option key={id} value={id}>
@@ -1200,6 +1232,7 @@ export default function App() {
             </div>
           ) : (
             <div className="adult-grid settings-adults">
+              <DiscoveryChecklist locale={locale} onTry={tryFeature} />
               <div>
                 <button className="button light" onClick={() => { setAdult(false); setIntro(0); }}>
                   {ui.introModalTitle}
@@ -1362,7 +1395,7 @@ export default function App() {
           </div>
           <div className="completion-vocabulary">
             <button type="button" className="reader-chip" aria-expanded={completionVocabulary}
-              onClick={() => setCompletionVocabulary((open) => !open)}>
+              onClick={() => { markFeature("vocab"); setCompletionVocabulary((open) => !open); }}>
               <BookOpen size={17} /> {ui.readerVocabLabel}
             </button>
             {!completionVocabulary && completionTerms.length > 0 && (

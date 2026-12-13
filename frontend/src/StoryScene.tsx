@@ -9,6 +9,7 @@ import {
   resolveSceneMode,
   type HotspotDef,
 } from "./scenes";
+import { markFeature } from "./discovery";
 import { friendMeta } from "./shared";
 import { soundscape } from "./soundscape";
 import type { Book, Page, PerformanceSegment } from "./types";
@@ -431,6 +432,7 @@ export default function StoryScene({
       : `${activeFriendId}-${mainSpriteVariant}`;
 
   function triggerDialogue(starter: "main" | "pip") {
+    markFeature("talk");
     clearInteractionTimers();
     soundscape.playFriendMotif(
       starter === "main"
