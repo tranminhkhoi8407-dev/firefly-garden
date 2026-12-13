@@ -1,4 +1,5 @@
 import { spawn, type ChildProcess } from "node:child_process";
+import { capitalizeName } from "./frontend/src/names.js";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -351,7 +352,7 @@ export function registerJourneys(app: Express, options: Options) {
       const job: Journey = {
         id,
         photo_id: photo.id,
-        child: { name: child.name.trim(), age: child.age },
+        child: { name: capitalizeName(child.name), age: child.age },
         created_at: new Date().toISOString(),
         action: "prepare",
         status: "queued",
@@ -416,10 +417,16 @@ export function registerJourneys(app: Express, options: Options) {
       return;
     }
     const job = read<Journey>(metadata(id));
-    const name =
+    const typed =
       typeof req.body?.character_name === "string"
-        ? req.body.character_name.trim().normalize("NFC").replace(/\s+/g, " ")
+        ? capitalizeName(req.body.character_name)
         : "";
+    // A retry that sends the book's existing name (in any capitalization) keeps it exactly,
+    // so the story checkpoint stays valid and is not paid for again.
+    const name =
+      job.character_name && capitalizeName(job.character_name) === typed
+        ? job.character_name
+        : typed;
     if (current.status === "awaiting_name" || job.action === "finish") {
       if (!/^[\p{L}][\p{L}\p{M} '\-’]{0,27}$/u.test(name)) {
         res.status(422).json({

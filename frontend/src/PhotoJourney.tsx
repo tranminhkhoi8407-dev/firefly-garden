@@ -14,6 +14,7 @@ import {
   X,
 } from "lucide-react";
 import { journeyCopy } from "./journeyCopy";
+import { capitalizeName } from "./names";
 import { explainProblem, problemWords, type JourneyProblem } from "./journeyProblems";
 import { LANGUAGES, Modal, save, stored } from "./shared";
 import type { ChildProfile, Photo } from "./types";
@@ -341,7 +342,7 @@ export default function PhotoJourney(p: Props) {
     setBusy(true);
     setError("");
     const profile: ChildProfile = {
-      name: name.trim(),
+      name: capitalizeName(name),
       age,
       completedWelcome: true,
     };
@@ -401,7 +402,11 @@ export default function PhotoJourney(p: Props) {
     try {
       setJourney(
         await request<Journey>(`/api/journeys/${journey.id}/continue`, {
-          character_name: animalName.trim() || journey.character_name,
+          // Capitalize only a new name: a retry keeps the book's name, so its story checkpoint stays valid.
+          character_name:
+            journey.status === "awaiting_name"
+              ? capitalizeName(animalName)
+              : animalName.trim() || journey.character_name,
           reader_language: p.locale,
           topic_id:
             journey.topic_id && journey.character_name
