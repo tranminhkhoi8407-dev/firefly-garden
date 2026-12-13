@@ -4,6 +4,7 @@ import base64
 import json
 import os
 import subprocess
+import threading
 import time
 import wave
 from pathlib import Path
@@ -436,7 +437,11 @@ class VoiceProvider(HTTPProvider):
             return bytes(audio), words
 
         last_error = ""
-        for attempt in range(self.config["max_retries"]):
+        # The free service refuses bursts for a minute or two: wait longer each time instead of failing the book.
+        waits = list(self.config.get("edge_retry_seconds") or [])
+        attempts = len(waits) + 1 if waits else self.config["max_retries"]
+        waits = waits or [min(8, 2**i) for i in range(attempts)]
+        for attempt in range(attempts):
             try:
                 with self.log.span("tts_api", attempt=attempt + 1, provider="edge_tts", voice=voice,
                                    language=language, characters=len(text)):
@@ -448,9 +453,9 @@ class VoiceProvider(HTTPProvider):
             except Exception as exc:  # Network drops, service refusals and silence are all retried.
                 last_error = f"{type(exc).__name__}: {str(exc)[:200]}"
                 self.log.event("tts_api", "retry", attempt=attempt + 1, outcome="free_provider", error=last_error)
-                if attempt + 1 == self.config["max_retries"]:
+                if attempt + 1 == attempts:
                     raise ProviderError(f"tts_api: edge voice failed after {attempt + 1} attempts ({last_error})") from None
-                time.sleep(min(8, 2**attempt))
+                time.sleep(waits[min(attempt, len(waits) - 1)])
                 continue
             write_wav(destination, raw)
             return {"provider": "edge_tts", "model": "edge-neural", "voice": voice, "rate": rate,
@@ -562,6 +567,15 @@ class Aligner:
         ]
 
 
+_SEGMENT_LOCKS: dict[str, threading.Lock] = {}
+_SEGMENT_GUARD = threading.Lock()
+
+
+def segment_lock(key: str) -> threading.Lock:
+    with _SEGMENT_GUARD:
+        return _SEGMENT_LOCKS.setdefault(key, threading.Lock())
+
+
 def build_audio(
     stories: dict[str, Story],
     world: dict,
@@ -585,37 +599,36 @@ def build_audio(
     if fallback_model := alignment_config.get("fallback_model"):
         page_aligners.append(Aligner({**alignment_config, "model": fallback_model}))
     native_cast = voice_cfg["provider"] in OPENAI_VOICE_PROVIDERS and config["bonuses"]["character_voices"]
-    for language in config["audio_languages"]:
-        story = stories[language]
-        for page in story.pages:
-            chunks, timings, spoken_parts, voices, similarities = [], [], [], [], []
-            offset, index_offset = 0.0, 0
-            segment_windows = {}
-            for segment in page.segments:
-                spoken = prepare(segment.text, language, world)
-                voice = (
-                    voice_cfg["supporting_voices"][language]
-                    if config["bonuses"]["character_voices"] and segment.speaker == story.supporting_id
-                    else voice_cfg["voices"][language]
-                )
-                delivery = ""
-                if native_cast and companion and segment.speaker in {story.main_id, "narrator"}:
-                    profile = cast()["profiles"][story.main_id]
-                    voice, delivery = profile["openai_voice"], profile["delivery"]
-                voices.append(voice)
-                cache_key = digest(
-                    {
-                        "spoken": spoken.text,
-                        "language": language,
-                        "voice": voice,
-                        "delivery": delivery,
-                        "config": voice_cfg,
-                        "prompt": prompt("voice", language=language),
-                        "pronunciation_version": world["version"],
-                    }
-                )
-                cached = cache / (cache_key + ".wav")
-                metadata_file = cache / (cache_key + ".json")
+    def make_page(language, story, page) -> AudioPage:
+        chunks, timings, spoken_parts, voices, similarities = [], [], [], [], []
+        offset, index_offset = 0.0, 0
+        segment_windows = {}
+        for segment in page.segments:
+            spoken = prepare(segment.text, language, world)
+            voice = (
+                voice_cfg["supporting_voices"][language]
+                if config["bonuses"]["character_voices"] and segment.speaker == story.supporting_id
+                else voice_cfg["voices"][language]
+            )
+            delivery = ""
+            if native_cast and companion and segment.speaker in {story.main_id, "narrator"}:
+                profile = cast()["profiles"][story.main_id]
+                voice, delivery = profile["openai_voice"], profile["delivery"]
+            voices.append(voice)
+            cache_key = digest(
+                {
+                    "spoken": spoken.text,
+                    "language": language,
+                    "voice": voice,
+                    "delivery": delivery,
+                    "config": voice_cfg,
+                    "prompt": prompt("voice", language=language),
+                    "pronunciation_version": world["version"],
+                }
+            )
+            cached = cache / (cache_key + ".wav")
+            metadata_file = cache / (cache_key + ".json")
+            with segment_lock(cache_key):  # A line repeated on two pages is synthesized once.
                 if (
                     not cached.exists()
                     or not metadata_file.exists()
@@ -631,104 +644,119 @@ def build_audio(
                     voice_provider.log.event(
                         "tts_cache", "hit", language=language, page=page.number, segment=segment.id
                     )
-                duration = wav_duration(cached)
-                count = len(spoken.tokens)
-                low, high = plausible_duration(count, voice_cfg)
-                if not low <= duration <= high:
-                    raise ValueError(
-                        f"Implausible speech duration {duration:.1f}s for {count} words "
-                        f"(expected {low:.1f}-{high:.1f}s): {language}, page {page.number}, segment {segment.id}"
-                    )
-                with wave.open(str(cached), "rb") as f:
-                    if f.getframerate() != 24000:
-                        raise ValueError("Expected 24kHz audio")
-                    frames = f.readframes(f.getnframes())
-                if pcm_rms(frames) < voice_cfg.get("min_rms", 20):
-                    raise ValueError(f"Silent speech file: {language}, page {page.number}, segment {segment.id}")
-                chunks.append(frames)
-                similarities.append(
-                    json.loads(metadata_file.read_text(encoding="utf-8")).get("transcript_similarity")
+            duration = wav_duration(cached)
+            count = len(spoken.tokens)
+            low, high = plausible_duration(count, voice_cfg)
+            if not low <= duration <= high:
+                raise ValueError(
+                    f"Implausible speech duration {duration:.1f}s for {count} words "
+                    f"(expected {low:.1f}-{high:.1f}s): {language}, page {page.number}, segment {segment.id}"
                 )
-                if config["bonuses"]["word_timing"]:
-                    alignment_file = cache / (cache_key + "-" + segment_alignment_key + "-alignment.json")
-                    try:
-                        if alignment_file.exists():
-                            measured = json.loads(alignment_file.read_text(encoding="utf-8"))
-                        else:
-                            measured = aligner.measure(cached, language, spoken.text)
-                            write_json(alignment_file, measured)
-                        mapped, coverage = map_measured_words(spoken, measured, offset, index_offset)
-                        timings.extend(mapped)
-                    except Exception:
-                        if config["alignment"]["required"]:
-                            raise
-                        coverage = 0.0
-                        voice_provider.log.event(
-                            "alignment", "unavailable", language=language, page=page.number
-                        )
-                    if config["alignment"]["required"] and coverage < 0.8:
-                        raise ValueError(
-                            f"Measured word alignment coverage {coverage:.0%} below 80% on {language} page {page.number}"
-                        )
-                    for index in range(index_offset, index_offset + len(spoken.display_words)):
-                        segment_windows[index] = (offset, offset + duration)
-                offset += duration
-                index_offset += len(spoken.display_words)
-                spoken_parts.append(spoken.text)
-            suffix = "-character" if companion else ""
-            destination = folder / f"audio/{language}/page-{page.number:02}{suffix}.wav"
-            write_wav(destination, b"".join(chunks))
-            duration = wav_duration(destination)
-            expected = {i for i, word in enumerate(page.text.split()) if any(char.isalnum() for char in word)}
-            timed = {row["index"]: row for row in timings if 0 <= row["start"] < row["end"] <= duration}
-            recovered = False
-            if config["bonuses"]["word_timing"] and expected - timed.keys():
-                # A short dialogue can confuse the decoder in isolation. Use the actual
-                # page waveform for context and keep existing segment-level intervals.
-                spoken_page = prepare(page.text, language, world)
-                for page_aligner in page_aligners:
-                    if not (expected - timed.keys()):
-                        break
-                    try:
-                        page_measured = page_aligner.measure(destination, language, spoken_page.text)
-                        page_words, _ = map_measured_words(spoken_page, page_measured)
-                    except Exception:
-                        voice_provider.log.event(
-                            "alignment", "page_unavailable", language=language, page=page.number
-                        )
-                        continue
-                    for row in page_words:
-                        index = row["index"]
-                        if index in timed or index not in expected:
-                            continue
-                        left, right = segment_windows[index]
-                        if left - 0.15 <= row["start"] < row["end"] <= min(right + 0.15, duration):
-                            timed[index] = row
-                            recovered = True
-            coverage = len(expected & timed.keys()) / max(1, len(expected))
-            timing_source = "unavailable"
-            if timed and alignment_config.get("provider") == "tts_events":
-                timing_source = "tts_word_boundary"
-            elif timed:
-                timing_source = "whisper_segment_and_page" if recovered else "whisper_measured"
-            out.pages.append(
-                AudioPage(
-                    page=page.number,
-                    language=language,
-                    text=page.text,
-                    spoken_text=" ".join(spoken_parts),
-                    file=destination.relative_to(folder).as_posix(),
-                    duration=duration,
-                    voices=voices,
-                    words=[WordTiming(**timed[i]) for i in sorted(timed)],
-                    timing_source=timing_source,
-                    alignment_coverage=coverage,
-                    transcript_similarity=min(
-                        (v for v in similarities if v is not None), default=None
-                    ),
-                    valid=True,
-                )
+            with wave.open(str(cached), "rb") as f:
+                if f.getframerate() != 24000:
+                    raise ValueError("Expected 24kHz audio")
+                frames = f.readframes(f.getnframes())
+            if pcm_rms(frames) < voice_cfg.get("min_rms", 20):
+                raise ValueError(f"Silent speech file: {language}, page {page.number}, segment {segment.id}")
+            chunks.append(frames)
+            similarities.append(
+                json.loads(metadata_file.read_text(encoding="utf-8")).get("transcript_similarity")
             )
+            if config["bonuses"]["word_timing"]:
+                alignment_file = cache / (cache_key + "-" + segment_alignment_key + "-alignment.json")
+                try:
+                    if alignment_file.exists():
+                        measured = json.loads(alignment_file.read_text(encoding="utf-8"))
+                    else:
+                        measured = aligner.measure(cached, language, spoken.text)
+                        write_json(alignment_file, measured)
+                    mapped, coverage = map_measured_words(spoken, measured, offset, index_offset)
+                    timings.extend(mapped)
+                except Exception:
+                    if config["alignment"]["required"]:
+                        raise
+                    coverage = 0.0
+                    voice_provider.log.event(
+                        "alignment", "unavailable", language=language, page=page.number
+                    )
+                if config["alignment"]["required"] and coverage < 0.8:
+                    raise ValueError(
+                        f"Measured word alignment coverage {coverage:.0%} below 80% on {language} page {page.number}"
+                    )
+                for index in range(index_offset, index_offset + len(spoken.display_words)):
+                    segment_windows[index] = (offset, offset + duration)
+            offset += duration
+            index_offset += len(spoken.display_words)
+            spoken_parts.append(spoken.text)
+        suffix = "-character" if companion else ""
+        destination = folder / f"audio/{language}/page-{page.number:02}{suffix}.wav"
+        write_wav(destination, b"".join(chunks))
+        duration = wav_duration(destination)
+        expected = {i for i, word in enumerate(page.text.split()) if any(char.isalnum() for char in word)}
+        timed = {row["index"]: row for row in timings if 0 <= row["start"] < row["end"] <= duration}
+        recovered = False
+        if config["bonuses"]["word_timing"] and expected - timed.keys():
+            # A short dialogue can confuse the decoder in isolation. Use the actual
+            # page waveform for context and keep existing segment-level intervals.
+            spoken_page = prepare(page.text, language, world)
+            for page_aligner in page_aligners:
+                if not (expected - timed.keys()):
+                    break
+                try:
+                    page_measured = page_aligner.measure(destination, language, spoken_page.text)
+                    page_words, _ = map_measured_words(spoken_page, page_measured)
+                except Exception:
+                    voice_provider.log.event(
+                        "alignment", "page_unavailable", language=language, page=page.number
+                    )
+                    continue
+                for row in page_words:
+                    index = row["index"]
+                    if index in timed or index not in expected:
+                        continue
+                    left, right = segment_windows[index]
+                    if left - 0.15 <= row["start"] < row["end"] <= min(right + 0.15, duration):
+                        timed[index] = row
+                        recovered = True
+        coverage = len(expected & timed.keys()) / max(1, len(expected))
+        timing_source = "unavailable"
+        if timed and alignment_config.get("provider") == "tts_events":
+            timing_source = "tts_word_boundary"
+        elif timed:
+            timing_source = "whisper_segment_and_page" if recovered else "whisper_measured"
+        return (
+            AudioPage(
+                page=page.number,
+                language=language,
+                text=page.text,
+                spoken_text=" ".join(spoken_parts),
+                file=destination.relative_to(folder).as_posix(),
+                duration=duration,
+                voices=voices,
+                words=[WordTiming(**timed[i]) for i in sorted(timed)],
+                timing_source=timing_source,
+                alignment_coverage=coverage,
+                transcript_similarity=min(
+                    (v for v in similarities if v is not None), default=None
+                ),
+                valid=True,
+            )
+        )
+
+    jobs = [(language, stories[language], page) for language in config["audio_languages"]
+            for page in stories[language].pages]
+    # Pages are independent: a few at a time cut a book's narration from minutes to about a minute.
+    # Whisper alignment stays sequential (one model in memory); measured engine timings are thread-safe.
+    workers = max(1, int(config.get("audio_concurrency", 1)))
+    if alignment_config.get("provider") not in {"tts_events", "none"} and config["bonuses"]["word_timing"]:
+        workers = 1
+    if workers == 1:
+        out.pages.extend(make_page(*job) for job in jobs)
+    else:
+        from concurrent.futures import ThreadPoolExecutor
+
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            out.pages.extend(pool.map(lambda job: make_page(*job), jobs))
     return out
 
 

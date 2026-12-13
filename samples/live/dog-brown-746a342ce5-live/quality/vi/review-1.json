@@ -1,17 +1,10 @@
 {
   "round": 1,
-  "passed": false,
+  "passed": true,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": false,
-    "issues": [
-      {
-        "code": "natural_p7s1_1",
-        "page": 7,
-        "detail": "Câu mở đầu hơi cụt và thiếu đối tượng cho động từ \"rủ\", không tự nhiên với trẻ nhỏ: \"Chó Bobo rủ mang Đường Nút đến Cây Đèn…\". Đề xuất sửa thành: \"Chó Bobo rủ Nhím Uma mang Đường Nút đến Cây Đèn…\" để câu đầy đủ và dễ hiểu.",
-        "group": "natural"
-      }
-    ],
+    "passed": true,
+    "issues": [],
     "notes": ""
   },
   "kind": "live_review"

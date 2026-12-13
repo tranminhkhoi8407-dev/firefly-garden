@@ -360,6 +360,31 @@ export default function App() {
     };
   }, [intro, sound, locale]);
 
+  // A partial book gains its other languages, voices and pose sheet while the child reads.
+  useEffect(() => {
+    if (!book || book.result.status !== "partial") return;
+    const id = book.id;
+    let stopped = false;
+    const timer = setInterval(async () => {
+      try {
+        const fresh = await api<Book>("/api/books/" + id, {}, locale);
+        if (stopped) return;
+        if (
+          fresh.result.status !== "partial" ||
+          Object.keys(fresh.stories).length !== Object.keys(book.stories).length
+        ) {
+          setBook((current) => (current && current.id === id ? fresh : current));
+        }
+      } catch {
+        // Keep reading; the next tick tries again.
+      }
+    }, 8000);
+    return () => {
+      stopped = true;
+      clearInterval(timer);
+    };
+  }, [book, locale]);
+
   async function openBook(id: string, allowed: () => boolean = () => true) {
     stopGuidance();
     opening.current?.abort();

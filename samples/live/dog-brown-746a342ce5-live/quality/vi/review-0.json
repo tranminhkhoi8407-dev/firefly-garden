@@ -6,16 +6,16 @@
     "passed": false,
     "issues": [
       {
-        "code": "motion_verb_precision",
-        "page": 4,
-        "detail": "Page 4: The buttons are on a stone and are pushed by wind, so “trôi về phía hoa” is less accurate and less concrete for children than “lăn”.\n- Translation: “vài nút áo trôi về phía hoa”\n- Fix: change to “vài nút áo lăn về phía hoa”.",
-        "group": "accurate"
+        "code": "natural_p5_tool_word",
+        "page": 5,
+        "detail": "The noun \"xúc\" in \"những chiếc xúc nhẹ\" is unnatural for children; \"xúc\" is usually a verb, so the tool name is unclear.\nSmallest fix: replace with a concrete everyday object word, e.g. \"những chiếc muỗng lá nhẹ\" or \"những chiếc xẻng lá nhẹ\".",
+        "group": "natural"
       },
       {
-        "code": "abstract_vocab_simplify",
-        "page": 4,
-        "detail": "Page 4: “bộ sưu tập bị tán loạn” uses more abstract, Sino-Vietnamese words that are less child-friendly; simpler concrete wording fits better.\n- Source: “afraid her collection will scatter.”\n- Translation: “sợ bộ sưu tập bị tán loạn.”\n- Fix: change to a simpler phrase like “sợ đám nút áo bị văng tứ tung.”",
-        "group": "child-friendly"
+        "code": "faithful_p6_sharing_circle",
+        "page": 6,
+        "detail": "The idea of a \"sharing circle\" is reduced to just a tidy circle: source \"a tidy sharing circle on the stones\" vs translation \"một vòng tròn gọn gàng trên đá\". The sharing/doing this together is missing.\nSmallest fix: add a short sharing idea, e.g. \"một vòng tròn gọn gàng để cùng chia sẻ trên đá\" or \"một vòng tròn gọn gàng để cả hai cùng xem trên đá\".",
+        "group": "faithful"
       }
     ],
     "notes": ""

@@ -7,24 +7,26 @@
   "seed_supported": false,
   "reference": "input.jpg",
   "references": [
-    "input.jpg"
+    "input.jpg",
+    "nori-1.png"
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 965,
+    "prompt_tokens": 2609,
     "completion_tokens": 0,
-    "total_tokens": 2721,
-    "input_tokens": 965,
+    "total_tokens": 4365,
+    "input_tokens": 2609,
     "output_tokens": 1756,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 642,
+      "text_tokens": 1221,
       "audio_tokens": 0,
-      "image_tokens": 323
+      "image_tokens": 1388
     }
   },
-  "generation_key": "490d73ccd2ad48d640d03242fc3f012ea1832a45f7747f4f9243483ae23f5c25",
-  "repair_round": 0,
-  "sha256": "a752179aa6dd848525745853c1ad8eb5f1779e3136fc810aae996e9ac1c92ab3",
-  "art_version": "photo-faithful-2.5d-v2"
+  "style_reference": "nori-1.png",
+  "generation_key": "c68d565e51510291d012ad803f45e9df53a35ac7d559e43eba1acaae35b9175a",
+  "repair_round": 1,
+  "sha256": "339228f1e56a40e78146ed7c86ce68dacce2845e84e84f0e005f06c445eb5076",
+  "art_version": "photo-faithful-3d-clay-v4"
 }

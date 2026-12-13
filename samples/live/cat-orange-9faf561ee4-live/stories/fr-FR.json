@@ -1,8 +1,8 @@
 {
-  "title": "Chatte Nori et Souris Teo et la piste brillante d’indices",
+  "title": "Chatte Nori et Lapine Mimi suivent les indices scintillants",
   "language": "fr-FR",
   "main_id": "nori",
-  "supporting_id": "teo",
+  "supporting_id": "mimi",
   "species": "cat",
   "color": "orange",
   "pages": [
@@ -11,44 +11,40 @@
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "skill_used_by": [
-        "nori"
-      ],
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "Par un soir calme à la Porte des Feuilles, Chatte Nori regarde de petites lumières clignoter pendant que Souris Teo frotte son pendentif-gland sur son gilet, jusqu’à ce qu’il brille."
+          "text": "Chatte Nori, la chatte orange, est assise près de la Porte des Feuilles et regarde les scarabées briller. Lapine Mimi saute par le portail en bois. « Bonjour, Chatte Nori ! » dit-elle. « Bonjour, Lapine Mimi », ronronne Chatte Nori."
         }
       ],
-      "illustration_prompt": "Evening at Leaf Gate in a cozy garden, wide view. An orange cat, Cat Nori, with fluffy curved tail and triangular ears, watches tiny firefly-like lights between big leaves near a wooden gate. Nearby, Mouse Teo in a tiny cloth vest sits on a root, polishing a small acorn pendant on a string. Soft warm lighting, stylized 2.5D children’s picture-book art, matte surfaces, gentle shadows.",
-      "pose": "Nori sitting alert, Teo focused on pendant",
-      "expression": "curious, relaxed"
+      "illustration_prompt": "Medium scene at Leaf Gate: orange Cat Nori with a large fluffy tail sits alert by a wooden gate under big leaves, watching the garden. Rabbit Mimi with one folded ear and a tiny leaf-star badge hops in happily. Both smile and greet each other.",
+      "pose": "sitting alert",
+      "expression": "curious"
     },
     {
       "number": 2,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "skill_used_by": [
-        "nori"
-      ],
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Souris Teo accroche le pendentif-gland brillant à une petite branche, puis part jouer. Quand il a disparu, Chatte Nori retient son inquiétude et observe les feuilles pour trouver des indices."
+          "text": "Tout à coup, Lapine Mimi touche sa poitrine. « Mon petit badge feuille-étoile a disparu ! » s’exclame-t-elle. Chatte Nori fronce les sourcils. Elles décident de suivre les indices pour le retrouver."
         }
       ],
-      "illustration_prompt": "Close view at Leaf Gate. The shiny acorn pendant now hangs from a low twig. Mouse Teo runs back toward the twig with worried eyes and empty paws. Orange Cat Nori crouches nearby, nose close to the ground, studying leaves and soil carefully. Stylized 2.5D art, warm evening light.",
-      "pose": "Nori crouched examining ground, Teo reaching toward empty twig",
-      "expression": "surprised, concerned"
+      "illustration_prompt": "Medium scene at Leaf Gate: orange Cat Nori and Rabbit Mimi stand near the gate. Mimi touches her chest, surprised that her leaf-star badge is gone. Nori leans closer, thinking carefully, pointing to the garden path as they plan to search.",
+      "pose": "standing",
+      "expression": "worried"
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "They follow the glimmer and leaf trail to Brook Bridge to keep searching for the pendant there.",
+      "move_reason": "Lapine Mimi se souvient qu’elle avait le badge en sautant au Pont du Ruisseau, alors elles y vont pour le chercher.",
       "skill_used_by": [
         "nori"
       ],
@@ -56,12 +52,12 @@
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Chatte Nori remarque un léger scintillement et des feuilles traînées qui quittent la branche et suivent le petit chemin sûr vers le Pont du Ruisseau, alors ils suivent la piste brillante du pendentif de Souris Teo."
+          "text": "Lapine Mimi sursaute. « J’avais mon badge en sautant au Pont du Ruisseau ! » Chatte Nori hoche la tête. « Alors nous devons chercher là-bas. » Elles se dépêchent et Chatte Nori inspecte soigneusement chaque planche."
         }
       ],
-      "illustration_prompt": "Garden path leading from Leaf Gate toward Brook Bridge. Medium view. A faint shiny glimmer and a trail of slightly dragged leaves curve along the safe dirt path. Orange Cat Nori points with her paw, looking determined, while Mouse Teo stands beside her, hopeful. The low wooden bridge is visible ahead over a shallow brook. Stylized 2.5D art, warm light.",
-      "pose": "Both walking together along path, Nori slightly ahead",
-      "expression": "determined, hopeful"
+      "illustration_prompt": "Wide scene of Brook Bridge: orange Cat Nori and Rabbit Mimi walk along the garden path from Leaf Gate toward a low wooden bridge over a sparkling brook. Mimi points to the bridge, remembering jumping. Nori scans the ground and planks carefully.",
+      "pose": "walking",
+      "expression": "focused"
     },
     {
       "number": 4,
@@ -75,7 +71,7 @@
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "Sur le Pont du Ruisseau, ils voient de petites traces mouillées et une ligne dans la poussière qui va vers une fente. Chatte Nori étudie chaque marque pendant que Souris Teo regarde, tout silencieux."
+          "text": "Chatte Nori se tapit près des planches et suit de petites empreintes de pattes mouillées jusqu’à une faible étincelle au-dessus du ruisseau. Lapine Mimi avale sa salive, puis respire bien fort, courageuse et prête."
         },
         {
           "id": "p4s2",
@@ -83,9 +79,9 @@
           "text": "Regarde, quelle merveille !"
         }
       ],
-      "illustration_prompt": "On top of Brook Bridge, medium close view. The wooden boards show small wet pawprints and a thin line in the dust leading toward the edge. Orange Cat Nori leans over the railing, carefully checking both sides and the boards below. Mouse Teo stands close, watching and listening. Shallow sparkling brook flows underneath. Stylized 2.5D art, warm light, gentle shadows.",
-      "pose": "Nori leaning over railing, Teo beside her",
-      "expression": "focused, thinking"
+      "illustration_prompt": "Close scene on Brook Bridge: orange Cat Nori crouches, pointing at tiny wet pawprints and a faint sparkle between wooden planks. Rabbit Mimi stands nearby, worried but ready, ears tilted, looking where Nori points. The shallow brook glitters below.",
+      "pose": "crouching",
+      "expression": "surprised"
     },
     {
       "number": 5,
@@ -93,23 +89,18 @@
       "area_id": "brook_bridge",
       "move_reason": "",
       "skill_used_by": [
-        "teo"
+        "nori"
       ],
       "segments": [
         {
           "id": "p5s1",
           "speaker": "narrator",
-          "text": "Chatte Nori repère le pendentif sous le pont. Souris Teo regarde la petite ouverture, touche son minuscule gilet et sait qu’il peut se faufiler en sécurité pour l’attraper."
-        },
-        {
-          "id": "p5s2",
-          "speaker": "teo",
-          "text": "Les petites pattes aident !"
+          "text": "Chatte Nori regarde à travers le trou du pont. « Lapine Mimi, ton badge est là-dessous. Mes pattes ne peuvent pas l’attraper, mais si tu sautes sur la rambarde, tu pourras le voir et le ramener avec prudence. »"
         }
       ],
-      "illustration_prompt": "Under and beside Brook Bridge, low angle medium shot. Between two close bridge boards, the acorn pendant glints just under the surface. Orange Cat Nori lies on the bridge reaching down, paws not quite touching the pendant. Mouse Teo kneels, measuring the narrow gap with his small paws, looking thoughtfully at his own tiny cloth vest. Stylized 2.5D art, warm light over cool brook.",
-      "pose": "Nori reaching down, Teo testing gap with paws",
-      "expression": "relieved, excited"
+      "illustration_prompt": "Medium scene under and on Brook Bridge: orange Cat Nori lies on her belly, peering through a gap between planks at the badge under the bridge, just out of reach. Rabbit Mimi stands beside her, listening as Nori points to the low railing, planning a careful jump.",
+      "pose": "lying down",
+      "expression": "determined"
     },
     {
       "number": 6,
@@ -117,58 +108,57 @@
       "area_id": "brook_bridge",
       "move_reason": "",
       "skill_used_by": [
-        "teo"
+        "mimi"
       ],
       "segments": [
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "Avec soin, Souris Teo se tortille dans la fente, attrape la ficelle du gland et ressort en arrière. Chatte Nori le soulève, et ils s’écrient de joie quand le pendentif repose à son cou."
+          "text": "Lapine Mimi saute sur la rambarde et garde l’équilibre. Chatte Nori montre du doigt. Lapine Mimi abaisse un petit bâton, accroche le badge feuille-étoile et le fait remonter vers elles, malgré quelques petits balancements."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "mimi",
+          "text": "On essaie !"
         }
       ],
-      "illustration_prompt": "Top of Brook Bridge, close cheerful view. Mouse Teo wriggles backward up through the narrow gap, clutching the acorn pendant string in his tiny paws. Orange Cat Nori gently holds his waist, helping him out. The pendant now shines as Nori helps Teo slip it back around his neck. Sparkling brook beneath, stylized 2.5D art, warm light.",
-      "pose": "Nori lifting Teo, Teo holding pendant",
-      "expression": "happy, triumphant"
+      "illustration_prompt": "Close scene on Brook Bridge railing: Rabbit Mimi balances bravely on the wooden railing, holding a small twig down through the gap. Orange Cat Nori stands below, guiding with a paw and focused eyes as the twig lifts the leaf-star badge toward them.",
+      "pose": "balancing",
+      "expression": "brave"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They want a cozy bright place to rest and admire the found pendant, so they go to Lantern Tree.",
-      "skill_used_by": [
-        "nori",
-        "teo"
-      ],
+      "move_reason": "Avec le badge retrouvé, elles vont vers l’Arbre aux Lanternes pour se reposer, fêter et dessiner les indices suivis.",
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Mystère résolu, Chatte Nori propose de se reposer. Ils suivent le chemin sûr vers l’Arbre aux Lanternes, admirent le pendentif de Souris Teo et bavardent sur les indices, pas les devinettes, qui ont guidé tous leurs pas."
+          "text": "Lapine Mimi remet son badge. Elles vont vers l’Arbre aux Lanternes pour se reposer et dessiner les indices suivis. « Dessinons les indices que nous avons suivis », dit Chatte Nori, tandis que les lanternes brillent devant elles."
         }
       ],
-      "illustration_prompt": "Garden path leading from Brook Bridge to Lantern Tree at dusk. Wide view. Orange Cat Nori and Mouse Teo walk side by side on the familiar safe path. The acorn pendant hangs on Teo’s chest. Ahead stands the old Lantern Tree, glowing with warm hanging lanterns and a visible cozy reading nook among roots. Stylized 2.5D art, warm lantern glow against dimming sky.",
-      "pose": "Both walking calmly toward tree, Teo touching pendant",
-      "expression": "content, thoughtful"
+      "illustration_prompt": "Wide scene at Lantern Tree: orange Cat Nori and Rabbit Mimi walk along the path from Brook Bridge to an old tree hung with warm lanterns. Mimi proudly wears her leaf-star badge again. They carry a small notebook and pencil, heading to the cozy reading nook.",
+      "pose": "walking",
+      "expression": "relieved"
     },
     {
       "number": 8,
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "skill_used_by": [
-        "nori",
-        "teo"
-      ],
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Dans le recoin de l’Arbre aux Lanternes, ils se blottissent. Souris Teo accroche le pendentif. Chatte Nori se sent calme, fière que leurs regards attentifs et les petites pattes aient résolu le mystère de la piste brillante."
+          "text": "Sous l’Arbre aux Lanternes, elles se blottissent dans le coin lecture. Leur dessin montre les empreintes de pattes, le pont et le badge. Lapine Mimi se sent fière et elles se câlinent avec un livre pendant que les lanternes scintillent."
         }
       ],
-      "illustration_prompt": "Inside the reading nook of Lantern Tree, cozy close view. Warm lanterns hang above. Orange Cat Nori and Mouse Teo curl up together on a soft cushion. The acorn pendant hangs from a little hook beside them at eye level. Both smile proudly, looking at the pendant and each other. Stylized 2.5D art, warm intimate lighting, gentle shadows.",
-      "pose": "Both curled up, looking at pendant on hook",
-      "expression": "peaceful, proud"
+      "illustration_prompt": "Medium cozy scene at Lantern Tree reading nook: orange Cat Nori and Rabbit Mimi cuddle side by side with an open picture book and a page showing their drawing of pawprints, bridge, and badge. Warm lanterns shine above as evening falls, both looking peaceful and happy.",
+      "pose": "cuddling",
+      "expression": "content"
     }
   ]
 }

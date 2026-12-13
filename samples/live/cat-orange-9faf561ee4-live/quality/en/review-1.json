@@ -5,37 +5,31 @@
   "semantic_review": {
     "passed": true,
     "issues": [],
-    "notes": "All checked rules are satisfied: only the two allowed characters appear; each area change has a clear, prose-stated purpose tied to the clue trail or resting after solving the mystery; both characters’ skills have observable, causally useful effects on finding and retrieving the pendant; and the physical and sensory details are coherent and age-appropriate.",
+    "notes": "All rules are satisfied: only the two allowed characters appear, moves have clear purposes stated in the prose, skills are visibly used with concrete effects on finding and retrieving the badge, and events are coherent and age-appropriate.",
     "skill_evidence": [
-      {
-        "character_id": "nori",
-        "page": 2,
-        "segment_id": "p2s1",
-        "effect": "She begins actively searching for clues around the missing pendant, which sets up her later discovery of the trail leading away from Leaf Gate."
-      },
       {
         "character_id": "nori",
         "page": 3,
         "segment_id": "p3s1",
-        "effect": "By noticing the faint glimmer and dragged leaves, she identifies a clue trail and leads them along it to Brook Bridge, bringing them to the place where the pendant ended up."
+        "effect": "Nori’s careful searching guides where they look for the missing badge, starting the clue-following that leads to finding it."
+      },
+      {
+        "character_id": "nori",
+        "page": 4,
+        "segment_id": "p4s1",
+        "effect": "By following tiny wet pawprints to a faint sparkle, Nori observes the clue trail that reveals where the badge is hiding."
       },
       {
         "character_id": "nori",
         "page": 5,
         "segment_id": "p5s1",
-        "effect": "She visually locates the lost pendant under the bridge, giving Mouse Teo a clear target and enabling his retrieval plan."
+        "effect": "Nori’s close observation through the bridge gap lets her spot the badge under the bridge and design a safe plan for Mimi to retrieve it."
       },
       {
-        "character_id": "teo",
-        "page": 5,
-        "segment_id": "p5s1",
-        "effect": "He evaluates the narrow gap and recognizes that his small size and light vest make it safe for him to wriggle through, allowing him to take on the retrieval task."
-      },
-      {
-        "character_id": "teo",
+        "character_id": "mimi",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "He uses his small body to wriggle through the gap, grab the pendant string, and back out, directly recovering the lost pendant and resolving the problem."
+        "effect": "Mimi’s jump onto the high railing lets her reach down with a twig and hook the badge, actually getting it back."
       }
     ],
     "move_evidence": [
@@ -58,38 +52,31 @@
     "skills": [
       {
         "character_id": "nori",
-        "page": 2,
-        "segment_id": "p2s1",
-        "effect": "She begins actively searching for clues around the missing pendant, which sets up her later discovery of the trail leading away from Leaf Gate.",
-        "source_text": "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues."
-      },
-      {
-        "character_id": "nori",
         "page": 3,
         "segment_id": "p3s1",
-        "effect": "By noticing the faint glimmer and dragged leaves, she identifies a clue trail and leads them along it to Brook Bridge, bringing them to the place where the pendant ended up.",
-        "source_text": "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant."
+        "effect": "Nori’s careful searching guides where they look for the missing badge, starting the clue-following that leads to finding it.",
+        "source_text": "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground."
+      },
+      {
+        "character_id": "nori",
+        "page": 4,
+        "segment_id": "p4s1",
+        "effect": "By following tiny wet pawprints to a faint sparkle, Nori observes the clue trail that reveals where the badge is hiding.",
+        "source_text": "Cat Nori crouched by the planks, following tiny wet pawprints to a faint sparkle over the brook. Rabbit Mimi gulped, then breathed deep, brave and ready."
       },
       {
         "character_id": "nori",
         "page": 5,
         "segment_id": "p5s1",
-        "effect": "She visually locates the lost pendant under the bridge, giving Mouse Teo a clear target and enabling his retrieval plan.",
-        "source_text": "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it."
+        "effect": "Nori’s close observation through the bridge gap lets her spot the badge under the bridge and design a safe plan for Mimi to retrieve it.",
+        "source_text": "Cat Nori peered through the bridge gap. \"Rabbit Mimi, your badge is under there. My paws can’t reach, but if you jump to the railing, you can see and hook it safely.\""
       },
       {
-        "character_id": "teo",
-        "page": 5,
-        "segment_id": "p5s1",
-        "effect": "He evaluates the narrow gap and recognizes that his small size and light vest make it safe for him to wriggle through, allowing him to take on the retrieval task.",
-        "source_text": "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it."
-      },
-      {
-        "character_id": "teo",
+        "character_id": "mimi",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "He uses his small body to wriggle through the gap, grab the pendant string, and back out, directly recovering the lost pendant and resolving the problem.",
-        "source_text": "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him. They cheer as the pendant rests safely on his neck."
+        "effect": "Mimi’s jump onto the high railing lets her reach down with a twig and hook the badge, actually getting it back.",
+        "source_text": "Rabbit Mimi leaps onto the railing, balancing. Cat Nori points. Rabbit Mimi lowers a twig, hooks the leaf-star badge, and wobbles it safely up to them."
       }
     ],
     "moves": [
@@ -98,14 +85,14 @@
         "source_page": 3,
         "segment_id": "p3s1",
         "reason_is_explicit": true,
-        "source_text": "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant."
+        "source_text": "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground."
       },
       {
         "page": 7,
         "source_page": 7,
         "segment_id": "p7s1",
         "reason_is_explicit": true,
-        "source_text": "Mystery solved, Cat Nori suggests resting. They follow the safe path to Lantern Tree, admiring Mouse Teo’s pendant and chatting how clues, not guesses, guided every step together."
+        "source_text": "Rabbit Mimi clips on her badge. They walk to Lantern Tree to rest and draw clues. \"Let’s draw the clues we followed,\" Cat Nori says, as lanterns glow ahead."
       }
     ]
   }

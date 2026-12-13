@@ -69,7 +69,7 @@
       "gender": "female",
       "value": "curiosity",
       "skill": "careful observation to find hidden clues",
-      "visual": "species appears to be a cat based on body shape, tail, and visible ear; coat is uniformly orange with subtle lighter bands on the tail; large fluffy tail curved along the sofa; short fur on body with thicker fur on tail; ears triangular; only ear tips visible; no visible accessories",
+      "visual": "no visible accessories; large fluffy tail curled along sofa; short fur with uniform orange coat; ears visible with triangular outline; body appears stocky and rounded",
       "role": "main",
       "locales": {
         "en": {
@@ -570,6 +570,13 @@
   },
   "story_theme": {
     "id": "curiosity",
+    "helper_ids": [
+      "mimi",
+      "bobo",
+      "lulu",
+      "tilo",
+      "nori"
+    ],
     "labels": {
       "vi": "Tò mò và khám phá",
       "en": "Curiosity and discovery",

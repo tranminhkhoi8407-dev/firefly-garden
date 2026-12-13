@@ -1,72 +1,35 @@
 {
   "round": 0,
-  "passed": false,
-  "deterministic_issues": [
-    {
-      "code": "word_limit",
-      "page": 1,
-      "detail": "41 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 2,
-      "detail": "44 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 5,
-      "detail": "45 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 6,
-      "detail": "41 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 8,
-      "detail": "43 words; maximum 40",
-      "group": "requirements"
-    }
-  ],
+  "passed": true,
+  "deterministic_issues": [],
   "semantic_review": {
     "passed": true,
     "issues": [],
-    "notes": "All rules are substantively satisfied: only the two allowed characters appear, each move to a new area has a clear purpose in the prose, both skills are used with observable and causally helpful effects, and sensory details are coherent and child-appropriate.",
+    "notes": "",
     "skill_evidence": [
       {
-        "character_id": "uma",
-        "page": 5,
-        "segment_id": "p5s1",
-        "effect": "Uma’s shape-based sorting keeps the buttons organized into clear groups so their shared Button Path picture can be made and enjoyed without pieces getting mixed or lost."
-      },
-      {
-        "character_id": "uma",
-        "page": 6,
-        "segment_id": "p6s1",
-        "effect": "By keeping each shape group neat while they finish gathering strays, Uma maintains an orderly layout so the final curvy Button Path stays tidy and complete."
-      },
-      {
-        "character_id": "uma",
-        "page": 8,
-        "segment_id": "p8s1",
-        "effect": "Uma places each shape group carefully on the shelf, preserving the curvy Button Path picture so it remains together for them to admire later."
-      },
-      {
         "character_id": "bobo",
         "page": 5,
-        "segment_id": "p5s1",
-        "effect": "Bobo’s careful listening to the clinks of loose buttons lets him track and retrieve each stray button from the grass, ensuring none of their collection is lost and all can join Uma’s neat groups."
+        "segment_id": "p5s2",
+        "effect": "He uses crinkling sounds from scattered papers to locate and recover lost firefly drawings in the grass and bushes, directly solving the problem of the scattered collection."
       },
       {
         "character_id": "bobo",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "Bobo hears the final jingling star button and fetches it, allowing them to complete the Button Path with every piece included."
+        "effect": "He continues listening for any remaining rustles to ensure no drawings are still lost, helping complete the tidy sharing circle of drawings."
+      },
+      {
+        "character_id": "lulu",
+        "page": 5,
+        "segment_id": "p5s2",
+        "effect": "She creatively joins big and small fallen leaves into gentle scoop tools and tests them by sliding papers together without bending corners, providing a safer way to gather and organize the scattered drawings."
+      },
+      {
+        "character_id": "lulu",
+        "page": 6,
+        "segment_id": "p6s1",
+        "effect": "She adjusts and uses different-sized leaf tools to sort the recovered drawings into neat bundles, forming the tidy sharing circles that let them enjoy the collection together."
       }
     ],
     "move_evidence": [
@@ -88,39 +51,32 @@
   "prose_citations": {
     "skills": [
       {
-        "character_id": "uma",
-        "page": 5,
-        "segment_id": "p5s1",
-        "effect": "Uma’s shape-based sorting keeps the buttons organized into clear groups so their shared Button Path picture can be made and enjoyed without pieces getting mixed or lost.",
-        "source_text": "Hedgehog Uma begins sorting buttons into shape groups on the stone: round, square, and starry. In the grass, loose buttons tap against pebbles. Dog Bobo follows each little clink, brings them back, and places them with Hedgehog Uma’s neat groups."
-      },
-      {
-        "character_id": "uma",
-        "page": 6,
-        "segment_id": "p6s1",
-        "effect": "By keeping each shape group neat while they finish gathering strays, Uma maintains an orderly layout so the final curvy Button Path stays tidy and complete.",
-        "source_text": "Working together, Hedgehog Uma keeps each shape group neat. A breeze jingles one last star button under a flower. Dog Bobo hears it, fetches it, and they arrange every piece into a curvy Button Path they can stand beside and admire."
-      },
-      {
-        "character_id": "uma",
-        "page": 8,
-        "segment_id": "p8s1",
-        "effect": "Uma places each shape group carefully on the shelf, preserving the curvy Button Path picture so it remains together for them to admire later.",
-        "source_text": "At Lantern Tree, Hedgehog Uma sets each shape group of buttons on a low shelf, keeping their curvy Button Path together. Dog Bobo listens to the gentle clink and smiles. They snuggle in the reading nook, enjoying lantern light and their shared picture."
-      },
-      {
         "character_id": "bobo",
         "page": 5,
-        "segment_id": "p5s1",
-        "effect": "Bobo’s careful listening to the clinks of loose buttons lets him track and retrieve each stray button from the grass, ensuring none of their collection is lost and all can join Uma’s neat groups.",
-        "source_text": "Hedgehog Uma begins sorting buttons into shape groups on the stone: round, square, and starry. In the grass, loose buttons tap against pebbles. Dog Bobo follows each little clink, brings them back, and places them with Hedgehog Uma’s neat groups."
+        "segment_id": "p5s2",
+        "effect": "He uses crinkling sounds from scattered papers to locate and recover lost firefly drawings in the grass and bushes, directly solving the problem of the scattered collection.",
+        "source_text": "Brown Dog Bobo follows crinkling sounds and finds lost drawings in grass and bushes. Duck Lulu joins big and small leaves into gentle scoops, then tests them, sliding papers together without bending corners."
       },
       {
         "character_id": "bobo",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "Bobo hears the final jingling star button and fetches it, allowing them to complete the Button Path with every piece included.",
-        "source_text": "Working together, Hedgehog Uma keeps each shape group neat. A breeze jingles one last star button under a flower. Dog Bobo hears it, fetches it, and they arrange every piece into a curvy Button Path they can stand beside and admire."
+        "effect": "He continues listening for any remaining rustles to ensure no drawings are still lost, helping complete the tidy sharing circle of drawings.",
+        "source_text": "They fix the leaf tools, using wide leaves for big pictures and tiny ones for small sets. Brown Dog Bobo listens for any last rustles. Soon every firefly drawing rests in a tidy sharing circle on the stones."
+      },
+      {
+        "character_id": "lulu",
+        "page": 5,
+        "segment_id": "p5s2",
+        "effect": "She creatively joins big and small fallen leaves into gentle scoop tools and tests them by sliding papers together without bending corners, providing a safer way to gather and organize the scattered drawings.",
+        "source_text": "Brown Dog Bobo follows crinkling sounds and finds lost drawings in grass and bushes. Duck Lulu joins big and small leaves into gentle scoops, then tests them, sliding papers together without bending corners."
+      },
+      {
+        "character_id": "lulu",
+        "page": 6,
+        "segment_id": "p6s1",
+        "effect": "She adjusts and uses different-sized leaf tools to sort the recovered drawings into neat bundles, forming the tidy sharing circles that let them enjoy the collection together.",
+        "source_text": "They fix the leaf tools, using wide leaves for big pictures and tiny ones for small sets. Brown Dog Bobo listens for any last rustles. Soon every firefly drawing rests in a tidy sharing circle on the stones."
       }
     ],
     "moves": [
@@ -129,14 +85,14 @@
         "source_page": 3,
         "segment_id": "p3s1",
         "reason_is_explicit": true,
-        "source_text": "Dog Bobo and Hedgehog Uma decide the Flower Meadow will keep the buttons from rolling. They walk there to find a wide, flat stone where their shared Button Path picture can stay tidy and easy for both to see."
+        "source_text": "The path at Leaf Gate feels too tight. They walk to Flower Meadow, looking for wide flat stones and calm air, a good place to spread the firefly drawings and sort them into groups."
       },
       {
         "page": 7,
         "source_page": 7,
         "segment_id": "p7s1",
         "reason_is_explicit": true,
-        "source_text": "Dog Bobo suggests bringing their Button Path to Lantern Tree so they can enjoy it later while they rest or read. Hedgehog Uma carefully slides the sorted buttons back into the basket, and they walk there, keeping the basket steady."
+        "source_text": "The sun dips lower over Flower Meadow. For soft light and a cozy seat, they carry their leaf bundles to Lantern Tree, where warm lanterns glow above a snug little reading nook."
       }
     ]
   }

@@ -21,7 +21,6 @@
     "review_model_reasoning_effort": null,
     "review_model_steps": [
       "back_translate_",
-      "character_identity",
       "sprite_identity",
       "scene_identity"
     ]
@@ -108,7 +107,7 @@
   "max_repairs": 2,
   "max_retries": 5,
   "timeout_seconds": 120,
-  "max_cost_usd": 12.0,
+  "max_cost_usd": 4.0,
   "budget_ledger": "outputs/budget-ledger.json",
   "unknown_threshold": 0.75,
   "bonuses": {
@@ -140,6 +139,22 @@
   },
   "keep_unresolved_reviews": true,
   "keep_flagged_character": true,
+  "edge_retry_seconds": [
+    2,
+    3,
+    5,
+    8,
+    10,
+    15,
+    20,
+    30,
+    30,
+    45,
+    60,
+    60,
+    90,
+    120
+  ],
   "retry_base_seconds": 5,
   "max_retry_wait_seconds": 60,
   "model_overlay": "config/models/shopaikey.json"

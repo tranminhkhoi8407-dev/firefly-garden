@@ -1,8 +1,8 @@
 {
-  "title": "Trang Trí Khu Vườn Nhảy Múa Của Thỏ Mimi",
+  "title": "Ngôi Sao Nhỏ Trên Đồi Của Thỏ Mimi",
   "language": "vi",
   "main_id": "mimi",
-  "supporting_id": "pip",
+  "supporting_id": "tilo",
   "species": "rabbit",
   "color": "white",
   "pages": [
@@ -16,12 +16,12 @@
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "Gần Cổng Lá, Thỏ Mimi đứng trên lối đi nắng vàng. Một góc nhỏ còn trống trơn. Cô bé tưởng tượng một món trang trí nhảy múa ở đó để bạn bè mỉm cười khi đi ngang qua."
+          "text": "Gần Cổng Lá, Thỏ Mimi trắng đứng nhìn Khu vườn Đom Đóm lấp lánh. Cô bé nghĩ: Tối nay mình làm một ngôi sao nhỏ phát sáng ở ngay vườn nhà thì sao nhỉ?"
         }
       ],
-      "illustration_prompt": "Wide view of Leaf Gate on a sunny morning. A small white rabbit, Rabbit Mimi, stands just inside the welcoming wooden gate beneath broad leaves, looking at a bare corner of the path. She imagines a decoration there, ears upright, face thoughtful and hopeful.",
-      "pose": "standing, looking toward bare corner of path",
-      "expression": "thoughtful, hopeful"
+      "illustration_prompt": "Medium shot at Leaf Gate in warm early evening. White Rabbit Mimi with dark-edged upright ears stands under broad leaves, gazing toward a softly glowing Firefly Garden in the distance. Rounded Turtle Tilo is not here yet. The wooden gate and nearby plants frame a peaceful scene.",
+      "pose": "standing, looking outward",
+      "expression": "curious"
     },
     {
       "number": 2,
@@ -33,29 +33,31 @@
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Sóc Pip chạy lon ton đến bên Thỏ Mimi. Cô bé chỉ cho cậu bé chỗ đất trống. Hai bạn cùng nghĩ ra một món trang trí cho Cổng Lá, nhưng đôi chân Thỏ Mimi cứ đứng yên, cô bé chưa biết bắt đầu sao."
+          "text": "Rùa Tilo tròn trĩnh chậm rãi tới Cổng Lá. Thỏ Mimi kể rằng cô bé muốn một ngôi sao nhỏ phát sáng trong vườn nhưng chưa biết bắt đầu thế nào. Rùa Tilo mỉm cười, rủ cả hai cùng lên kế hoạch."
         }
       ],
-      "illustration_prompt": "Medium view at Leaf Gate. White Rabbit Mimi points toward the bare corner while Squirrel Pip with a fluffy tail and little woven belt stands beside her, listening. Both look curious and friendly, surrounded by leafy branches and the wooden gate.",
-      "pose": "standing side by side, gesturing toward corner",
-      "expression": "curious, friendly"
+      "illustration_prompt": "Medium shot at Leaf Gate. White Rabbit Mimi, ears slightly tilted, talks with rounded Turtle Tilo wearing his little leaf collar. Evening light glows softly; the wooden gate and distant fireflies shimmer. Mimi looks excited but unsure, Tilo listens kindly.",
+      "pose": "standing, facing friend",
+      "expression": "hopeful"
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "windy_hill",
-      "move_reason": "They go to Breezy Hill to find fluttery leaves and inspiration for their dancing garden decoration.",
-      "skill_used_by": [],
+      "move_reason": "They go to Breezy Hill to collect special leaves and pebbles for their garden decoration.",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Để tìm ý tưởng, hai bạn mang theo một giỏ sỏi nhẵn và một dải ruy băng sáng màu lên Đồi Gió. Thỏ Mimi muốn tìm lá bay phấp phới. Cô bé hi vọng làn gió sẽ chỉ cách cho món trang trí nhảy múa ở Cổng Lá."
+          "text": "Để làm ngôi sao, hai bạn cần lá đẹp và sỏi trơn. Rùa Tilo nhớ trên Đồi Gió có rất nhiều. Cả hai rời Cổng Lá, đi lên đồi cỏ êm, gió chiều thổi lá vàng bay quanh."
         }
       ],
-      "illustration_prompt": "Wide view of Breezy Hill with grass and fluttering fallen leaves. White Rabbit Mimi and Squirrel Pip carry a small basket holding smooth stones and a ribbon, walking uphill against a gentle breeze, looking around with determined, searching expressions.",
-      "pose": "walking up the hill, holding basket together",
-      "expression": "determined, searching"
+      "illustration_prompt": "Wide shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo climb a gentle grassy slope from Leaf Gate, evening breeze tossing colorful fallen leaves. They search the ground for special leaves and smooth pebbles, walking side by side.",
+      "pose": "walking uphill",
+      "expression": "determined"
     },
     {
       "number": 4,
@@ -67,15 +69,39 @@
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "Trên Đồi Gió, gió ùa quanh hai bạn. Những chiếc lá nhặt lên cứ bay khỏi tay. Dải ruy băng kéo lê trên cỏ, dính đất. Tai Thỏ Mimi xịu xuống. Cô bé lo lắng vì chưa biết cách giữ mọi thứ lại với nhau."
+          "text": "Trên Đồi Gió, hai bạn nhặt lá mềm và sỏi nhỏ. Thỏ Mimi thấy một mỏm đá phẳng cao phía trên, rất hợp cho ngôi sao, nhưng cô bé thấy hơi lo vì phải leo lên cao như vậy."
         }
       ],
-      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi tries to hold colorful leaves and a ribbon, but the wind blows leaves from her paws while the ribbon trails on the grass. Squirrel Pip reaches for a leaf, both looking worried and frustrated.",
-      "pose": "bending to catch blowing leaves",
-      "expression": "worried, frustrated"
+      "illustration_prompt": "Medium shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo collect colorful leaves and small pebbles. Above them, a flat rock ledge sits higher on the slope. Mimi looks up at it, ears drooping slightly, feeling nervous; Tilo notices her worry.",
+      "pose": "crouching to pick objects, then looking up",
+      "expression": "nervous"
     },
     {
       "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Rùa Tilo nhìn kỹ sườn đồi, chỉ lần lượt từng bước đi an toàn. Thỏ Mimi thở chậm lại; chia đường leo thành từng đoạn làm cô bé thấy yên tâm hơn."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "tilo",
+          "text": "Từng bước, mình tới!"
+        }
+      ],
+      "illustration_prompt": "Medium shot on Breezy Hill slope. Rounded Turtle Tilo points gently up a clear grassy path, describing steps. White Rabbit Mimi stands beside him, listening, still a bit shy but hopeful. The flat rock ledge waits above them.",
+      "pose": "pointing and listening",
+      "expression": "encouraging"
+    },
+    {
+      "number": 6,
       "part": "solution",
       "area_id": "windy_hill",
       "move_reason": "",
@@ -84,77 +110,58 @@
       ],
       "segments": [
         {
-          "id": "p5s1",
+          "id": "p6s1",
           "speaker": "narrator",
-          "text": "Thỏ Mimi nhìn thấy một cành cây thấp sát mặt cỏ. Cô bé khụy gối rồi nhảy thật cao, với tay lên. Nếu cô bé treo ruy băng lên đó, những chiếc lá có thể nhảy múa an toàn, phấp phới trên cao."
+          "text": "Cả hai cùng leo lên mỏm đá. Thỏ Mimi nhảy mạnh, đặt lá và sỏi thành hình ngôi sao gọn gàng, còn Rùa Tilo đứng bên cạnh, đưa thêm lá và sỏi cho cô bé."
         },
         {
-          "id": "p5s2",
+          "id": "p6s2",
           "speaker": "mimi",
           "text": "Mình thử nhé!"
         }
       ],
-      "illustration_prompt": "Medium close view on Breezy Hill. White Rabbit Mimi bends her knees and leaps up toward a low tree branch that is still a bit high, holding one end of the ribbon, while Squirrel Pip watches from below with an encouraging look.",
-      "pose": "mid-jump toward branch, paw reaching up",
-      "expression": "focused, brave"
-    },
-    {
-      "number": 6,
-      "part": "solution",
-      "area_id": "windy_hill",
-      "move_reason": "",
-      "skill_used_by": [
-        "pip"
-      ],
-      "segments": [
-        {
-          "id": "p6s1",
-          "speaker": "narrator",
-          "text": "Thêm một cú nhảy dũng cảm nữa, Thỏ Mimi móc được ruy băng lên cành. Sóc Pip dùng một đoạn dây leo rụng quấn quanh lá và sỏi, tạo thành một vòng tròn chắc chắn để gió đẩy quay an toàn."
-        },
-        {
-          "id": "p6s2",
-          "speaker": "pip",
-          "text": "Thắt nút nhỏ, giúp việc to!"
-        }
-      ],
-      "illustration_prompt": "Medium view on Breezy Hill. White Rabbit Mimi now stands under the branch where the ribbon is hooked over it. Squirrel Pip holds a fallen vine, tying a secure loop that gathers leaves and stones into a hanging circle. Both look confident and pleased.",
-      "pose": "standing, paws busy tying vine and adjusting decoration",
-      "expression": "confident, pleased"
+      "illustration_prompt": "Medium close-up at the flat rock ledge on Breezy Hill. White Rabbit Mimi uses strong jumps to reach the ledge, placing leaves and pebbles into a neat star shape while rounded Turtle Tilo steadies a small pile nearby, watching proudly.",
+      "pose": "jumping and placing",
+      "expression": "proud"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They bring the new decoration to Lantern Tree so others can enjoy it in the cozy reading nook.",
-      "skill_used_by": [],
+      "move_reason": "They go to Lantern Tree to display their decoration in a cozy, glowing place where they can enjoy it.",
+      "skill_used_by": [
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Lúc chiều vàng, hai bạn nhẹ nhàng nhấc món trang trí đã làm xong rồi mang đến Cây Đèn, để vòng tròn có thể xoay tròn và lấp lánh bên những chiếc đèn đọc sách ấm áp."
+          "text": "Ngôi sao đã xong. Hai bạn nhẹ nhàng mang theo, bước xuống Đồi Gió theo những bước an toàn Rùa Tilo đã nhớ, rồi đi trên lối quen về phía Cây Đèn ấm áp đang tỏa sáng dịu dàng."
         }
       ],
-      "illustration_prompt": "Wide view of the path near Lantern Tree in soft evening light. White Rabbit Mimi and Squirrel Pip carefully carry their dangling circle decoration of leaves, stones, ribbon, and vine together toward the old tree with warm glowing lanterns and a cozy nook.",
-      "pose": "walking together, holding decoration between them",
-      "expression": "careful, content"
+      "illustration_prompt": "Wide shot as evening deepens. White Rabbit Mimi and rounded Turtle Tilo carefully carry their leaf-and-pebble star down Breezy Hill along the remembered safe path, heading toward the cozy Lantern Tree glowing with warm hanging lanterns.",
+      "pose": "walking downhill, carrying decoration",
+      "expression": "content"
     },
     {
       "number": 8,
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "skill_used_by": [],
+      "skill_used_by": [
+        "mimi",
+        "tilo"
+      ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Dưới tán Cây Đèn, hai bạn treo vòng tròn nhảy múa lên một cành thấp. Lá xào xạc nhẹ, sỏi sáng lấp lánh. Thỏ Mimi thấy lòng ấm áp và rất tự hào. Cô bé đã dám thử điều mới với sự giúp đỡ của Sóc Pip."
+          "text": "Dưới Cây Đèn, ánh đèn làm ngôi sao bằng lá và sỏi sáng dịu. Thỏ Mimi thấy rất tự hào vì cô bé đã dám thử điều mới. Rùa Tilo thì vui vì cậu bé đi được từng bước một. Hai bạn cùng ngắm trang trí nhỏ của vườn mình."
         }
       ],
-      "illustration_prompt": "Medium close view under Lantern Tree at dusk. Warm lanterns glow above a cozy reading nook. White Rabbit Mimi and Squirrel Pip hang the dancing circle decoration from a low branch, watching it spin gently in the lantern light, both looking proud and happy.",
-      "pose": "reaching up to hang decoration, then standing back to admire",
-      "expression": "proud, happy"
+      "illustration_prompt": "Medium shot under Lantern Tree. Warm lanterns glow. The leaf-and-pebble star rests on the flat rock between white Rabbit Mimi and rounded Turtle Tilo. Mimi looks proudly at the decoration; Tilo smiles calmly. The scene feels safe, happy, and peaceful.",
+      "pose": "standing together, looking at decoration",
+      "expression": "joyful"
     }
   ]
 }

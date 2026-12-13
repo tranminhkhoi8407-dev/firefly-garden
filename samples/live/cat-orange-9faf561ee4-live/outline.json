@@ -1,32 +1,28 @@
 {
-  "title": "Nori and Teo and the Shiny Clue Trail",
+  "title": "Nori and Mimi Follow the Sparkle Clues",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "At Leaf Gate in the soft evening, Cat Nori watches tiny lights flicker between the big leaves while Mouse Teo polishes a little acorn pendant on a string.",
-      "skill_used_by": [
-        "nori"
-      ]
+      "beat": "Orange cat Nori watches the garden at Leaf Gate; rabbit Mimi hops in; they greet each other and show their personalities.",
+      "skill_used_by": []
     },
     {
       "number": 2,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Teo gently hangs his shiny acorn pendant on a low twig so he can play; later, when he reaches for it again, it is gone, and Nori begins to carefully observe the ground and leaves nearby for clues instead of guessing where it went.",
-      "skill_used_by": [
-        "nori"
-      ]
+      "beat": "Mimi discovers her tiny leaf-star badge is missing; Nori suggests they carefully look for clues instead of guessing; they set a goal to find it.",
+      "skill_used_by": []
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "They see a shiny glimmer and disturbed leaves leading from Leaf Gate toward Brook Bridge, so they follow the trail to keep searching for the lost pendant there.",
-      "beat": "Nori spots a faint glimmer and tiny dragged leaf trail leading from Leaf Gate toward Brook Bridge, so Nori and Teo decide to follow the visible clues along the safe garden path to the low wooden bridge to look for the missing pendant.",
+      "move_reason": "Mimi remembers she was jumping at Brook Bridge when she last saw her badge.",
+      "beat": "They walk from Leaf Gate along the path to Brook Bridge because Mimi remembers jumping there earlier; Nori starts to observe the area for signs of the badge.",
       "skill_used_by": [
         "nori"
       ]
@@ -36,7 +32,7 @@
       "part": "problem",
       "area_id": "brook_bridge",
       "move_reason": "",
-      "beat": "On Brook Bridge, Nori notices wet pawprints and a thin line in the dust, so she carefully studies both sides of the railing and the boards below to figure out where the pendant might have slipped, while Teo listens and watches closely.",
+      "beat": "Nori spots a line of tiny wet pawprints and a faint sparkle caught between planks; Mimi feels worried but ready to help.",
       "skill_used_by": [
         "nori"
       ]
@@ -46,9 +42,9 @@
       "part": "solution",
       "area_id": "brook_bridge",
       "move_reason": "",
-      "beat": "Nori finally spots the acorn pendant glinting under the bridge, just out of her reach between two close boards, and Teo realizes his small body and cloth vest will let him fit through the narrow gap to retrieve it safely.",
+      "beat": "Nori leans close, uses careful observation to see the badge is just under the bridge but out of reach; she asks Mimi if she can jump to the low railing to get a better angle.",
       "skill_used_by": [
-        "teo"
+        "nori"
       ]
     },
     {
@@ -56,32 +52,26 @@
       "part": "solution",
       "area_id": "brook_bridge",
       "move_reason": "",
-      "beat": "Carefully, Teo wriggles through the small gap in the bridge, uses his tiny paws to grab the pendant string, and then backs out so Nori can lift him up, both of them cheering when the lost acorn pendant is back around Teo’s neck.",
+      "beat": "Mimi uses her jumping skill to spring up, balance on the bridge railing, and carefully hook the badge up with a twig while Nori guides her by describing what she sees.",
       "skill_used_by": [
-        "teo"
+        "mimi"
       ]
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They want a cozy, bright spot to rest and admire the found pendant, so they leave Brook Bridge and walk the familiar safe path to Lantern Tree.",
-      "beat": "With the mystery solved, Nori suggests they take the pendant somewhere cozy, so they walk together along the familiar path to Lantern Tree to rest under its warm lights and talk about how they followed clues instead of guessing.",
-      "skill_used_by": [
-        "nori",
-        "teo"
-      ]
+      "move_reason": "They want a cozy place to rest, read, and make a little drawing of their discovery.",
+      "beat": "With the badge safely back on, they walk along the path to Lantern Tree to rest and celebrate, planning a small thank‑you drawing of the clues they followed.",
+      "skill_used_by": []
     },
     {
       "number": 8,
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "beat": "At Lantern Tree, Nori and Teo curl up in the reading nook, softly repeat their slogans with proud smiles, and decide to hang the pendant on a little hook beside them where they can both see it and remember how curiosity and small paws helped together.",
-      "skill_used_by": [
-        "nori",
-        "teo"
-      ]
+      "beat": "Under the Lantern Tree, they review how curiosity and courage helped them follow clues and reach the badge; they cuddle with a book and enjoy the calm evening lights.",
+      "skill_used_by": []
     }
   ]
 }

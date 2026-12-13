@@ -1,13 +1,13 @@
 {
   "species": "cat",
   "color": "orange",
-  "confidence": 0.96,
-  "reason": "Two cats are present; the large orange cat in the foreground is clearly dominant, with a solid orange coat.",
+  "confidence": 0.93,
+  "reason": "The clearly dominant foreground subject is the large cat on the left; its fur is mostly a solid orange tone.",
   "ambiguous_color": false,
   "bbox": [
     0.0,
-    0.38,
-    0.55,
-    0.99
+    0.37,
+    0.59,
+    1.0
   ]
 }

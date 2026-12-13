@@ -1,29 +1,10 @@
 {
   "round": 0,
-  "passed": false,
+  "passed": true,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": false,
-    "issues": [
-      {
-        "code": "natural-wording",
-        "page": 6,
-        "detail": "Spanish on p6 is a bit awkward: \"grupos de formas bien colocados\" sounds less natural for children than the source’s idea of tidy shape groups.\n\nFix: change to \"grupos de formas bien ordenados\".\n\nTranslation fragment: \"Trabajando juntos, Eriza Uma ordena grupos de formas bien colocados.\"",
-        "group": "natural"
-      },
-      {
-        "code": "natural-wording",
-        "page": 6,
-        "detail": "Spanish on p6 is slightly unnatural: \"su Camino de Botones en curva\"; Spanish would more naturally say \"curvo\" here.\n\nFix: change to \"su Camino de Botones curvo\".\n\nTranslation fragment: \"y terminan orgullosos su Camino de Botones en curva.\"",
-        "group": "natural"
-      },
-      {
-        "code": "faithful-meaning",
-        "page": 8,
-        "detail": "On p8, the meaning shifts: the source has Uma placing button groups in a curvy path on a shelf, but the translation makes the shelf itself curved: \"una estantería en forma de curva\".\n\nSource: \"Hedgehog Uma shelves each button group in a curvy path.\"\nFix: change to \"Eriza Uma coloca cada grupo de botones en un camino curvo sobre la estantería\".\n\nTranslation fragment: \"Eriza Uma coloca cada grupo de botones en una estantería en forma de curva.\"",
-        "group": "faithful"
-      }
-    ],
+    "passed": true,
+    "issues": [],
     "notes": ""
   },
   "kind": "live_review"

@@ -365,6 +365,8 @@ export default function StoryScene({
   const mainChatName =
     book.world?.characters.find((actor) => actor.id === book.result.main_id)
       ?.locales[locale]?.name || name;
+  // The generated main character stands in the scenery when its local cut-out passed its checks.
+  const mainCutout = book.result.character_cutout_file || null;
   // Garden friends (Mimi, Nori, Bobo, Lulu, Tilo, Pip) use their transparent 3D cut-out; other
   // supporting friends use the portrait made for the book, if any.
   const supportPortrait = GARDEN_FRIEND_ART.has(supportId)
@@ -805,7 +807,11 @@ export default function StoryScene({
             <div
               className={
                 "runtime-chat " +
-                (illustration ? "runtime-chat-scene" : "runtime-chat-duo")
+                (illustration
+                  ? "runtime-chat-scene"
+                  : mainCutout && supportPortrait && GARDEN_FRIEND_ART.has(supportId)
+                    ? "runtime-chat-duo runtime-chat-free"
+                    : "runtime-chat-duo")
               }
             >
               <button
@@ -827,7 +833,12 @@ export default function StoryScene({
                   </span>
                 )}
                 <img
-                  src={book.files_url + book.result.character_file}
+                  src={
+                    book.files_url +
+                    (!illustration && mainCutout
+                      ? mainCutout
+                      : book.result.character_file)
+                  }
                   alt=""
                   draggable={false}
                 />
@@ -876,6 +887,7 @@ export default function StoryScene({
             : illustration && !registered
               ? ui.readerSceneCaptionIllustration
               : mode === "bobo-portrait" ||
+                  mode === "runtime-artifact" ||
                   (mode === "demo-r3-portrait" && !failed)
                 ? ui.readerSceneCaptionPortrait
                 : ui.readerSceneCaptionSingle}

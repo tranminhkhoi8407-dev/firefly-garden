@@ -2,12 +2,11 @@
   "species": "cat",
   "dominant_color": "orange",
   "features": [
-    "species appears to be a cat based on body shape, tail, and visible ear",
-    "coat is uniformly orange with subtle lighter bands on the tail",
-    "large fluffy tail curved along the sofa",
-    "short fur on body with thicker fur on tail",
-    "ears triangular; only ear tips visible",
-    "no visible accessories"
+    "no visible accessories",
+    "large fluffy tail curled along sofa",
+    "short fur with uniform orange coat",
+    "ears visible with triangular outline",
+    "body appears stocky and rounded"
   ],
-  "uncertainty": "Head, face, nose, and eyes are mostly turned away and not clearly visible; assessment is based on overall feline body and tail shape."
+  "uncertainty": "Animal is viewed mostly from behind; face, nose, and eyes are not visible, so facial features cannot be described."
 }

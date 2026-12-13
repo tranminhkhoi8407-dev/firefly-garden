@@ -5,28 +5,28 @@
   "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
   "status": "complete",
   "step": "audio",
-  "started_at": "2026-12-12T13:49:59.438481+00:00",
-  "finished_at": "2026-12-12T14:01:11.075729+00:00",
+  "started_at": "2026-12-13T04:46:27.934011+00:00",
+  "finished_at": "2026-12-13T04:49:18.450721+00:00",
   "main_id": "nori",
-  "supporting_id": "teo",
+  "supporting_id": "mimi",
   "scan": {
     "species": "cat",
     "color": "orange",
-    "confidence": 0.96,
-    "reason": "Two cats are present; the large orange cat in the foreground is clearly dominant, with a solid orange coat.; identity/color reviewed against photo reference",
+    "confidence": 0.93,
+    "reason": "The clearly dominant foreground subject is the large cat on the left; its fur is mostly a solid orange tone.; identity/color reviewed against photo reference",
     "ambiguous_color": false,
     "bbox": [
       0.0,
-      0.38,
-      0.55,
-      0.99
+      0.37,
+      0.59,
+      1.0
     ]
   },
   "character_file": "character.png",
+  "character_cutout_file": "character-cutout.png",
   "animation_file": "character.gif",
   "timing_file": "timing-check.json",
   "bonus_failures": {
-    "translation_review_es-ES": "unresolved_review_findings",
     "translation_review_fr-FR": "unresolved_review_findings"
   },
   "illustrations": {},
@@ -39,15 +39,22 @@
   "audio_file": "audio-manifest.json",
   "viewer_file": "viewer.html",
   "budget": {
-    "limit_usd": 12.0,
-    "estimated_committed_usd": 7.13148052,
-    "calls": 256,
+    "limit_usd": 4.0,
+    "estimated_committed_usd": 13.90193696,
+    "calls": 373,
     "billing_authority": "provider dashboard; this app cannot observe other applications"
   },
   "personalization": {},
   "world_file": "world.used.json",
   "topic": {
     "id": "curiosity",
+    "helper_ids": [
+      "mimi",
+      "bobo",
+      "lulu",
+      "tilo",
+      "nori"
+    ],
     "labels": {
       "vi": "Tò mò và khám phá",
       "en": "Curiosity and discovery",
@@ -70,7 +77,7 @@
     ]
   },
   "scene_plan_file": "scene-plan.json",
-  "supporting_character_file": "cast/teo/character.png",
+  "supporting_character_file": null,
   "provenance": "live API outputs",
   "companion_audio_file": null
 }

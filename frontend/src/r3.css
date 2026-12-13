@@ -3687,3 +3687,36 @@ body {
   width: 114%;
   height: 114%;
 }
+/* The main portrait is drawn on a cream card; garden-friend cut-outs get the same card so the two match. */
+.runtime-chat-duo .runtime-friend-main,
+.runtime-chat-duo .runtime-friend-support {
+  width: 36%;
+}
+.runtime-chat-duo .runtime-friend img {
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #fcf6e5;
+}
+/* Both friends are transparent 3D figures: they stand in the scenery, no cards. */
+.runtime-chat-free .runtime-friend {
+  bottom: 3%;
+}
+.runtime-chat-free .runtime-friend-main,
+.runtime-chat-free .runtime-friend-support {
+  width: 40%;
+}
+.runtime-chat-free .runtime-friend-main {
+  left: 6%;
+}
+.runtime-chat-free .runtime-friend-support {
+  right: 6%;
+}
+.runtime-chat-free .runtime-friend img {
+  background: none;
+  border-radius: 0;
+  filter: drop-shadow(0 14px 10px #0f1d1550);
+}
+/* Free-standing figures glow around their own outline while they speak, never in a box. */
+.runtime-chat-free .runtime-friend.actor-speech-glow img {
+  box-shadow: none;
+}

@@ -1,0 +1,164 @@
+{
+  "title": "Gatita Nori y Conejita Mimi siguen las pistas brillantes",
+  "language": "es-ES",
+  "main_id": "nori",
+  "supporting_id": "mimi",
+  "species": "cat",
+  "color": "orange",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Gatita Nori, de color naranja, estaba junto a la Puerta de las Hojas, mirando unos escarabajos brillantes. Conejita Mimi saltó por la puerta. «¡Hola, Gatita Nori!». «Hola, Conejita Mimi», ronroneó ella. Gatita Nori parecía tranquila y curiosa; Conejita Mimi, valiente y emocionada."
+        }
+      ],
+      "illustration_prompt": "Medium scene at Leaf Gate: orange Cat Nori with a large fluffy tail sits alert by a wooden gate under big leaves, watching the garden. Rabbit Mimi with one folded ear and a tiny leaf-star badge hops in happily. Both smile and greet each other.",
+      "pose": "sitting alert",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "De pronto, Conejita Mimi se tocó el pecho. «¡Mi pequeña chapa de hoja y estrella ha desaparecido!», exclamó, asustada. Gatita Nori frunció el ceño. «No vamos a adivinar sin más. Podemos seguir pistas y encontrarla», dijo. Las dos amigas querían recuperar la chapa."
+        }
+      ],
+      "illustration_prompt": "Medium scene at Leaf Gate: orange Cat Nori and Rabbit Mimi stand near the gate. Mimi touches her chest, surprised that her leaf-star badge is gone. Nori leans closer, thinking carefully, pointing to the garden path as they plan to search.",
+      "pose": "standing",
+      "expression": "worried"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Mimi remembers she last had the badge while jumping at Brook Bridge, so they go there to look for it.",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Conejita Mimi dio un respingo. «¡Tenía mi chapa cuando estaba saltando en el Puente del Arroyo!». Gatita Nori asintió. «Entonces tenemos que buscar allí». Corrieron hacia el puente; Gatita Nori revisaba con cuidado cada tablón y cada trocito de suelo."
+        }
+      ],
+      "illustration_prompt": "Wide scene of Brook Bridge: orange Cat Nori and Rabbit Mimi walk along the garden path from Leaf Gate toward a low wooden bridge over a sparkling brook. Mimi points to the bridge, remembering jumping. Nori scans the ground and planks carefully.",
+      "pose": "walking",
+      "expression": "focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Gatita Nori se agachó junto a los tablones y siguió unas diminutas huellas mojadas hasta ver un brillo suave sobre el arroyo. Conejita Mimi tragó saliva, luego respiró hondo, valiente y preparada."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "nori",
+          "text": "¡Mira bien y descubre!"
+        }
+      ],
+      "illustration_prompt": "Close scene on Brook Bridge: orange Cat Nori crouches, pointing at tiny wet pawprints and a faint sparkle between wooden planks. Rabbit Mimi stands nearby, worried but ready, ears tilted, looking where Nori points. The shallow brook glitters below.",
+      "pose": "crouching",
+      "expression": "surprised"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Gatita Nori miró por el hueco del puente. «Conejita Mimi, tu chapa está ahí debajo. Mis patas no llegan, pero si tú saltas a la barandilla, podrás verla y engancharla sin peligro»."
+        }
+      ],
+      "illustration_prompt": "Medium scene under and on Brook Bridge: orange Cat Nori lies on her belly, peering through a gap between planks at the badge under the bridge, just out of reach. Rabbit Mimi stands beside her, listening as Nori points to the low railing, planning a careful jump.",
+      "pose": "lying down",
+      "expression": "determined"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Conejita Mimi saltó a la barandilla y se quedó en equilibrio. Gatita Nori señaló el lugar. Conejita Mimi bajó una ramita, enganchó la chapa de hoja y estrella y la subió, tambaleándose un poco, pero a salvo hasta ellas."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "mimi",
+          "text": "¡Vamos a intentarlo!"
+        }
+      ],
+      "illustration_prompt": "Close scene on Brook Bridge railing: Rabbit Mimi balances bravely on the wooden railing, holding a small twig down through the gap. Orange Cat Nori stands below, guiding with a paw and focused eyes as the twig lifts the leaf-star badge toward them.",
+      "pose": "balancing",
+      "expression": "brave"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "With the badge safely recovered, they go to Lantern Tree to rest, celebrate, and draw the clues they followed.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Conejita Mimi se colocó la chapa en el pecho otra vez. Fueron caminando juntas hacia el Árbol de los Farolillos para descansar y dibujar las pistas. «Vamos a dibujar las pistas que seguimos», dijo Gatita Nori, mientras los farolillos brillaban delante de ellas."
+        }
+      ],
+      "illustration_prompt": "Wide scene at Lantern Tree: orange Cat Nori and Rabbit Mimi walk along the path from Brook Bridge to an old tree hung with warm lanterns. Mimi proudly wears her leaf-star badge again. They carry a small notebook and pencil, heading to the cozy reading nook.",
+      "pose": "walking",
+      "expression": "relieved"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Bajo el Árbol de los Farolillos, se acurrucaron en el rincón de lectura. En su dibujo se veían las huellas, el puente y la chapa. Se sentía orgullosa y se abrazaron con un libro, mientras los farolillos temblaban con una luz suave."
+        }
+      ],
+      "illustration_prompt": "Medium cozy scene at Lantern Tree reading nook: orange Cat Nori and Rabbit Mimi cuddle side by side with an open picture book and a page showing their drawing of pawprints, bridge, and badge. Warm lanterns shine above as evening falls, both looking peaceful and happy.",
+      "pose": "cuddling",
+      "expression": "content"
+    }
+  ]
+}

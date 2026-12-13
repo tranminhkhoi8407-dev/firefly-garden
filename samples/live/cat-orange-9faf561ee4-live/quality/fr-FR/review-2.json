@@ -6,19 +6,19 @@
     "passed": false,
     "issues": [
       {
-        "code": "faithful_detail",
+        "code": "faithful_p1_missing_traits",
         "page": 1,
-        "detail": "Color and leaf setting from the source are omitted.\nSource: \"orange Cat Nori watches tiny lights blink between big leaves\"\nTranslation: \"Chatte Nori regarde de petites lumières clignoter\"\nSmallest fix: add color and leaf context, e.g. \"Chatte Nori orange regarde de petites lumières clignoter entre de grandes feuilles\".",
+        "detail": "Page 1 omits the end of the source sentence describing how Nori and Mimi look/feel, losing characterization.\n\nSource: \"Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.\"\nTranslation currently ends at: \"« Bonjour, Lapine Mimi », ronronne Chatte Nori.\"\n\nSmallest fix: add a short sentence matching the source traits, e.g.\n\"« Bonjour, Lapine Mimi », ronronne Chatte Nori. Chatte Nori a l’air calme et curieuse. Lapine Mimi bondit, courageuse et toute excitée.\">",
         "group": "faithful"
       },
       {
-        "code": "natural_child_vocab",
-        "page": 1,
-        "detail": "The compound \"pendentif-gland\" is not very natural or clear for young children.\nTranslation phrase: \"frotte son pendentif-gland sur son gilet\"\nSmallest fix: use a more idiomatic, concrete wording, e.g. \"frotte son pendentif en forme de gland sur son gilet\".",
-        "group": "natural"
+        "code": "faithful_p2_missing_dialogue_and_goal",
+        "page": 2,
+        "detail": "Page 2 removes Cat Nori’s key line about not guessing and following clues, and the explicit shared goal of getting the badge back, which weakens the value of careful observation and collaboration.\n\nSource: \"Cat Nori frowned. \\\"Let’s not just guess. We can follow clues and find it,\\\" she said. They agreed their goal was to get the badge back.\"\nTranslation: \"Chatte Nori fronce les sourcils. Elles décident de suivre les indices pour le retrouver.\"\n\nSmallest fix: insert Nori’s spoken line and keep the goal explicit, for example:\n\"Chatte Nori fronce les sourcils. « Ne devinons pas au hasard. Nous pouvons suivre les indices pour le retrouver », dit-elle. Elles décident que leur but est de récupérer le badge.\"",
+        "group": "faithful"
       }
     ],
-    "notes": ""
+    "notes": "Overall French is natural, child-friendly, and consistent; the main issues are the two omissions above that reduce characterization and the story’s focus on thoughtful clue-following."
   },
   "kind": "live_review"
 }

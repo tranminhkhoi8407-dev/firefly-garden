@@ -1,7 +1,14 @@
 {
-  "art_version": "photo-faithful-2.5d-v2",
+  "art_version": "photo-faithful-3d-clay-v4",
   "topic": {
     "id": "curiosity",
+    "helper_ids": [
+      "mimi",
+      "bobo",
+      "lulu",
+      "tilo",
+      "nori"
+    ],
     "labels": {
       "vi": "Tò mò và khám phá",
       "en": "Curiosity and discovery",
@@ -25,7 +32,7 @@
   },
   "cast": [
     "nori",
-    "teo"
+    "mimi"
   ],
   "pages": [
     {
@@ -34,13 +41,11 @@
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "skill_used_by": [
-        "nori"
-      ],
-      "text": "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
-      "pose": "Nori sitting alert, Teo focused on pendant",
-      "expression": "curious, relaxed",
-      "illustration_prompt": "Evening at Leaf Gate in a cozy garden, wide view. An orange cat, Cat Nori, with fluffy curved tail and triangular ears, watches tiny firefly-like lights between big leaves near a wooden gate. Nearby, Mouse Teo in a tiny cloth vest sits on a root, polishing a small acorn pendant on a string. Soft warm lighting, stylized 2.5D children’s picture-book art, matte surfaces, gentle shadows.",
+      "skill_used_by": [],
+      "text": "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.",
+      "pose": "sitting alert",
+      "expression": "curious",
+      "illustration_prompt": "Medium scene at Leaf Gate: orange Cat Nori with a large fluffy tail sits alert by a wooden gate under big leaves, watching the garden. Rabbit Mimi with one folded ear and a tiny leaf-star badge hops in happily. Both smile and greet each other.",
       "prior_events": []
     },
     {
@@ -49,15 +54,13 @@
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "skill_used_by": [
-        "nori"
-      ],
-      "text": "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
-      "pose": "Nori crouched examining ground, Teo reaching toward empty twig",
-      "expression": "surprised, concerned",
-      "illustration_prompt": "Close view at Leaf Gate. The shiny acorn pendant now hangs from a low twig. Mouse Teo runs back toward the twig with worried eyes and empty paws. Orange Cat Nori crouches nearby, nose close to the ground, studying leaves and soil carefully. Stylized 2.5D art, warm evening light.",
+      "skill_used_by": [],
+      "text": "Rabbit Mimi suddenly touched her chest. \"My tiny leaf-star badge is missing!\" she gasped. Cat Nori frowned. \"Let’s not just guess. We can follow clues and find it,\" she said. They agreed their goal was to get the badge back.",
+      "pose": "standing",
+      "expression": "worried",
+      "illustration_prompt": "Medium scene at Leaf Gate: orange Cat Nori and Rabbit Mimi stand near the gate. Mimi touches her chest, surprised that her leaf-star badge is gone. Nori leans closer, thinking carefully, pointing to the garden path as they plan to search.",
       "prior_events": [
-        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines."
+        "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited."
       ]
     },
     {
@@ -65,17 +68,17 @@
       "page": 3,
       "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "They follow the glimmer and leaf trail to Brook Bridge to keep searching for the pendant there.",
+      "move_reason": "Mimi remembers she last had the badge while jumping at Brook Bridge, so they go there to look for it.",
       "skill_used_by": [
         "nori"
       ],
-      "text": "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
-      "pose": "Both walking together along path, Nori slightly ahead",
-      "expression": "determined, hopeful",
-      "illustration_prompt": "Garden path leading from Leaf Gate toward Brook Bridge. Medium view. A faint shiny glimmer and a trail of slightly dragged leaves curve along the safe dirt path. Orange Cat Nori points with her paw, looking determined, while Mouse Teo stands beside her, hopeful. The low wooden bridge is visible ahead over a shallow brook. Stylized 2.5D art, warm light.",
+      "text": "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground.",
+      "pose": "walking",
+      "expression": "focused",
+      "illustration_prompt": "Wide scene of Brook Bridge: orange Cat Nori and Rabbit Mimi walk along the garden path from Leaf Gate toward a low wooden bridge over a sparkling brook. Mimi points to the bridge, remembering jumping. Nori scans the ground and planks carefully.",
       "prior_events": [
-        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
-        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues."
+        "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.",
+        "Rabbit Mimi suddenly touched her chest. \"My tiny leaf-star badge is missing!\" she gasped. Cat Nori frowned. \"Let’s not just guess. We can follow clues and find it,\" she said. They agreed their goal was to get the badge back."
       ]
     },
     {
@@ -87,14 +90,14 @@
       "skill_used_by": [
         "nori"
       ],
-      "text": "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
-      "pose": "Nori leaning over railing, Teo beside her",
-      "expression": "focused, thinking",
-      "illustration_prompt": "On top of Brook Bridge, medium close view. The wooden boards show small wet pawprints and a thin line in the dust leading toward the edge. Orange Cat Nori leans over the railing, carefully checking both sides and the boards below. Mouse Teo stands close, watching and listening. Shallow sparkling brook flows underneath. Stylized 2.5D art, warm light, gentle shadows.",
+      "text": "Cat Nori crouched by the planks, following tiny wet pawprints to a faint sparkle over the brook. Rabbit Mimi gulped, then breathed deep, brave and ready. Look closely, find wonders!",
+      "pose": "crouching",
+      "expression": "surprised",
+      "illustration_prompt": "Close scene on Brook Bridge: orange Cat Nori crouches, pointing at tiny wet pawprints and a faint sparkle between wooden planks. Rabbit Mimi stands nearby, worried but ready, ears tilted, looking where Nori points. The shallow brook glitters below.",
       "prior_events": [
-        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
-        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
-        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant."
+        "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.",
+        "Rabbit Mimi suddenly touched her chest. \"My tiny leaf-star badge is missing!\" she gasped. Cat Nori frowned. \"Let’s not just guess. We can follow clues and find it,\" she said. They agreed their goal was to get the badge back.",
+        "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground."
       ]
     },
     {
@@ -104,17 +107,17 @@
       "area_id": "brook_bridge",
       "move_reason": "",
       "skill_used_by": [
-        "teo"
+        "nori"
       ],
-      "text": "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!",
-      "pose": "Nori reaching down, Teo testing gap with paws",
-      "expression": "relieved, excited",
-      "illustration_prompt": "Under and beside Brook Bridge, low angle medium shot. Between two close bridge boards, the acorn pendant glints just under the surface. Orange Cat Nori lies on the bridge reaching down, paws not quite touching the pendant. Mouse Teo kneels, measuring the narrow gap with his small paws, looking thoughtfully at his own tiny cloth vest. Stylized 2.5D art, warm light over cool brook.",
+      "text": "Cat Nori peered through the bridge gap. \"Rabbit Mimi, your badge is under there. My paws can’t reach, but if you jump to the railing, you can see and hook it safely.\"",
+      "pose": "lying down",
+      "expression": "determined",
+      "illustration_prompt": "Medium scene under and on Brook Bridge: orange Cat Nori lies on her belly, peering through a gap between planks at the badge under the bridge, just out of reach. Rabbit Mimi stands beside her, listening as Nori points to the low railing, planning a careful jump.",
       "prior_events": [
-        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
-        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
-        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
-        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!"
+        "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.",
+        "Rabbit Mimi suddenly touched her chest. \"My tiny leaf-star badge is missing!\" she gasped. Cat Nori frowned. \"Let’s not just guess. We can follow clues and find it,\" she said. They agreed their goal was to get the badge back.",
+        "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground.",
+        "Cat Nori crouched by the planks, following tiny wet pawprints to a faint sparkle over the brook. Rabbit Mimi gulped, then breathed deep, brave and ready. Look closely, find wonders!"
       ]
     },
     {
@@ -124,18 +127,18 @@
       "area_id": "brook_bridge",
       "move_reason": "",
       "skill_used_by": [
-        "teo"
+        "mimi"
       ],
-      "text": "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him. They cheer as the pendant rests safely on his neck.",
-      "pose": "Nori lifting Teo, Teo holding pendant",
-      "expression": "happy, triumphant",
-      "illustration_prompt": "Top of Brook Bridge, close cheerful view. Mouse Teo wriggles backward up through the narrow gap, clutching the acorn pendant string in his tiny paws. Orange Cat Nori gently holds his waist, helping him out. The pendant now shines as Nori helps Teo slip it back around his neck. Sparkling brook beneath, stylized 2.5D art, warm light.",
+      "text": "Rabbit Mimi leaps onto the railing, balancing. Cat Nori points. Rabbit Mimi lowers a twig, hooks the leaf-star badge, and wobbles it safely up to them. Let’s give it a try!",
+      "pose": "balancing",
+      "expression": "brave",
+      "illustration_prompt": "Close scene on Brook Bridge railing: Rabbit Mimi balances bravely on the wooden railing, holding a small twig down through the gap. Orange Cat Nori stands below, guiding with a paw and focused eyes as the twig lifts the leaf-star badge toward them.",
       "prior_events": [
-        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
-        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
-        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
-        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
-        "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!"
+        "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.",
+        "Rabbit Mimi suddenly touched her chest. \"My tiny leaf-star badge is missing!\" she gasped. Cat Nori frowned. \"Let’s not just guess. We can follow clues and find it,\" she said. They agreed their goal was to get the badge back.",
+        "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground.",
+        "Cat Nori crouched by the planks, following tiny wet pawprints to a faint sparkle over the brook. Rabbit Mimi gulped, then breathed deep, brave and ready. Look closely, find wonders!",
+        "Cat Nori peered through the bridge gap. \"Rabbit Mimi, your badge is under there. My paws can’t reach, but if you jump to the railing, you can see and hook it safely.\""
       ]
     },
     {
@@ -143,22 +146,19 @@
       "page": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They want a cozy bright place to rest and admire the found pendant, so they go to Lantern Tree.",
-      "skill_used_by": [
-        "nori",
-        "teo"
-      ],
-      "text": "Mystery solved, Cat Nori suggests resting. They follow the safe path to Lantern Tree, admiring Mouse Teo’s pendant and chatting how clues, not guesses, guided every step together.",
-      "pose": "Both walking calmly toward tree, Teo touching pendant",
-      "expression": "content, thoughtful",
-      "illustration_prompt": "Garden path leading from Brook Bridge to Lantern Tree at dusk. Wide view. Orange Cat Nori and Mouse Teo walk side by side on the familiar safe path. The acorn pendant hangs on Teo’s chest. Ahead stands the old Lantern Tree, glowing with warm hanging lanterns and a visible cozy reading nook among roots. Stylized 2.5D art, warm lantern glow against dimming sky.",
+      "move_reason": "With the badge safely recovered, they go to Lantern Tree to rest, celebrate, and draw the clues they followed.",
+      "skill_used_by": [],
+      "text": "Rabbit Mimi clips on her badge. They walk to Lantern Tree to rest and draw clues. \"Let’s draw the clues we followed,\" Cat Nori says, as lanterns glow ahead.",
+      "pose": "walking",
+      "expression": "relieved",
+      "illustration_prompt": "Wide scene at Lantern Tree: orange Cat Nori and Rabbit Mimi walk along the path from Brook Bridge to an old tree hung with warm lanterns. Mimi proudly wears her leaf-star badge again. They carry a small notebook and pencil, heading to the cozy reading nook.",
       "prior_events": [
-        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
-        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
-        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
-        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
-        "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!",
-        "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him. They cheer as the pendant rests safely on his neck."
+        "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.",
+        "Rabbit Mimi suddenly touched her chest. \"My tiny leaf-star badge is missing!\" she gasped. Cat Nori frowned. \"Let’s not just guess. We can follow clues and find it,\" she said. They agreed their goal was to get the badge back.",
+        "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground.",
+        "Cat Nori crouched by the planks, following tiny wet pawprints to a faint sparkle over the brook. Rabbit Mimi gulped, then breathed deep, brave and ready. Look closely, find wonders!",
+        "Cat Nori peered through the bridge gap. \"Rabbit Mimi, your badge is under there. My paws can’t reach, but if you jump to the railing, you can see and hook it safely.\"",
+        "Rabbit Mimi leaps onto the railing, balancing. Cat Nori points. Rabbit Mimi lowers a twig, hooks the leaf-star badge, and wobbles it safely up to them. Let’s give it a try!"
       ]
     },
     {
@@ -167,22 +167,19 @@
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "skill_used_by": [
-        "nori",
-        "teo"
-      ],
-      "text": "In Lantern Tree’s nook, they curl up. Mouse Teo hangs the pendant. Cat Nori feels calm, proud their careful looking and small paws solved the shiny trail mystery.",
-      "pose": "Both curled up, looking at pendant on hook",
-      "expression": "peaceful, proud",
-      "illustration_prompt": "Inside the reading nook of Lantern Tree, cozy close view. Warm lanterns hang above. Orange Cat Nori and Mouse Teo curl up together on a soft cushion. The acorn pendant hangs from a little hook beside them at eye level. Both smile proudly, looking at the pendant and each other. Stylized 2.5D art, warm intimate lighting, gentle shadows.",
+      "skill_used_by": [],
+      "text": "Under Lantern Tree, they curled in the reading nook. Their drawing showed pawprints, bridge, and badge. She felt proud and they cuddled with a book as lanterns shimmered.",
+      "pose": "cuddling",
+      "expression": "content",
+      "illustration_prompt": "Medium cozy scene at Lantern Tree reading nook: orange Cat Nori and Rabbit Mimi cuddle side by side with an open picture book and a page showing their drawing of pawprints, bridge, and badge. Warm lanterns shine above as evening falls, both looking peaceful and happy.",
       "prior_events": [
-        "At soft, quiet evening by Leaf Gate, orange Cat Nori watches tiny lights blink between big leaves while Mouse Teo polishes his little acorn pendant on a string, rubbing it gently on his vest until it shines.",
-        "Mouse Teo hangs the shiny acorn pendant on a low twig, then returns to play. When it’s gone, Cat Nori swallows her worry and carefully scans the leaves for clues.",
-        "Cat Nori notices a faint glimmer and dragged leaves leading from the twig along the safe garden path toward Brook Bridge, so they follow the shiny trail, still searching for Mouse Teo’s pendant.",
-        "On Brook Bridge they find wet pawprints and a dusty line leading to a crack. Cat Nori studies every mark while Mouse Teo watches, whisper-quiet. Look closely, find wonders!",
-        "Cat Nori spots the pendant under the bridge. Mouse Teo checks the narrow gap, feels his tiny vest, and knows he can safely wriggle through to grab it. Small paws can help!",
-        "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him. They cheer as the pendant rests safely on his neck.",
-        "Mystery solved, Cat Nori suggests resting. They follow the safe path to Lantern Tree, admiring Mouse Teo’s pendant and chatting how clues, not guesses, guided every step together."
+        "Orange Cat Nori sat by Leaf Gate, watching beetles shine. Rabbit Mimi hopped through the wooden gate. \"Hi, Cat Nori!\" she said. \"Hi, Rabbit Mimi,\" Cat Nori purred. Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited.",
+        "Rabbit Mimi suddenly touched her chest. \"My tiny leaf-star badge is missing!\" she gasped. Cat Nori frowned. \"Let’s not just guess. We can follow clues and find it,\" she said. They agreed their goal was to get the badge back.",
+        "Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\" Cat Nori nodded. \"Then we should look there.\" They hurried over, Cat Nori carefully searching every plank and patch of ground.",
+        "Cat Nori crouched by the planks, following tiny wet pawprints to a faint sparkle over the brook. Rabbit Mimi gulped, then breathed deep, brave and ready. Look closely, find wonders!",
+        "Cat Nori peered through the bridge gap. \"Rabbit Mimi, your badge is under there. My paws can’t reach, but if you jump to the railing, you can see and hook it safely.\"",
+        "Rabbit Mimi leaps onto the railing, balancing. Cat Nori points. Rabbit Mimi lowers a twig, hooks the leaf-star badge, and wobbles it safely up to them. Let’s give it a try!",
+        "Rabbit Mimi clips on her badge. They walk to Lantern Tree to rest and draw clues. \"Let’s draw the clues we followed,\" Cat Nori says, as lanterns glow ahead."
       ]
     }
   ]

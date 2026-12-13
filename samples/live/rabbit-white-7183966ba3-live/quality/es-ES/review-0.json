@@ -1,10 +1,17 @@
 {
   "round": 0,
-  "passed": true,
+  "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": true,
-    "issues": [],
+    "passed": false,
+    "issues": [
+      {
+        "code": "natural_child_friendly",
+        "page": 2,
+        "detail": "En p2s1, \"La Tortuga Tilo redondeada\" suena poco natural y técnica para niños. Se usa más \"redondita\" para describir cariñosamente la forma de la tortuga.\n\nFrase actual: \"La Tortuga Tilo redondeada llega despacio a la Puerta de las Hojas.\"\nArreglo mínimo: \"La Tortuga Tilo redondita llega despacio a la Puerta de las Hojas.\"",
+        "group": "natural"
+      }
+    ],
     "notes": ""
   },
   "kind": "live_review"

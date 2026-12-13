@@ -1,8 +1,8 @@
 {
-  "title": "Chemin de Boutons de Chien Bobo et Hérissonne Uma",
+  "title": "Chien Bobo et Cane Lulu collectionnent les lucioles",
   "language": "fr-FR",
   "main_id": "bobo",
-  "supporting_id": "uma",
+  "supporting_id": "lulu",
   "species": "dog",
   "color": "brown",
   "pages": [
@@ -11,17 +11,19 @@
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "skill_used_by": [],
+      "skill_used_by": [
+        "bobo"
+      ],
       "segments": [
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "À la Porte des Feuilles, Chien Bobo attend. Hérissonne Uma arrive avec un panier de feuilles rempli de boutons brillants, en espérant faire ensemble un joli chemin de boutons bien lumineux."
+          "text": "À la Porte des Feuilles, Chien Bobo, brun, reste bien immobile, les oreilles dressées, à l’écoute du froissement des feuilles. Cane Lulu sort de derrière la porte, sa petite pochette de feuilles bondissant à son côté."
         }
       ],
-      "illustration_prompt": "Medium shot at Leaf Gate: light brown Dog Bobo with white facial stripe, upright ears and smooth coat sits by a wooden gate under broad leaves, watching soft-quilled Hedgehog Uma with a flower pin carefully carry a leaf basket full of shiny buttons.",
-      "pose": "Bobo seated, Uma walking, both facing each other",
-      "expression": "curious, friendly"
+      "illustration_prompt": "Medium scene at Leaf Gate showing brown Dog Bobo with short coat, white blaze, upright ears and amber eyes standing, ears pricked, eyes closed, head slightly tilted while listening. Duck Lulu with round beak and a small leaf pouch peeks from behind the welcoming wooden gate under broad leaves, watching him, afternoon garden light.",
+      "pose": "Bobo standing, ears perked, eyes closed; Lulu peeking from gate",
+      "expression": "curious"
     },
     {
       "number": 2,
@@ -29,60 +31,57 @@
       "area_id": "leaf_gate",
       "move_reason": "",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "lulu"
       ],
       "segments": [
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Les boutons de Hérissonne Uma roulent et se mélangent. Elle s’inquiète. Chien Bobo vient aider, il écoute les boutons perdus pendant qu’elle les range par forme."
+          "text": "Cane Lulu ouvre sa pochette de feuilles. Des dessins de lucioles se répandent partout. Chien Bobo, brun, pousse un petit «\u0000a0oh\u0000a0». Ils décident de trier les images pour trouver leurs préférées et les admirer ensemble."
         },
         {
           "id": "p2s2",
-          "speaker": "bobo",
-          "text": "Je suis là pour aider !"
+          "speaker": "lulu",
+          "text": "Essayons autrement\u0000a0!"
         }
       ],
-      "illustration_prompt": "Medium shot at Leaf Gate: Uma kneels on the ground, worried as loose buttons roll away from her small leaf basket. Dog Bobo leans closer, alert ears forward, gently offering help, some buttons scattered on the path.",
-      "pose": "Uma kneeling, Bobo leaning toward her",
-      "expression": "worried to reassured"
+      "illustration_prompt": "Close scene at Leaf Gate with Duck Lulu sitting on the ground, leaf pouch open, scattered small firefly drawings spread on the path. Brown Dog Bobo sits beside her, head low, looking kindly at the messy papers while Lulu points proudly at them, gate and broad leaves behind.",
+      "pose": "Lulu sitting, pointing at drawings; Bobo sitting, looking down kindly",
+      "expression": "proud"
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "flower_meadow",
-      "move_reason": "They go to Flower Meadow to find a wide, flat, calm stone where their Button Path picture will stay tidy and easy to share.",
+      "move_reason": "They want a wide, calm place with flat stones to spread and organize the drawings.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Chien Bobo et Hérissonne Uma décident que la Prairie des Fleurs gardera les boutons sans qu’ils roulent. Ils y vont pour trouver une grande pierre plate où leur chemin de boutons reste bien rangé et facile à voir pour tous les deux."
+          "text": "Le chemin à la Porte des Feuilles semble trop étroit. Ils marchent vers la Prairie des Fleurs, cherchant de larges pierres plates et de l’air calme, un bon endroit pour étaler les dessins de lucioles et les ranger par groupes."
         }
       ],
-      "illustration_prompt": "Wide shot of Flower Meadow: sunny meadow with tiny flowers and smooth stepping stones. Dog Bobo and Hedgehog Uma walk along the garden path; Uma carefully carries the leaf basket of buttons toward a wide flat stone.",
-      "pose": "Both walking side by side, Uma cradling basket",
-      "expression": "careful, hopeful"
+      "illustration_prompt": "Wide scene as they enter Flower Meadow. Brown Dog Bobo and Duck Lulu walk side by side from Leaf Gate toward a sunny meadow of tiny flowers and smooth stepping stones. Lulu’s pouch hangs at her side; Bobo looks ahead, tail relaxed, both appearing eager.",
+      "pose": "Both walking forward together",
+      "expression": "hopeful"
     },
     {
       "number": 4,
       "part": "problem",
       "area_id": "flower_meadow",
       "move_reason": "",
-      "skill_used_by": [
-        "bobo"
-      ],
+      "skill_used_by": [],
       "segments": [
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "Sur la pierre lisse, Hérissonne Uma verse les boutons. Une petite brise pousse certains vers les fleurs. Hérissonne Uma fronce les sourcils, elle a peur de tout éparpiller. Chien Bobo le voit et promet de surveiller chaque bouton."
+          "text": "À la Prairie des Fleurs, ils étalent les dessins sur une grande pierre. Soudain, le vent souffle entre les fleurs. Les feuilles de papier s’envolent et se dispersent dans l’herbe. Ils voient qu’il leur faut une façon plus sûre de les garder."
         }
       ],
-      "illustration_prompt": "Medium shot in Flower Meadow: on a smooth stone, Uma has poured out many buttons. A gentle breeze blows, making a few buttons roll toward nearby flowers. Dog Bobo notices her worry and stands ready to watch and listen.",
-      "pose": "Uma leaning toward rolling buttons, Bobo standing alert",
-      "expression": "concerned, encouraging"
+      "illustration_prompt": "Medium scene in Flower Meadow with drawings laid on a flat stone. A breeze blows; loose papers lift into the air. Brown Dog Bobo and Duck Lulu reach out with paws and wings, surprised, tiny flowers bending in the wind around them.",
+      "pose": "Both reaching toward flying papers",
+      "expression": "surprised"
     },
     {
       "number": 5,
@@ -90,24 +89,24 @@
       "area_id": "flower_meadow",
       "move_reason": "",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "bobo",
+        "lulu"
       ],
       "segments": [
         {
           "id": "p5s1",
-          "speaker": "narrator",
-          "text": "Hérissonne Uma trie les boutons ronds, carrés et en forme d’étoile sur la pierre. Tout près, Chien Bobo suit chaque petit cliquetis dans l’herbe et ramène les boutons qui s’échappent."
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
         },
         {
           "id": "p5s2",
-          "speaker": "uma",
-          "text": "Chaque chose à sa place !"
+          "speaker": "narrator",
+          "text": "Chien Bobo, brun, suit les petits bruits de froissement et retrouve des dessins perdus dans l’herbe et les buissons. Cane Lulu assemble de grandes et de petites feuilles en douces pelles, puis les essaie, en faisant glisser les papiers sans plier les coins."
         }
       ],
-      "illustration_prompt": "Close shot in Flower Meadow: Uma carefully sorts buttons on the stone into small groups—round, square, star-shaped. Nearby grass hides a few rolling buttons. Dog Bobo listens, ears perked, following tiny clinks to fetch strays.",
-      "pose": "Uma crouched sorting, Bobo stepping toward grass",
-      "expression": "focused, cooperative"
+      "illustration_prompt": "Medium close scene in Flower Meadow. Brown Dog Bobo crouches, ears high, listening toward a bush where a crinkling paper peeks. Duck Lulu kneels nearby, joining fallen leaves into a small scoop tool, concentrating, meadow flowers around.",
+      "pose": "Bobo crouching and listening; Lulu kneeling, crafting leaf tool",
+      "expression": "focused"
     },
     {
       "number": 6,
@@ -115,36 +114,36 @@
       "area_id": "flower_meadow",
       "move_reason": "",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "bobo",
+        "lulu"
       ],
       "segments": [
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "En travaillant ensemble, Hérissonne Uma fait de jolis groupes bien rangés. Une brise fait tinter un dernier bouton étoile sous une fleur. Chien Bobo va le chercher, et ils terminent fièrement leur chemin de boutons tout en courbes."
+          "text": "Ils améliorent leurs outils en feuilles, avec de larges feuilles pour les grands dessins et de toutes petites pour les petits ensembles. Chien Bobo, brun, écoute les derniers froissements. Bientôt, chaque dessin de luciole repose dans un joli cercle de partage sur les pierres."
         }
       ],
-      "illustration_prompt": "Medium shot in Flower Meadow: all buttons now gathered. Uma checks each tidy shape group while Dog Bobo listens near a flower, finding one last hidden star button. Together they arrange a curving Button Path on the stone.",
-      "pose": "Both bending over the stone, arranging buttons",
-      "expression": "happy, proud"
+      "illustration_prompt": "Wide scene across Flower Meadow. Several leaf scoop tools lie on flat stones, each holding a neat bundle of drawings. Duck Lulu and brown Dog Bobo work side by side, carefully sorting pictures into round sharing circles on stones, smiling.",
+      "pose": "Both kneeling, placing sorted bundles",
+      "expression": "happy"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They go to Lantern Tree to place their finished Button Path picture in a cozy reading nook where they can enjoy it together later.",
+      "move_reason": "They want a comfy, well-lit place to sit and look at the organized drawings.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Chien Bobo propose d’emporter leur chemin de boutons à l’Arbre aux Lanternes pour en profiter plus tard en se reposant ou en lisant. Hérissonne Uma glisse doucement les boutons rangés dans le panier, et ils y vont en tenant bien le panier."
+          "text": "Le soleil descend doucement sur la Prairie des Fleurs. Pour avoir une lumière douce et un coin confortable, ils portent leurs paquets de feuilles jusqu’à l’Arbre aux Lanternes, où brillent de chaudes lanternes au-dessus d’un petit coin lecture douillet."
         }
       ],
-      "illustration_prompt": "Wide shot: Dog Bobo and Hedgehog Uma walk from Flower Meadow toward Lantern Tree, an old welcoming tree with warm lanterns and a cozy reading nook. Uma carries the leaf basket of sorted buttons; Bobo walks close, steadying the path.",
-      "pose": "Both walking calmly toward the tree",
-      "expression": "content, careful"
+      "illustration_prompt": "Medium scene as they arrive at Lantern Tree. Brown Dog Bobo and Duck Lulu walk together, each carrying leaf bundles of drawings. The old tree with warm hanging lanterns and a cozy reading nook waits ahead, evening light soft around them.",
+      "pose": "Both walking, carefully carrying bundles",
+      "expression": "content"
     },
     {
       "number": 8,
@@ -152,19 +151,19 @@
       "area_id": "lantern_tree",
       "move_reason": "",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "bobo",
+        "lulu"
       ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "À l’Arbre aux Lanternes, Hérissonne Uma pose chaque groupe de boutons en chemin courbé sur l’étagère. Chien Bobo écoute leurs petits clinks. Ils se blottissent dans le coin lecture et profitent de la lumière des lanternes et du joli dessin."
+          "text": "Sous les lanternes, ils s’assoient dans le coin lecture et choisissent chacun leur tour un paquet. Chaque dessin fait naître une petite histoire. Ils se sentent fiers et tranquilles et promettent de s’aider pour leurs prochaines collections."
         }
       ],
-      "illustration_prompt": "Medium shot at Lantern Tree reading nook: warm lantern light glows. Uma gently sets grouped buttons on a low shelf. Dog Bobo listens to their soft clinks, smiling. Both curl up nearby, admiring the Button Path picture.",
-      "pose": "Uma placing buttons, Bobo lying comfortably",
-      "expression": "relaxed, joyful"
+      "illustration_prompt": "Close cozy scene under Lantern Tree. Brown Dog Bobo and Duck Lulu sit together in the reading nook, lanterns glowing above. Leaf bundles lie between them. They take turns choosing a bundle, pointing and laughing, clearly sharing stories about the drawings.",
+      "pose": "Both sitting close, each reaching for a bundle",
+      "expression": "joyful"
     }
   ]
 }

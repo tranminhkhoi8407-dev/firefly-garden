@@ -11,41 +11,41 @@
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 1742,
+    "prompt_tokens": 863,
     "completion_tokens": 0,
-    "total_tokens": 2847,
-    "input_tokens": 1742,
-    "output_tokens": 1105,
+    "total_tokens": 2235,
+    "input_tokens": 863,
+    "output_tokens": 1372,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 977,
+      "text_tokens": 669,
       "audio_tokens": 0,
-      "image_tokens": 765
+      "image_tokens": 194
     }
   },
-  "generation_key": "306fd05bec367484d126d1c12436d690d3062e482f40db619de788ca4694b4f2",
-  "sha256": "22dac443458d915acd9590cc7e206ff2e2f96e0d8dbd862b3c0e326167fdd187",
-  "repair_round": 1,
+  "generation_key": "8bc4d4c5916cb16620079addfb32275474b10b9190fd080c82dbc970b0e5e2d9",
+  "sha256": "abe881ba3692174951dd7bfb0cd3e74fadb8b993f76be040974ed4c8748e7f82",
+  "repair_round": 0,
   "contexts": [
     {
       "page": 1,
-      "pose": "Bobo seated, Uma walking, both facing each other",
-      "expression": "curious, friendly"
+      "pose": "Bobo standing, ears perked, eyes closed; Lulu peeking from gate",
+      "expression": "curious"
     },
     {
       "page": 3,
-      "pose": "Both walking side by side, Uma cradling basket",
-      "expression": "careful, hopeful"
+      "pose": "Both walking forward together",
+      "expression": "hopeful"
     },
     {
       "page": 5,
-      "pose": "Uma crouched sorting, Bobo stepping toward grass",
-      "expression": "focused, cooperative"
+      "pose": "Bobo crouching and listening; Lulu kneeling, crafting leaf tool",
+      "expression": "focused"
     },
     {
       "page": 8,
-      "pose": "Uma placing buttons, Bobo lying comfortably",
-      "expression": "relaxed, joyful"
+      "pose": "Both sitting close, each reaching for a bundle",
+      "expression": "joyful"
     }
   ],
   "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."

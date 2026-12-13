@@ -1,14 +1,63 @@
 {
   "language": "fr-FR",
   "pages": [
-    "At Leaf Gate, Dog Bobo waits patiently. Hedgehog Uma comes along carrying a basket full of shiny buttons made of leaves to craft a pretty button path together.",
-    "Hedgehog Uma’s buttons roll around and get mixed-up. She worries about them. Dog Bobo comes to help and listens carefully for lost buttons while she sorts them by shape.",
-    "Dog Bobo and Hedgehog Uma think the Flower Meadow will keep buttons from rolling away. They look for a big flat stone where their button path can stay tidy and easy to see for both of them.",
-    "On the smooth stone, Hedgehog Uma pours out the buttons. A gentle breeze pushes some toward flowers. Hedgehog Uma frowns; Dog Bobo notices and promises to watch over every button.",
-    "Hedgehog Uma sorts the round, square, and star-shaped buttons on the stone. Nearby, Dog Bobo listens closely for clinks in the grass and fetches buttons that roll away.",
-    "Working together, Hedgehog Uma arranges neat groups. A breeze jingles one last star button under a flower. Dog Bobo finds it and they finish their curved button path proudly.",
-    "Dog Bobo suggests taking their finished button path to the Lantern Tree to enjoy later. Hedgehog Uma gently slides the sorted buttons back into the basket, and they walk holding it carefully.",
-    "At the Lantern Tree, Hedgehog Uma places each button group along a curved path on the shelf. Dog Bobo listens to their tiny clinks. They snuggle in the reading corner and enjoy the pretty glowing picture."
+    "At Leaf Gate, brown Dog Bobo stays very still, ears upright, listening to leaves rustling. Duck Lulu emerges from behind the gate, her small leaf pouch bouncing at her side.",
+    "Duck Lulu opens her leaf pouch. Drawings of fireflies scatter everywhere. Brown Dog Bobo emits a small 'oh'. They decide to sort the images to find their favorites and admire them together. Lulu says, 'Let's try differently!'",
+    "The path at Leaf Gate seems too narrow. They walk toward Flower Meadow, seeking wide flat stones and calm air, a good spot to spread and sort the firefly drawings into groups.",
+    "At Flower Meadow, they spread the drawings on a large stone. Suddenly, the wind blows through the flowers. The paper sheets fly away and scatter in the grass. They realize they need a safer way to keep them.",
+    "I am here to help! Brown Dog Bobo listens to rustling sounds and locates lost drawings in grass and bushes. Duck Lulu assembles big and small leaves into gentle scoops, then tries them, sliding papers without folding corners.",
+    "They improve their leaf tools, using large leaves for big drawings and tiny ones for small sets. Brown Dog Bobo listens for the last rustles. Soon, each firefly drawing rests in a neat sharing circle on the stones.",
+    "The sun lowers gently over Flower Meadow. For soft light and a cozy place, they carry their leaf bundles to Lantern Tree, where warm lanterns glow above a snug reading corner.",
+    "Under the lanterns, they sit in the reading nook and take turns choosing a bundle. Each drawing inspires a small story. They feel proud and peaceful and promise to help each other with future collections."
   ],
-  "differences": []
+  "differences": [
+    {
+      "code": "page1",
+      "page": 1,
+      "detail": "Back translation keeps main scene with Bobo listening still at Leaf Gate and Lulu emerging from behind the gate with leaf pouch. No change of agent, action, or location. The back translation mentions Bobo's eyes closed and head tilted, a harmless elaboration of listening posture.",
+      "group": "Elaboration"
+    },
+    {
+      "code": "page2",
+      "page": 2,
+      "detail": "Back translation has Lulu spreading firefly drawings everywhere and Bobo reacting with small 'oh'. Both decide to sort images to find favorites, matching original meaning though wording is different. Lulu says 'Let's try differently!' instead of 'Let's try a new way!'. Meaning is equivalent.",
+      "group": "Harmless wording difference"
+    },
+    {
+      "code": "page3",
+      "page": 3,
+      "detail": "Back translation states path at Leaf Gate feels too narrow so they walk toward Flower Meadow seeking wide flat stones and calm air to spread and sort drawings. Matches original meaning. No agent or action change.",
+      "group": "Equivalent meaning"
+    },
+    {
+      "code": "page4",
+      "page": 4,
+      "detail": "Back translation shows them laying drawings on a large stone, wind blows papers into grass, realizing they need safer way. Matches original story meaning. No change of agent, action, location, or outcome.",
+      "group": "Equivalent meaning"
+    },
+    {
+      "code": "page5",
+      "page": 5,
+      "detail": "Back translation retains Bobo saying 'I'm here to help!' then following leaf rustling to find lost drawings, Lulu making leaf scoops to gather papers carefully without bending corners. Matches original with no change to roles or actions.",
+      "group": "Equivalent meaning"
+    },
+    {
+      "code": "page6",
+      "page": 6,
+      "detail": "Back translation describes improving leaf tools for big and small drawings, Bobo listening for last rustles, every drawing resting in neat sharing circles on stones. Same agents and actions as original. No meaningful difference.",
+      "group": "Equivalent meaning"
+    },
+    {
+      "code": "page7",
+      "page": 7,
+      "detail": "Back translation depicts sunset over Flower Meadow, carrying leaf bundles to Lantern Tree with warm lanterns over cozy reading nook. Matches original closely with no change of agent or location.",
+      "group": "Equivalent meaning"
+    },
+    {
+      "code": "page8",
+      "page": 8,
+      "detail": "Back translation shows them sitting under lanterns in nook, taking turns choosing bundles, each drawing inspiring little stories, feeling proud and calm, promising mutual help for future collections. Matches original meaning and agents. No change of action or intent.",
+      "group": "Equivalent meaning"
+    }
+  ]
 }

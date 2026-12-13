@@ -1,17 +1,10 @@
 {
   "round": 1,
-  "passed": false,
+  "passed": true,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": false,
-    "issues": [
-      {
-        "code": "faithful.meaning.omission",
-        "page": 7,
-        "detail": "The contrast between clues and guesses is missing, weakening the value message.\nSource: \"chatting how clues, not guesses, guided every step together.\"\nTranslation: \"charlando de cómo las pistas guiaron cada paso juntos.\"\nFix: \"charlando de cómo las pistas, y no las suposiciones, guiaron cada paso juntos.\"",
-        "group": "faithful"
-      }
-    ],
+    "passed": true,
+    "issues": [],
     "notes": ""
   },
   "kind": "live_review"

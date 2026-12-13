@@ -6,10 +6,10 @@
     "passed": false,
     "issues": [
       {
-        "code": "agreement_gender_number",
+        "code": "faithful.meaning",
         "page": 8,
-        "detail": "Concordancia de género: en p8s1, los sujetos gramaticales son «su mirada atenta y las pequeñas patitas» (ambos femeninos), pero el adjetivo va en masculino plural.\n\nTraducción actual: «…su mirada atenta y las pequeñas patitas resolvieran juntos el misterio del rastro brillante.»\nCorrección mínima: cambiar a «resolvieran juntas el misterio del rastro brillante.»",
-        "group": "natural"
+        "detail": "Cambio de quién siente orgullo: el original usa singular («She felt proud and they cuddled with a book…»), mientras que la traducción lo hace plural («Las dos se sentían orgullosas…»), añadiendo un actor.\n\nFrase en la traducción: «Las dos se sentían orgullosas y se abrazaron con un libro, mientras los farolillos temblaban con una luz suave.»\n\nArreglo mínimo sugerido: mantener el orgullo en singular como en el original, dejando implícito quién es, pero conservar el resto igual:\n\n«Se sentía orgullosa y se abrazaron con un libro, mientras los farolillos temblaban con una luz suave.»",
+        "group": "faithful"
       }
     ],
     "notes": ""

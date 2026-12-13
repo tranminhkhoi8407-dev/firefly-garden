@@ -191,9 +191,13 @@ export type Book = {
   files_url: string;
   result: {
     mode: string;
+    /** "partial": the child's language is readable, other languages are still being made. */
+    status?: string;
     main_id: string;
     supporting_id: string;
     character_file: string;
+    /** Transparent figure framed like the friends' 3D art, made locally from the portrait. */
+    character_cutout_file?: string | null;
     scene_plan_file?: string;
     supporting_character_file?: string | null;
     topic?: {

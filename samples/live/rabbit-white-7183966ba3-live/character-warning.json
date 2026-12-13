@@ -1,0 +1,15 @@
+{
+  "accepted_with_warning": true,
+  "reason": "Generated character failed identity check (including accessories/style) after bounded repairs; see character-check.json",
+  "check": {
+    "passed": false,
+    "species_matches": true,
+    "color_matches": true,
+    "frame_count": 1,
+    "consistent_features": false,
+    "poses_match_context": true,
+    "notes": "Species: Both images clearly show a rabbit; species matches.\n\nColors: Dominant coat color is white in both. The source rabbit has dark gray to black coloring along the outer edges and tips of the ears and a subtle darker patch around the eye area; the candidate keeps white body fur and dark ear edges/tips, so dominant and secondary colors are consistent overall.\n\nNose color: The source rabbit’s nose is small and pinkish; the candidate’s nose is clearly gray, not pink. This is a visible mismatch and breaks identity requirements.\n\nEyes: Source rabbit has dark eyes; the candidate has large round dark brown eyes in a stylized form. Eye placement and color are reasonably consistent with a simplified, cute style.\n\nEar outline and markings: In the photo, the ears are upright, relatively long, with darker outer edges and tips, and lighter inner ear. The candidate’s ears match this general shape and pattern, though rendered more rounded and stylized. This is acceptable.\n\nFace patches and body proportions: The photo shows a mostly white face with some subtle darker shading near one eye; the candidate is mostly white-faced without a strong eye patch, which is acceptable because the original marking is faint and not strongly defining. The body is compact with a rounded face; the candidate uses garden-friend proportions (larger rounded head, short legs) in a way that still feels recognizably like the same rabbit.\n\nAccessories: No accessories are visible on the original rabbit, and none are added in the candidate, so this passes.\n\nStyle & material: The candidate is rendered as a soft, stylized 3D character but appears more like plush/fuzzy fur rather than a matte clay figure with visible clay grain and sculpted tufts. The material does not meet the specified “hand-sculpted matte-clay” requirement, so style_matches fails.\n\nPose & context: The candidate stands in a friendly neutral stance at eye-level with a three-quarter view, which is acceptable; poses_match_context passes.\n\nFrame count and character count: The candidate image contains exactly one rabbit character and a simple background; frame_count=1 is correct.\n\nBecause the nose color is changed and the rendering material does not match the required clay style, consistent_features and style_matches both fail. Therefore, the overall review does not pass.",
+    "accessories_match": true,
+    "style_matches": false
+  }
+}

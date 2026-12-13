@@ -1,14 +1,165 @@
 {
   "language": "vi",
   "pages": [
-    "Near the Leaf Gate, Rabbit Mimi stood on a sunny path. A small empty corner caught her eye. She imagined placing a little dancing ornament there to make her friends smile as they passed by.",
-    "Squirrel Pip ran quickly to Rabbit Mimi. She showed him the empty patch of earth. Together they thought up a decoration for the Leaf Gate, but Rabbit Mimi’s feet stayed still; she wasn’t sure how to start.",
-    "To find inspiration, the two friends brought a basket of smooth stones and a bright ribbon up Breezy Hill. Rabbit Mimi wanted to find fluttering leaves. She hoped the wind would reveal how to make a dancing decoration at the Leaf Gate.",
-    "On Breezy Hill, the wind swirled around them. The leaves they tried to catch kept flying away. The ribbon dragged across the grass and got dirty. Rabbit Mimi’s ears drooped; she worried because she didn’t know how to keep everything together.",
-    "Rabbit Mimi spotted a low branch near the grass. She bent her knees and jumped high, reaching up. If she hung the ribbon there, the leaves could safely flutter and dance above.",
-    "With another brave jump, Rabbit Mimi hooked the ribbon onto the branch. Squirrel Pip wrapped a fallen vine around the leaves and stones, making a sturdy circle so the wind could spin it safely.",
-    "In the golden afternoon, the two friends gently lifted the finished decoration and took it to Lantern Tree, so the circle could spin and sparkle beside the warm reading lights.",
-    "Under the Lantern Tree, they hung the dancing circle on a low branch. The leaves rustled softly and the stones shimmered. Rabbit Mimi felt warm and proud. She had dared to try something new with Squirrel Pip’s help."
+    "Near Leaf Gate, white Rabbit Mimi stands watching the twinkling Firefly Garden. She thinks about making a small glowing star right here in her garden tonight.",
+    "Rounded Turtle Tilo slowly arrives at Leaf Gate. Mimi tells him she wants a little glowing star in the garden but doesn't know how to start. Tilo smiles and suggests they plan it together.",
+    "To create the star, they need beautiful leaves and smooth pebbles. Tilo remembers Breezy Hill has many. Both leave Leaf Gate and walk up the gentle grassy hill as the evening breeze blows yellow leaves around.",
+    "On Breezy Hill, they pick soft leaves and small pebbles. Mimi spots a flat rock ledge high above, perfect for the star, but feels worried about climbing so high. Tilo notices her concern.",
+    "Tilo studies the hillside carefully, pointing out each safe step in turn. Mimi breathes slowly; breaking the climb into segments makes her feel reassured. Tilo encourages, 'Step by step, I arrive!'",
+    "Together they climb to the rock ledge. Mimi jumps strongly, arranging leaves and pebbles neatly into a star while Tilo stands nearby, handing her more materials. Mimi says, 'I will try!'",
+    "The star complete, they gently carry it down Breezy Hill following Tilo’s remembered safe steps, then walk along the familiar path toward the warm glowing Lantern Tree.",
+    "Under the Lantern Tree, the lantern light makes their leaf-and-pebble star glow softly. Mimi feels very proud for daring to try something new. Tilo is happy he managed by taking one step at a time. They admire their small garden decoration together."
   ],
-  "differences": []
+  "differences": [
+    {
+      "code": "addition",
+      "page": 1,
+      "detail": "The Vietnamese text specifically mentions the star will glow 'right in the garden of the house' while the original just says 'right here in our garden' without specifying 'of the house'. This is a mild addition specifying location more precisely.",
+      "group": "location"
+    },
+    {
+      "code": "harmless wording",
+      "page": 1,
+      "detail": "The Vietnamese translation uses 'tiny glowing star' where the original says 'tiny glowing decoration'; wording is slightly different but meaning similar.",
+      "group": "wording"
+    },
+    {
+      "code": "harmless wording",
+      "page": 1,
+      "detail": "The Vietnamese text presents Mimi wondering 'What if I make a small glowing star here tonight?' which is similar to original's wondering how to make it, but phrased as a question of possibility rather than how-to.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 2,
+      "detail": "The Vietnamese version mentions 'Rounded Turtle Tilo chubby and slow' emphasizing his shape and slow movement, original says 'Rounded Turtle Tilo slowly arrives' without emphasis on shape or chubbiness.",
+      "group": "description"
+    },
+    {
+      "code": "harmless wording",
+      "page": 2,
+      "detail": "The original phrase 'but does not know how to start' is rendered as 'but she doesn’t know how to begin' with same meaning.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 2,
+      "detail": "Vietnamese version says Tilo smiles and invites both of them to plan together (emphasizing both friends), original says Tilo offers to help plan it together, less explicit about 'both'.",
+      "group": "agent/action"
+    },
+    {
+      "code": "harmless wording",
+      "page": 3,
+      "detail": "Vietnamese says 'special leaves and smooth pebbles', original says 'pretty leaves and smooth pebbles'; 'special' vs. 'pretty' are harmless wording differences.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 3,
+      "detail": "Vietnamese emphasizes the wind blowing 'yellow leaves flying around', original says 'bright fallen leaves' blown by wind; 'yellow leaves' is more specific color than 'bright'.",
+      "group": "detail"
+    },
+    {
+      "code": "omission",
+      "page": 3,
+      "detail": "In Vietnamese, the wind is called 'gió chiều' (evening wind), original just 'wind' or breeze; minor omission of time detail in English original?",
+      "group": "detail"
+    },
+    {
+      "code": "addition",
+      "page": 4,
+      "detail": "Vietnamese says Mimi sees a 'flat rock ledge high above, very suitable for the star', original says only 'flat ledge high above - perfect for their star.' The Vietnamese includes Mimi's feeling of worry immediately, which is less explicit in English at this point.",
+      "group": "detail/emotion"
+    },
+    {
+      "code": "change agent/action",
+      "page": 4,
+      "detail": "Vietnamese says Mimi 'feels a bit worried because she has to climb so high' explicitly, original says 'she feels nervous climbing so high', both comparable but the shift from worry to nervousness is slight nuance.",
+      "group": "emotion"
+    },
+    {
+      "code": "addition",
+      "page": 4,
+      "detail": "Vietnamese adds Tilo notices Mimi's worry, original does not state him noticing emotion explicitly here.",
+      "group": "agent/emotion"
+    },
+    {
+      "code": "addition",
+      "page": 5,
+      "detail": "Vietnamese says Tilo 'looks carefully at the hillside and points out each safe step in sequence', original says 'studies the slope, naming each safe step'. Vietnamese adds notion of sequential detailed pointing, original more general naming steps.",
+      "group": "action/detail"
+    },
+    {
+      "code": "addition",
+      "page": 5,
+      "detail": "Vietnamese says Mimi breathes slowly and dividing the climb into segments makes her feel safer; original says breaking climb into pieces makes it feel okay - similar but Vietnamese more explicit about breathing and reassurance.",
+      "group": "emotion/action"
+    },
+    {
+      "code": "harmless wording",
+      "page": 5,
+      "detail": "Tilo's encouragement is 'One step at a time!' (original) vs. 'Step by step, I arrive!' (Vietnamese), both conveying gradual progress but slightly different phrases.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 6,
+      "detail": "Vietnamese says 'both climb to the rock ledge together', original says 'together they climb to the ledge' - equivalent but slightly different word order.",
+      "group": "wording"
+    },
+    {
+      "code": "change agent/action",
+      "page": 6,
+      "detail": "Vietnamese emphasizes Mimi jumps strongly to the ledge, sets the star neatly; original says Mimi springs, placing leaves and pebbles into neat star. Both similar, but jump described as 'strong' only in Vietnamese.",
+      "group": "action/detail"
+    },
+    {
+      "code": "addition",
+      "page": 6,
+      "detail": "Vietnamese says Tilo stands nearby, handing leaves and pebbles to Mimi; original says Tilo waits beside her with more pieces. Vietnamese specifies handing over, original less explicit about action.",
+      "group": "agent/action"
+    },
+    {
+      "code": "harmless wording",
+      "page": 6,
+      "detail": "Mimi's speech changed from 'Let’s give it a try!' to 'I will try!'",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
+      "page": 7,
+      "detail": "Vietnamese says they carry the star gently and carefully down the hill following the safe steps Tilo remembered; original says they carry it carefully and follow Tilo’s safe steps down the hill - similar, Vietnamese emphasizes gentleness.",
+      "group": "action/detail"
+    },
+    {
+      "code": "addition",
+      "page": 7,
+      "detail": "Vietnamese says 'walk on familiar path towards warm glowing Lantern Tree'; original says 'head along the familiar path toward cozy glowing Lantern Tree' - very similar but Vietnamese separates walking and path more explicitly.",
+      "group": "wording/detail"
+    },
+    {
+      "code": "addition",
+      "page": 8,
+      "detail": "Vietnamese says under the Lantern Tree, the leaf and pebble star glows softly in lantern light; original says lantern light makes star softly glow - comparable.",
+      "group": "detail"
+    },
+    {
+      "code": "addition",
+      "page": 8,
+      "detail": "Vietnamese says Mimi feels very proud she dared to try something new; original says Mimi feels proud she tried something new. Vietnamese emphasizes courage more explicitly.",
+      "group": "emotion/detail"
+    },
+    {
+      "code": "addition",
+      "page": 8,
+      "detail": "Vietnamese says Tilo is happy because he managed step by step; original says Tilo feels glad he kept going step by step. Slight difference in phrasing, meaning preserved.",
+      "group": "emotion/wording"
+    },
+    {
+      "code": "omission",
+      "page": 8,
+      "detail": "Vietnamese omits the final phrase from original about enjoying small garden decoration together, replacing it with 'they admire their little garden decoration' which is equivalent meaning but slightly less explicit enjoyment mentioned.",
+      "group": "wording"
+    }
+  ]
 }

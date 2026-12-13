@@ -1,62 +1,62 @@
 {
   "language": "es-ES",
   "pages": [
-    "At Leaf Gate, Dog Bobo waits. Hedgehog Uma arrives carrying a basket full of shiny buttons to make a pretty Button Path together.",
-    "Eriza Uma's buttons roll and get mixed. She worries. Dog Bobo comes to help, listening for lost buttons while she sorts them by shape. Bobo says, 'Here I am to help!'",
-    "Dog Bobo and Eriza Uma think the Flower Meadow will keep buttons still. They go there to find a wide, flat stone where their Button Path stays neat and easy to see.",
-    "On the smooth stone, Eriza Uma pours out the buttons. A gentle breeze pushes some toward flowers. She furrows her brow, fearing her collection will spill. Dog Bobo sees this and promises to watch every button.",
-    "Eriza Uma sorts round, square, and star buttons on the stone. Nearby, Dog Bobo listens to each click in the grass and fetches stray buttons back. Uma says, 'Every piece in its place!'",
-    "Working together, Eriza Uma arranges neat shape groups. A breeze jingles one last star button under a flower. Dog Bobo fetches it, and they proudly finish their curved Button Path.",
-    "Dog Bobo suggests taking their Button Path to Lantern Tree to enjoy it later while resting or reading. Eriza Uma puts the ordered buttons back into the basket, and they walk there, holding it carefully.",
-    "At Lantern Tree, Eriza Uma places each button group in a curved path on the shelf. Dog Bobo listens to their soft clicks. They curl up together in the nook, enjoying the light and the picture."
+    "At Leaf Gate, brown Dog Bobo stands very still, ears perked, attentively listening to the rustling leaves. Duck Lulu appears from behind the gate, carrying her small leaf pouch bouncing by her side.",
+    "Duck Lulu opens her leaf pouch and firefly drawings scatter everywhere. Dog Bobo is amazed. They decide to sort the pictures to find their favorites and enjoy them together. Lulu encourages, 'Let’s try another idea!'",
+    "The path at Leaf Gate feels narrow. Bobo and Lulu walk to Flower Meadow, seeking wide flat stones and a calm place to spread out the firefly drawings and group them.",
+    "In Flower Meadow, they lay the drawings over a large stone. Suddenly a strong wind blows through the flowers, causing the papers to fly off and scatter into the grass. They realize they need a safer way to keep them.",
+    "Bobo says, 'I’m here to help!' He follows paper sounds, finding lost drawings in the grass and bushes. Lulu gathers large and small leaves into soft scoops, testing them by sliding papers without bending corners.",
+    "They finish making their leaf scoops, using large leaves for big drawings and tiny ones for the smaller sets. Bobo listens closely for any remaining rustling. Soon every firefly drawing rests neatly in circles on the stones.",
+    "The sun sets over Flower Meadow. Seeking soft light and a cozy seat, they carry their leaf bundles to Lantern Tree, where warm lanterns glow over a snug reading nook.",
+    "Under the lanterns, they sit in the nook taking turns to choose bundles. Each drawing begins a little story. They feel proud and calm, promising to help each other with new collections."
   ],
   "differences": [
     {
-      "code": "Added detail",
-      "page": 1,
-      "detail": "The back translation adds that the basket is full of shiny buttons 'to make a pretty Button Path together' instead of 'hoping they'll make a bright Button Path picture together'. The phrase 'hoping' is changed to a more certain plan to make the path 'bonito'.",
-      "group": "meaning"
-    },
-    {
-      "code": "Change of phrasing",
+      "code": "agent_change",
       "page": 2,
-      "detail": "The original 'Hedgehog Uma’s buttons roll and mix' becomes 'The buttons of Eriza Uma roll and mix', which is equivalent. However, Bobo's quote changes from 'I am here to help!' to 'Here I am to help!' - a minor wording difference, harmless.",
-      "group": "wording"
+      "detail": "In page 2, the original states 'Duck Lulu opens her leaf pouch,' directly describing Lulu's action. The translated version phrases it similarly but also includes an explicit exclamation from Lulu, 'Let’s try a new way!' in a separate sentence; the original has Lulu speaking the same line—this is consistent, so no meaningful agent change, just explicit speech separation.",
+      "group": "speech"
     },
     {
-      "code": "Simplified agent decision",
-      "page": 3,
-      "detail": "The original says 'decide the Flower Meadow will keep the buttons from rolling', while the back translation says 'think the Flower Meadow will keep the buttons still.' This is slightly less decisive but similar in meaning.",
-      "group": "meaning nuance"
-    },
-    {
-      "code": "Omission of agent's fear emotion",
-      "page": 4,
-      "detail": "The original notes that Hedgehog Uma 'frowns, afraid her collection will scatter.' The back translation says she 'furrows her brow, fearing the collection will spill' which is close but uses 'furrows the brow' rather than 'frowns'. This is a minor wording difference.",
-      "group": "wording"
-    },
-    {
-      "code": "Expanded detail on button sorting",
+      "code": "action_detail_added",
       "page": 5,
-      "detail": "The back translation explicitly notes buttons are sorted by shapes 'round, square, and star' on the stone, matching the original, but adds that Bobo 'follows each click in the grass' as well as fetching buttons. The original uses 'clink' and the back translation 'click' - harmless wording difference.",
-      "group": "meaning and wording"
+      "detail": "Page 5 adds a spoken line by Bobo: '¡Aquí estoy para ayudar!' (I am here to help!) which is similarly present in the original as a Bobo spoken line. The Spanish text separates this from the narrator's description whereas the English combines the reporting of both. The addition is stylistic, no change in agent or action.",
+      "group": "formatting"
     },
     {
-      "code": "Added descriptive imagery",
-      "page": 6,
-      "detail": "The back translation adds that the breeze makes a button 'jingle' under a flower versus 'jingling' in the original. Also, the path is described as 'curvy' rather than 'curving.' Bobo is said to 'fetch' the button instead of 'find' and 'bring'. These are minor wording differences with the same meaning.",
+      "code": "harmless_wording_difference",
+      "page": 1,
+      "detail": "Across pages, minor differences in wording, such as describing Bobo as 'listening to leaves rustle' vs. 'listening to the noise of leaves' or 'a good place to open the drawings' vs. 'a good place to spread the drawings,' but meaning is consistent; no effect on story facts.",
       "group": "wording"
     },
     {
-      "code": "Expanded reason for moving",
-      "page": 7,
-      "detail": "The back translation includes 'to enjoy it later while resting or reading,' which is also in the original but less prominently. The description that Uma 'places buttons orderly in the basket' is 'slides sorted buttons back into the basket' in the original. These are equivalent, with different phrasing.",
-      "group": "meaning wording"
+      "code": "harmless_wording_difference",
+      "page": 4,
+      "detail": "On page 4, Spanish says 'De repente pasa un viento fuerte' (Suddenly a strong wind passes) vs. English 'Suddenly wind whooshes through,' different wording but same meaning. No change in action or agent.",
+      "group": "wording"
     },
     {
-      "code": "More explicit description of final placement",
-      "page": 8,
-      "detail": "Back translation says 'puts each group on a curved path on the shelf,' original says 'shelves each button group in a curvy path.' Bobo 'listens to their soft clicks' vs 'soft clinks,' both onomatopoeic expressions. The back translation says they 'curl up' and 'enjoy light and drawing,' matching original 'snuggle' and 'enjoy lantern light and picture.' Harmless wording differences in tone.",
+      "code": "location_consistent",
+      "page": 1,
+      "detail": "All locations mentioned (Leaf Gate, Flower Meadow, Lantern Tree) remain consistent with same description. No meaningful location change detected.",
+      "group": "location"
+    },
+    {
+      "code": "action_consistent",
+      "page": 1,
+      "detail": "The sequence of actions—arriving at Leaf Gate, opening leaf pouch, drawings spilling, moving to Flower Meadow for sorting, wind scattering papers, making leaf scoop tools, arranging drawings in circles, then moving to Lantern Tree for cozy reading—is conserved without omission or changes.",
+      "group": "plot"
+    },
+    {
+      "code": "gender_consistent",
+      "page": 1,
+      "detail": "Gender references to Perrito Bobo and Patita Lulu, as dog and duck respectively, remain consistent without changes, preserving gender and species identity.",
+      "group": "character"
+    },
+    {
+      "code": "harmless_wording_difference",
+      "page": 2,
+      "detail": "Expressions describing emotions like 'gasps' vs. 'boquiabierto' (mouth open) or 'proudly' pointing at drawings correspond though phrased differently; no meaning loss or confusion introduced.",
       "group": "wording"
     }
   ]

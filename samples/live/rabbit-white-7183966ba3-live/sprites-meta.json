@@ -11,41 +11,41 @@
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 1046,
+    "prompt_tokens": 2269,
     "completion_tokens": 0,
-    "total_tokens": 2418,
-    "input_tokens": 1046,
+    "total_tokens": 3641,
+    "input_tokens": 2269,
     "output_tokens": 1372,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 852,
+      "text_tokens": 610,
       "audio_tokens": 0,
-      "image_tokens": 194
+      "image_tokens": 1659
     }
   },
-  "generation_key": "5f1709e2619ccddabda962ae57d32b814c9b5867da5bad441fec254386b4aace",
-  "sha256": "4c487dbe267974b4686266897eafb3b8441f56619df2b902cf319bfe2d55c56a",
-  "repair_round": 1,
+  "generation_key": "5b28a32098db9d29f383a69dc22868170aa8ec17785a663784d5ee7029115e97",
+  "sha256": "5fee719940e361e52e8106df553fdb18fd0090c99e00e5a773d152d4d6a1bb42",
+  "repair_round": 0,
   "contexts": [
     {
       "page": 1,
-      "pose": "standing, looking toward bare corner of path",
-      "expression": "thoughtful, hopeful"
+      "pose": "standing, looking outward",
+      "expression": "curious"
     },
     {
       "page": 3,
-      "pose": "walking up the hill, holding basket together",
-      "expression": "determined, searching"
+      "pose": "walking uphill",
+      "expression": "determined"
     },
     {
       "page": 5,
-      "pose": "mid-jump toward branch, paw reaching up",
-      "expression": "focused, brave"
+      "pose": "pointing and listening",
+      "expression": "encouraging"
     },
     {
       "page": 8,
-      "pose": "reaching up to hang decoration, then standing back to admire",
-      "expression": "proud, happy"
+      "pose": "standing together, looking at decoration",
+      "expression": "joyful"
     }
   ],
   "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."

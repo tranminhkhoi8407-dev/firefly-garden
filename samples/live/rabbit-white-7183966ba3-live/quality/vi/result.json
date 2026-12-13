@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "repairs": 0,
-  "version": "normalized-0.json",
-  "raw_version": "version-0.json",
-  "review": "review-0.json"
+  "repairs": 1,
+  "version": "normalized-1.json",
+  "raw_version": "version-1.json",
+  "review": "review-1.json"
 }

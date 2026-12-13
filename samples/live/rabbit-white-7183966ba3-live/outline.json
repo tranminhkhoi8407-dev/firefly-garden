@@ -1,12 +1,12 @@
 {
-  "title": "Mimi’s Dancing Garden Decoration",
+  "title": "Mimi’s Little Hilltop Star",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Rabbit Mimi stands just inside Leaf Gate on a sunny morning, looking at a bare little corner of the path and imagining a decoration there.",
+      "beat": "At Leaf Gate, Rabbit Mimi admires the soft evening lights of Firefly Garden and wonders how to make a tiny decoration of her own for tonight.",
       "skill_used_by": []
     },
     {
@@ -14,23 +14,25 @@
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Squirrel Pip arrives, and together Rabbit Mimi and Squirrel Pip decide to make a tiny garden decoration for everyone who passes Leaf Gate, though Mimi admits she is unsure how to begin.",
+      "beat": "Turtle Tilo arrives; Mimi shares her idea for a little glowing garden decoration but admits she has no idea how to begin, and Tilo offers to help plan it.",
       "skill_used_by": []
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "windy_hill",
-      "move_reason": "They go to Breezy Hill to find fluttery leaves and inspiration for their dancing garden decoration.",
-      "beat": "They carry a small basket of smooth stones and a ribbon up to Breezy Hill to look for pretty leaves and ideas, because Mimi thinks the wind might show them how to make the decoration dance.",
-      "skill_used_by": []
+      "move_reason": "They go to Breezy Hill to collect special leaves and pebbles for their garden decoration.",
+      "beat": "Mimi and Tilo decide to gather pretty leaves and smooth pebbles, so they follow a familiar path from Leaf Gate up to Breezy Hill, where the wind gently tosses colorful leaves.",
+      "skill_used_by": [
+        "tilo"
+      ]
     },
     {
       "number": 4,
       "part": "problem",
       "area_id": "windy_hill",
       "move_reason": "",
-      "beat": "On Breezy Hill the wind keeps blowing their leaves away, and the ribbon drags on the ground; Mimi worries she does not know how to make anything stay together in the breeze.",
+      "beat": "On Breezy Hill they pick out leaves and pebbles, but when Mimi sees the perfect flat rock ledge high on the slope for placing their decoration, she feels nervous about reaching and arranging things up so high.",
       "skill_used_by": []
     },
     {
@@ -38,9 +40,9 @@
       "part": "solution",
       "area_id": "windy_hill",
       "move_reason": "",
-      "beat": "Rabbit Mimi spots a low branch that is still too high and uses her jumping skill to reach it and gently hook the ribbon over it so they have a high place to hang their decoration out of the grass.",
+      "beat": "Tilo carefully remembers and talks through a safe step‑by‑step route up the grassy slope to the ledge, helping Mimi feel brave enough to try climbing with him, even though it is new.",
       "skill_used_by": [
-        "mimi"
+        "tilo"
       ]
     },
     {
@@ -48,26 +50,31 @@
       "part": "solution",
       "area_id": "windy_hill",
       "move_reason": "",
-      "beat": "Squirrel Pip finds a fallen vine and uses his knot-tying skill to make a secure loop around the branch and ribbon, holding the leaves and stones in a dancing circle that does not blow away.",
+      "beat": "At the ledge, Mimi uses her strong jumping to hop up and down to place leaves and pebbles in a neat star shape on the high flat rock, finishing the little decoration together with Tilo.",
       "skill_used_by": [
-        "pip"
+        "mimi"
       ]
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They bring the new decoration to Lantern Tree so others can enjoy it in the cozy reading nook.",
-      "beat": "As the sky softens, they carefully carry their finished dangling decoration down the path to Lantern Tree so it can twirl and sparkle beside the warm lanterns where friends like to read.",
-      "skill_used_by": []
+      "move_reason": "They go to Lantern Tree to display their decoration in a cozy, glowing place where they can enjoy it.",
+      "beat": "Mimi and Tilo gently carry their finished decoration back down along Tilo’s remembered path, then follow the same safe route from Breezy Hill to Lantern Tree so they can show it under the warm lantern light.",
+      "skill_used_by": [
+        "tilo"
+      ]
     },
     {
       "number": 8,
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "beat": "Under Lantern Tree, they hang the decoration on a low branch, admire how it dances in the lantern light, and Mimi feels proud that she tried something new with Pip’s help.",
-      "skill_used_by": []
+      "beat": "Under Lantern Tree, the star of leaves and pebbles glows softly in the lantern light; Mimi feels proud she tried something new, Tilo feels glad he kept going step by step, and together they enjoy their tiny garden decoration.",
+      "skill_used_by": [
+        "mimi",
+        "tilo"
+      ]
     }
   ]
 }

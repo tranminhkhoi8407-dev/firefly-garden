@@ -73,7 +73,7 @@ def test_edge_voice_speed_retry_words_and_log(fake_edge, monkeypatch, tmp_path):
 
 def test_edge_voice_gives_up_with_a_clear_error(fake_edge, monkeypatch, tmp_path):
     config = gateway_config(monkeypatch)
-    config["max_retries"] = 1
+    config["max_retries"], config["edge_retry_seconds"] = 1, []
     with pytest.raises(Exception, match="edge voice failed after 1 attempts"):
         VoiceProvider(config, EventLog(tmp_path / "e.jsonl", "t"), Budget(tmp_path / "b.json", 4)).synthesize(
             "Hi", "en", "en-US-AnaNeural", tmp_path / "x.wav"

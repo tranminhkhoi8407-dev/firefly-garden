@@ -1,14 +1,14 @@
 {
   "species": "dog",
   "color": "brown",
-  "confidence": 0.95,
-  "reason": "Single clearly visible dog in foreground with predominantly brown coat and some black/white markings; brown is the nearest dominant color from the allowed palette.; identity/color reviewed against photo reference",
-  "ambiguous_color": true,
+  "confidence": 0.97,
+  "reason": "Single clearly visible dog in foreground with predominantly brown coat; small black and white markings do not dominate overall color.; identity/color reviewed against photo reference",
+  "ambiguous_color": false,
   "bbox": [
-    0.276,
-    0.151,
-    0.792,
-    0.983
+    0.27,
+    0.19,
+    0.83,
+    0.99
   ],
   "color_source": "vision_reference_review",
   "species_source": "local_yolo_verified_by_vision"

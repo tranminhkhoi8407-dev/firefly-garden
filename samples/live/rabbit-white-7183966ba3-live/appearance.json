@@ -3,12 +3,12 @@
   "dominant_color": "white",
   "features": [
     "no visible accessories",
-    "white body and head",
+    "white body and head fur",
     "ears upright and relatively long",
-    "ears mostly white with darker grayish-brown coloration toward tips and outer edges",
-    "small, rounded face profile",
-    "nose appears pale/pinkish",
-    "eyes appear dark, positioned forward on the side of the head"
+    "ears have dark gray to black outer edges and tips",
+    "small pinkish nose",
+    "dark eyes",
+    "compact body with rounded face"
   ],
-  "uncertainty": "Body mostly visible but partially obscured by child’s hand and clothing; exact eye and nose color somewhat uncertain due to lighting and resolution, but general appearance is dark eyes and pale nose."
+  "uncertainty": "Body is partially occluded by the child, but enough of the head, ears, and upper body are visible to confidently identify a rabbit and determine that the main coat color is white."
 }

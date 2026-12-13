@@ -30,6 +30,7 @@ type Journey = {
   photo_id: string;
   character_url: string | null;
   book_id: string | null;
+  readable?: boolean;
   error?: string;
   scan?: { species: string; color: string };
 };
@@ -398,6 +399,7 @@ export default function PhotoJourney(p: Props) {
       setJourney(
         await request<Journey>(`/api/journeys/${journey.id}/continue`, {
           character_name: animalName.trim() || journey.character_name,
+          reader_language: p.locale,
           topic_id:
             journey.topic_id && journey.character_name
               ? journey.topic_id
@@ -463,6 +465,11 @@ export default function PhotoJourney(p: Props) {
 
   const isNaming = journey?.status === "awaiting_name";
   const isReady = journey?.status === "complete";
+  // The child's language is ready while the other languages are still being made.
+  const canReadNow =
+    !isReady &&
+    Boolean(journey?.readable && journey.book_id) &&
+    ["queued", "running"].includes(journey?.status || "");
   const isUnknown = journey?.status === "skipped_unknown";
   const isFailed =
     journey && ["failed", "interrupted"].includes(journey.status);
@@ -558,7 +565,9 @@ export default function PhotoJourney(p: Props) {
             <h1 tabIndex={-1} ref={heading}>
               {isNaming
                 ? c.nameTitle
-                : isReady
+                : canReadNow
+                  ? c.readNowTitle
+                  : isReady
                   ? c.readyTitle
                   : isUnknown
                     ? c.unknown
@@ -571,7 +580,9 @@ export default function PhotoJourney(p: Props) {
             <p className="entry-lead">
               {isNaming
                 ? c.nameLead
-                : isReady
+                : canReadNow
+                  ? c.readNowLead
+                  : isReady
                   ? c.readyLead
                   : isUnknown
                     ? c.unknownLead
@@ -723,6 +734,25 @@ export default function PhotoJourney(p: Props) {
                 <RefreshCw size={20} />
                 {c.retry}
               </button>
+            ) : canReadNow ? (
+              <>
+                <button
+                  className="entry-primary entry-read-now"
+                  disabled={p.opening}
+                  aria-busy={p.opening}
+                  onClick={() => {
+                    if (journey.book_id) void p.onOpenBook(journey.book_id);
+                  }}
+                >
+                  <BookOpen size={21} />
+                  {c.readNow}
+                  <ArrowRight size={20} />
+                </button>
+                <p className="entry-read-note" role="status">
+                  <LoaderCircle className="entry-spin" size={15} aria-hidden="true" />{" "}
+                  {c.morePreparing}
+                </p>
+              </>
             ) : (
               <>
                 <ol className="entry-progress" aria-label={c.loading}>

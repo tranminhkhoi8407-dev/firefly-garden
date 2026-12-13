@@ -1,0 +1,9 @@
+{
+  "_about": "The web photo journey: the web profile without new scene images (stages use the garden's painted areas and the friends' 3D art), the child's own language read first, and page narration made a few pages at a time.",
+  "extends": "web.json",
+  "bonuses": {
+    "illustrations": false
+  },
+  "early_reading": true,
+  "audio_concurrency": 3
+}

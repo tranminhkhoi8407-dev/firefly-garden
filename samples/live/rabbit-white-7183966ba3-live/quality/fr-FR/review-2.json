@@ -1,0 +1,24 @@
+{
+  "round": 2,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful.omission",
+        "page": 3,
+        "detail": "The windy, moving leaves around them are omitted, losing the sense of Breezy Hill and the event of the wind tossing leaves.\nSource: \"walk up the gentle hill as the wind tosses bright fallen leaves around them.\"\nTranslation: \"montent la douce colline.\" → Suggest: \"montent la douce colline, tandis que le vent fait tournoyer les feuilles tombées tout autour d’eux.\"",
+        "group": "faithful"
+      },
+      {
+        "code": "child_friendly.lexicon",
+        "page": 4,
+        "detail": "\"corniche\" is abstract/technical for many 5–7-year-olds; the source uses a more concrete image of a flat rock ledge.\nTranslation: \"une corniche plate, parfaite pour leur étoile\" → Suggest: \"un rocher plat, parfait pour leur étoile\" (or \"une grande pierre plate, parfaite pour leur étoile\").",
+        "group": "child-friendly"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

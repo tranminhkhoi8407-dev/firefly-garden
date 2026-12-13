@@ -21,7 +21,6 @@
     "review_model_reasoning_effort": null,
     "review_model_steps": [
       "back_translate_",
-      "character_identity",
       "sprite_identity",
       "scene_identity"
     ]
@@ -108,7 +107,7 @@
   "max_repairs": 2,
   "max_retries": 5,
   "timeout_seconds": 120,
-  "max_cost_usd": 12.0,
+  "max_cost_usd": 15.0,
   "budget_ledger": "outputs/budget-ledger.json",
   "unknown_threshold": 0.75,
   "bonuses": {

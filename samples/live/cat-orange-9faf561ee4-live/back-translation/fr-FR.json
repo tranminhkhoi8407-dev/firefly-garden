@@ -1,171 +1,129 @@
 {
   "language": "fr-FR",
   "pages": [
-    "On a calm evening at Leaf Gate, Cat Nori watches tiny blinking lights between large leaves while Mouse Teo polishes his little acorn pendant on a string by gently rubbing it on his vest until it shines.",
-    "Mouse Teo hangs the shining acorn pendant on a small branch, then goes off to play. When he disappears, Cat Nori holds back her worry and watches the leaves to find clues.",
-    "Cat Nori notices a faint sparkle and dragged leaves leaving the branch and following the safe small path toward Brook Bridge, so they follow the shiny trail of Mouse Teo’s pendant.",
-    "At Brook Bridge, they see small wet marks and a line in the dust leading to a crack. Cat Nori studies each mark while Mouse Teo watches quietly. Nori says, 'Look, what a wonder!'",
-    "Cat Nori spots the pendant under the bridge. Mouse Teo looks at the small opening, touches his tiny vest, and knows he can safely wiggle through to grab it. He says, 'Small paws can help!'",
-    "Carefully, Mouse Teo wriggles through the gap, grabs the acorn string, and backs out. Cat Nori lifts him up, and they cheer as the pendant rests on his neck.",
-    "Mystery solved, Cat Nori suggests resting. They follow the safe path toward Lantern Tree, admire Mouse Teo’s pendant, and chat about clues, not guesses, that guided their steps.",
-    "In the nook of Lantern Tree, they cuddle up. Mouse Teo hangs the pendant. Cat Nori feels calm and proud that their attentive eyes and small paws solved the mystery of the shiny trail."
+    "Orange Cat Nori sits near Leaf Gate watching shining beetles. Rabbit Mimi happily hops through the wooden gate and greets Nori, who purrs back with calm curiosity.",
+    "Suddenly Mimi touches her chest and exclaims that her small leaf-star badge is missing. Nori frowns. They decide together to follow clues to find it.",
+    "Mimi remembers she had the badge while jumping at Brook Bridge. Nori agrees they should search there. They hurry over, Nori carefully inspects each plank.",
+    "Nori crouches by planks, tracking tiny wet pawprints leading to a faint sparkle over the brook. Mimi swallows nervously and breathes deeply, brave and ready. Nori points excitedly, marveling at the sight.",
+    "Nori peers through the bridge planks: the badge is underneath. Her paws can’t reach, but Mimi can jump to the railing to spot and safely retrieve it.",
+    "Mimi jumps onto the railing, balances well. She lowers a twig and hooks the leaf-star badge, carefully bringing it up despite some wobble. Mimi encourages, \"Let’s try!\"",
+    "With the badge recovered, they walk to Lantern Tree to rest and draw the clues they followed. Nori suggests they draw them as lanterns glow ahead.",
+    "Under Lantern Tree, they cuddle in the reading nook with a drawing showing pawprints, bridge, and badge. Mimi feels proud and they snuggle with a book as lanterns shimmer."
   ],
   "differences": [
     {
-      "code": "agent_change",
+      "code": "Add01",
       "page": 1,
-      "detail": "In page 1, the back translation accurately keeps Cat Nori as the observer and Mouse Teo polishing the pendant; no change in agent.",
-      "group": "Agent"
+      "detail": "The target added that Chatte Nori is 'calm and curious' by saying she looks curious, whereas the original explicitly added 'calm and curious' plus Rabbit Mimi described as 'brave and excited'. The back translation softens Mimi's mood as 'happily' without explicit bravery or excitement.",
+      "group": "Character Description"
     },
     {
-      "code": "omission",
+      "code": "Change01",
       "page": 1,
-      "detail": "Back translation omits the detail that Mouse Teo rubs the pendant gently on his vest until it shines, simplifying to 'polishing until it shines'.",
-      "group": "Action Detail"
+      "detail": "In the target, Mimi 'jumps through the wooden gate', the back translation uses 'hopped through the wooden gate', keeping the same action but slightly different nuance in English word choice.",
+      "group": "Action Wording"
     },
     {
-      "code": "omission",
+      "code": "Change02",
+      "page": 1,
+      "detail": "Target has Chatte Nori 'purring' her greeting, translated back as 'purrs', matching original's 'Cat Nori purred', so no semantic change, only wording variation.",
+      "group": "Wording"
+    },
+    {
+      "code": "Add02",
       "page": 2,
-      "detail": "In page 2, Mouse Teo hangs the pendant on a low branch and goes to play, back translation captures same but less explicit about 'low twig' versus 'small branch'.",
-      "group": "Wording Difference"
+      "detail": "The original states Mimi 'suddenly touched her chest' and 'gasped' the loss of the badge; the target says 'touches her chest' and 'exclaims', which back translates to 'touches her chest' and 'gasps', close in meaning, minor difference in intensity.",
+      "group": "Action and Emotion"
     },
     {
-      "code": "addition",
+      "code": "Change03",
       "page": 2,
-      "detail": "Back translation adds that Cat Nori 'swallows her worry' which is more a metaphor, original says 'retient son inquiétude' (holds back her worry).",
-      "group": "Meaning Nuance"
+      "detail": "In the target, Chatte Nori 'frowns' with no speech, then 'they decide' to follow clues. The original has Nori explicitly say: 'Let’s not just guess. We can follow clues and find it'. The back translation lost the explicit speech indicating decision and reasoning, replaced by narration of decision.",
+      "group": "Speech vs Narration, Agency"
     },
     {
-      "code": "wording_difference",
-      "page": 2,
-      "detail": "Back translation uses 'carefully scans leaves' versus 'observe leaves carefully' in original, no substantial meaning change.",
-      "group": "Harmless Wording"
-    },
-    {
-      "code": "addition",
+      "code": "Change04",
       "page": 3,
-      "detail": "Page 3 back translation specifies Nori 'points with her paw' toward trail, original mentions she notices the trail but does not mention pointing.",
-      "group": "Action Addition"
+      "detail": "Lapine Mimi 'remembers she had the badge while jumping at the Brook Bridge' and they 'go there to look for it' in target; back translated as 'Rabbit Mimi gasped. \"I had my badge jumping at Brook Bridge!\"' matching original. So no meaning change, slight difference in expressing the memory as sudden gasping vs remembering.",
+      "group": "Memory and Action"
     },
     {
-      "code": "wording_difference",
+      "code": "Add03",
       "page": 3,
-      "detail": "Back translation frames trail as 'slightly dragged leaves curve along the safe dirt path,' original is similar but more explicitly 'dragged leaves leading from twig along safe garden path'.",
-      "group": "Harmless Wording"
+      "detail": "The target's Nori 'nods' and says 'Then we must look there', a direct speech addition, back translated as 'Then we should look there'. The original also had Nori nod and say 'Then we should look there'. Equivalent content, slight wording difference.",
+      "group": "Speech Wording"
     },
     {
-      "code": "omission",
+      "code": "Change05",
       "page": 3,
-      "detail": "Back translation omits the direct mention of Teo's hopefulness; original says Teo hopeful, back translation says 'hopeful' applies but slightly less explicit.",
-      "group": "Minor Omission"
+      "detail": "Target says 'They hurry and Nori inspects every plank carefully.' Original says 'They hurried over, Cat Nori carefully searching every plank and patch of ground.' 'Patch of ground' omission in target/back translation.",
+      "group": "Omission"
     },
     {
-      "code": "omission",
+      "code": "Add04",
       "page": 4,
-      "detail": "Page 4 back translation splits original segment into two, keeping same content; no change in agents or actions.",
-      "group": "Structural Difference"
+      "detail": "Nori 'crouches', 'follows tiny wet pawprints to a faint sparkle over the brook'; Mimi 'gulps then breathes deep, brave and ready', all present in original. However, Nori says 'Look, what a marvel!' in target, back translated as 'Look closely, find wonders!' Slightly different phrasing, emphasis on 'finding wonders' instead of 'marvel'.",
+      "group": "Speech Wording"
     },
     {
-      "code": "wording_difference",
+      "code": "Change06",
       "page": 4,
-      "detail": "Back translation says 'a dusty line leading to a crack' instead of 'a line in the dust leading to a crack'; equivalent meaning.",
-      "group": "Harmless Wording"
+      "detail": "Target says Mimi 'swallows saliva' instead of 'gulps', equivalent but different wording.",
+      "group": "Wording"
     },
     {
-      "code": "addition",
+      "code": "Change07",
       "page": 4,
-      "detail": "Back translation quotes Nori saying 'Look, what a wonder!' versus original 'Look closely, find wonders!' Slight difference in wording and tone.",
-      "group": "Wording Difference"
+      "detail": "Nori says in target: 'Look, what a marvel!' back translated 'Look closely, find wonders!' Original had Nori say 'Look closely, find wonders!' So back translation reflects original somewhat better than target French text.",
+      "group": "Speech Nuance"
     },
     {
-      "code": "omission",
+      "code": "Omission01",
       "page": 4,
-      "detail": "Back translation omits that Teo is 'whisper-quiet,' simply says 'quiet' or 'silent' looking.",
-      "group": "Minor Omission"
+      "detail": "Target adds that Nori 'crouches near the planks and follows footprints to a faint sparkle above the brook'; back translation includes same, no obvious omissions.",
+      "group": "No Omission"
     },
     {
-      "code": "addition",
+      "code": "Change08",
       "page": 5,
-      "detail": "In page 5, back translation includes Teo 'feels his tiny vest' before deciding to wriggle through gap, original only says 'feels his tiny vest'. Similar but slight addition of Teo's action.",
-      "group": "Action Addition"
+      "detail": "Nori indicates the badge 'underneath the bridge' and says Mimi 'can jump on the railing to see and bring back the badge safely'; original uses 'peered through the bridge gap', 'My paws can't reach, but if you jump to the railing, you can see and hook it safely.' Back translation retains meaning, minor difference in 'see and bring' vs 'see and hook'.",
+      "group": "Wording"
     },
     {
-      "code": "wording_difference",
+      "code": "Change09",
       "page": 5,
-      "detail": "Back translation translates Teo's line as 'Small paws can help!' original is 'Les petites pattes aident !' — equivalent meaning.",
-      "group": "Harmless Wording"
+      "detail": "Nori is 'lying down' peering through gaps, as original 'lies on her belly', consistent. No major change.",
+      "group": "No Meaning Change"
     },
     {
-      "code": "omission",
-      "page": 5,
-      "detail": "Back translation slightly omits detail about Nori's paws not quite touching pendant when reaching down; original mentions it explicitly, back translation less so.",
-      "group": "Minor Omission"
-    },
-    {
-      "code": "wording_difference",
-      "page": 5,
-      "detail": "Back translation says Teo 'kneels' instead of 'measures the narrow gap with paws'; original specifically describes effort to measure. Meaning preserved but less explicit in back translation.",
-      "group": "Harmless Wording"
-    },
-    {
-      "code": "omission",
+      "code": "Add05",
       "page": 6,
-      "detail": "Page 6 back translation omits that Teo grabs the 'acorn string' explicitly, says 'acorn string' but less focus on string grab action, subtle difference.",
-      "group": "Minor Omission"
+      "detail": "Target says Mimi 'jumps on the railing, keeps balance', back translation same, matching original. Also Mimi 'lowers a twig to hook the badge'. No omissions.",
+      "group": "No Omission"
     },
     {
-      "code": "addition",
+      "code": "Change10",
       "page": 6,
-      "detail": "Back translation specifies that Cat Nori helps Teo slip the pendant back around his neck, explicit in back translation; original implies this but less explicit.",
-      "group": "Action Addition"
+      "detail": "Mimi says in target: 'On essaie !' back translated as 'Let's try!' Original is 'Let’s give it a try!' Minor wording difference only.",
+      "group": "Speech Wording"
     },
     {
-      "code": "wording_difference",
-      "page": 6,
-      "detail": "Back translation uses 'cheer as pendant rests safely on his neck' versus original 'cheer as pendant rests safely on his neck' - minor wording difference, equivalent meaning.",
-      "group": "Harmless Wording"
-    },
-    {
-      "code": "addition",
+      "code": "Change11",
       "page": 7,
-      "detail": "Page 7 back translation adds that Nori suggests resting, original says 'suggests resting' — equivalent, no difference.",
-      "group": "Harmless Wording"
+      "detail": "Target describes journey to Lantern Tree for rest, celebration, drawing clues; back translation says 'to rest and draw clues', consistent with original 'to rest and draw clues'. Original adds 'celebrate' which is implicit but not explicit in the back translation.",
+      "group": "Omission"
     },
     {
-      "code": "omission",
+      "code": "Add06",
       "page": 7,
-      "detail": "Back translation omits 'chatting how clues, not guesses, guided every step' slightly, but retains the idea about clues guiding steps rather than guesses.",
-      "group": "Minor Omission"
+      "detail": "Nori says 'Let's draw the clues we followed' as in original; no difference.",
+      "group": "No Meaning Change"
     },
     {
-      "code": "wording_difference",
-      "page": 7,
-      "detail": "Back translation says 'admiring Mouse Teo’s pendant and chatting about clues' slightly different ordering but same meaning.",
-      "group": "Harmless Wording"
-    },
-    {
-      "code": "addition",
-      "page": 7,
-      "detail": "Back translation specifies walking side by side on familiar safe path, original states walking along familiar safe path; 'side by side' is added detail.",
-      "group": "Action Addition"
-    },
-    {
-      "code": "omission",
+      "code": "Omission02",
       "page": 8,
-      "detail": "Page 8 back translation omits that Teo hangs the pendant specifically on a hook at eye-level; back translation just says 'hangs the pendant'.",
-      "group": "Minor Omission"
-    },
-    {
-      "code": "wording_difference",
-      "page": 8,
-      "detail": "Back translation says Nori feels 'calm, proud', original says 'calm, proud'; equivalent wording.",
-      "group": "Harmless Wording"
-    },
-    {
-      "code": "omission",
-      "page": 8,
-      "detail": "Back translation does not mention explicitly 'looking at the pendant and each other' but implies shared proud look.",
-      "group": "Minor Omission"
+      "detail": "At Lantern Tree, target adds that Mimi 'feels proud and they cuddle with a book' as in original. No omission. Everything present and faithful.",
+      "group": "No Omission"
     }
   ]
 }

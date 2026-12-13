@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "figure_area": 0.368,
+  "main_component_share": 1.0,
+  "touches_border": false,
+  "method": "opencv_grabcut_from_cream_border",
+  "file": "character-cutout.png",
+  "source_size": [
+    1024,
+    1024
+  ]
+}

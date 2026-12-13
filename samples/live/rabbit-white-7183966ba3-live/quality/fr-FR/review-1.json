@@ -1,10 +1,23 @@
 {
   "round": 1,
-  "passed": true,
+  "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": true,
-    "issues": [],
+    "passed": false,
+    "issues": [
+      {
+        "code": "faithful-omission",
+        "page": 8,
+        "detail": "Page 8 omits their shared enjoyment of the decoration. Source: \"Together they enjoy their tiny garden decoration.\" Translation: \"La Lapine Mimi est fière d’avoir essayé quelque chose de nouveau, et la Tortue Tilo est heureux d’avoir avancé pas à pas.\" Minimal fix: add a short clause about both enjoying the decoration, e.g. \"La Lapine Mimi est fière d’avoir essayé quelque chose de nouveau, et la Tortue Tilo est heureux d’avoir avancé pas à pas. Ensemble, ils admirent leur petite décoration de jardin.\"",
+        "group": "faithful"
+      },
+      {
+        "code": "tense-consistency",
+        "page": 7,
+        "detail": "Page 7 slips into past tense with \"a retenus\", breaking the mostly present-tense narration. Translation: \"suivent les pas sûrs que la Tortue Tilo a retenus pour redescendre la Colline du Vent\". Minimal fix: keep present, e.g. \"suivent les pas sûrs dont la Tortue Tilo se souvient pour redescendre la Colline du Vent\".",
+        "group": "accurate/consistent"
+      }
+    ],
     "notes": ""
   },
   "kind": "live_review"

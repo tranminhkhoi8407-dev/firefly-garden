@@ -1,31 +1,32 @@
 {
-  "title": "Bobo and Uma’s Button Path",
+  "title": "Bobo and Lulu’s Firefly Collection",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Bobo waits at Leaf Gate and notices Uma arriving with a jumble of shiny buttons in a little leaf basket. He admires them and learns Uma wants to make a shared \"Button Path\" picture for them both to enjoy.",
-      "skill_used_by": []
+      "beat": "Bobo’s listening game at the garden entrance and discovering Lulu’s leaf pouch",
+      "skill_used_by": [
+        "bobo"
+      ]
     },
     {
       "number": 2,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Uma tries to lay out the buttons on the ground, but the pieces roll and mix, and she looks worried. Bobo offers to help, saying he can listen to find any buttons that get lost, while Uma explains she can sort them by shape so their picture will be clear.",
+      "beat": "Lulu shows her scattered firefly drawings collection; they set a shared goal to organize and enjoy it together",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "lulu"
       ]
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "flower_meadow",
-      "move_reason": "They need a wide, flat, calm place so the buttons will not roll away and both friends can see and share the finished picture.",
-      "beat": "They decide the Flower Meadow is the best place to make the Button Path because it has flat stepping stones. They walk safely along the garden path from Leaf Gate, Uma carrying the basket carefully, until they reach a smooth stone in the sunny meadow.",
+      "move_reason": "They want a wide, calm place with flat stones to spread out and organize the drawings together.",
+      "beat": "They walk safely from Leaf Gate to Flower Meadow to find space and stones for sorting the collection",
       "skill_used_by": []
     },
     {
@@ -33,20 +34,18 @@
       "part": "problem",
       "area_id": "flower_meadow",
       "move_reason": "",
-      "beat": "On the smooth stone, Uma pours out the buttons, but a gentle breeze makes some roll toward the flowers. Uma worries about keeping the collection tidy and shared. Bobo notices her concern and promises to help keep track of every button so none go missing.",
-      "skill_used_by": [
-        "bobo"
-      ]
+      "beat": "Wind scatters the drawings and they realize they need a better way to keep and sort them",
+      "skill_used_by": []
     },
     {
       "number": 5,
       "part": "solution",
       "area_id": "flower_meadow",
       "move_reason": "",
-      "beat": "Uma begins sorting the buttons into little shape groups—round, square, starry—using her careful eyes and paws so they will be easier to place. Bobo listens closely for tiny clinks and taps from any button that rolls away into the grass, following each sound to bring them back.",
+      "beat": "Bobo listens carefully to locate missing drawings; Lulu starts testing leaf tools to gently gather and group them",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "bobo",
+        "lulu"
       ]
     },
     {
@@ -54,18 +53,18 @@
       "part": "solution",
       "area_id": "flower_meadow",
       "move_reason": "",
-      "beat": "Working together, Uma keeps checking that each shape group is neat while Bobo listens again to find one last missing star button hidden under a flower. With every button sorted and safely gathered, they arrange the pieces into a curvy \"Button Path\" that has room for both of them to stand and admire.",
+      "beat": "Together they refine the leaf tools and sound-tracking to finish organizing the whole collection into sharing circles",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "bobo",
+        "lulu"
       ]
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They want to place their shared Button Path picture somewhere cozy where they can enjoy it together later while they rest or read.",
-      "beat": "Bobo suggests they take the finished Button Path picture to the Lantern Tree, where the reading nook is cozy and safe. They carefully slide the buttons back into the basket in their shape groups and walk along the garden path from Flower Meadow to Lantern Tree, keeping the basket steady.",
+      "move_reason": "They want a comfy, well-lit place to sit together and look at the newly organized drawings.",
+      "beat": "They travel with their organized leaf bundles to Lantern Tree to enjoy the collection in the cozy reading nook",
       "skill_used_by": []
     },
     {
@@ -73,10 +72,10 @@
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "beat": "At the Lantern Tree, Uma gently sets the sorted buttons on a low shelf in the reading nook, keeping each shape group together. Bobo listens to the soft clink of the buttons finding their places and smiles. They admire their shared Button Path picture, say their slogans proudly, and curl up to enjoy the warm lantern light and their tidy, shared collection.",
+      "beat": "Under the warm lanterns they take turns choosing bundles, sharing stories, and planning to help each other again",
       "skill_used_by": [
-        "uma",
-        "bobo"
+        "bobo",
+        "lulu"
       ]
     }
   ]

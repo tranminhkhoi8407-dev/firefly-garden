@@ -1,171 +1,135 @@
 {
   "language": "es-ES",
   "pages": [
-    "Near Leaf Gate, Rabbit Mimi stood on the sunny path. A corner seemed empty. She imagined a small dancing decoration there to make friends smile as they passed.",
-    "Squirrel Pip came running up beside Mimi. She showed him the plain corner. They thought of a tiny decoration for Leaf Gate, but Mimi’s paws stayed still. She did not know how to begin.",
-    "To find ideas, they took a basket with smooth stones and a bright ribbon to Breezy Hill. Mimi wanted fluttering leaves. The breeze might teach them how to make the decoration dance at Leaf Gate.",
-    "At Breezy Hill, the air whistled around them. The leaves they picked flew away. The ribbon dragged on the grass and got dirt on it. Mimi’s ears drooped. She worried she didn't know how to hold everything together.",
-    "Mimi looked at a low branch over the grass. Bending her knees, she gave a big leap toward it. If she hung the ribbon there, the leaves could dance safely, fluttering way up. \"Let’s try!\" she said.",
-    "With one more brave leap, Mimi hooked the ribbon on the branch. Pip looped a fallen vine around leaves and stones, making a strong circle the wind could spin safely. \"A little knot helps us!\" said Pip.",
-    "At golden dusk, they carefully lifted the finished decoration and carried it together to Lantern Tree, where it could spin and shine beside the lanterns in the cozy reading nook.",
-    "Under Lantern Tree, they hung the dancing circle from a low branch. The leaves whispered softly and the stones sparkled. Mimi felt warm and proud. She had tried something new with Pip's help."
+    "Near Leaf Gate, the white Rabbit Mimi watches the Firefly Garden twinkle and thinks about how to make a tiny glowing decoration tonight right here in their garden.",
+    "The rounded Turtle Tilo slowly arrives at Leaf Gate. Mimi tells him she wants a small glowing star for the garden but doesn't know how to start. Tilo smiles and offers to help plan it together.",
+    "To make their star, they need pretty leaves and smooth pebbles. Turtle Tilo remembers Breezy Hill has many. Together they leave Leaf Gate and climb the hill while the wind tosses bright fallen leaves around them.",
+    "On Breezy Hill, they collect soft leaves and pebbles. Mimi sees a flat ledge higher up, perfect for their star, but feels nervous thinking about climbing so high. Tilo notices her worry.",
+    "Turtle Tilo studies the slope, naming each safe step. Mimi breathes slowly; breaking the climb into parts makes everything feel easier. Tilo encourages, 'One step at a time!'",
+    "Together they climb to the ledge. Mimi jumps and arranges leaves and pebbles into a neat star while Tilo waits nearby with more pieces. Mimi says, 'Let's give it a try!'",
+    "Their star is ready. They carefully carry it, follow Tilo's safe steps down Breezy Hill, and head along the path toward the cozy, glowing Lantern Tree.",
+    "Under Lantern Tree, the light makes their leaf-and-pebble star softly glow. Mimi feels proud for trying something new. Tilo is happy he followed the steps carefully. Together they enjoy their little garden decoration."
   ],
   "differences": [
     {
-      "code": "addition",
+      "code": "Addition",
       "page": 1,
-      "detail": "Original states 'white Rabbit Mimi' as a description, translation says 'the Conejita Mimi' which omits 'white' adjective explicitly but makes her identity clear by species and nickname; harmless difference.",
-      "group": "description"
+      "detail": "The back translation adds that Mimi wonders specifically how to make 'a tiny glowing decoration of my own tonight, right here in our garden', emphasizing 'tonight' and 'right here' more explicitly than the original.",
+      "group": "Detail"
     },
     {
-      "code": "harmless wording",
-      "page": 1,
-      "detail": "Original 'A small corner felt bare' vs translation 'Un rincón se veía vacío', both indicate a bare corner, the Spanish is slightly more visual ('se veía vacío') but same meaning.",
-      "group": "wording"
-    },
-    {
-      "code": "harmless wording",
-      "page": 1,
-      "detail": "Translation uses 'She imagined a tiny dancing decoration there to make friends smile' vs original 'She imagined a tiny dancing decoration there to make friends smile as they walked by' - omission of 'as they walked by' is minor, does not change meaning.",
-      "group": "omission"
-    },
-    {
-      "code": "change of agent",
+      "code": "WordingDifference",
       "page": 2,
-      "detail": "Original says 'Squirrel Pip scampered up beside Rabbit Mimi. She showed him the plain spot.' Translation says 'La Ardilla Pip se acercó corriendo junto a la Conejita Mimi. Ella le enseñó el rincón soso.' - 'Ella' (she) in Spanish clearly refers to Mimi, same as original; no meaningful change though gendered pronouns differ in Spanish.",
-      "group": "agent"
+      "detail": "The back translation phrases 'rounded Turtle Tilo slowly arrives at Leaf Gate' vs original 'Rounded Turtle Tilo slowly arrives at Leaf Gate' — capitalization difference in 'Rounded'.",
+      "group": "Harmless wording"
     },
     {
-      "code": "harmless wording",
+      "code": "AgentChange",
       "page": 2,
-      "detail": "Original says 'They planned a tiny Leaf Gate decoration' vs 'Pensaron un adorno pequeñito para la Puerta de las Hojas' - same meaning, 'pequeñito' is a diminutive for 'tiny', no issue.",
-      "group": "wording"
+      "detail": "No change in agent; both versions have Turtle Tilo and Rabbit Mimi with same roles and actions.",
+      "group": "Agent"
     },
     {
-      "code": "harmless wording",
+      "code": "Omission",
       "page": 2,
-      "detail": "Original 'Rabbit Mimi’s paws felt still' vs 'las patas de la Conejita Mimi se quedaron quietas' - direct translation, same meaning.",
-      "group": "wording"
+      "detail": "The back translation omits Turtle Tilo's 'little leaf collar' but includes 'wearing his little leaf collar' in illustration prompt — only narration text doesn't mention it.",
+      "group": "Omission"
     },
     {
-      "code": "omission",
-      "page": 2,
-      "detail": "Original 'She was not sure how to begin' vs 'No sabía cómo empezar' - exact same, no omission.",
-      "group": "omission"
-    },
-    {
-      "code": "harmless wording",
+      "code": "Addition",
       "page": 3,
-      "detail": "Original 'To get ideas, they carried a basket of smooth stones and a bright ribbon up Breezy Hill.' vs 'Para tener ideas, llevaron una cesta con piedras lisas y una cinta brillante a la Colina del Viento.' Same meaning, slight wording difference.",
-      "group": "wording"
+      "detail": "Back translation says 'they need pretty leaves and smooth pebbles' vs original 'they need pretty leaves and smooth pebbles'; consistent but back translation includes 'To make their star' while original states 'To make their star, they need ...' — no meaningful addition.",
+      "group": "Harmless wording"
     },
     {
-      "code": "change of direction",
+      "code": "Addition",
       "page": 3,
-      "detail": "Original 'Rabbit Mimi wanted fluttery leaves. The breeze might show how their decoration could dance at Leaf Gate.' vs 'La Conejita Mimi quería hojas que revolotearan. La brisa podía enseñarles cómo hacer que su adorno bailara en la Puerta de las Hojas.' - no change in direction or action, only wording.",
-      "group": "wording"
+      "detail": "Back translation includes 'wind tosses bright fallen leaves around them' vs original 'evening breeze tossing colorful fallen leaves', adding 'bright' to describe leaves.",
+      "group": "Detail"
     },
     {
-      "code": "addition",
+      "code": "AgentChange",
       "page": 3,
-      "detail": "Translation includes 'La brisa podía enseñarles cómo hacer que su adorno bailara' implying the breeze teaches them how to make the decoration dance, original implies breeze 'might show how their decoration could dance' - same meaning, slight nuance but not material.",
-      "group": "addition"
+      "detail": "No agent or action changes; both have Mimi and Tilo climbing and searching together.",
+      "group": "Agent"
     },
     {
-      "code": "harmless wording",
+      "code": "Addition",
       "page": 4,
-      "detail": "Original 'On Breezy Hill the wind whooshed around them.' vs translation 'En la Colina del Viento el aire silbaba a su alrededor.' Both express wind blowing around them, no meaningful change.",
-      "group": "wording"
+      "detail": "Back translation adds Mimi 'sees a flat ledge higher up, perfect for their star', including 'higher up' and 'perfect for star' as in original, consistent without major change.",
+      "group": "Harmless wording"
     },
     {
-      "code": "omission",
+      "code": "Change",
       "page": 4,
-      "detail": "Original 'Leaves they picked up kept flying away.' vs 'Las hojas que cogían salían volando.' - translation omits 'kept' (continuity) but conveys the leaves flying away on pickup, minor omission, no meaningful change.",
-      "group": "omission"
+      "detail": "Back translation says 'Mimi gets nervous thinking about climbing so high' compared to original 'she feels nervous climbing so high' — slight difference implying Mimi anticipates nervousness before climbing versus feeling it during.",
+      "group": "Detail"
     },
     {
-      "code": "harmless wording",
+      "code": "Addition",
       "page": 4,
-      "detail": "Original 'The ribbon dragged in the grass, catching dirt.' vs 'La cinta se arrastraba por la hierba y se llenaba de tierra.' - equivalent meaning.",
-      "group": "wording"
+      "detail": "Back translation adds that Tilo 'notices her worry' which was also present in original ('Tilo notices her worry'), consistent.",
+      "group": "Harmless wording"
     },
     {
-      "code": "addition",
-      "page": 4,
-      "detail": "Translation adds description of 'Las orejas de la Conejita Mimi se bajaron' (Mimi's ears came down) expressing worry physically, while original says 'Rabbit Mimi’s ears drooped.' Same content, no change.",
-      "group": "addition"
-    },
-    {
-      "code": "harmless wording",
-      "page": 4,
-      "detail": "Original 'She worried she did not know how to keep everything together.' vs 'Le preocupaba no saber cómo mantener todo junto.' - same meaning.",
-      "group": "wording"
-    },
-    {
-      "code": "change of action focus",
+      "code": "Addition",
       "page": 5,
-      "detail": "Original 'Rabbit Mimi eyed a low branch above the grass. She bent her knees and gave a big hop, reaching toward it.' vs 'La Conejita Mimi miró una rama baja sobre la hierba. Doblando las rodillas, dio un gran salto hacia ella.' - both depict same action, no change.",
-      "group": "action"
+      "detail": "Back translation depicts Tilo naming each step and Mimi breathing slowly; original says 'naming each safe step' and 'Rabbit Mimi breathes slowly; breaking climb into pieces makes everything feel okay' — back translation uses 'makes everything feel easier', slight rewording but same gist.",
+      "group": "Harmless wording"
     },
     {
-      "code": "addition",
+      "code": "QuotationChange",
       "page": 5,
-      "detail": "Translation includes Mimi speaking a motivational phrase '¡Vamos a intentarlo!' not present as direct quote in original but implied by action. Minor addition giving Mimi explicit speech.",
-      "group": "addition"
+      "detail": "Back translation has Tilo say 'One step at a time!' vs original 'One step at a time!' — same wording, punctuation consistent.",
+      "group": "Harmless wording"
     },
     {
-      "code": "change of action focus",
+      "code": "AgentChange",
+      "page": 5,
+      "detail": "No change; Tilo guides, Mimi listens and is hopeful in both versions.",
+      "group": "Agent"
+    },
+    {
+      "code": "Addition",
       "page": 6,
-      "detail": "Original 'With one more brave jump, Rabbit Mimi hooks the ribbon on the branch.' vs 'Con un salto valiente más, la Conejita Mimi enganchó la cinta en la rama.' - same meaning, no change.",
-      "group": "action"
+      "detail": "Back translation mentions Mimi jumping and placing the star, Tilo waiting beside her with more pieces; original specifies Mimi 'springs, placing leaves and pebbles' and Tilo waits beside with pieces — consistent meaning with slight wording difference.",
+      "group": "Harmless wording"
     },
     {
-      "code": "harmless wording",
+      "code": "QuotationChange",
       "page": 6,
-      "detail": "Original 'Squirrel Pip loops a fallen vine around leaves and stones, making a sturdy circle the wind can spin safely.' vs 'La Ardilla Pip pasó una enredadera caída alrededor de hojas y piedras, haciendo un aro fuerte que el viento podía girar sin peligro.' Equivalent.",
-      "group": "wording"
+      "detail": "Mimi says 'Let’s give it a try!' in original; back translation has '¡Vamos a intentarlo!' directly translated as 'Let’s try it!' meaning is same, slight phrasing difference.",
+      "group": "Harmless wording"
     },
     {
-      "code": "addition",
+      "code": "AgentChange",
       "page": 6,
-      "detail": "Translation adds Pip's line '¡Un nudito nos ayuda!' while original says 'A little knot helps a lot!' Minor addition with direct speech to Pip.",
-      "group": "addition"
+      "detail": "No agent or action changes in these passages.",
+      "group": "Agent"
     },
     {
-      "code": "harmless wording",
+      "code": "Addition",
       "page": 7,
-      "detail": "Original 'At golden evening, they gently lifted the finished decoration and carried it to Lantern Tree' vs 'Al atardecer dorado, levantaron con cuidado el adorno terminado y lo llevaron juntos hasta el Árbol de los Farolillos' - same meaning.",
-      "group": "wording"
+      "detail": "Back translation states they carry star carefully, follow Tilo's safe steps, heading to Lantern Tree; original adds 'familiar path' and 'cozy, glowing Lantern Tree' — all consistent, slightly different phrasing.",
+      "group": "Harmless wording"
     },
     {
-      "code": "addition",
+      "code": "AgentChange",
       "page": 7,
-      "detail": "Translation specifies 'donde podía girar y brillar junto a los farolillos del acogedor rincón de lectura' versus original 'where it could twirl and sparkle beside the cozy reading lanterns' - almost identical, no meaningful change.",
-      "group": "addition"
+      "detail": "No change; Mimi and Tilo carry star together in both versions.",
+      "group": "Agent"
     },
     {
-      "code": "harmless wording",
+      "code": "Addition",
       "page": 8,
-      "detail": "Original 'Under Lantern Tree, they hung the dancing circle on a low branch.' vs 'Bajo el Árbol de los Farolillos, colgaron el aro danzante de una rama baja.' no meaningful difference.",
-      "group": "wording"
+      "detail": "Back translation says lantern light makes star 'softly glow', Mimi feels proud for trying new thing, Tilo glad for step-by-step approach; original similarly states lantern light makes star glow softly, Mimi feels proud for trying something new, Tilo glad for following steps; consistent with minor wording variation.",
+      "group": "Harmless wording"
     },
     {
-      "code": "harmless wording",
+      "code": "AgentChange",
       "page": 8,
-      "detail": "Original 'The leaves rustled softly and the stones glimmered.' vs 'Las hojas susurraban despacio y las piedras relucían.' Equally descriptive.",
-      "group": "wording"
-    },
-    {
-      "code": "harmless wording",
-      "page": 8,
-      "detail": "Original 'Rabbit Mimi felt warm and proud.' vs 'La Conejita Mimi se sintió calentita y orgullosa.' same meaning.",
-      "group": "wording"
-    },
-    {
-      "code": "addition",
-      "page": 8,
-      "detail": "Translation adds 'Había probado algo nuevo con la ayuda de la Ardilla Pip.' implying Mimi tried something new with Pip's help; original states 'She had tried something new with Squirrel Pip’s help.' Very close, no material difference.",
-      "group": "addition"
+      "detail": "No agent changes; both characters share feeling and enjoy decoration together.",
+      "group": "Agent"
     }
   ]
 }

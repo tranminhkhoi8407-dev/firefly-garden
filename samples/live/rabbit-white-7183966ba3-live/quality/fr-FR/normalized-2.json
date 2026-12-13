@@ -1,0 +1,167 @@
+{
+  "title": "La petite étoile de colline de la Lapine Mimi",
+  "language": "fr-FR",
+  "main_id": "mimi",
+  "supporting_id": "tilo",
+  "species": "rabbit",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Près de la Porte des Feuilles, la Lapine Mimi regarde le Jardin des Lucioles qui scintille et se demande comment fabriquer, ce soir, une petite décoration qui brille dans leur jardin."
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate in warm early evening. White Rabbit Mimi with dark-edged upright ears stands under broad leaves, gazing toward a softly glowing Firefly Garden in the distance. Rounded Turtle Tilo is not here yet. The wooden gate and nearby plants frame a peaceful scene.",
+      "pose": "standing, looking outward",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "La Tortue Tilo arrive doucement à la Porte des Feuilles. La Lapine Mimi lui dit qu’elle veut une petite étoile de jardin qui brille, mais ne sait pas comment commencer. La Tortue Tilo sourit : ils vont la préparer ensemble."
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate. White Rabbit Mimi, ears slightly tilted, talks with rounded Turtle Tilo wearing his little leaf collar. Evening light glows softly; the wooden gate and distant fireflies shimmer. Mimi looks excited but unsure, Tilo listens kindly.",
+      "pose": "standing, facing friend",
+      "expression": "hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They go to Breezy Hill to collect special leaves and pebbles for their garden decoration.",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Pour faire leur étoile, ils ont besoin de jolies feuilles et de galets lisses. La Tortue Tilo se souvient qu’il y en a beaucoup à la Colline du Vent, alors ils quittent la Porte des Feuilles et montent la douce colline."
+        }
+      ],
+      "illustration_prompt": "Wide shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo climb a gentle grassy slope from Leaf Gate, evening breeze tossing colorful fallen leaves. They search the ground for special leaves and smooth pebbles, walking side by side.",
+      "pose": "walking uphill",
+      "expression": "determined"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "À la Colline du Vent, ils ramassent des feuilles douces et des galets. La Lapine Mimi aperçoit, tout en haut, une corniche plate, parfaite pour leur étoile, mais elle se sent nerveuse à l’idée de grimper si haut."
+        }
+      ],
+      "illustration_prompt": "Medium shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo collect colorful leaves and small pebbles. Above them, a flat rock ledge sits higher on the slope. Mimi looks up at it, ears drooping slightly, feeling nervous; Tilo notices her worry.",
+      "pose": "crouching to pick objects, then looking up",
+      "expression": "nervous"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "La Tortue Tilo observe la pente et indique chaque appui sûr. La Lapine Mimi respire doucement : diviser la montée en petits morceaux rend tout plus facile."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "tilo",
+          "text": "Un pas à la fois !"
+        }
+      ],
+      "illustration_prompt": "Medium shot on Breezy Hill slope. Rounded Turtle Tilo points gently up a clear grassy path, describing steps. White Rabbit Mimi stands beside him, listening, still a bit shy but hopeful. The flat rock ledge waits above them.",
+      "pose": "pointing and listening",
+      "expression": "encouraging"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Ensemble, ils grimpent jusqu’à la corniche. La Lapine Mimi bondit et dispose les feuilles et les galets en une belle étoile, pendant que la Tortue Tilo attend à côté avec d’autres petits morceaux."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "mimi",
+          "text": "On essaie !"
+        }
+      ],
+      "illustration_prompt": "Medium close-up at the flat rock ledge on Breezy Hill. White Rabbit Mimi uses strong jumps to reach the ledge, placing leaves and pebbles into a neat star shape while rounded Turtle Tilo steadies a small pile nearby, watching proudly.",
+      "pose": "jumping and placing",
+      "expression": "proud"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They go to Lantern Tree to display their decoration in a cozy, glowing place where they can enjoy it.",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Leur étoile est prête. Ils la portent avec soin, suivent les pas sûrs dont la Tortue Tilo se souvient pour redescendre la Colline du Vent, puis prennent le sentier familier vers l’adorable Arbre aux Lanternes."
+        }
+      ],
+      "illustration_prompt": "Wide shot as evening deepens. White Rabbit Mimi and rounded Turtle Tilo carefully carry their leaf-and-pebble star down Breezy Hill along the remembered safe path, heading toward the cozy Lantern Tree glowing with warm hanging lanterns.",
+      "pose": "walking downhill, carrying decoration",
+      "expression": "content"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi",
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Sous l’Arbre aux Lanternes, la lumière fait doucement briller leur étoile de feuilles et de galets. La Lapine Mimi est fière d’avoir essayé quelque chose de nouveau, et la Tortue Tilo est heureux d’avoir avancé pas à pas. Ensemble, ils admirent leur petite décoration de jardin."
+        }
+      ],
+      "illustration_prompt": "Medium shot under Lantern Tree. Warm lanterns glow. The leaf-and-pebble star rests on the flat rock between white Rabbit Mimi and rounded Turtle Tilo. Mimi looks proudly at the decoration; Tilo smiles calmly. The scene feels safe, happy, and peaceful.",
+      "pose": "standing together, looking at decoration",
+      "expression": "joyful"
+    }
+  ]
+}

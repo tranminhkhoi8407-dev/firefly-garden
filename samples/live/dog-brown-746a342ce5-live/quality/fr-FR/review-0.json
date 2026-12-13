@@ -1,18 +1,11 @@
 {
   "round": 0,
-  "passed": false,
+  "passed": true,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": false,
-    "issues": [
-      {
-        "code": "natural-wording",
-        "page": 8,
-        "detail": "L’onomatopée anglaise rend la phrase moins naturelle pour des enfants francophones : « leurs petits clinks ». Remplacer par un terme français simple, par exemple : « leurs petits cliquetis ».",
-        "group": "natural"
-      }
-    ],
-    "notes": ""
+    "passed": true,
+    "issues": [],
+    "notes": "Passed: translation is accurate, faithful, natural, child-friendly, and safe for children aged 5–7."
   },
   "kind": "live_review"
 }

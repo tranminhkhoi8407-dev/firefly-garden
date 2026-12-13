@@ -5,9 +5,10 @@
   "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
   "status": "complete",
   "step": "complete",
-  "started_at": "2026-12-12T13:05:04.123954+00:00",
-  "finished_at": "2026-12-12T13:17:46.225974+00:00",
+  "started_at": "2026-12-12T18:02:23.629668+00:00",
+  "finished_at": "2026-12-12T18:15:04.690667+00:00",
   "bonus_failures": {
-    "animation": "Sprite failed identity/context/four-panel row checks after bounded repairs; see sprites-check.json"
+    "character_review": "portrait kept: species/colour passed, other review flags did not",
+    "translation_review_fr-FR": "unresolved_review_findings"
   }
 }

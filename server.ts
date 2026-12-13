@@ -585,7 +585,8 @@ async function startServer() {
         if (!fs.existsSync(resultFile)) continue;
         try {
           const result = readJson<BookResult>(resultFile);
-          if (result.status === "complete" && result.id) {
+          // "partial": the child's own language (text and voice) is ready; the rest is still being made.
+          if ((result.status === "complete" || result.status === "partial") && result.id) {
             found.set(prefix + result.id, { folder, result });
           }
         } catch {

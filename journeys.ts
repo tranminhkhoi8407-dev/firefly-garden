@@ -21,6 +21,7 @@ type Journey = {
   action: "prepare" | "finish";
   character_name?: string;
   topic_id?: string;
+  reader_language?: string;
   status: string;
   step: string;
   error?: string;
@@ -28,6 +29,7 @@ type Journey = {
 type State = {
   status?: string;
   step?: string;
+  readable?: boolean;
   error?: string;
   reason?: string;
 };
@@ -46,7 +48,7 @@ export function registerJourneys(app: Express, options: Options) {
   fs.mkdirSync(jobs, { recursive: true });
   fs.mkdirSync(booksRoot, { recursive: true });
   const configPath = path.resolve(
-    process.env.FIREFLY_JOURNEY_CONFIG || path.join(root, "config/web.json"),
+    process.env.FIREFLY_JOURNEY_CONFIG || path.join(root, "config/journey.json"),
   );
   const python =
     process.env.FIREFLY_PYTHON ||
@@ -111,6 +113,7 @@ export function registerJourneys(app: Express, options: Options) {
             character_name: job.character_name,
             child: job.child,
             topic_id: job.topic_id,
+            reader_language: job.reader_language,
           }
         : null,
     });
@@ -236,7 +239,12 @@ export function registerJourneys(app: Express, options: Options) {
       character_url: fs.existsSync(path.join(folder(id), "character.png"))
         ? `/api/journeys/${id}/character`
         : null,
-      book_id: state.status === "complete" ? `book-${id}` : null,
+      // The child's own language is readable before the other languages finish.
+      readable: state.status === "complete" || Boolean((state as State).readable),
+      book_id:
+        state.status === "complete" || (state as State).readable
+          ? `book-${id}`
+          : null,
     };
   }
 
@@ -409,6 +417,10 @@ export function registerJourneys(app: Express, options: Options) {
         return;
       }
       job.topic_id = topic;
+      const readerLanguage = req.body?.reader_language;
+      if (["en", "vi", "fr-FR", "es-ES"].includes(readerLanguage)) {
+        job.reader_language = readerLanguage;
+      }
       const world = read<{
         characters: { given_name: string; species: string; role: string }[];
         banned_words: Record<string, string[]>;

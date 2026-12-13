@@ -1,0 +1,167 @@
+{
+  "title": "Rabbit Mimi’s Little Hilltop Star",
+  "language": "en",
+  "main_id": "mimi",
+  "supporting_id": "tilo",
+  "species": "rabbit",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Near Leaf Gate, white Rabbit Mimi watches Firefly Garden twinkle. She wonders, How can I make a tiny glowing decoration of my own tonight, right here in our garden?"
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate in warm early evening. White Rabbit Mimi with dark-edged upright ears stands under broad leaves, gazing toward a softly glowing Firefly Garden in the distance. Rounded Turtle Tilo is not here yet. The wooden gate and nearby plants frame a peaceful scene.",
+      "pose": "standing, looking outward",
+      "expression": "curious"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Rounded Turtle Tilo slowly arrives at Leaf Gate. White Rabbit Mimi tells him she wants a small glowing garden star but does not know how to start. Turtle Tilo smiles and offers to help plan it together."
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate. White Rabbit Mimi, ears slightly tilted, talks with rounded Turtle Tilo wearing his little leaf collar. Evening light glows softly; the wooden gate and distant fireflies shimmer. Mimi looks excited but unsure, Tilo listens kindly.",
+      "pose": "standing, facing friend",
+      "expression": "hopeful"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They go to Breezy Hill to collect special leaves and pebbles for their garden decoration.",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "To make their star, they need pretty leaves and smooth pebbles. Turtle Tilo remembers Breezy Hill has many. Together they leave Leaf Gate and walk up the gentle hill as the wind tosses bright fallen leaves around them."
+        }
+      ],
+      "illustration_prompt": "Wide shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo climb a gentle grassy slope from Leaf Gate, evening breeze tossing colorful fallen leaves. They search the ground for special leaves and smooth pebbles, walking side by side.",
+      "pose": "walking uphill",
+      "expression": "determined"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "On Breezy Hill, they gather soft leaves and pebbles. Rabbit Mimi spots a flat ledge high above—perfect for their star—but she feels nervous climbing so high."
+        }
+      ],
+      "illustration_prompt": "Medium shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo collect colorful leaves and small pebbles. Above them, a flat rock ledge sits higher on the slope. Mimi looks up at it, ears drooping slightly, feeling nervous; Tilo notices her worry.",
+      "pose": "crouching to pick objects, then looking up",
+      "expression": "nervous"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Turtle Tilo studies the slope, naming each safe step. Rabbit Mimi breathes slowly; breaking the climb into pieces makes everything feel okay."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "tilo",
+          "text": "One step at a time!"
+        }
+      ],
+      "illustration_prompt": "Medium shot on Breezy Hill slope. Rounded Turtle Tilo points gently up a clear grassy path, describing steps. White Rabbit Mimi stands beside him, listening, still a bit shy but hopeful. The flat rock ledge waits above them.",
+      "pose": "pointing and listening",
+      "expression": "encouraging"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Together they climb to the ledge. Rabbit Mimi springs, placing leaves and pebbles into a neat star while Turtle Tilo waits beside her with more pieces."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "mimi",
+          "text": "Let’s give it a try!"
+        }
+      ],
+      "illustration_prompt": "Medium close-up at the flat rock ledge on Breezy Hill. White Rabbit Mimi uses strong jumps to reach the ledge, placing leaves and pebbles into a neat star shape while rounded Turtle Tilo steadies a small pile nearby, watching proudly.",
+      "pose": "jumping and placing",
+      "expression": "proud"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They go to Lantern Tree to display their decoration in a cozy, glowing place where they can enjoy it.",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Their star is ready. They carry it carefully, follow Turtle Tilo’s safe steps down Breezy Hill, and head along the familiar path toward cozy, glowing Lantern Tree."
+        }
+      ],
+      "illustration_prompt": "Wide shot as evening deepens. White Rabbit Mimi and rounded Turtle Tilo carefully carry their leaf-and-pebble star down Breezy Hill along the remembered safe path, heading toward the cozy Lantern Tree glowing with warm hanging lanterns.",
+      "pose": "walking downhill, carrying decoration",
+      "expression": "content"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi",
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Under Lantern Tree, lantern light makes their leaf-and-pebble star softly glow. White Rabbit Mimi feels proud she tried something new. Turtle Tilo feels glad he kept going step by step. Together they enjoy their tiny garden decoration."
+        }
+      ],
+      "illustration_prompt": "Medium shot under Lantern Tree. Warm lanterns glow. The leaf-and-pebble star rests on the flat rock between white Rabbit Mimi and rounded Turtle Tilo. Mimi looks proudly at the decoration; Tilo smiles calmly. The scene feels safe, happy, and peaceful.",
+      "pose": "standing together, looking at decoration",
+      "expression": "joyful"
+    }
+  ]
+}

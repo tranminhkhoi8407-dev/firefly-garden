@@ -29,7 +29,7 @@
       "gender": "female",
       "value": "courage",
       "skill": "jumping to reach a high place",
-      "visual": "no visible accessories; white body and head; ears upright and relatively long; ears mostly white with darker grayish-brown coloration toward tips and outer edges; small, rounded face profile; nose appears pale/pinkish; eyes appear dark, positioned forward on the side of the head",
+      "visual": "no visible accessories; white body and head fur; ears upright and relatively long; ears have dark gray to black outer edges and tips; small pinkish nose; dark eyes; compact body with rounded face",
       "role": "main",
       "locales": {
         "en": {
@@ -570,6 +570,13 @@
   },
   "story_theme": {
     "id": "courage",
+    "helper_ids": [
+      "tilo",
+      "bobo",
+      "nori",
+      "lulu",
+      "mimi"
+    ],
     "labels": {
       "vi": "Dũng cảm thử điều mới",
       "en": "Trying something new",

@@ -109,7 +109,7 @@
       "gender": "male",
       "value": "kindness",
       "skill": "listening carefully to locate a sound",
-      "visual": "no visible accessories; medium-sized dog with proportionally narrow head and visible upper torso; ears large, upright with slightly folded tips and darker inner fur; coat short and smooth, overall light brown/tan; distinct white strip running from forehead down the muzzle and under chin; dark muzzle with black nose; eyes amber/brown; tongue visible, pink; subtle darker shading around eyes and sides of muzzle",
+      "visual": "no visible accessories; medium-sized dog with slender body and proportionate head; short brown coat with darker shading around muzzle and eyes; white blaze running from top of snout up between the eyes; white patch around lower muzzle and under chin; black nose; medium-length ears, upright with tips flopping outward; amber-brown eyes; tongue visible, extended to the side",
       "role": "main",
       "locales": {
         "en": {
@@ -570,6 +570,13 @@
   },
   "story_theme": {
     "id": "kindness",
+    "helper_ids": [
+      "lulu",
+      "tilo",
+      "nori",
+      "mimi",
+      "bobo"
+    ],
     "labels": {
       "vi": "Tử tế và sẻ chia",
       "en": "Kindness and sharing",

@@ -6,16 +6,10 @@
     "passed": false,
     "issues": [
       {
-        "code": "faithful-meaning",
-        "page": 4,
-        "detail": "« tout chuchotant » suggests Mouse Teo is whispering out loud, while the source says he is watching in very quiet silence.\nSource: « while Mouse Teo watches, whisper-quiet. »\nMinimally fix to preserve the meaning of silent watching: « pendant que Souris Teo regarde, tout silencieux. »",
-        "group": "faithful"
-      },
-      {
-        "code": "child-friendly-vocab",
+        "code": "p7s1-faithful-natural",
         "page": 7,
-        "detail": "« les suppositions » is abstract and relatively advanced for 5–7-year-olds compared with the simple idea of “guesses” in the source.\nSource: « clues, not guesses, guided every step together. »\nMinimally fix with a more concrete, child-friendly word: « bavardent sur les indices, pas les devinettes, qui guident chaque pas ensemble. »",
-        "group": "child-friendly"
+        "detail": "The line turns Nori’s clear suggestion into an odd future question and uses awkward wording.\nSource: \"\\\"Let’s draw the clues we followed,\\\" Cat Nori says, as lanterns glow ahead.\"\nTranslation: « Dessinerons-nous les indices suivis », dit Chatte Nori\nSmallest fix: change to a simple inclusive suggestion that keeps the meaning and is natural for children, e.g. « Dessinons les indices que nous avons suivis », dit Chatte Nori.",
+        "group": "faithful"
       }
     ],
     "notes": ""

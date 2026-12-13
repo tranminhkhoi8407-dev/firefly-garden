@@ -11,41 +11,41 @@
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 1416,
+    "prompt_tokens": 1462,
     "completion_tokens": 0,
-    "total_tokens": 2521,
-    "input_tokens": 1416,
+    "total_tokens": 2567,
+    "input_tokens": 1462,
     "output_tokens": 1105,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 651,
+      "text_tokens": 697,
       "audio_tokens": 0,
       "image_tokens": 765
     }
   },
-  "generation_key": "bc9fc554a9356646a35c069760a765b1afdc31c712df19d865c26e68567d6da3",
-  "sha256": "92db327ad2eab91053d490b421d88bb6733bf957b2de7b4f9ad6f79a0820be95",
+  "generation_key": "e49d673ad623811d5cc8bd0b8ce105cd6eda1d0394b64e0d173f2e3f4288ffa6",
+  "sha256": "4790b83fca33b70157cfb98ee04f31b162bd6a6167a825980f52c0555300e878",
   "repair_round": 0,
   "contexts": [
     {
       "page": 1,
-      "pose": "Nori sitting alert, Teo focused on pendant",
-      "expression": "curious, relaxed"
+      "pose": "sitting alert",
+      "expression": "curious"
     },
     {
       "page": 3,
-      "pose": "Both walking together along path, Nori slightly ahead",
-      "expression": "determined, hopeful"
+      "pose": "walking",
+      "expression": "focused"
     },
     {
       "page": 5,
-      "pose": "Nori reaching down, Teo testing gap with paws",
-      "expression": "relieved, excited"
+      "pose": "lying down",
+      "expression": "determined"
     },
     {
       "page": 8,
-      "pose": "Both curled up, looking at pendant on hook",
-      "expression": "peaceful, proud"
+      "pose": "cuddling",
+      "expression": "content"
     }
   ],
   "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."

@@ -362,6 +362,17 @@ def run_photo(
         )
         if (folder / "character-warning.json").exists():
             bonus_failures["character_review"] = "portrait kept: species/colour passed, other review flags did not"
+        cutout_file = None
+        if config["mode"] == "live":
+            from .cutout import make_cutout
+
+            # Free, local: the figure stands in the painted garden like the friends' 3D art.
+            try:
+                cutout = make_cutout(folder / "character.png", folder / "character-cutout.png")
+            except Exception as exc:  # Presentation only: never fail a book over its stage cut-out.
+                cutout = {"ok": False, "reason": type(exc).__name__}
+            write_json(folder / "character-cutout.json", cutout)
+            cutout_file = "character-cutout.png" if cutout["ok"] else None
         if personalization and personalization.get("character_name"):
             data = personalize(data, main["id"], personalization["character_name"])
             child_age = personalization.get("child", {}).get("age", 6)
@@ -415,9 +426,68 @@ def run_photo(
         stories = {"en": Story.model_validate_json((folder / "stories/en.json").read_text(encoding="utf-8"))}
         # Authored fixtures retain their actual cast even when a topic is selected for UX testing.
         support = next(c for c in data["characters"] if c["id"] == stories["en"].supporting_id)
-        for lang in config["languages"]:
-            if lang == "en":
-                continue
+        reader_language = (personalization or {}).get("reader_language")
+        early = (
+            config.get("early_reading")
+            and config["mode"] == "live"
+            and reader_language in config["audio_languages"]
+        )
+
+        def publish_early(language):
+            """The child's language, text and voice, opens as a partial book while the rest is made."""
+            try:
+                early_config = {**config, "audio_languages": [language]}
+                manifest = build_audio(
+                    {language: stories[language]},
+                    data,
+                    early_config,
+                    VoiceProvider(early_config, log, budget),
+                    folder,
+                    output / ".cache/audio",
+                    Aligner(config["alignment"]),
+                )
+            except Exception as exc:  # The full audio stage retries; reading early is only a bonus.
+                log.event("early_reading", "skipped", language=language, error_type=type(exc).__name__)
+                return
+            write_json(folder / "audio-manifest.json", manifest.model_dump())
+            write_json(
+                folder / "result.json",
+                {
+                    **state,
+                    "status": "partial",
+                    "main_id": main["id"],
+                    "supporting_id": stories["en"].supporting_id,
+                    "scan": scan.model_dump(),
+                    "character_file": "character.png",
+                    "character_cutout_file": cutout_file,
+                    "animation_file": None,
+                    "timing_file": None,
+                    "bonus_failures": dict(bonus_failures),
+                    "illustrations": {},
+                    "story_files": {k: f"stories/{k}.json" for k in stories},
+                    "audio_file": "audio-manifest.json",
+                    "viewer_file": None,
+                    "personalization": personalization or {},
+                    "world_file": "world.used.json",
+                    "topic": data.get("story_theme"),
+                    "scene_plan_file": None,
+                    "supporting_character_file": None,
+                    "reader_language": language,
+                    "provenance": "live API outputs (partial: other languages still in progress)",
+                },
+            )
+            state["readable"] = True
+            log.event("early_reading", "ready", language=language)
+            if notify:
+                notify(dict(state))
+
+        if early and reader_language == "en":
+            publish_early("en")
+        others = [lang for lang in config["languages"] if lang != "en"]
+        if reader_language in others:
+            others.remove(reader_language)
+            others.insert(0, reader_language)
+        for lang in others:
             tr_key = digest(
                 {
                     "source": stories["en"].model_dump(),
@@ -455,6 +525,8 @@ def run_photo(
             stories[lang] = Story.model_validate_json(
                 (folder / f"stories/{lang}.json").read_text(encoding="utf-8")
             )
+            if early and lang == reader_language:
+                publish_early(lang)
         if config["bonuses"]["animation"] and config["mode"] == "live":
             sprite_key = digest(
                 {
@@ -662,6 +734,7 @@ def run_photo(
             "supporting_id": stories["en"].supporting_id,
             "scan": scan.model_dump(),
             "character_file": "character.png",
+            "character_cutout_file": cutout_file,
             "animation_file": "character.gif" if (folder / "character.gif").exists() else None,
             "timing_file": timing_file,
             "bonus_failures": bonus_failures,

@@ -81,6 +81,10 @@ const vi = {
     "Trải nghiệm mẫu: hình minh họa và truyện soạn sẵn, giọng eSpeak; không phải kết quả AI trực tiếp.",
   readNote: "Đọc và nghe từng trang · 4 ngôn ngữ",
   finishHint: "Bé có thể rời màn hình và quay lại để tiếp tục.",
+  readNowTitle: "Truyện của bé đã sẵn sàng!",
+  readNowLead: "Bé đọc và nghe ngay được rồi. Các thứ tiếng khác vẫn đang được chuẩn bị.",
+  readNow: "Đọc ngay",
+  morePreparing: "Đang chuẩn bị thêm các thứ tiếng khác…",
   requestFailed:
     "Chưa thực hiện được bước này. Bé thử lại hoặc nhờ người lớn kiểm tra nhé.",
 };
@@ -169,6 +173,10 @@ const en: Copy = {
     "Sample experience: prepared artwork, authored story and eSpeak audio; not live AI output.",
   readNote: "Read and listen page by page · 4 languages",
   finishHint: "You can leave this screen and come back to continue.",
+  readNowTitle: "Your story is ready!",
+  readNowLead: "You can read and listen now. The other languages are still being prepared.",
+  readNow: "Read now",
+  morePreparing: "Preparing the other languages…",
   requestFailed:
     "This step could not finish. Try again or ask a grown-up to check.",
 };
@@ -254,6 +262,10 @@ const fr: Copy = {
     "Exemple : illustrations et histoire préparées, voix eSpeak ; aucun résultat d’IA en direct.",
   readNote: "Lire et écouter page par page · 4 langues",
   finishHint: "Tu peux quitter cet écran et revenir pour continuer.",
+  readNowTitle: "Ton histoire est prête !",
+  readNowLead: "Tu peux lire et écouter dès maintenant. Les autres langues arrivent bientôt.",
+  readNow: "Lire maintenant",
+  morePreparing: "Les autres langues se préparent…",
   requestFailed:
     "Cette étape n’a pas abouti. Réessaie ou demande de l’aide à un adulte.",
 };
@@ -340,6 +352,10 @@ const es: Copy = {
     "Ejemplo: ilustraciones e historia preparadas y voz eSpeak; no es un resultado de IA en directo.",
   readNote: "Leer y escuchar página a página · 4 idiomas",
   finishHint: "Puedes salir de esta pantalla y volver para continuar.",
+  readNowTitle: "¡Tu cuento está listo!",
+  readNowLead: "Ya puedes leer y escuchar. Los otros idiomas se están preparando.",
+  readNow: "Leer ahora",
+  morePreparing: "Preparando los otros idiomas…",
   requestFailed:
     "Este paso no pudo terminar. Prueba de nuevo o pide ayuda a un adulto.",
 };

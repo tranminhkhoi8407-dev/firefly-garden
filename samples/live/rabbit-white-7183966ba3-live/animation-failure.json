@@ -1,5 +1,0 @@
-{
-  "step": "animation",
-  "error": "Sprite failed identity/context/four-panel row checks after bounded repairs; see sprites-check.json",
-  "error_type": "ValueError"
-}
