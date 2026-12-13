@@ -24,6 +24,11 @@
   },
   "character_file": "character.png",
   "animation_file": "character.gif",
+  "pose_frames": {
+    "1": "poses/page-01.png",
+    "3": "poses/page-03.png",
+    "8": "poses/page-08.png"
+  },
   "timing_file": "timing-check.json",
   "bonus_failures": {
     "character_review": "portrait kept: species/colour passed, other review flags did not",

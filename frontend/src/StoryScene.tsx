@@ -367,6 +367,8 @@ export default function StoryScene({
       ?.locales[locale]?.name || name;
   // The generated main character stands in the scenery when its local cut-out passed its checks.
   const mainCutout = book.result.character_cutout_file || null;
+  // On the pages the pose sheet was drawn for, the main character takes that story pose.
+  const mainPose = book.result.pose_frames?.[String(current.number)] || null;
   // Garden friends (Mimi, Nori, Bobo, Lulu, Tilo, Pip) use their transparent 3D cut-out; other
   // supporting friends use the portrait made for the book, if any.
   const supportPortrait = GARDEN_FRIEND_ART.has(supportId)
@@ -898,9 +900,11 @@ export default function StoryScene({
                 <img
                   src={
                     book.files_url +
-                    (!illustration && mainCutout
-                      ? mainCutout
-                      : book.result.character_file)
+                    (!illustration && mainPose
+                      ? mainPose
+                      : !illustration && mainCutout
+                        ? mainCutout
+                        : book.result.character_file)
                   }
                   alt=""
                   draggable={false}

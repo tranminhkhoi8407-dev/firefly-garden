@@ -17,6 +17,7 @@ from .demo import fixture_story
 from .models import Appearance, Scan, Story
 from .painted import PAINTED, PAINTED_META, create_painted, painted_direction, painted_recipe
 from .personalization import personalize
+from .poses import make_pose_frames
 from .providers import ImageProvider, ProviderError, TextProvider
 from .render import render_viewer
 from .scan import inspect_appearance, refine_scan
@@ -770,6 +771,8 @@ def run_photo(
             "character_painted_file": PAINTED if (folder / PAINTED).exists() else None,
             "character_cutout_file": cutout_file,
             "animation_file": "character.gif" if (folder / "character.gif").exists() else None,
+            # Local cut-outs of the checked pose sheet, so the reader shows the story's pose on its page.
+            "pose_frames": make_pose_frames(folder) if (folder / "character.gif").exists() else None,
             "timing_file": timing_file,
             "bonus_failures": bonus_failures,
             "illustrations": illustrations,

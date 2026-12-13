@@ -24,6 +24,10 @@
   },
   "character_file": "character.png",
   "animation_file": "character.gif",
+  "pose_frames": {
+    "3": "poses/page-03.png",
+    "5": "poses/page-05.png"
+  },
   "timing_file": "timing-check.json",
   "bonus_failures": {},
   "illustrations": {},

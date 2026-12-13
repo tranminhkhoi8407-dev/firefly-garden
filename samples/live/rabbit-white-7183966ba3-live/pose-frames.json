@@ -1,0 +1,40 @@
+{
+  "source": "sprites.png",
+  "method": "four panels cut with the portrait's outline method; one shared scale; unclean panels skipped",
+  "paid_calls": 0,
+  "frames": {
+    "1": "poses/page-01.png",
+    "3": "poses/page-03.png",
+    "8": "poses/page-08.png"
+  },
+  "panels": [
+    {
+      "page": 1,
+      "pose": "standing, looking outward",
+      "figure_area": 0.358,
+      "main_component_share": 1.0,
+      "file": "poses/page-01.png"
+    },
+    {
+      "page": 3,
+      "pose": "walking uphill",
+      "figure_area": 0.34,
+      "main_component_share": 1.0,
+      "file": "poses/page-03.png"
+    },
+    {
+      "page": 5,
+      "pose": "pointing and listening",
+      "figure_area": 0.217,
+      "main_component_share": 0.915,
+      "reason": "more than one separate shape"
+    },
+    {
+      "page": 8,
+      "pose": "standing together, looking at decoration",
+      "figure_area": 0.306,
+      "main_component_share": 0.998,
+      "file": "poses/page-08.png"
+    }
+  ]
+}

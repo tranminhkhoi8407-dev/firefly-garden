@@ -66,7 +66,7 @@ def book_html(folder: Path) -> tuple[str, dict]:
         ("input.jpg", "Input photo"),
         (result.get("character_painted_file"), "Photo-faithful 2.5D painting"),
         (result.get("character_file"), "Character (3D clay portrait)"),
-        ("sprites.png", "Four-pose sheet from the story"),
+        ("sprites.png", "Four-pose sheet from four story pages"),
     ]
     figures = "".join(
         f'<figure><img loading="lazy" src="{esc(name + "/" + file)}" alt="{esc(label)}"><figcaption>{esc(label)}</figcaption></figure>'
@@ -85,6 +85,21 @@ def book_html(folder: Path) -> tuple[str, dict]:
             f'<details{" open" if index == 0 else ""}><summary>{esc(label)} — <i>{esc(story["title"])}</i></summary>'
             f"<ol>{pages}</ol></details>"
         )
+    poses_note = ""
+    pose_report = folder / "pose-frames.json"
+    if pose_report.is_file():
+        report = read(pose_report)
+        used = ", ".join(str(p["page"]) for p in report["panels"] if p.get("file"))
+        skipped = "; ".join(f'page {p["page"]}: {p["reason"]}' for p in report["panels"] if not p.get("file"))
+        poses_note = (
+            "<p class=\"muted\"><b>Story poses (bonus).</b> The image API drew the pose sheet from the character and "
+            "four story moments, and a vision check passed it (<a href=\"" + esc(name) + "/sprites-check.json\">check</a>). "
+            "Each panel is cut out locally; the reader shows the pose on its page"
+            + (f" (pages {esc(used)})" if used else "")
+            + "."
+            + (f" Panels not used, the page keeps the portrait: {esc(skipped)}." if skipped else "")
+            + "</p>"
+        )
     used_areas = sorted({areas[p["area_id"]]["locales"]["en"]["name"] for p in en["pages"]})
     section = f"""
 <section id="{esc(name)}">
@@ -99,6 +114,7 @@ def book_html(folder: Path) -> tuple[str, dict]:
   </div>
   <p class="muted">Scan reason: {esc(scan["reason"])}</p>
   <div class="pics">{figures}</div>
+  {poses_note}
   <p class="muted">Areas: {esc(", ".join(used_areas))}. Audio: {len(manifest["pages"])} clips ({esc(manifest["provider"])}).
   {"Flags kept for a human: " + esc(", ".join(flags)) + "." if flags else "No flags."}
   Open the <a href="{esc(name)}/viewer.html">interactive viewer</a> (word highlighting),

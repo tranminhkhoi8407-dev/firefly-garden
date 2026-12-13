@@ -25,6 +25,11 @@
   "character_file": "character.png",
   "character_cutout_file": "character-cutout.png",
   "animation_file": "character.gif",
+  "pose_frames": {
+    "1": "poses/page-01.png",
+    "3": "poses/page-03.png",
+    "5": "poses/page-05.png"
+  },
   "timing_file": "timing-check.json",
   "bonus_failures": {
     "translation_review_fr-FR": "unresolved_review_findings"

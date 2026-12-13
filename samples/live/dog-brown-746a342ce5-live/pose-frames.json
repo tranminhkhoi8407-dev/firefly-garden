@@ -1,0 +1,39 @@
+{
+  "source": "sprites.png",
+  "method": "four panels cut with the portrait's outline method; one shared scale; unclean panels skipped",
+  "paid_calls": 0,
+  "frames": {
+    "3": "poses/page-03.png",
+    "5": "poses/page-05.png"
+  },
+  "panels": [
+    {
+      "page": 1,
+      "pose": "Bobo standing, ears perked, eyes closed; Lulu peeking from gate",
+      "figure_area": 0.404,
+      "main_component_share": 1.0,
+      "reason": "figure touches the panel border"
+    },
+    {
+      "page": 3,
+      "pose": "Both walking forward together",
+      "figure_area": 0.319,
+      "main_component_share": 0.984,
+      "file": "poses/page-03.png"
+    },
+    {
+      "page": 5,
+      "pose": "Bobo crouching and listening; Lulu kneeling, crafting leaf tool",
+      "figure_area": 0.303,
+      "main_component_share": 0.982,
+      "file": "poses/page-05.png"
+    },
+    {
+      "page": 8,
+      "pose": "Both sitting close, each reaching for a bundle",
+      "figure_area": 0.376,
+      "main_component_share": 1.0,
+      "reason": "figure touches the panel border"
+    }
+  ]
+}
