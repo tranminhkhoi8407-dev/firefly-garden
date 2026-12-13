@@ -60,8 +60,9 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
     if story.main_id == story.supporting_id or not allowed_ids <= chars.keys():
         return [issue("characters", 0, "Exactly two distinct canonical character IDs required")]
     helper = chars[story.supporting_id]
-    helper_ok = helper["role"] == "supporting" or (
-        helper["role"] == "main" and helper["species"] != chars[story.main_id]["species"]
+    declared = (world.get("supporting_characters") or {}).get("ids", [])
+    helper_ok = helper["role"] == "demo_supporting" or (
+        helper["id"] in declared and helper["species"] != chars[story.main_id]["species"]
     )
     if chars[story.main_id]["role"] != "main" or not helper_ok:
         issues.append(issue("roles", 0, "Choose one main and one supporting friend of another species"))

@@ -230,7 +230,7 @@
       "value": "resourcefulness",
       "skill": "tying a secure loop with a fallen vine",
       "visual": "fluffy tail, little woven belt",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Squirrel Pip",
@@ -270,7 +270,7 @@
       "value": "care",
       "skill": "sorting small objects by their shape",
       "visual": "soft rounded quills, flower pin",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Hedgehog Uma",
@@ -310,7 +310,7 @@
       "value": "attention",
       "skill": "fitting through a small gap to retrieve a lost object",
       "visual": "big round ears, tiny cloth vest",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Mouse Teo",
@@ -343,6 +343,16 @@
       }
     }
   ],
+  "supporting_characters": {
+    "_about": "Supporting characters for generated stories (the brief asks for 3-5, each with a name, slogan and skill): the five garden friends. Each is the main character for its own species; in a story about another species it is the supporting character, chosen for the story topic (helper_ids in config/story-topics.json), never of the photo animal's species. Pip, Uma and Teo (role demo_supporting) appear only in the authored demo books.",
+    "ids": [
+      "mimi",
+      "nori",
+      "bobo",
+      "lulu",
+      "tilo"
+    ]
+  },
   "areas": [
     {
       "id": "leaf_gate",
@@ -451,50 +461,6 @@
         "vi": {
           "name": "Cây Đèn",
           "respelling": "Cây Đèn"
-        }
-      }
-    },
-    {
-      "id": "lotus_pond",
-      "description": "A serene moonlit lotus pond with lily pads and smooth bank stones.",
-      "locales": {
-        "en": {
-          "name": "Lotus Pond",
-          "respelling": "Lotus Pond"
-        },
-        "fr-FR": {
-          "name": "Étang des Lotus",
-          "respelling": "Étang des Lotus"
-        },
-        "es-ES": {
-          "name": "Estanque de Lotos",
-          "respelling": "Estanque de Lotos"
-        },
-        "vi": {
-          "name": "Đầm Sen",
-          "respelling": "Đầm Sen"
-        }
-      }
-    },
-    {
-      "id": "old_oak",
-      "description": "The ancient Great Firefly Oak glowing beneath a starry night sky.",
-      "locales": {
-        "en": {
-          "name": "Great Firefly Oak",
-          "respelling": "Great Firefly Oak"
-        },
-        "fr-FR": {
-          "name": "Grand Chêne aux Lucioles",
-          "respelling": "Grand Chêne aux Lucioles"
-        },
-        "es-ES": {
-          "name": "Gran Roble de Luciérnagas",
-          "respelling": "Gran Roble de Luciérnagas"
-        },
-        "vi": {
-          "name": "Cây Cổ Thụ Đom Đóm",
-          "respelling": "Cây Cổ Thụ Đom Đóm"
         }
       }
     }

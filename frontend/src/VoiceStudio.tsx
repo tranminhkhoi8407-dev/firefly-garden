@@ -715,9 +715,9 @@ export default function VoiceStudio() {
         <div className="vs-header-right">
           <div className="vs-brand-lockup">
             <img
-              src="/art/gameloft-logo.png"
-              alt="Gameloft"
-              className="vs-gameloft-logo"
+              src="/favicon.svg"
+              alt=""
+              className="vs-brand-mark"
               draggable="false"
             />
             <span className="vs-brand-name">Firefly Garden · Voice Studio</span>

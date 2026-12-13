@@ -193,6 +193,13 @@ function loadWorld(): Record<string, unknown> {
   return readJson<Record<string, unknown>>(path.join(ROOT, "config/world.json"));
 }
 
+/** World for a book without its own world file (the authored demos): adds the demo-only places. */
+function loadDemoWorld(): Record<string, unknown> {
+  const world = loadWorld();
+  const extra = readJson<{ areas: unknown[] }>(path.join(ROOT, "config/demo-areas.json")).areas;
+  return { ...world, areas: [...((world.areas as unknown[]) || []), ...extra] };
+}
+
 function detectImageExt(buf: Buffer): { ext: string; mime: string } | null {
   if (buf.length >= 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) {
     return { ext: ".jpg", mime: "image/jpeg" };
@@ -781,7 +788,7 @@ async function startServer() {
       quality,
       back_translations: backTranslations,
       world: result.world_file && isSafeRelativePath(folder, result.world_file as string)
-        ? readJson(isSafeRelativePath(folder, result.world_file as string)!) : loadWorld(),
+        ? readJson(isSafeRelativePath(folder, result.world_file as string)!) : loadDemoWorld(),
       files_url: `/api/books/${req.params.ident}/files/`,
     });
   });

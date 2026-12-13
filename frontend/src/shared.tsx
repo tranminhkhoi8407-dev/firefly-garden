@@ -167,11 +167,11 @@ export function Brand({
   const ui = getUi(locale);
   return (
     <span className={"brand " + (small ? "small" : "")}>
-      <span className="brand-gameloft-wrap">
+      <span className="brand-mark-wrap">
         <img
-          src="/art/gameloft-logo.png"
-          alt="Gameloft"
-          className="brand-gameloft-logo"
+          src="/favicon.svg"
+          alt=""
+          className="brand-mark"
           draggable="false"
         />
       </span>

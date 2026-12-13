@@ -1,15 +1,15 @@
 # Results and reproducibility
 
-Latest verification: **2026-12-12, Asia/Bangkok**. Environment: Windows x64, Python 3.12, Node/Vite with committed lockfiles. Paid calls went through the OpenAI-compatible gateway ShopAIKey (`OPENAI_BASE_URL=https://api.shopaikey.com/v1`, `FIREFLY_MODELS=config/models/shopaikey.json`). Paid calls are paused again (`python -m firefly paid off`).
+Latest verification: **2026-12-13, Asia/Bangkok**. Environment: Windows x64, Python 3.12, Node/Vite with committed lockfiles. Paid calls went through the OpenAI-compatible gateway ShopAIKey (`OPENAI_BASE_URL=https://api.shopaikey.com/v1`, `FIREFLY_MODELS=config/models/shopaikey.json`). Paid calls are paused again (`python -m firefly paid off`).
 
 ## What has actually run
 
 | Check | Observed result | Evidence |
 |---|---|---|
-| Python suite | **111 passed** (fake providers only, no network) | `python -m pytest -q` |
+| Python suite | **131 passed** (fake providers only, no network) | `python -m pytest -q` |
 | Python static checks | Passed | `ruff check .` |
 | TypeScript + production build | Passed | `npm run lint`, `npm run build` |
-| Node server tests | **4 passed** | `npm test` |
+| Node tests | **6 passed** | `npm test` |
 | Key check (free) | Key accepted; all configured models listed by the gateway | `python -m firefly doctor --check-key` |
 
 ## Part A: scan (live, 10 labeled photos)
@@ -40,9 +40,13 @@ Each book has a real scan, a 3D portrait with a four-pose sprite sheet, an eight
 
 **Fixes made during the run** (each has a test): the gateway's bursts of HTTP 500 errors get a longer, capped back-off; a translation repair that copied the English source is rejected; a repeated slogan line is removed from the English story; French spaced punctuation no longer lowers timing coverage; reviews run on `gpt-5.1`, because the cheaper checker flagged correct Vietnamese pronouns; the portrait prompt turns a back-view photo toward the viewer and draws exactly one animal (the first cat portrait had no face and its sprite sheet had an invented second kitten).
 
+## Inputs (world bible)
+
+`config/world.json` holds the brief's inputs: 5 species and 5 colors, one main character per species with name, slogan and skill, the **supporting characters** (`supporting_characters`: the five garden friends; a story pairs the photo animal with one friend of another species, chosen for the topic), **one location with five areas**, names in EN/FR/ES/VI, punctuation notes (`locale_rules`), banned words per language and a respelling of every character and area name for speech. Until 2026-12-13 the file also listed Pip, Uma and Teo as supporting characters and two extra areas; those belong only to the authored demo books now (role `demo_supporting`, `config/demo-areas.json`). The three live books already used the five friends as supporting characters (Tilo, Mimi, Lulu) and only the five areas.
+
 ## Part B: chosen species/color pairs
 
-`python -m firefly character duck:black turtle:white rabbit:orange cat:yellow dog:white --yes` produced five portraits, and all **5/5 passed** the identity check: [contact sheet](evidence/part-b/grid.png), [summary](evidence/part-b/summary.json), one folder per pair with prompt, metadata and check.
+`python -m firefly character duck:black turtle:white rabbit:orange cat:yellow dog:white --yes` produced five portraits, and all **5/5 passed** the identity check (made on 2026-12-12 with the earlier 2.5D picture-book style; the current portraits use the 3D clay style): [contact sheet](evidence/part-b/grid.png), [summary](evidence/part-b/summary.json), one folder per pair with prompt, metadata and check.
 
 ## Bookshelf voice, highlighting and friend chat
 

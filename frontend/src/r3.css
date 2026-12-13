@@ -1469,10 +1469,6 @@ body {
   background: #0f1724;
   border-color: var(--line);
 }
-.bedtime-shell .gameloft-logo,
-.bedtime-shell .brand-gameloft-logo {
-  filter: brightness(0) invert(0.95) sepia(0.08);
-}
 .bedtime-shell .site-footer button.footer-inspect-btn {
   background: #1e2f44;
   color: #f7d164;
@@ -1642,21 +1638,21 @@ body {
 .firefly-orb.f5 { left: 23%; top: 61%; animation-delay: 3.4s; }
 .firefly-orb.f6 { left: 82%; top: 53%; animation-delay: 2.1s; }
 
-/* Gameloft + Firefly Garden brand header & footer lockup */
-.brand-gameloft-wrap {
+/* Firefly Garden brand header & footer lockup (the app's own firefly mark) */
+.brand-mark-wrap {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   padding-right: 4px;
 }
-.brand-gameloft-logo {
+.brand-mark {
   height: 26px;
   width: auto;
   object-fit: contain;
   display: block;
 }
-.brand.small .brand-gameloft-logo {
+.brand.small .brand-mark {
   height: 19px;
 }
 .brand-wordmark {
@@ -2254,7 +2250,7 @@ body {
     font-size: 20px;
     letter-spacing: -0.02em;
   }
-  .brand-gameloft-logo {
+  .brand-mark {
     height: 19px;
   }
   .reader-voice-badge {

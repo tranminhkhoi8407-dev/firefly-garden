@@ -26,11 +26,13 @@ def test_atomic_json_retries_transient_windows_file_lock(tmp_path, monkeypatch):
 def test_world_contract():
     w = world()
     assert len(w["species"]) == len(w["colors"]) == 5
-    # Product demos may explore extra areas; the submission profile selects five.
-    assert len(w["areas"]) >= 4
     mains = [c for c in w["characters"] if c["role"] == "main"]
     assert {c["species"] for c in mains} == set(w["species"])
-    assert len([c for c in w["characters"] if c["role"] == "supporting"]) >= 3
+    # Supporting characters (brief: 3-5): the five garden friends, each with a name, slogan and skill.
+    supporting = [c for c in w["characters"] if c["id"] in w["supporting_characters"]["ids"]]
+    assert 3 <= len(supporting) <= 5 and all(c["given_name"] and c["skill"] for c in supporting)
+    assert all(c["locales"]["en"]["slogan"] for c in supporting)
+    assert len(w["areas"]) in (4, 5)  # one location with 4-5 areas
     for c in w["characters"]:
         assert c["skill"] and c["value"]
         assert set(c["locales"]) == {"en", "vi", "fr-FR", "es-ES"}

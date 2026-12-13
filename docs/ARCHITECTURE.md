@@ -7,7 +7,7 @@ The CLI and FastAPI call the same Python pipeline. React displays the world and 
 ```mermaid
 flowchart TD
   A[Photo batch] --> B[Scan and unknown gate]
-  B -->|supported| C[Character and identity check]
+  B -->|supported| C[2.5D painting, 3D portrait and identity check]
   B -->|unknown| U[Skip this input]
   C --> D[Outline and English story]
   D --> E[Review and bounded repair]
@@ -24,8 +24,10 @@ Each stage records timestamps and duration, then commits a checkpoint only after
 
 Structured Outputs constrain the shape of model responses. Deterministic checks count pages/words, compare names/speakers and enforce structural alignment. A semantic critic checks causality, fidelity, naturalness and safety; repairs receive the specific findings and have a strict round limit. These checks improve reliability but are not independent proof of quality; a candidate must inspect real outputs.
 
-Measured ASR/eSpeak events are mapped from respelled speech tokens back to original display words. Unmatched words stay unhighlighted. Required live alignment rejects insufficient coverage rather than inventing timing.
+Speech uses one fixed Edge neural voice per language (a second one for the supporting character's lines). Names are respelled for speech only; the voice engine's word-boundary times are mapped back to the displayed words, and words without a measured time stay unhighlighted rather than getting invented times.
 
-The product uses five distinct visual identities and values, a 15-20-second skippable prologue, contextual guidance, large tap targets, automatic processing and auto-turn narration. The child can pause/replay/go back. Uploads, key status, quality reports and run files live in the adult area.
+The world bible has five garden friends, each with a name, slogan and skill: the photo animal's friend is the main character and one friend of another species, chosen for the story topic, is the supporting character. The location has five areas. Pip, Uma and Teo, and two extra places (`config/demo-areas.json`), belong only to the authored demo books.
 
-Deliberate limits: a single local worker instead of a distributed queue; filesystem artifacts rather than a service database; no authentication system beyond an optional local adult token; prompts instead of eight additional paid illustrations; a tiny, explicitly caveated recognition test set. The fixture mode is independently labeled and makes no model-quality claim.
+The product gives children large tap targets, automatic processing and auto-turn narration; the child can pause, replay and go back. Uploads, key status, quality reports and run files live in the adult area.
+
+Deliberate limits: a single local worker instead of a distributed queue; filesystem artifacts rather than a service database; no authentication beyond an optional local adult token; illustration prompts for every page instead of eight paid images per book (scene images are an option); a small, explicitly caveated recognition test set. The demo mode is labeled and makes no model-quality claim.

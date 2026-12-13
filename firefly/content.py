@@ -42,18 +42,17 @@ def story_characters(scan: Scan, world: dict, input_hash: str) -> tuple[dict, di
     main = next(c for c in world["characters"] if c["role"] == "main" and c["species"] == scan.species)
     theme = world.get("story_theme", {})
     chars = {c["id"]: c for c in world["characters"]}
-    # Second character: one of the garden friends that already has 3D art, of another species than
-    # the photo animal, chosen for the topic (its skill complements the theme). No extra drawing needed.
+    # Supporting character: one of the declared supporting characters (the five garden friends, all with
+    # 3D art), never of the photo animal's species; the topic lists them in the order whose skill fits best.
+    declared = world["supporting_characters"]["ids"]
+    candidates = [
+        chars[i] for i in declared if i in chars and i != main["id"] and chars[i]["species"] != main["species"]
+    ]
     for helper in theme.get("helper_ids", []):
-        friend = chars.get(helper)
-        if friend and friend["id"] != main["id"] and friend["species"] != main["species"]:
+        friend = next((c for c in candidates if c["id"] == helper), None)
+        if friend:
             return main, friend
-    supports = [c for c in world["characters"] if c["role"] == "supporting"]
-    requested = theme.get("supporting_id")
-    support = next(
-        (c for c in supports if c["id"] == requested), supports[int(input_hash[:8], 16) % len(supports)]
-    )
-    return main, support
+    return main, candidates[int(input_hash[:8], 16) % len(candidates)]
 
 
 def checked_story(
