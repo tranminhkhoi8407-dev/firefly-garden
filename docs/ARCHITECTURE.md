@@ -1,6 +1,6 @@
 # Architecture
 
-The [two-page architecture PDF](ARCHITECTURE.pdf) is the fixed-layout handoff. Its editable source is [ARCHITECTURE.html](ARCHITECTURE.html).
+The [two-page architecture PDF](ARCHITECTURE.pdf) is the fixed-layout handoff. Its source is [ARCHITECTURE.tex](ARCHITECTURE.tex): `tectonic -X compile docs/ARCHITECTURE.tex` (XeLaTeX also works) builds the two-page brief; switching `\brieftrue` to `\brieffalse` builds the longer six-page technical reference.
 
 The CLI and FastAPI call the same Python pipeline. React displays the world and reads produced artifacts; it never owns provider credentials. Strict Pydantic contracts separate image recognition, story structure, quality findings and audio timing.
 

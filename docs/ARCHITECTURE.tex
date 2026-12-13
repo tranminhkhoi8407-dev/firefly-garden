@@ -1,11 +1,16 @@
 % Firefly Garden architecture. Compile with XeLaTeX or Tectonic.
-% Change \brieffalse to \brieftrue for the two-page submission version.
+% \brieftrue (default) builds the two-page submission version, docs/ARCHITECTURE.pdf;
+% \brieffalse builds the longer six-page technical reference.
 % Both versions are standalone. File references are relative to the repo root.
 \documentclass[11pt,a4paper]{article}
 \newif\ifbrief
-\brieffalse
+\brieftrue
 
+\ifbrief
+\usepackage[a4paper,hmargin=15mm,top=14mm,bottom=14mm,includehead,includefoot,headheight=13pt,headsep=4mm,footskip=7mm]{geometry}
+\else
 \usepackage[a4paper,margin=19mm,headheight=15pt,headsep=7mm,footskip=9mm]{geometry}
+\fi
 \usepackage{fontspec}
 \setmainfont{texgyrepagella-regular.otf}[
   BoldFont=texgyrepagella-bold.otf,
@@ -102,81 +107,110 @@
 \color{ink}
 \raggedright
 \ifbrief
+  % Two-page brief: denser type and spacing so the whole submission fits on two A4 pages.
+  \fontsize{9.8}{11.9}\selectfont
+  \setlength{\parskip}{3pt}
+  \renewcommand{\arraystretch}{1.06}
+  \setlength{\tabcolsep}{4.5pt}
+  \setlist{leftmargin=1.2em,itemsep=0pt,topsep=1pt,parsep=0pt}
+  \renewcommand{\pageheading}[2]{{\sffamily\bfseries\fontsize{17}{19}\selectfont\color{ink}#2\par}\vspace{2pt}}
+  \renewcommand{\subhead}[1]{\par\addvspace{5pt}{\sffamily\bfseries\color{leaf}#1\par}\nobreak\vspace{1pt}}
+\fi
+\ifbrief
 
 \pageheading{Architecture brief}{From animal photo to narrated story}
-One command processes a batch of photos into separate storybooks for ages 5--7.
-Each supported animal becomes one of two story characters. The book contains eight
-pages in English, French, Spanish and Vietnamese, with EN/VI page audio in the
-baseline submission profile. The verified gateway profile also records FR/ES.
+One command, \texttt{python -m firefly run <photos>}, turns each animal photo into its own
+eight-page picture book for ages 5--7: the animal becomes the main character, a garden
+friend of another species joins it, and the book is written in English, then translated
+into French, Spanish and Vietnamese and read aloud page by page. The web app runs the same
+per-photo function behind a camera, a naming step and an interactive reader.
 
 \pipelinefigure
 
-\subhead{System boundaries and tool choices}
-\begin{tabularx}{\linewidth}{@{}L{30mm}YY@{}}
+\subhead{Tools and models, and why}
+\begin{tabularx}{\linewidth}{@{}L{25mm}YY@{}}
 \toprule
-\textbf{Layer} & \textbf{Decision} & \textbf{Reason and trade-off}\\
+\textbf{Step} & \textbf{Choice} & \textbf{Why, and the trade-off}\\
 \midrule
-Orchestration & Python CLI and an Express-launched Python worker share \code{run_photo}. React reads book artifacts. &
-One implementation for CLI and web. A local worker and files keep setup small and make failures inspectable.\\
-Vision and art & Vision API for the submission CLI. Web detection adds local YOLO. Reference image editing preserves visible traits. &
-The CLI needs no detector weights. Reference images help preserve markings that a species/color label cannot convey.\\
-Story and translation & JSON-schema text responses, Pydantic, deterministic validation and a bounded semantic review. &
-Stable page/segment IDs support translation and speech. The critic can still miss problems or flag a good passage.\\
-Voice & Edge neural speech in the verified profile, fixed voice pairs by locale, measured word boundaries and cached segments. &
-No model download for timing on this path. The service depends on network availability and can throttle.\\
+Orchestration & Python package; CLI and web worker both call \code{run_photo}; one folder of plain files per photo. & One implementation to test. Every draft, review and log stays inspectable; no database or queue to set up.\\
+Scan (A) & Vision model with a JSON schema: species, main color, confidence, reason. Web adds local YOLO first, then the vision check. & Five species and five colors fit a constrained answer. Below 0.75 confidence, or a conflict, gives \code{unknown}. The threshold is not calibrated.\\
+Character (B) & Reference image editing: photo $\rightarrow$ photo-faithful 2.5D painting $\rightarrow$ 3D clay portrait in the garden style, then a vision identity check and a four-pose sheet. & The photo keeps markings a label cannot carry; the style reference keeps every friend in one look. The image route exposes no seed, so the reference and the check carry consistency.\\
+Story (C) & One LLM call for an outline, one for the story (Pydantic schema); code rules, then an LLM critic; bounded repair. & Stable page and segment IDs let translation and audio line up. Code catches what is countable; the critic judges meaning and can be wrong.\\
+Translation (D) & Per-language translation keeping IDs and speakers; critic; back-translation saved for a human. & Names, genders and slogans are enforced by code; meaning drift is flagged, not hidden.\\
+Voice (E) & Edge neural voices: one toy voice per language, a second for the supporting friend, speed 0.85. & Gateway speech returned 429/504. Edge gives measured word boundaries (no Whisper download) but is a free service that can refuse requests.\\
 \bottomrule
 \end{tabularx}
 
-\subhead{Verified provider profile}
-The ShopAIKey overlay routes vision, writing and main review to GPT-5.1, and
-back-translation and pose/scene checks to GPT-4.1 mini. Image requests use
-\code{gpt-image-2.6-sunburst-1k}. TTS uses Edge after the gateway speech routes
-returned HTTP 429/504. The direct OpenAI profile has offline contract coverage.
-Its first end-to-end live run is still pending.
+\subhead{Which setup has run live}
+Every live book, sample and the full-run log used the ShopAIKey gateway overlay:
+\code{gpt-5.1} for scan, story, translation and the main reviews, \code{gpt-4.1-mini} for
+back-translation and pose/scene checks, \code{gpt-image-2.6-sunburst-1k} for pictures, Edge
+for speech. The default profile with an official OpenAI key (\code{gpt-5.4-mini},
+\code{gpt-image-2.6-sunburst}, \code{gpt-realtime-2.1-mini}) is covered by offline tests with
+fake providers only. Models are swapped in one JSON overlay, without code changes.
+
+\subhead{Web journey and reader}
+The child types a name, picks an age and takes or chooses a photo. Express queues a job and starts
+\code{firefly.worker}, which calls the same \code{run_photo}. The job first stops after the portrait
+(\code{prepare}) so the child can name the animal, then finishes the book (\code{finish}). The child's
+language opens as a \code{partial} book as soon as its text and voice are ready; the other languages,
+voices and the pose sheet arrive while the child reads. The reader highlights each word from its
+measured time and keeps pause, replay and back available. Keys stay on the server, in the environment or
+the ignored \code{.env}; the browser only receives job and book data.
 
 \trace{\code{config/submission-lite.json}, \code{config/models/shopaikey.json},
-\code{firefly/pipeline.py}, \code{docs/RESULTS.md}.}
+\code{config/world.json}, \code{firefly/pipeline.py}, \code{firefly/content.py}, \code{firefly/audio.py}.}
 
 \newpage
 \pageheading{Architecture brief}{Quality, recovery and evidence}
 
-\subhead{Acceptance and failure policy}
-\begin{tabularx}{\linewidth}{@{}L{30mm}Y@{}}
+\subhead{Gates a book must pass}
+\begin{tabularx}{\linewidth}{@{}L{25mm}Y@{}}
 \toprule
-\textbf{Gate} & \textbf{Behavior}\\
+\textbf{Gate} & \textbf{Rule}\\
 \midrule
-Identity & Reject unsupported or conflicting species. The portrait checker compares the candidate against the photo. The selected profile can retain a flagged portrait when species and dominant color pass.\\
-Story & Enforce eight numbered pages, the English 40-word cap, the configured cast, slogans and safety constraints. The critic asks for prose evidence of skill use and motivated moves. Retain drafts and repair results.\\
-Translation & Preserve page/segment IDs, speakers and story metadata. Review accuracy, faithfulness, naturalness and suitability for children. Store back-translation differences and flag residual semantic issues.\\
-Speech & Apply pronunciation aliases to speech text, select the voice from the speaker ID, then verify each segment's duration and signal. Highlight using measured word intervals mapped to display words.\\
-Recovery & Key checkpoints by stage dependencies and verify file hashes before reuse. Re-run the same CLI command to resume. Retry transient provider errors, isolate failed inputs and preserve timestamped per-photo events.\\
+Story & Eight pages (beginning, problem, solution, happy ending); at most 40 English words a page; declared main and supporting characters, each using its skill and saying its slogan; at least two of the five areas, with a reason for each move; banned words. A rule still broken after repair stops the book and names the page.\\
+Translation & Same pages, segment IDs and speakers; localized names, genders and slogans. Remaining meaning findings are kept as a visible review flag.\\
+Speech & Voice chosen from the segment's speaker; respellings only in spoken text; each clip checked for duration and signal; highlights only for measured word times.\\
+Recovery & Each step has a key from its inputs, settings and prompts and a checksum of its files. Re-running the same command reuses verified steps (\code{resume_hit}). HTTP 408/409/429/5xx retry with backoff; a failed photo does not stop the batch.\\
+Logging & \code{events.jsonl} per photo: step, start, end, duration, attempts, errors; \code{run.log} and \code{batch-summary.json} per batch.\\
 \bottomrule
 \end{tabularx}
 
-\subhead{Problems observed and changes made}
-An overlong page survived two rewrites. The current writer feeds back the actual
-word count, retries only the flagged page and rechecks the whole story. Edge
-speech disconnected during a live batch, so the gateway overlay now uses longer
-retry delays. A fur-color cutout failed on light fur against cream paper, so the
-reader's portrait cutout now follows the outline. The original portrait remains
-available as a fallback.
+\subhead{Problems met, and what fixed them}
+\begin{tabularx}{\linewidth}{@{}L{62mm}Y@{}}
+\toprule
+\textbf{Problem} & \textbf{Fix}\\
+\midrule
+A page stayed over 40 words after whole-story repairs (55 $\rightarrow$ 45 $\rightarrow$ 46). & Repair only that page; tell the model its word count and how many words to cut; code recounts and retries up to three times; one extra shortening round. Tested offline only.\\
+Gateway speech answered 429/504. & Edge voices with word-boundary events; per-segment audio cache.\\
+Edge refused about half the requests for a while. & Longer waits: 3, 10, 30, 60, 90 s before a clip fails.\\
+A translation repair returned the English source. & Detect a copied source; keep the previous translation.\\
+Color cutout erased cream fur on cream paper. & Find the figure by its outline; original portrait as fallback.\\
+A settings change regenerated finished portraits. & Learned: step keys hash their settings, so changes are planned before paid runs.\\
+\bottomrule
+\end{tabularx}
 
-\subhead{What the evidence supports}
-\callout{\textbf{Scan.} 8/8 species, 8/8 color and 2/2 unknown on ten labeled
-photos. Both unknowns are horses, and the confidence threshold is uncalibrated.\par
-\textbf{Packaged books.} Three completed live books, 96 clips and 3,657/3,657
-timed lexical words. Two French versions retain review findings.\par
-\textbf{Fresh batch.} One of three books completed in the documented 35-minute
-run. Rabbit failed the English word cap and cat failed at TTS. The three packaged
-books came from earlier runs that used resume.}
+\subhead{Trade-offs}
+\begin{itemize}
+  \item Files instead of a database: easy to inspect and resume; suits one machine, not many workers.
+  \item Page prompts instead of eight painted pages: saves eight image calls per book; full illustration is a separate profile.
+  \item Strict rules stop a book rather than publish a broken one; meaning-only findings are flagged and kept.
+  \item No application spending ceiling: provider billing is authoritative. A local ledger records estimates, and a pause flag (\texttt{python -m firefly paid off}) blocks every paid call while saved books stay playable.
+\end{itemize}
 
-The results page and standalone viewer show real recorded samples offline.
-The separately labeled authored demos exercise the experience without live
-generation. Credentials stay in the server environment or ignored \code{.env}.
-The cost ledger records estimates. The provider controls billing and quota.
+\subhead{Evidence status, 13 December 2026}
+\callout{\textbf{Scan.} 10 labeled photos: species 8/8, color 8/8, unknown 2/2 (both horses); too few to predict a hidden set.\par
+\textbf{Character.} Five species/color pairs, 5/5 passed the identity check (made in the earlier 2.5D style).\par
+\textbf{Sample books.} Rabbit, cat, dog: 4 languages, 26--40 English words a page, 96 clips, 3,657/3,657 words timed. Two French versions keep review flags.\par
+\textbf{Full run.} One fresh 3-photo run, 35 min: dog complete; rabbit stopped on page length; cat stopped on Edge refusals. The sample books were finished earlier by resuming.\par
+\textbf{Tests and cost.} 134 Python and 6 Node tests pass offline. \$19.43 spent on the key in total (provider billing).}
 
-\trace{\code{docs/RESULTS.md}, \code{docs/evidence/full-run-2026-12-13/README.md},
-\code{samples/live/batch-summary.json}, \code{docs/DEMO.md}, \code{AI_TOOLS.md}.}
+\subhead{How to check the submission}
+Open \code{samples/live/<book>/viewer.html} to read and hear a sample book offline. \texttt{python scripts/verify\_samples.py}
+re-checks the three books against the story rules and decodes every clip, no paid call.
+
+\trace{\code{docs/RESULTS.md}, \code{docs/evidence/full-run-2026-12-13/}, \code{samples/live/}, \code{AI_TOOLS.md}.}
 
 \else
 
