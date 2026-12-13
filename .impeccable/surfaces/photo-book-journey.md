@@ -19,6 +19,6 @@ The user approved autonomous implementation of the discussed composition and flo
 
 **FIRST VIEWPORT:** Desktop left illustrated region approximately half width, upper-left small firefly brand; right open form with two-line headline, name, ages, photo target and one main action. Quiet demo/read-again and adult links follow. Mobile moves the primary task into the first screen with compact artwork. Progress/name/ready views reuse the art direction, showing the actual job photo/character without stock substitution.
 
-**FORM:** seed: none (pinned), user approved “landing riêng” and “tên + tuổi bé → chụp/tải ảnh → ... bé đặt tên con vật → tạo truyện”. Code-led existing system with generated reference at `C:/Users/Admin/.codex/generated_images/01a265c1-35c1-76d3-ab87-14853d573861/exec-0c38686d-e67f-4f10-822d-9076619b946b.png`. User delegated final design choices; no further approval round is needed.
+**FORM:** seed: none (pinned), user approved “landing riêng” and “tên + tuổi bé → chụp/tải ảnh → ... bé đặt tên con vật → tạo truyện”. Code-led existing system. See the [provenance for the shipped landing artwork](../../frontend/public/art/entry/provenance.json). User delegated final design choices; no further approval round is needed.
 
 **FINISH:** "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"
