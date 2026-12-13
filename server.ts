@@ -1782,7 +1782,6 @@ async function startServer() {
     const address = server.address();
     const port = address && typeof address === "object" ? address.port : PORT;
     console.log(`Firefly Garden server listening on http://localhost:${port} (mode: ${config.mode})`);
-    console.log(`OpenAI-compatible API base: ${OPENAI_BASE_URL}`);
   });
   server.on("error", (error: NodeJS.ErrnoException) => {
     console.error(error.code === "EADDRINUSE"
