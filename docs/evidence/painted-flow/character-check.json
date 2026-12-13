@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "species_matches": true,
+  "color_matches": true,
+  "frame_count": 1,
+  "consistent_features": true,
+  "poses_match_context": true,
+  "notes": "Species: The candidate is clearly a cat with correct domestic-cat body, tail, and head structure.\n\nColors: Dominant coat color is solid black, matching the source. Any lighter areas appear as lighting/shading, not distinct patches. Eye color is yellow/golden, consistent with the source. Nose appears dark/black, matching the original.\n\nAccessories: The source cat has a small red collar or ribbon visible at the neck. The candidate shows a small red ribbon/collar in the same area and no extra accessories, clothing, badges, or decorations. This matches the requirement.\n\nFacial features & proportions: Round face with relatively large almond/round yellow eyes located similarly on the face. Nose and muzzle are small and dark, blending into the black face. Ear shape is medium triangular with softened/rounded tips, consistent with the original; inner ears are slightly lighter due to stylization but overall outline and color read as black ears like the source.\n\nBody & pose: The real cat is curled, while the candidate sits in a neutral friendly pose. A different pose is acceptable; proportions still read as a domestic cat with a full body and curled tail consistent with a black short-haired cat.\n\nStyle & rendering: The candidate is a single character in a clean frame. It is rendered as a stylized 3D figure with toy-like, matte surfaces and simplified fur, matching the requested modern animated-film / clay-like storybook style rather than realistic or flat watercolor. Lighting appears like a soft studio key/fill and there is a soft shadow under the cat, consistent with the description. Only one animal is present.\n\nOverall: All specified identity and style requirements are met; no critical mismatches observed.",
+  "accessories_match": true,
+  "style_matches": true
+}
