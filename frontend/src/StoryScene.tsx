@@ -52,7 +52,7 @@ export function CharacterSprite({
   );
 }
 
-const AREA_BACKDROP: Record<string, string> = {
+export const AREA_BACKDROP: Record<string, string> = {
   flower_meadow: "flower-meadow",
   windy_hill: "windy-hill",
   leaf_gate: "leaf-gate",

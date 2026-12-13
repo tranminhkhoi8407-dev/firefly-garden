@@ -1,0 +1,19 @@
+{
+  "kind": "static_presentation_art",
+  "tool": "OpenAI built-in image generation",
+  "reference": "terrain-1280.webp",
+  "source": "exec-e6495dc0-f843-4758-9238-e353fe01b142.png",
+  "prompt": "Re-light the original garden bridge and stream at blue hour. Preserve the bridge and open lower bank for interactive characters. Use cool indigo trees and warm reflections. Omit characters, fireflies, and text.",
+  "delivery": {
+    "garden-night-768.webp": {
+      "width": 768,
+      "height": 512,
+      "sha256": "20891e78f3aef6f4419285f3999ff25f3841d1da1a3863ca20e9e41a503016d2"
+    },
+    "garden-night-1536.webp": {
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f46ac7efce9a8078e87e5ace198c85793d748e87a3ab28aeb987f68b250580a3"
+    }
+  }
+}

@@ -739,6 +739,8 @@ async function startServer() {
       }
       const fallbackTitle = titles.vi || titles.en || Object.values(titles)[0] || book.id;
       const companionFile = book.companion_audio_file || "audio-manifest-character.json";
+      const characterName = (book.personalization as { character_name?: string } | undefined)?.character_name;
+      const personal = !ident.startsWith("sample-") && Boolean(characterName);
       result.push({
         id: ident,
         main_id: book.main_id,
@@ -753,7 +755,11 @@ async function startServer() {
         species: book.scan?.species,
         color: book.scan?.color,
         pages_count: pagesCount,
-        character_name: (book.personalization as { character_name?: string } | undefined)?.character_name || null,
+        character_name: characterName || null,
+        collection: personal ? "personal" : "prepared",
+        friend_key: personal && book.input_sha256
+          ? digest([book.input_sha256, characterName?.normalize("NFC").toLowerCase()]).slice(0, 20)
+          : null,
         topic: book.topic || null,
       });
     }

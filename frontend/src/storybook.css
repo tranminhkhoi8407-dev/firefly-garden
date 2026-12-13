@@ -1,0 +1,705 @@
+/* The painted setting spans the viewport. The five touch targets share one centered stage. */
+.firefly-shell.view-home {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.view-home #main-content,
+.view-home .garden-home {
+  display: flex;
+  flex: 1;
+}
+.view-home .garden-home {
+  max-width: none;
+  margin: 0;
+}
+.view-home .garden-world {
+  flex: 1;
+  height: auto;
+  min-height: max(630px, calc(100svh - 78px));
+  max-height: none;
+}
+.view-home .garden-world .scene-layer {
+  object-fit: cover;
+  object-position: center 56%;
+}
+.view-home .garden-actors {
+  width: min(100%, 1740px);
+  margin-inline: auto;
+}
+.garden-chrome {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 8;
+  margin-inline: auto;
+  width: min(100%, 1600px);
+  padding: clamp(20px, 3vw, 44px);
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 18px;
+  pointer-events: none;
+}
+.garden-chrome > * {
+  pointer-events: auto;
+}
+.garden-chrome .garden-invitation-copy {
+  position: relative;
+  inset: auto;
+  max-width: min(37rem, 68%);
+  margin: 0;
+  background: #fbf8edeb;
+  padding: 19px 24px 15px;
+  border: 1px solid #fff9e9a3;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px #18261c23;
+}
+.garden-chrome .garden-invitation-copy h1 {
+  margin: 0 0 7px;
+  font-size: clamp(26px, 3.2vw, 45px);
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.garden-chrome .garden-invitation-copy p {
+  font-size: clamp(15px, 1.35vw, 18px);
+  line-height: 1.4;
+}
+.garden-guide-button,
+.vocab-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: var(--leaf);
+  font-size: 15px;
+  font-weight: 800;
+  text-align: left;
+}
+.garden-guide-button:hover,
+.vocab-play:hover {
+  text-decoration: underline;
+}
+.garden-guide-button[aria-pressed="true"],
+.vocab-play[aria-pressed="true"] {
+  color: var(--ink);
+}
+.garden-guide-error {
+  font-size: 14px !important;
+}
+.view-home .garden-chrome .garden-scan-cta {
+  min-height: 48px;
+}
+.view-home .garden-chrome .garden-scan-cta svg {
+  flex-shrink: 0;
+}
+.view-home.bedtime-shell .garden-world {
+  background: #1a304a;
+}
+.view-home.bedtime-shell .garden-world::after {
+  content: none;
+}
+.bedtime-shell .garden-chrome .garden-invitation-copy {
+  background: #101d31ee;
+  border-color: #8ba9ce54;
+  box-shadow: 0 9px 28px #060e2980;
+}
+.bedtime-shell .garden-guide-button,
+.bedtime-shell .vocab-play {
+  color: #ffe2a2;
+}
+.bedtime-shell .garden-fireflies {
+  z-index: 4;
+}
+.bedtime-shell .firefly-orb {
+  width: 6px;
+  height: 6px;
+  background: #ffefac;
+  box-shadow:
+    0 0 7px 2px #ffcf6399,
+    0 0 23px 6px #ffb94150;
+  animation-name: nocturnal-glow;
+  animation-duration: 12s;
+}
+.bedtime-shell .firefly-orb.f1 {
+  left: 9%;
+  top: 43%;
+}
+.bedtime-shell .firefly-orb.f2 {
+  left: 24%;
+  top: 36%;
+}
+.bedtime-shell .firefly-orb.f3 {
+  left: 45%;
+  top: 46%;
+}
+.bedtime-shell .firefly-orb.f4 {
+  left: 63%;
+  top: 39%;
+}
+.bedtime-shell .firefly-orb.f5 {
+  left: 74%;
+  top: 51%;
+}
+.bedtime-shell .firefly-orb.f6 {
+  left: 92%;
+  top: 48%;
+}
+.firefly-orb.f7 {
+  left: 4%;
+  top: 66%;
+  animation-delay: -4s;
+}
+.firefly-orb.f8 {
+  left: 34%;
+  top: 53%;
+  animation-delay: -7s;
+}
+.firefly-orb.f9 {
+  left: 84%;
+  top: 59%;
+  animation-delay: -2s;
+}
+.firefly-orb.f10 {
+  left: 97%;
+  top: 69%;
+  animation-delay: -8s;
+}
+@keyframes nocturnal-glow {
+  0%,
+  100% {
+    opacity: 0.58;
+    transform: translate(0, 0);
+  }
+  45% {
+    opacity: 0.86;
+    transform: translate(10px, -15px);
+  }
+  72% {
+    opacity: 0.44;
+    transform: translate(17px, -7px);
+  }
+}
+.garden-fireflies[data-still="true"] .firefly-orb {
+  animation: none;
+  opacity: 0.78;
+}
+
+/* Collections share the same paper, forest ink and warm accent as the garden. */
+.firefly-shell .shelf-overview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 16px 0 22px;
+}
+.firefly-shell .shelf-overview h1 {
+  margin: 0;
+}
+.shelf-collections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.shelf-collections button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--soft);
+  padding: 0 14px;
+  min-height: 46px;
+  font-weight: 800;
+  background: transparent;
+  border: 0;
+  border-radius: 9px 9px 0 0;
+  border-bottom: 3px solid transparent;
+  box-shadow: none;
+}
+.shelf-collections button[aria-pressed="true"] {
+  border-bottom-color: var(--leaf);
+  color: var(--ink);
+  background: #dce9d462;
+}
+.bedtime-shell .shelf-collections button[aria-pressed="true"] {
+  background: #26445b8c;
+  border-bottom-color: #e6c882;
+}
+.shelf-first-book,
+.shelf-continue {
+  display: grid;
+  grid-template-columns: minmax(152px, 34%) minmax(0, 1fr);
+  gap: clamp(18px, 4vw, 48px);
+  align-items: center;
+  min-height: 240px;
+  padding: clamp(18px, 4.5vw, 44px);
+  margin-bottom: 27px;
+  border: 1px solid #beceb3;
+  border-radius: 19px;
+  background:
+    radial-gradient(ellipse at 10% 95%, #e2edcf, transparent 54%), #f9f5e9;
+}
+.shelf-first-book img,
+.shelf-continue img {
+  width: 100%;
+  height: clamp(140px, 21vw, 238px);
+  object-fit: contain;
+}
+.shelf-continue img {
+  border-radius: 12px;
+  background: #fcf4e1;
+}
+.shelf-first-book h2,
+.shelf-continue h2,
+.shelf-pet h2 {
+  font:
+    500 clamp(23px, 3vw, 35px)/1.22 Lora,
+    serif;
+  margin: 0 0 10px;
+}
+.shelf-pet h2 {
+  font-size: 23px;
+}
+.shelf-first-book p,
+.shelf-continue p {
+  margin: 0 0 14px;
+  color: var(--soft);
+}
+.shelf-first-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.bedtime-shell .shelf-first-book,
+.bedtime-shell .shelf-continue {
+  background:
+    radial-gradient(ellipse at 10% 95%, #294743, transparent 54%), #1b2b40;
+  border-color: #3b5469;
+}
+.shelf-pet-groups {
+  display: grid;
+  gap: 20px;
+}
+.shelf-pet {
+  display: grid;
+  grid-template-columns: minmax(105px, 24%) minmax(0, 1fr);
+  gap: clamp(12px, 3vw, 28px);
+  align-items: center;
+  padding: clamp(13px, 2.5vw, 26px);
+  border: 1px solid var(--line);
+  background: #f1f3e7;
+  border-radius: 16px;
+}
+.bedtime-shell .shelf-pet {
+  background: #1a2b40;
+}
+.shelf-pet-portrait {
+  text-align: center;
+}
+.shelf-pet-portrait img {
+  width: 100%;
+  max-width: 120px;
+  border-radius: 11px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #fcf4e5;
+}
+.shelf-pet-portrait h2 {
+  margin: 5px 0 0;
+}
+.shelf-pet-adventures {
+  display: grid;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.shelf-pet-adventures li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.shelf-pet-book,
+.shelf-pet-favorite {
+  min-height: 44px;
+  border-radius: 8px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  box-shadow: none;
+}
+.shelf-pet-book {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 5px;
+  padding: 7px 8px;
+  text-align: left;
+}
+.shelf-pet-book small {
+  display: block;
+  color: var(--soft);
+}
+.shelf-pet-favorite {
+  width: 44px;
+  padding: 0;
+}
+.shelf-pet-book:hover,
+.shelf-pet-favorite:hover {
+  background: #84a38732;
+}
+.shelf-pet-book svg {
+  flex-shrink: 0;
+}
+.shelf-page .memory-garden {
+  margin-top: 28px;
+}
+.shelf-page .memory-heading {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.shelf-page .memory-heading h2,
+.shelf-page .memory-heading span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.shelf-page .memory-heading h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.shelf-page .memory-heading span {
+  font-size: 13px;
+}
+.shelf-page .memory-garden > p {
+  margin: 6px 0 0;
+}
+.shelf-page .story-cover {
+  overflow: hidden;
+}
+.shelf-page .story-cover > img {
+  transition: transform 0.22s ease;
+}
+.shelf-page .story-card:hover .story-cover > img {
+  transform: scale(1.035);
+}
+
+.settings-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 14px;
+}
+.settings-heading h2 {
+  margin: 0;
+  font:
+    500 28px Lora,
+    serif;
+}
+.settings-preferences {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.settings-card {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.settings-card h3 {
+  margin: 0 0 13px;
+  font-size: 18px;
+}
+.settings-card .field-label {
+  margin-top: 12px;
+}
+.settings-card .button {
+  margin-bottom: 8px;
+}
+
+.vocabulary-garden {
+  padding: 16px;
+}
+.vocab-compare {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 13px;
+  color: var(--soft);
+  font-size: 14px;
+  font-weight: 700;
+}
+.vocab-compare select {
+  min-height: 44px;
+  padding: 6px 8px;
+  max-width: 100%;
+}
+.vocab-cards,
+.vocab-cast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+  gap: 10px;
+}
+.vocab-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fffdf6;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.vocab-card > img {
+  width: 100%;
+  height: 91px;
+  object-fit: cover;
+  background: #dce7cf;
+}
+.vocab-card-copy {
+  padding: 10px 12px 7px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.vocab-card h3 {
+  margin: 0 0 5px;
+  font:
+    500 20px Lora,
+    serif;
+}
+.vocab-card p {
+  margin: 0 0 7px;
+  line-height: 1.35;
+  font-size: 15px;
+}
+.vocab-card .vocab-translation {
+  font-weight: 800;
+  color: var(--soft);
+}
+.vocab-play {
+  margin-top: auto;
+  font-size: 13px;
+}
+.vocab-play svg {
+  flex-shrink: 0;
+}
+.vocab-details {
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.vocab-details summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px 0;
+  font-weight: 800;
+}
+.vocab-details summary svg {
+  display: inline;
+  vertical-align: -4px;
+}
+.vocab-cast > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 7px 0;
+}
+.vocab-cast img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fcf4e1;
+}
+.vocab-cast strong,
+.vocab-cast span {
+  display: block;
+}
+.vocab-language-list {
+  margin: 0;
+}
+.vocab-language-row {
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+.vocab-language-row dt {
+  font-weight: 800;
+}
+.vocab-language-row dd {
+  margin: 0;
+  color: var(--soft);
+  font-size: 14px;
+}
+.bedtime-shell .vocab-card {
+  background: #1a2b40;
+}
+.completion-vocabulary {
+  margin: 14px auto 0;
+  text-align: center;
+}
+.completion-terms {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+.completion-terms li {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #62895824;
+  font-family: Lora, serif;
+}
+.completion-vocabulary .vocabulary-garden {
+  margin-top: 10px;
+  text-align: left;
+}
+.firefly-shell .listen-hint {
+  color: #284335;
+}
+.firefly-shell .listen-button.guided {
+  outline: 2px solid #e7ba54;
+  outline-offset: 4px;
+  animation: first-listen 1.4s ease-out 2;
+}
+@keyframes first-listen {
+  50% {
+    outline-offset: 7px;
+  }
+}
+.bedtime-shell .reader-options,
+.bedtime-shell .reader-options label,
+.bedtime-shell .journey,
+.bedtime-shell .journey-stop {
+  color: #d1dfeb;
+}
+.bedtime-shell .journey-stop.current {
+  color: #fbe2a4;
+}
+.bedtime-shell .page-dots button {
+  color: #d1dfeb;
+}
+.bedtime-shell .page-dots button.current,
+.bedtime-shell .page-dots button[aria-current="page"] {
+  color: #fffaf0;
+}
+
+.entry-cover-art {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 7px 14px 14px 7px;
+  border: 1px solid #b7c9a8;
+  background: #d9e4c7;
+  overflow: hidden;
+  box-shadow:
+    inset 5px 0 #29593e,
+    0 4px 8px #273b2230;
+}
+.entry-cover-art strong {
+  position: absolute;
+  inset: auto 5px 5px 9px;
+  max-height: 57%;
+  overflow: hidden;
+  padding: 5px 6px;
+  background: #1c3c30ed;
+  color: #fff8eb;
+  border-radius: 6px;
+  font:
+    500 clamp(9px, 1.6vw, 15px)/1.2 Lora,
+    serif;
+  text-align: left;
+}
+
+@media (max-width: 700px) {
+  .view-home .garden-world {
+    min-height: max(645px, calc(100svh - 112px));
+  }
+  .view-home .garden-world .scene-layer {
+    object-position: 50% 54%;
+  }
+  .garden-chrome {
+    padding: 14px 16px;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .garden-chrome .garden-invitation-copy {
+    max-width: 100%;
+    padding: 12px 15px 5px;
+  }
+  .garden-chrome .garden-invitation-copy h1 {
+    font-size: clamp(23px, 6vw, 31px);
+  }
+  .view-home .garden-chrome .garden-scan-cta {
+    min-height: 44px;
+  }
+  .settings-preferences {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .shelf-first-book,
+  .shelf-continue {
+    padding: 15px;
+    gap: 14px;
+    min-height: auto;
+  }
+  .shelf-first-book img,
+  .shelf-continue img {
+    height: clamp(94px, 24vw, 150px);
+  }
+  .shelf-first-book h2,
+  .shelf-continue h2 {
+    font-size: 22px;
+  }
+  .shelf-first-actions .garden-scan-cta {
+    padding-inline: 9px;
+  }
+}
+@media (max-width: 430px) {
+  .shelf-first-book {
+    grid-template-columns: 1fr;
+  }
+  .shelf-first-book > img {
+    height: 108px;
+    width: 120px;
+    margin-left: 2px;
+  }
+  .shelf-continue {
+    grid-template-columns: minmax(76px, 30%) minmax(0, 1fr);
+  }
+  .shelf-collections button {
+    padding-inline: 8px;
+  }
+  .vocab-cards {
+    grid-template-columns: 1fr;
+  }
+  .vocab-card {
+    display: grid;
+    grid-template-columns: 68px minmax(0, 1fr);
+  }
+  .vocab-card > img {
+    height: 100%;
+    min-height: 82px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .garden-fireflies .firefly-orb {
+    animation: none !important;
+    opacity: 0.78;
+  }
+  .shelf-page .story-cover > img {
+    transition: none;
+  }
+  .firefly-shell .listen-button.guided {
+    animation: none;
+  }
+}

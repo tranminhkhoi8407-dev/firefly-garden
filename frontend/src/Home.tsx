@@ -4,18 +4,19 @@ import {
   BookOpen,
   Camera,
   CheckCircle2,
-  Flower2,
   Headphones,
   Heart,
   Pause,
   Sparkles,
-  UserRound,
+  RotateCcw,
+  Square,
   Volume2,
   X,
 } from "lucide-react";
 import { FRIEND_GREETINGS, GREETING_HELLO, getUi } from "./i18n";
 import { isVerifiedDemoBookIdentity } from "./scenes";
 import { friendMeta, FRIENDS } from "./shared";
+import { storybookCopy } from "./storybookCopy";
 import { soundscape } from "./soundscape";
 import { CharacterSprite, Scenery, useReducedMotion } from "./StoryScene";
 import type { ChildProfile, LibraryBook, LocaleCode } from "./types";
@@ -83,6 +84,7 @@ export function StoryCards({
           <article className="story-card-shell" key={book.id}>
             <button
               className="story-card"
+              data-book-id={book.id}
               onClick={() => onOpen(book.id)}
               aria-label={displayTitle}
             >
@@ -169,28 +171,27 @@ export function StoryCards({
 }
 
 type Props = {
-  library: LibraryBook[];
   locale: string;
   demo: boolean;
   demoReady?: string[];
-  guide: boolean;
   bedtime?: boolean;
-  sparksCount?: number;
   childProfile?: ChildProfile | null;
   onAwardSpark?: (sparkId: string) => void;
-  onStart: () => void;
   onFriend: (id: string) => void;
-  onOpen: (id: string) => void;
-  onOpenScan?: () => void;
-  onEditProfile?: () => void;
-  onShelf: () => void;
-  onAdult: () => void;
-  onHideGuide: () => void;
+  onOpenScan: () => void;
+  stopAutomaticGuide: () => void;
+  guideClip?: string;
 };
 
 export default function Home(p: Props) {
   const ui = getUi(p.locale);
+  const copy = storybookCopy(p.locale);
   const reduced = useReducedMotion();
+  const [guideState, setGuideState] = useState<"idle" | "playing" | "heard">("idle");
+  const [guideError, setGuideError] = useState(false);
+  const guideAudio = useRef<HTMLAudioElement | null>(null);
+  const guideSpeech = useRef<SpeechSynthesisUtterance | null>(null);
+  const guidePlayback = useRef(0);
   const [attention, setAttention] = useState<string | null>(null);
   const [activeFriendId, setActiveFriendId] = useState<string | null>(null);
   const [playingGreetingId, setPlayingGreetingId] = useState<string | null>(
@@ -203,6 +204,59 @@ export default function Home(p: Props) {
   // Greetings pre-recorded in the storyteller voice of the firefly guidance
   // (scripts/prepare_greetings.py). They play without any API request.
   const [greetingClips, setGreetingClips] = useState<GreetingManifest>({});
+
+  function cancelGuide() {
+    guidePlayback.current++;
+    guideAudio.current?.pause();
+    guideAudio.current = null;
+    if (guideSpeech.current) window.speechSynthesis.cancel();
+    guideSpeech.current = null;
+  }
+
+  useEffect(() => {
+    setGuideState("idle");
+    setGuideError(false);
+    return cancelGuide;
+  }, [p.locale]);
+
+  function toggleGuide() {
+    setGuideError(false);
+    if (guideState === "playing") {
+      cancelGuide();
+      setGuideState("heard");
+      return;
+    }
+    p.stopAutomaticGuide();
+    stopGreeting();
+    const playback = ++guidePlayback.current;
+    setGuideState("playing");
+    const finish = (failed = false) => {
+      if (guidePlayback.current !== playback) return;
+      guideAudio.current = null;
+      guideSpeech.current = null;
+      setGuideError(failed);
+      setGuideState("heard");
+    };
+    const speak = () => {
+      if (guidePlayback.current !== playback) return;
+      if (!("speechSynthesis" in window)) { finish(true); return; }
+      const greeting = new SpeechSynthesisUtterance(copy.guideLine);
+      greeting.lang = p.locale === "vi" ? "vi-VN" : p.locale;
+      greeting.rate = 0.87;
+      greeting.onend = () => finish();
+      greeting.onerror = () => finish(true);
+      guideSpeech.current = greeting;
+      window.speechSynthesis.speak(greeting);
+    };
+    if (p.locale === "vi" && p.guideClip) {
+      const clip = new Audio(p.guideClip);
+      guideAudio.current = clip;
+      clip.onended = () => finish();
+      void clip.play().catch(speak);
+    } else {
+      speak();
+    }
+  }
 
   useEffect(() => {
     const controller = new AbortController();
@@ -399,71 +453,39 @@ export default function Home(p: Props) {
   return (
     <main className="garden-home" id="friends">
       <div className="garden-world">
-        <Scenery garden />
-        <div className="stage-sunbeams" aria-hidden="true" />
-        <div className="stage-petals" aria-hidden="true">
-          <span className="stage-petal p1" />
-          <span className="stage-petal p2" />
-          <span className="stage-petal p3" />
+        {p.bedtime ? (
+          <img
+            className="scene-layer garden-night-art"
+            src="/art/r3/garden-night-1536.webp"
+            srcSet="/art/r3/garden-night-768.webp 768w, /art/r3/garden-night-1536.webp 1536w"
+            sizes="100vw"
+            alt=""
+          />
+        ) : <Scenery garden />}
+        <div className="garden-fireflies" data-still={reduced ? "true" : undefined} aria-hidden="true">
+          {Array.from({ length: p.bedtime ? 10 : 6 }, (_, index) => (
+            <span key={index} className={"firefly-orb f" + (index + 1)} />
+          ))}
         </div>
-        {!reduced && !p.bedtime && (
-          <div className="garden-fireflies" aria-hidden="true">
-            <span className="firefly-orb f1" />
-            <span className="firefly-orb f2" />
-            <span className="firefly-orb f3" />
-            <span className="firefly-orb f4" />
-            <span className="firefly-orb f5" />
-            <span className="firefly-orb f6" />
-          </div>
-        )}
-        <div className="garden-invitation-copy">
-          <h1>
-            {p.childProfile?.name
-              ? ui.gardenTitleNamed(p.childProfile.name)
-              : ui.gardenTitle}
-          </h1>
-          <p>{ui.gardenSubtitle}</p>
-        </div>
-
-        <div className="garden-top-actions">
-          {p.onEditProfile && p.childProfile && (
+        <div className="garden-chrome">
+          <div className="garden-invitation-copy">
+            <h1>{childName ? ui.gardenTitleNamed(childName) : ui.gardenTitle}</h1>
+            <p>{copy.guideLine}</p>
             <button
               type="button"
-              className="child-pill-btn"
-              onClick={p.onEditProfile}
+              className="garden-guide-button"
+              aria-pressed={guideState === "playing"}
+              onClick={toggleGuide}
             >
-              <UserRound size={15} />
-              <span>
-                {p.childProfile.name
-                  ? ui.childProfileBadge(
-                      p.childProfile.name,
-                      p.childProfile.age,
-                    )
-                  : `${ui.scanEditProfileBtn} (${p.childProfile.age} ${ui.welcomeAgeUnit})`}
-              </span>
+              {guideState === "playing" ? <Square size={16} fill="currentColor" />
+                : guideState === "heard" ? <RotateCcw size={17} /> : <Volume2 size={19} />}
+              {guideState === "playing" ? copy.stopGuide
+                : guideState === "heard" ? copy.replayGuide : copy.hearGuide}
             </button>
-          )}
-          {p.onOpenScan && (
-            <button
-              type="button"
-              className="garden-scan-cta"
-              onClick={p.onOpenScan}
-            >
-              <Camera size={19} />
-              <span>{ui.gardenScanButton}</span>
-            </button>
-          )}
-          <div
-            className="spark-counter"
-            aria-label={ui.sparkLabel(p.sparksCount || 0)}
-          >
-            <Sparkles size={17} aria-hidden="true" />
-            <span>{ui.sparkLabel(p.sparksCount || 0)}</span>
+            {guideError && <p className="garden-guide-error" role="status">{copy.audioUnavailable}</p>}
           </div>
-          <button className="garden-books" onClick={p.onShelf}>
-            <Flower2 size={22} />
-            <span>{ui.gardenBooksButton}</span>
-            <ArrowRight size={18} />
+          <button type="button" className="garden-scan-cta" onClick={p.onOpenScan}>
+            <Camera size={20} /> <span>{copy.choosePhoto}</span>
           </button>
         </div>
 
@@ -489,6 +511,9 @@ export default function Home(p: Props) {
                   setAttention(friend.id);
                   const openingNew = activeFriendId !== friend.id;
                   if (openingNew) {
+                    cancelGuide();
+                    setGuideState((state) => state === "playing" ? "heard" : state);
+                    p.stopAutomaticGuide();
                     setActiveFriendId(friend.id);
                     playFriendGreeting(friend.id);
                   } else {
@@ -604,22 +629,6 @@ export default function Home(p: Props) {
           </aside>
         )}
       </div>
-      <button className="text-button" onClick={p.onStart}>
-        <Volume2 size={18} /> Lời chào của Đom Đóm
-      </button>
-      {p.guide && (
-        <div className="guide-hint">
-          <Volume2 size={18} />
-          {ui.gardenFriendHint}
-          <button
-            className="icon-button"
-            aria-label={ui.gardenHideGuide}
-            onClick={p.onHideGuide}
-          >
-            <X size={18} />
-          </button>
-        </div>
-      )}
     </main>
   );
 }

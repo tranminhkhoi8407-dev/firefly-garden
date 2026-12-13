@@ -1,6 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
-  ArrowLeft,
   ArrowRight,
   BookOpen,
   Camera,
@@ -8,7 +7,6 @@ import {
   ChevronDown,
   Flower2,
   Globe2,
-  Heart,
   Leaf,
   LoaderCircle,
   Moon,
@@ -17,13 +15,15 @@ import {
   Sparkles,
   Trees,
   Upload,
-  Volume2,
-  VolumeX,
   X,
 } from "lucide-react";
-import Home, { StoryCards } from "./Home";
+import Home from "./Home";
+import Bookshelf from "./Bookshelf";
 import { getUi } from "./i18n";
 import Reader from "./Reader";
+import { storybookCopy } from "./storybookCopy";
+import VocabularyGarden from "./VocabularyGarden";
+import { vocabulary } from "./vocabulary";
 import { friendSprite } from "./presentation";
 import {
   api,
@@ -56,15 +56,6 @@ const INTRO_GUIDANCE_CLIPS = [
   "Một bức ảnh nhỏ sẽ mở ra chuyến phiêu lưu mới. Mình cùng chọn một người bạn nhé!",
 ];
 
-const SHELF_SPECIES = ["rabbit", "cat", "dog", "duck", "turtle"] as const;
-const SPECIES_BY_FRIEND: Record<string, string> = {
-  mimi: "rabbit",
-  nori: "cat",
-  bobo: "dog",
-  lulu: "duck",
-  tilo: "turtle",
-};
-
 export default function App() {
   const [chosenFriend, setChosenFriend] = useState("bobo");
   const [readinessCheck, setReadinessCheck] = useState(false);
@@ -89,7 +80,6 @@ export default function App() {
   const [sound, setSound] = useState<boolean>(() =>
       stored("firefly-guidance-sound", true),
     ),
-    [guide, setGuide] = useState(false),
     [intro, setIntro] = useState<number | null>(null),
     [adult, setAdult] = useState(false),
     [completed, setCompleted] = useState(false),
@@ -104,8 +94,11 @@ export default function App() {
   const [sfxEnabled, setSfxEnabled] = useState<boolean>(() =>
     stored("firefly-sfx", true),
   );
-  const [shelfFriendFilter, setShelfFriendFilter] = useState<string>("all");
-  const [shelfFavOnly, setShelfFavOnly] = useState(false);
+  const [personalBookIds, setPersonalBookIds] = useState<string[]>(() =>
+    stored("firefly-personal-books-v1", []),
+  );
+  const [completionVocabulary, setCompletionVocabulary] = useState(false);
+  const [settingsTab, setSettingsTab] = useState<"preferences" | "adults">("preferences");
 
   const [job, setJob] = useState<Job | null>(null),
     [jobOpen, setJobOpen] = useState(false),
@@ -150,6 +143,17 @@ export default function App() {
   >({});
 
   const ui = getUi(locale);
+  const copy = storybookCopy(locale);
+
+  const rememberPersonalBook = useCallback((id: string) => {
+    setPersonalBookIds((ids) => {
+      if (ids.includes(id)) return ids;
+      const next = [...ids, id];
+      save("firefly-personal-books-v1", next);
+      return next;
+    });
+  }, []);
+
 
   const headers = () => ({
     "Content-Type": "application/json",
@@ -314,7 +318,6 @@ export default function App() {
 
   function friends() {
     setView("home");
-    setGuide(true);
     setTimeout(
       () =>
         document.getElementById("friends")?.scrollIntoView({
@@ -334,11 +337,6 @@ export default function App() {
     save("firefly-intro-seen", true);
     stopGuidance();
     friends();
-  }
-
-  function start() {
-    if (stored("firefly-intro-seen", false)) friends();
-    else setIntro(0);
   }
 
   useEffect(() => {
@@ -420,12 +418,14 @@ export default function App() {
         color: b.result.scan.color,
         pages_count: (b.stories[locale] || b.stories.en).pages.length,
         topic: b.result.topic,
+        collection: !b.id.startsWith("sample-") && b.result.personalization?.character_name
+          ? "personal" : "prepared",
         character_name: b.world?.characters.find(
           (actor) => actor.id === b.result.main_id,
         )?.given_name,
       };
       setLibrary((current) => [
-        savedBook,
+        { ...current.find((entry) => entry.id === b.id), ...savedBook },
         ...current.filter((entry) => entry.id !== b.id),
       ]);
       save("firefly-last-book-v1", b.id);
@@ -506,7 +506,6 @@ export default function App() {
     setError("");
     setRecovery(null);
     setAdult(false);
-    setGuide(false);
     setJobOpen(true);
     setBusy(true);
     try {
@@ -589,6 +588,7 @@ export default function App() {
     setFlowers(next);
     save("firefly-flowers", next);
     handleAwardSpark(`finish:${book.id}`);
+    setCompletionVocabulary(false);
     setCompleted(true);
   }
 
@@ -621,26 +621,33 @@ export default function App() {
   }
 
   function adultOpen() {
+    setSettingsTab("preferences");
     setAdult(true);
   }
 
-  const filteredLibrary = useMemo(() => {
-    return library.filter((item) => {
-      // Filter by the animal species read from the photo (Chó Bông is a dog, whatever its name).
-      const species = item.species || SPECIES_BY_FRIEND[item.main_id] || "";
-      if (
-        shelfFriendFilter !== "all" &&
-        species !== shelfFriendFilter &&
-        !item.id.includes("festival-all-stars")
-      ) {
-        return false;
-      }
-      if (shelfFavOnly && !favorites.includes(item.id)) {
-        return false;
-      }
-      return true;
-    });
-  }, [library, shelfFriendFilter, shelfFavOnly, favorites]);
+  function showShelf() {
+    stopGuidance();
+    setView("shelf");
+    setBook(null);
+    window.scrollTo({ top: 0 });
+    void refresh().catch(() => {});
+  }
+
+  function showPhotoEntry() {
+    stopGuidance();
+    setAdult(false);
+    setView("scan");
+    setBook(null);
+    window.scrollTo({ top: 0 });
+  }
+
+  const lastBookId = stored<string>("firefly-last-book-v1", "");
+  // Reading history also recovers personal books saved before the shelf split.
+  const localBooks = new Set([...personalBookIds, ...Object.keys(readingProgress), ...favorites, ...flowers, lastBookId]);
+  const completionLanguage = LANGUAGES.find(([code]) => code === locale && book?.stories[code])?.[0]
+    || LANGUAGES.find(([code]) => book?.stories[code])?.[0] || "vi";
+  const completionStory = completed ? book?.stories[completionLanguage] : undefined;
+  const completionTerms = completionStory ? vocabulary(completionStory, completionLanguage) : [];
 
   const activeFriend =
     FRIENDS.find((f) => f.id === book?.result.main_id) || FRIENDS[0];
@@ -666,6 +673,8 @@ export default function App() {
         }}
         photos={photos}
         onOpenBook={openBook}
+        onBookReady={rememberPersonalBook}
+        onShelf={showShelf}
         opening={busy}
         openError={error}
         onRetryOpen={recovery?.run}
@@ -712,24 +721,16 @@ export default function App() {
             </button>
             <button
               className="new-story-entry"
-              onClick={() => {
-                setView("scan");
-                setBook(null);
-                window.scrollTo({ top: 0 });
-              }}
+              onClick={showPhotoEntry}
             >
               <Camera size={16} />
               <span>{ui.navScan}</span>
             </button>
             <button
               className={view === "shelf" ? "active" : ""}
-              onClick={() => {
-                setView("shelf");
-                setBook(null);
-                window.scrollTo({ top: 0 });
-              }}
+              onClick={showShelf}
             >
-              {ui.navShelf}
+              {copy.shelf}
             </button>
           </nav>
           <div className="nav-tools">
@@ -763,15 +764,6 @@ export default function App() {
               )}
             </div>
             <button
-              className="icon-button guidance-sound"
-              aria-label={sound ? ui.soundOnAria : ui.soundOffAria}
-              title={sound ? ui.soundOnAria : ui.soundOffAria}
-              aria-pressed={sound}
-              onClick={() => setSound(!sound)}
-            >
-              {sound ? <Volume2 size={19} /> : <VolumeX size={19} />}
-            </button>
-            <button
               className={
                 "icon-button bedtime-toggle " + (bedtime ? "active" : "")
               }
@@ -785,11 +777,11 @@ export default function App() {
             <span className="nav-divider" />
             <button
               className="adult-entry"
-              aria-label={ui.adultAria}
+              aria-label={copy.settings}
               onClick={() => adultOpen()}
             >
               <Settings size={19} />
-              <span>{ui.adultButton}</span>
+              <span>{copy.settings}</span>
             </button>
           </div>
         </div>
@@ -820,173 +812,41 @@ export default function App() {
           />
         ) : view === "home" ? (
           <Home
-            library={library}
             locale={locale}
             demo={health?.mode === "demo"}
             demoReady={demoOptions.map((p) => p.main_id || "")}
-            guide={guide}
             bedtime={bedtime}
-            sparksCount={sparks.length}
             childProfile={childProfile}
             onAwardSpark={handleAwardSpark}
-            onStart={start}
             onFriend={chooseFriend}
-            onOpen={(id) => void openBook(id)}
-            onOpenScan={() => {
-              setView("scan");
-              window.scrollTo({ top: 0 });
-            }}
-            onEditProfile={() => {
-              setView("welcome");
-              window.scrollTo({ top: 0 });
-            }}
-            onShelf={() => {
-              setView("shelf");
-              window.scrollTo({ top: 0 });
-            }}
-            onAdult={() => adultOpen()}
-            onHideGuide={() => setGuide(false)}
+            onOpenScan={showPhotoEntry}
+            stopAutomaticGuide={stopGuidance}
+            guideClip={guidanceClips["Chạm vào một người bạn nhé."]?.file}
           />
         ) : (
-          <main className="section shelf-page">
-            <button className="text-button" onClick={() => setView("home")}>
-              <ArrowLeft size={17} />
-              {ui.shelfBack}
-            </button>
-            <div className="shelf-heading">
-              <div className="shelf-heading-row">
-                <h1>{ui.shelfTitle}</h1>
-                <div
-                  className="spark-counter"
-                  aria-label={ui.sparkLabel(sparks.length)}
-                >
-                  <Sparkles size={17} aria-hidden="true" />
-                  <span>{ui.sparkLabel(sparks.length)}</span>
-                </div>
-              </div>
-              <p>{ui.shelfSubtitle}</p>
-            </div>
-
-            <div className="memory-garden">
-              <span>
-                <Leaf size={19} />
-                {ui.shelfMemoryGarden}
-              </span>
-              {flowers.length > 0 && (
-                <p className="memory-garden-count">
-                  {ui.shelfMemoryHint(flowers.length)}
-                </p>
-              )}
-              <div>
-                {flowers.length ? (
-                  flowers.map((id) => {
-                    const matched = library.find((b) => b.id === id);
-                    const flowerTitle =
-                      matched?.titles?.[locale] ||
-                      matched?.titles?.vi ||
-                      matched?.title ||
-                      ui.shelfCompletedBadge;
-                    return (
-                      <button
-                        className="memory-flower"
-                        key={id}
-                        aria-label={flowerTitle}
-                        onClick={() => void openBook(id)}
-                      >
-                        <Flower2 size={45} />
-                        <Leaf size={14} />
-                        <small>{flowerTitle}</small>
-                      </button>
-                    );
-                  })
-                ) : (
-                  <p>{ui.shelfMemoryEmpty}</p>
-                )}
-              </div>
-            </div>
-
-            {library.length > 0 && (
-              <div className="shelf-filters" aria-label={ui.shelfFilterAll}>
-                <button
-                  type="button"
-                  className={
-                    "filter-chip " +
-                    (shelfFriendFilter === "all" && !shelfFavOnly
-                      ? "active"
-                      : "")
-                  }
-                  onClick={() => {
-                    setShelfFriendFilter("all");
-                    setShelfFavOnly(false);
-                  }}
-                >
-                  {ui.shelfFilterAll}
-                </button>
-                {SHELF_SPECIES.map((species) => (
-                  <button
-                    type="button"
-                    key={species}
-                    className={
-                      "filter-chip " +
-                      (shelfFriendFilter === species ? "active" : "")
-                    }
-                    onClick={() =>
-                      setShelfFriendFilter((cur) =>
-                        cur === species ? "all" : species,
-                      )
-                    }
-                  >
-                    {ui.shelfSpecies[species]}
-                  </button>
-                ))}
-                <button
-                  type="button"
-                  className={"filter-chip " + (shelfFavOnly ? "active" : "")}
-                  onClick={() => setShelfFavOnly((v) => !v)}
-                >
-                  <Heart size={15} />
-                  {ui.shelfFavoritesOnly}
-                </button>
-              </div>
-            )}
-
-            {filteredLibrary.length ? (
-              <StoryCards
-                books={filteredLibrary}
-                locale={locale}
-                progress={readingProgress}
-                favorites={favorites}
-                completedIds={flowers}
-                onToggleFavorite={toggleFavorite}
-                onOpen={(id) => void openBook(id)}
-              />
-            ) : (
-              <div className="empty-state">
-                <BookOpen size={40} />
-                <p>{ui.shelfEmptyTitle}</p>
-                <button
-                  className="button primary"
-                  onClick={() => {
-                    if (library.length) {
-                      setShelfFriendFilter("all");
-                      setShelfFavOnly(false);
-                    } else {
-                      start();
-                    }
-                  }}
-                >
-                  {library.length ? ui.shelfFilterAll : ui.shelfEmptyCta}
-                </button>
-              </div>
-            )}
-          </main>
+          <Bookshelf
+            books={library}
+            personalIds={localBooks}
+            lastBook={lastBookId}
+            progress={readingProgress}
+            favorites={favorites}
+            flowers={flowers}
+            sparks={sparks.length}
+            locale={locale}
+            onBack={() => setView("home")}
+            onCreate={showPhotoEntry}
+            onOpen={(id) => void openBook(id)}
+            onFavorite={toggleFavorite}
+          />
         )}
       </div>
 
-      <footer className="site-footer">
-        <Brand small locale={locale} />
-        <span>{ui.footerTagline}</span>
-      </footer>
+      {view === "shelf" && (
+        <footer className="site-footer">
+          <Brand small locale={locale} />
+          <span>{ui.footerTagline}</span>
+        </footer>
+      )}
 
       {(busy || refreshing) && !jobOpen && (
         <div className="book-opening" role="status" aria-live="polite">
@@ -1226,19 +1086,31 @@ export default function App() {
 
       {adult && (
         <Modal
-          title={ui.adultModalTitle}
+          title={copy.settings}
           closeLabel={ui.closeLabel}
           onClose={() => setAdult(false)}
           wide
         >
-          <div className="adult-header">
-            <ShieldCheck size={28} />
-            <h2>{ui.adultHeading}</h2>
-            <p>{ui.adultLead}</p>
+          <div className="settings-heading">
+            <Settings size={24} />
+            <h2>{copy.settings}</h2>
           </div>
-
-          <div className="adult-grid">
-            <div>
+          <div className="shelf-collections settings-tabs" role="group" aria-label={copy.settings}>
+            <button type="button" aria-pressed={settingsTab === "preferences"} onClick={() => setSettingsTab("preferences")}>
+              <Settings size={16} /> {copy.settings}
+            </button>
+            <button type="button" aria-pressed={settingsTab === "adults"} onClick={() => setSettingsTab("adults")}>
+              <ShieldCheck size={17} /> {copy.adults}
+            </button>
+          </div>
+          {settingsTab === "preferences" ? (
+            <div className="settings-preferences">
+              <div className="settings-card">
+                <h3>{copy.profile}</h3>
+                <button className="button light" onClick={showPhotoEntry}>
+                  {childProfile.name ? ui.childProfileBadge(childProfile.name, childProfile.age) : ui.scanEditProfileBtn}
+                  <ArrowRight size={17} />
+                </button>
               <label className="field-label">
                 {ui.adultLanguageLabel}
                 <select
@@ -1253,6 +1125,20 @@ export default function App() {
                 </select>
               </label>
 
+              <label className="toggle" style={{ marginBottom: 18 }}>
+                <input
+                  type="checkbox"
+                  checked={bedtime}
+                  onChange={toggleBedtime}
+                />
+                <span className="toggle-track" />
+                <Moon size={16} />
+                {ui.adultBedtimeDefault}
+              </label>
+
+              </div>
+              <div className="settings-card">
+                <h3>{copy.sound}</h3>
               <label className="toggle" style={{ marginBottom: 14 }}>
                 <input
                   type="checkbox"
@@ -1260,7 +1146,7 @@ export default function App() {
                   onChange={(e) => setSound(e.target.checked)}
                 />
                 <span className="toggle-track" />
-                {ui.adultGuideVoiceToggle}
+                {copy.guidancePreference}
               </label>
 
               <label className="toggle" style={{ marginBottom: 14 }}>
@@ -1309,17 +1195,14 @@ export default function App() {
                 {ui.adultSfxToggle}
               </label>
 
-              <label className="toggle" style={{ marginBottom: 18 }}>
-                <input
-                  type="checkbox"
-                  checked={bedtime}
-                  onChange={toggleBedtime}
-                />
-                <span className="toggle-track" />
-                <Moon size={16} />
-                {ui.adultBedtimeDefault}
-              </label>
-
+              </div>
+            </div>
+          ) : (
+            <div className="adult-grid">
+              <div>
+                <button className="button light" onClick={() => { setAdult(false); setIntro(0); }}>
+                  {ui.introModalTitle}
+                </button>
               <p className="small-note" style={{ display: "grid", gap: 6 }}>
                 <a href="/voice-studio.html">{ui.adultVoiceStudioLink}</a>
               </p>
@@ -1398,8 +1281,9 @@ export default function App() {
                 <ArrowRight size={17} />
               </button>
               <p className="small-note">{ui.adultBatchHint}</p>
+              </div>
             </div>
-          </div>
+          )}
         </Modal>
       )}
 
@@ -1408,6 +1292,7 @@ export default function App() {
           title={ui.completionModalTitle}
           closeLabel={ui.closeLabel}
           onClose={() => setCompleted(false)}
+          wide={completionVocabulary}
         >
           <div className="completion-art">
             <Flower2 size={93} />
@@ -1444,9 +1329,7 @@ export default function App() {
               className="button primary"
               onClick={() => {
                 setCompleted(false);
-                setView("shelf");
-                setBook(null);
-                window.scrollTo({ top: 0 });
+                showShelf();
               }}
             >
               {ui.completionGoShelf}
@@ -1463,6 +1346,20 @@ export default function App() {
               {ui.completionMeetAnother}
               <ArrowRight size={16} />
             </button>
+          </div>
+          <div className="completion-vocabulary">
+            <button type="button" className="reader-chip" aria-expanded={completionVocabulary}
+              onClick={() => setCompletionVocabulary((open) => !open)}>
+              <BookOpen size={17} /> {ui.readerVocabLabel}
+            </button>
+            {!completionVocabulary && completionTerms.length > 0 && (
+              <ul className="completion-terms" lang={completionLanguage}>
+                {completionTerms.map((term) => <li key={term.id}>{term.spokenWord}</li>)}
+              </ul>
+            )}
+            {completionVocabulary && (
+              <VocabularyGarden key={locale} book={book} world={book.world || world} locale={locale} />
+            )}
           </div>
         </Modal>
       )}

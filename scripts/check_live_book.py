@@ -63,7 +63,7 @@ with sync_playwright() as p:
         for n in range(1, 9):
             stage = page.locator(".runtime-stage.runtime-scene")
             expect(stage).to_have_attribute("data-scene-page", str(n))
-            img = stage.locator("img")
+            img = stage.locator("img[src*='/files/illustrations/']")
             expect(img).to_have_attribute("src", f"/api/books/{ident}/files/illustrations/page-{n}.png")
             page.wait_for_function(
                 "document.querySelector('.runtime-scene img')?.complete && document.querySelector('.runtime-scene img').naturalWidth > 0"

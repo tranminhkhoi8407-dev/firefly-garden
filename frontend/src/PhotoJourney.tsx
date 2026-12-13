@@ -14,6 +14,7 @@ import {
   X,
 } from "lucide-react";
 import { journeyCopy } from "./journeyCopy";
+import { storybookCopy } from "./storybookCopy";
 import { capitalizeName } from "./names";
 import { explainProblem, problemWords, type JourneyProblem } from "./journeyProblems";
 import { LANGUAGES, Modal, save, stored } from "./shared";
@@ -64,6 +65,8 @@ type Props = {
   onProfile: (profile: ChildProfile) => void;
   photos: Photo[];
   onOpenBook: (id: string) => Promise<void>;
+  onBookReady: (id: string) => void;
+  onShelf: () => void;
   onDemo: () => void;
 };
 class RequestFailure extends Error {
@@ -75,6 +78,8 @@ const savedJourneyKey = "firefly-journey-v1";
 
 export default function PhotoJourney(p: Props) {
   const c = journeyCopy(p.locale);
+  const copy = storybookCopy(p.locale);
+  const [cover, setCover] = useState<{ id: string; locale: string; title: string } | null>(null);
   const [name, setName] = useState(p.profile.name);
   const [age, setAge] = useState<5 | 6 | 7>(p.profile.age);
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
@@ -176,6 +181,7 @@ export default function PhotoJourney(p: Props) {
           current.status === "skipped_unknown"
         ) {
           if (current.book_id) {
+            p.onBookReady(current.book_id);
             setLastBook(current.book_id);
             save("firefly-last-book-v1", current.book_id);
           }
@@ -198,9 +204,10 @@ export default function PhotoJourney(p: Props) {
         }
       });
     return () => controller.abort();
-  }, [resumeId]);
+  }, [resumeId, p.onBookReady]);
 
   useEffect(() => {
+    if (journey?.book_id) p.onBookReady(journey.book_id);
     if (
       journey?.status === "complete" ||
       journey?.status === "skipped_unknown"
@@ -212,7 +219,21 @@ export default function PhotoJourney(p: Props) {
         save("firefly-last-book-v1", journey.book_id);
       }
     }
-  }, [journey?.status, journey?.book_id]);
+  }, [journey?.status, journey?.book_id, p.onBookReady]);
+
+  useEffect(() => {
+    if (journey?.status !== "complete" || !journey.book_id) return;
+    const id = journey.book_id;
+    const locale = p.locale;
+    const controller = new AbortController();
+    void request<{ stories: Record<string, { title: string }> }>(
+      "/api/books/" + id, undefined, controller.signal,
+    ).then((book) => {
+      const title = (book.stories[locale] || book.stories.vi || Object.values(book.stories)[0])?.title;
+      if (title && !controller.signal.aborted) setCover({ id, locale, title });
+    }).catch(() => {});
+    return () => controller.abort();
+  }, [journey?.status, journey?.book_id, p.locale]);
 
   useEffect(() => {
     if (!selectedFile) return;
@@ -473,6 +494,7 @@ export default function PhotoJourney(p: Props) {
 
   const isNaming = journey?.status === "awaiting_name";
   const isReady = journey?.status === "complete";
+  const coverTitle = cover?.id === journey?.book_id && cover?.locale === p.locale ? cover.title : "";
   // The child's language is ready while the other languages are still being made.
   const canReadNow =
     !isReady &&
@@ -611,7 +633,7 @@ export default function PhotoJourney(p: Props) {
             </p>
             {!isUnknown && (
               <div
-                className={`entry-transformation ${journey.character_url ? "has-character" : ""} ${showPainted ? "three-steps" : ""}`}
+                className={`entry-transformation ${journey.character_url ? "has-character" : ""} ${(isReady ? coverTitle : showPainted) ? "three-steps" : ""}`}
               >
                 <figure>
                   <img src={journey.photo_url} alt={c.original} />
@@ -622,7 +644,7 @@ export default function PhotoJourney(p: Props) {
                   size={24}
                   aria-hidden="true"
                 />
-                {showPainted && (
+                {!isReady && showPainted && (
                   <>
                     <figure className="entry-painted">
                       {journey.painted_url ? (
@@ -655,6 +677,18 @@ export default function PhotoJourney(p: Props) {
                       : journey.character_name || c.character}
                   </figcaption>
                 </figure>
+                {isReady && coverTitle && (
+                  <>
+                    <ArrowRight className="entry-transform-arrow" size={24} aria-hidden="true" />
+                    <figure className="entry-cover">
+                      <div className="entry-cover-art">
+                        {journey.character_url && <img src={journey.character_url} alt="" />}
+                        <strong>{coverTitle}</strong>
+                      </div>
+                      <figcaption>{copy.cover}</figcaption>
+                    </figure>
+                  </>
+                )}
               </div>
             )}
             {isNaming ? (
@@ -736,11 +770,14 @@ export default function PhotoJourney(p: Props) {
                   }}
                 >
                   <BookOpen size={21} />
-                  {c.open}
+                  {copy.readNow}
                   <ArrowRight size={20} />
                 </button>
                 <p className="entry-read-note">{c.readNote}</p>
                 <div className="entry-secondary">
+                  <button type="button" onClick={p.onShelf}>
+                    {copy.toShelf}
+                  </button>
                   <button
                     type="button"
                     disabled={busy || p.opening}

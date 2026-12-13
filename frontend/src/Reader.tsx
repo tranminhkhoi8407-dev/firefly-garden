@@ -20,9 +20,11 @@ import {
   validatePerformanceManifest,
 } from "./performance";
 import { resolveSceneMode, type HotspotDef } from "./scenes";
-import { FRIENDS, LANGUAGES, save, stored } from "./shared";
+import { FRIENDS, save, stored } from "./shared";
 import { soundscape } from "./soundscape";
 import StoryScene from "./StoryScene";
+import VocabularyGarden from "./VocabularyGarden";
+import { storybookCopy } from "./storybookCopy";
 import type {
   Book,
   LocaleCode,
@@ -318,62 +320,6 @@ export default function Reader({
     });
     return groups;
   }, [story.pages, ui.readerParts]);
-
-  // Source-grounded multilingual vocabulary rows from canonical world & loaded story
-  const vocabItems = useMemo(() => {
-    const items: { label: string; values: Record<string, string> }[] = [];
-    const activeMainId =
-      (book.id.includes("festival-all-stars") && current.skill_used_by?.[0]) ||
-      story.main_id;
-    const mainChar = world?.characters.find((c) => c.id === activeMainId);
-    const supportChar = world?.characters.find(
-      (c) => c.id === story.supporting_id,
-    );
-    const areaObj = world?.areas.find((a) => a.id === current.area_id);
-    if (mainChar) {
-      items.push({
-        label: ui.readerParts.beginning,
-        values: {
-          vi: `${mainChar.locales.vi?.name || ""} — “${mainChar.locales.vi?.slogan || ""}”`,
-          en: `${mainChar.locales.en?.name || ""} — “${mainChar.locales.en?.slogan || ""}”`,
-          "fr-FR": `${mainChar.locales["fr-FR"]?.name || ""} — « ${mainChar.locales["fr-FR"]?.slogan || ""} »`,
-          "es-ES": `${mainChar.locales["es-ES"]?.name || ""} — “${mainChar.locales["es-ES"]?.slogan || ""}”`,
-        },
-      });
-    }
-    if (supportChar && current.skill_used_by?.includes(supportChar.id)) {
-      items.push({
-        label: supportChar.given_name,
-        values: {
-          vi: `${supportChar.locales.vi?.name || ""} — “${supportChar.locales.vi?.slogan || ""}”`,
-          en: `${supportChar.locales.en?.name || ""} — “${supportChar.locales.en?.slogan || ""}”`,
-          "fr-FR": `${supportChar.locales["fr-FR"]?.name || ""} — « ${supportChar.locales["fr-FR"]?.slogan || ""} »`,
-          "es-ES": `${supportChar.locales["es-ES"]?.name || ""} — “${supportChar.locales["es-ES"]?.slogan || ""}”`,
-        },
-      });
-    }
-    if (areaObj) {
-      items.push({
-        label: areaObj.locales[storyLocale]?.name || current.area_id,
-        values: {
-          vi: areaObj.locales.vi?.name || "",
-          en: areaObj.locales.en?.name || "",
-          "fr-FR": areaObj.locales["fr-FR"]?.name || "",
-          "es-ES": areaObj.locales["es-ES"]?.name || "",
-        },
-      });
-    }
-    return items;
-  }, [
-    book.id,
-    world,
-    story.main_id,
-    story.supporting_id,
-    current.area_id,
-    current.skill_used_by,
-    storyLocale,
-    ui.readerParts.beginning,
-  ]);
 
   const reflectionPrompt = useMemo(() => {
     const isChapter = current.part.startsWith("chapter_");
@@ -963,16 +909,16 @@ export default function Reader({
           <ChevronLeft size={25} />
         </button>
         <div className="listen-controls">
-          {guide && (
+          {guide && learnTab === null && (
             <div className="listen-hint">
               <Volume2 size={16} />
-              {runtimeBook ? audioLabels[2] : ui.readerListenHint}
+              {storybookCopy(storyLocale).listenHint}
             </div>
           )}
           <button
             type="button"
             className={
-              "button primary listen-button " + (guide ? "guided" : "")
+              "button primary listen-button " + (guide && learnTab === null ? "guided" : "")
             }
             aria-label={playing || loading ? pauseLabel : playLabel}
             aria-busy={loading}
@@ -1168,22 +1114,14 @@ export default function Reader({
         </div>
 
         {learnTab === "vocab" && (
-          <div className="learning-panel">
-            {vocabItems.length ? (
-              vocabItems.map((item) => (
-                <div className="vocab-row" key={item.label}>
-                  {LANGUAGES.map(([code, langName]) => (
-                    <div key={code} className="vocab-cell">
-                      <small>{langName}</small>
-                      <span lang={code}>{item.values[code] || "—"}</span>
-                    </div>
-                  ))}
-                </div>
-              ))
-            ) : (
-              <p>{ui.readerVocabEmpty}</p>
-            )}
-          </div>
+          <VocabularyGarden
+            key={storyLocale}
+            book={book}
+            world={world}
+            locale={storyLocale}
+            onListen={stop}
+            suspended={playing || loading || suspended}
+          />
         )}
 
         {learnTab === "reflect" && reflectionPrompt && (

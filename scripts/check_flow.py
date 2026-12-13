@@ -1,7 +1,7 @@
 """Browser regression for the explicitly authored, zero-paid-request journey profile.
 
 Run a server with FIREFLY_JOURNEY_CONFIG=config/demo-journey.json first.
-Browser plugin not available in the development session; use installed Edge/Chrome.
+This scripted regression uses installed Edge through Playwright.
 """
 
 from __future__ import annotations
@@ -57,14 +57,6 @@ def main():
             page.on(
                 "console", lambda message: errors.append(message.text) if message.type == "error" else None
             )
-            if device == "mobile":
-                page.route(
-                    "**/api/story-topics",
-                    lambda route: route.fulfill(
-                        status=200, content_type="text/html", body="Temporary proxy response"
-                    ),
-                    times=1,
-                )
             page.goto(args.url, wait_until="networkidle")
             assert "Firefly Garden" in page.title()
             assert page.locator("header.site-header").count() == 0
@@ -84,6 +76,44 @@ def main():
                 screenshots.append(str(destination))
 
             shot("landing")
+            page.get_by_role("button", name="Xem thử truyện mẫu", exact=True).click()
+            page.get_by_role("button", name="Bật chế độ đọc trước giờ ngủ", exact=True).click()
+            page.wait_for_function("document.querySelector('.garden-night-art')?.naturalWidth > 0")
+            assert page.locator(".garden-fireflies .firefly-orb").count() == 10
+            assert page.locator(".site-footer").count() == 0
+            assert page.locator(".garden-world").evaluate("(el) => el.clientWidth === document.documentElement.clientWidth")
+            shot("night-garden")
+            page.get_by_role("button", name="Tắt chế độ đọc trước giờ ngủ", exact=True).click()
+            page.get_by_role("button", name="Cài đặt", exact=True).click()
+            expect(page.get_by_role("dialog", name="Cài đặt")).to_be_visible()
+            page.get_by_role("checkbox", name="Phát lời hướng dẫn tự động").uncheck()
+            page.get_by_role("button", name="Đóng", exact=True).click()
+            page.get_by_role("button", name="Nghe Đom Đóm", exact=True).click()
+            expect(page.get_by_role("button", name="Dừng lời chào", exact=True)).to_be_visible()
+            page.get_by_role("button", name="Dừng lời chào", exact=True).click()
+            expect(page.get_by_role("button", name="Nghe lại", exact=True)).to_be_visible()
+            page.get_by_role("button", name="Tủ sách", exact=True).click()
+            expect(page.get_by_role("heading", name="Tạo cuốn truyện đầu tiên")).to_be_visible()
+            assert page.locator(".story-card").count() == 0
+            page.get_by_role("group", name="Tủ sách").get_by_role("button", name="Truyện có sẵn").click()
+            assert page.locator(".story-card img[src*='/api/books/book-']").count() == 0
+            page.get_by_role("button", name="Bộ Sưu Tập Đom Đóm của Chó Bobo và Vịt Lulu", exact=True).click()
+            page.get_by_role("button", name="Vườn từ vựng", exact=True).click()
+            expect(page.locator(".vocab-card")).to_have_count(3)
+            page.get_by_role("combobox", name="Xem thêm bằng").select_option("en")
+            expect(page.locator(".vocab-translation")).to_have_count(3)
+            page.get_by_role("button", name="Nghe trong truyện", exact=True).first.click()
+            page.wait_for_function("document.querySelector('audio[data-vocab]')?.currentTime > 0")
+            assert "/audio/vi/" in page.locator("audio[data-vocab]").get_attribute("src")
+            if device == "mobile":
+                page.route(
+                    "**/api/story-topics",
+                    lambda route: route.fulfill(
+                        status=200, content_type="text/html", body="Temporary proxy response"
+                    ),
+                    times=1,
+                )
+            page.get_by_role("button", name="Tạo truyện", exact=True).click()
             page.get_by_label("Tên của bé", exact=True).fill("Bông")
             page.get_by_role("button", name="7 tuổi", exact=True).click()
             if device == "desktop":
@@ -150,6 +180,7 @@ def main():
             # Exercise a proxy returning HTML instead of JSON: opening failure must be visible and retryable.
             route_pattern = "**/api/books/book-" + job_id
             assert page.evaluate("JSON.parse(localStorage.getItem('firefly-journey-v1'))") == ""
+            expect(page.locator(".entry-cover strong")).to_be_visible()
             page.route(
                 route_pattern,
                 lambda route: route.fulfill(
@@ -157,13 +188,13 @@ def main():
                 ),
                 times=1,
             )
-            page.get_by_role("button", name="Mở câu chuyện", exact=True).click()
+            page.get_by_role("button", name="Đọc ngay", exact=True).click()
             expect(page.get_by_role("alert")).to_be_visible()
             page.get_by_role("alert").get_by_role("button", name="Mở câu chuyện", exact=True).click()
             expect(page.locator(".reader-page")).to_be_visible(timeout=15_000)
             # Own output, even when two authored page beats match the registered demo.
             expect(page.locator('[data-presentation="runtime-artifact"]')).to_be_visible()
-            assert page.locator(".runtime-stage img").get_attribute("src").startswith("/api/books/book-")
+            expect(page.locator(f'.runtime-stage img[src="/api/books/book-{job_id}/files/character.png"]')).to_be_visible()
             page.get_by_role("button", name="Nghe truyện", exact=True).click()
             page.wait_for_function(
                 "Array.from(document.querySelectorAll('audio')).some(a => !a.paused && a.currentTime > 0.3)"
@@ -187,6 +218,8 @@ def main():
             )
             page.get_by_role("slider", name="Nghe truyện", exact=True).press("End")
             expect(page.locator(".completion-art")).to_be_visible(timeout=15_000)
+            page.locator(".completion-vocabulary").get_by_role("button", name="Vườn từ vựng", exact=True).click()
+            expect(page.locator(".completion-vocabulary .vocabulary-garden")).to_be_visible()
             assert (
                 page.locator(".completion-art img")
                 .get_attribute("src")
@@ -195,7 +228,7 @@ def main():
             assert "Bắp" in page.locator(".completion-art img").get_attribute("alt")
             shot("completion")
             page.locator(".completion-copy .button.primary").click()
-            own_card = page.locator(".story-card").filter(has=page.locator("img[src*='book-" + job_id + "']"))
+            own_card = page.locator(f'[data-book-id="book-{job_id}"]')
             expect(own_card).to_be_visible()
             assert "Bắp" in own_card.inner_text()
             own_card.click()
@@ -222,11 +255,16 @@ def main():
     report = {
         "result": "pass",
         "url": args.url,
-        "browser": "Edge via Playwright; Browser plugin not available",
+        "browser": "Edge via Playwright",
         "viewports": ["1440x1000", "390x844"],
         "evidence_kind": "authored fixtures and local eSpeak, no live AI quality claim",
         "checks": [
             "standalone landing",
+            "full-bleed night garden and ten fireflies",
+            "manual guide playback while automatic guidance is off",
+            "empty personal shelf and independent prepared collection",
+            "vocabulary cards, language comparison and recorded excerpt playback",
+            "ready book cover and optional vocabulary after finishing",
             "camera capture",
             "file upload",
             "age/profile",

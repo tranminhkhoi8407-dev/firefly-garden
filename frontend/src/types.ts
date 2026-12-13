@@ -94,6 +94,8 @@ export type DemoReadiness = {
 export type LibraryBook = {
   topic?: { id: string; labels: Record<string, string> } | null;
   character_name?: string | null;
+  collection?: "personal" | "prepared";
+  friend_key?: string | null;
   id: string;
   main_id: string;
   supporting_id?: string;
@@ -193,6 +195,7 @@ export type Book = {
     mode: string;
     /** "partial": the child's language is readable, other languages are still being made. */
     status?: string;
+    personalization?: { character_name?: string };
     main_id: string;
     supporting_id: string;
     character_file: string;
