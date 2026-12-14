@@ -61,6 +61,13 @@ python -m pytest -q                                       # offline tests with f
 python scripts/verify_samples.py                          # check the packaged sample books and decode every clip, no paid request
 ```
 
+## Inputs and how they were made
+
+All inputs are in the repository; nothing is trained on the test photos.
+
+- **World bible** [`config/world.json`](config/world.json), written for this project (original characters, no existing characters or artwork): the 5 species and 5 colors, one main character per species with name, slogan and skill, the five garden friends used as supporting characters, one location (the Firefly Garden) with five areas and a short description of each, every name in EN/FR/ES/VI, punctuation notes per language (`locale_rules`), banned words per language, and a pronunciation respelling of every character and area name for speech. Story topics are in [`config/story-topics.json`](config/story-topics.json); every prompt is in [`prompts/`](prompts/).
+- **Test photos** [`data/photos/`](data/photos/): 10 photos collected from Wikimedia Commons under CC0, CC BY or CC BY-SA licenses and labeled by hand. Eight cover all 5 species and all 5 colors; two horses test `unknown`. [`manifest.json`](data/photos/manifest.json) records each photo's label, source page, author, license and any modification.
+
 ## Web app (optional)
 
 The same pipeline also powers a local picture-book app (Node.js + Express + React/Vite) with a bookshelf, reader and adult area. It is not needed for the pipeline above. To try every feature, press **Explore** in the top bar (it shows how many have been tried, e.g. 3/12): one big picture card per feature for the child, a tap goes to the right place, and a card lights up with a star once the feature has really been used (kept in the browser only).
@@ -250,7 +257,7 @@ tests/             Node startup and demo API smoke tests
 docs/              Requirements, architecture, historical results and art evidence
 ```
 
-The [acceptance map](docs/REQUIREMENTS.md) includes the original core and bonus requirements. [Architecture](docs/ARCHITECTURE.md), [results](docs/RESULTS.md), [status](docs/STATUS.md) and [demo guide](docs/DEMO.md) retain evidence from the earlier Python pipeline; they are historical evidence, not a live verification of the restored worker. The [compatibility audit](docs/COMPATIBILITY-AUDIT.md) describes the historical Node import; [FLOW-REBUILD.md](docs/FLOW-REBUILD.md) describes the current restoration and checked limits.
+The [acceptance map](docs/REQUIREMENTS.md) includes the original core and bonus requirements. The current submission documents are the [architecture PDF](docs/ARCHITECTURE.pdf) (source and diagram notes in [ARCHITECTURE.md](docs/ARCHITECTURE.md)), the [results report](docs/RESULTS.md), the [results page](samples/live/index.html) and the [demo guide](docs/DEMO.md). [Status](docs/STATUS.md), the [compatibility audit](docs/COMPATIBILITY-AUDIT.md) and [FLOW-REBUILD.md](docs/FLOW-REBUILD.md) are dated records of earlier stages.
 
 The [R3 report](docs/r3/REPORT.md) distinguishes prepared presentation artwork from runtime AI outputs. [R4A Voice Studio](docs/r4a/README.md) and the [Voice Bible](VOICE-BIBLE.md) describe recorded references and voice casting. Ungenerated candidates remain labeled. No unexecuted API call, fabricated timing, fixture lookup or unmeasured score should be presented as live evidence.
 
