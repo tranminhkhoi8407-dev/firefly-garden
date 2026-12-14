@@ -1,0 +1,31 @@
+2026-12-13T14:00:39+07:00  Firefly run: 3 photo(s), config config\submission-lite.json, output outputs\full-run
+2026-12-13T14:00:39+07:00  API base: https://api.shopaikey.com/v1
+2026-12-13T14:00:39+07:00  [1/3] rabbit-white.jpg: scan running
+2026-12-13T14:00:44+07:00  [1/3] rabbit-white.jpg: appearance running
+2026-12-13T14:00:50+07:00  [1/3] rabbit-white.jpg: character running
+2026-12-13T14:01:47+07:00  [1/3] rabbit-white.jpg: story running
+2026-12-13T14:02:51+07:00  [1/3] rabbit-white.jpg: story failed - en quality checks failed after 2 repair rounds; see en/result.json
+2026-12-13T14:02:51+07:00  [2/3] cat-orange.jpg: scan running
+2026-12-13T14:02:57+07:00  [2/3] cat-orange.jpg: appearance running
+2026-12-13T14:03:02+07:00  [2/3] cat-orange.jpg: character running
+2026-12-13T14:04:00+07:00  [2/3] cat-orange.jpg: story running
+2026-12-13T14:05:55+07:00  [2/3] cat-orange.jpg: translate_fr-FR running
+2026-12-13T14:06:57+07:00  [2/3] cat-orange.jpg: translate_es-ES running
+2026-12-13T14:07:34+07:00  [2/3] cat-orange.jpg: translate_vi running
+2026-12-13T14:08:44+07:00  [2/3] cat-orange.jpg: animation running
+2026-12-13T14:09:25+07:00  [2/3] cat-orange.jpg: audio running
+2026-12-13T14:19:42+07:00  [2/3] cat-orange.jpg: audio failed - tts_api: edge voice failed after 6 attempts (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o)
+2026-12-13T14:19:42+07:00  [3/3] dog-brown.jpg: scan running
+2026-12-13T14:19:46+07:00  [3/3] dog-brown.jpg: appearance running
+2026-12-13T14:19:51+07:00  [3/3] dog-brown.jpg: character running
+2026-12-13T14:22:12+07:00  [3/3] dog-brown.jpg: story running
+2026-12-13T14:22:54+07:00  [3/3] dog-brown.jpg: translate_fr-FR running
+2026-12-13T14:23:54+07:00  [3/3] dog-brown.jpg: translate_es-ES running
+2026-12-13T14:24:39+07:00  [3/3] dog-brown.jpg: translate_vi running
+2026-12-13T14:25:07+07:00  [3/3] dog-brown.jpg: animation running
+2026-12-13T14:26:20+07:00  [3/3] dog-brown.jpg: audio running
+2026-12-13T14:35:21+07:00  [3/3] dog-brown.jpg: complete complete
+2026-12-13T14:35:21+07:00  RESULT rabbit-white.jpg: failed at story: en quality checks failed after 2 repair rounds; see en/result.json
+2026-12-13T14:35:21+07:00  RESULT cat-orange.jpg: failed at audio: tts_api: edge voice failed after 6 attempts (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o)
+2026-12-13T14:35:21+07:00  RESULT dog-brown.jpg: complete (flags: translation_review_fr-FR)
+2026-12-13T14:35:21+07:00  DONE completed=1 failed=2 unknown=0 interrupted=0 - see batch-summary.json and each photo's events.jsonl

@@ -1,0 +1,82 @@
+2026-12-13T01:02:23+07:00  Firefly run: 3 photo(s), config config\submission-lite.json, output outputs\live
+2026-12-13T01:02:23+07:00  API base: https://api.shopaikey.com/v1
+2026-12-13T01:02:23+07:00  [1/3] rabbit-white.jpg: scan running
+2026-12-13T01:02:30+07:00  [1/3] rabbit-white.jpg: appearance running
+2026-12-13T01:02:34+07:00  [1/3] rabbit-white.jpg: character running
+2026-12-13T01:03:45+07:00  [1/3] rabbit-white.jpg: story running
+2026-12-13T01:04:37+07:00  [1/3] rabbit-white.jpg: translate_fr-FR running
+2026-12-13T01:05:46+07:00  [1/3] rabbit-white.jpg: translate_es-ES running
+2026-12-13T01:07:02+07:00  [1/3] rabbit-white.jpg: translate_vi running
+2026-12-13T01:09:00+07:00  [1/3] rabbit-white.jpg: animation running
+2026-12-13T01:09:41+07:00  [1/3] rabbit-white.jpg: audio running
+2026-12-13T01:15:04+07:00  [1/3] rabbit-white.jpg: complete complete
+2026-12-13T01:15:04+07:00  [2/3] cat-orange.jpg: scan running
+2026-12-13T01:15:10+07:00  [2/3] cat-orange.jpg: appearance running
+2026-12-13T01:15:15+07:00  [2/3] cat-orange.jpg: character running
+2026-12-13T01:16:11+07:00  [2/3] cat-orange.jpg: story running
+2026-12-13T01:17:03+07:00  [2/3] cat-orange.jpg: translate_fr-FR running
+2026-12-13T01:18:17+07:00  [2/3] cat-orange.jpg: translate_es-ES running
+2026-12-13T01:19:10+07:00  [2/3] cat-orange.jpg: translate_vi running
+2026-12-13T01:20:24+07:00  [2/3] cat-orange.jpg: translate_vi failed - vi quality checks failed after 2 repair rounds; see vi/result.json
+2026-12-13T01:20:24+07:00  [3/3] dog-brown.jpg: scan running
+2026-12-13T01:20:28+07:00  [3/3] dog-brown.jpg: appearance running
+2026-12-13T01:20:32+07:00  [3/3] dog-brown.jpg: character running
+2026-12-13T01:21:14+07:00  [3/3] dog-brown.jpg: story running
+2026-12-13T01:21:36+07:00  [3/3] dog-brown.jpg: translate_fr-FR running
+2026-12-13T01:22:16+07:00  [3/3] dog-brown.jpg: translate_es-ES running
+2026-12-13T01:22:43+07:00  [3/3] dog-brown.jpg: translate_vi running
+2026-12-13T01:23:32+07:00  [3/3] dog-brown.jpg: animation running
+2026-12-13T01:24:12+07:00  [3/3] dog-brown.jpg: audio running
+2026-12-13T01:29:24+07:00  [3/3] dog-brown.jpg: audio failed - tts_api: edge voice failed after 5 attempts (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o)
+2026-12-13T01:29:24+07:00  RESULT rabbit-white.jpg: complete (flags: character_review, translation_review_fr-FR)
+2026-12-13T01:29:24+07:00  RESULT cat-orange.jpg: failed at translate_vi: vi quality checks failed after 2 repair rounds; see vi/result.json
+2026-12-13T01:29:24+07:00  RESULT dog-brown.jpg: failed at audio: tts_api: edge voice failed after 5 attempts (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o)
+2026-12-13T01:29:24+07:00  DONE completed=1 failed=2 unknown=0 interrupted=0 - see batch-summary.json and each photo's events.jsonl
+{
+  "mode": "live",
+  "finished_at": "2026-12-12T18:29:24.050246+00:00",
+  "photos": [
+    {
+      "id": "rabbit-white-7183966ba3-live",
+      "mode": "live",
+      "input_name": "rabbit-white.jpg",
+      "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-12T18:02:23.629668+00:00",
+      "finished_at": "2026-12-12T18:15:04.690667+00:00",
+      "bonus_failures": {
+        "character_review": "portrait kept: species/colour passed, other review flags did not",
+        "translation_review_fr-FR": "unresolved_review_findings"
+      }
+    },
+    {
+      "id": "cat-orange-9faf561ee4-live",
+      "mode": "live",
+      "input_name": "cat-orange.jpg",
+      "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
+      "status": "failed",
+      "step": "translate_vi",
+      "started_at": "2026-12-12T18:15:04.692666+00:00",
+      "error": "vi quality checks failed after 2 repair rounds; see vi/result.json",
+      "error_type": "ValueError",
+      "finished_at": "2026-12-12T18:20:24.274366+00:00"
+    },
+    {
+      "id": "dog-brown-746a342ce5-live",
+      "mode": "live",
+      "input_name": "dog-brown.jpg",
+      "input_sha256": "746a342ce5d95168ba353cc0ad0fc19eb6de130216fe5cbf39dc27c6c08750c5",
+      "status": "failed",
+      "step": "audio",
+      "started_at": "2026-12-12T18:20:24.276830+00:00",
+      "error": "tts_api: edge voice failed after 5 attempts (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o)",
+      "error_type": "ProviderError",
+      "finished_at": "2026-12-12T18:29:24.048245+00:00"
+    }
+  ],
+  "completed": 1,
+  "failed": 2,
+  "unknown": 0,
+  "interrupted": 0
+}
