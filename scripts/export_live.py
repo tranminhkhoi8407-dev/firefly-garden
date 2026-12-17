@@ -13,7 +13,7 @@ from firefly.media import ffmpeg_executable
 from firefly.models import AudioManifest, Story
 from firefly.render import render_viewer
 from firefly.storage import digest, write_json
-from firefly.validation import validate_story
+from firefly.validation import brief_breaks, validate_story
 
 
 def export_book(source: Path, destination: Path, result: dict):
@@ -24,7 +24,7 @@ def export_book(source: Path, destination: Path, result: dict):
     }
     assert set(stories) == {"en", "vi", "fr-FR", "es-ES"}, source
     for language, story in stories.items():
-        assert not validate_story(story, config, None if language == "en" else stories["en"]), language
+        assert not brief_breaks(validate_story(story, config, None if language == "en" else stories["en"])), language
     audio = AudioManifest.model_validate_json((source / result["audio_file"]).read_text(encoding="utf-8"))
     assert audio.mode == "live" and all(page.valid for page in audio.pages), source
     actual_pages = {(page.language, page.page) for page in audio.pages}

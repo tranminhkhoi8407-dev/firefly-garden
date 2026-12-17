@@ -264,7 +264,7 @@ def test_one_extra_shortening_round_when_only_length_is_left(tmp_path):
     result = checked_story(story, w, stub, tmp_path, 0)  # no ordinary repair round left
     assert result == expected
     record = json.loads((tmp_path / "result.json").read_text(encoding="utf-8"))
-    assert record["passed"] and record["repairs"] == 1 and record["extra_shortening_round"]
+    assert record["passed"] and record["repairs"] == 1 and record["extra_rounds"] == 1
 
 
 def test_page_that_stays_too_long_still_stops_the_book(tmp_path):
@@ -274,9 +274,9 @@ def test_page_that_stays_too_long_still_stops_the_book(tmp_path):
 
     w, story, _ = _story_with_long_page_3()
     stub = _long_page_stub(story.pages[2], story.pages[2], short_after=0)
-    with pytest.raises(ValueError, match="failed after 2 repair rounds"):
+    with pytest.raises(ValueError, match="failed after 3 repair rounds"):
         checked_story(story, w, stub, tmp_path, 1)
     record = json.loads((tmp_path / "result.json").read_text(encoding="utf-8"))
-    assert not record["passed"] and record["extra_shortening_round"]
+    assert not record["passed"] and record["extra_rounds"] == 2
     assert [i["code"] for i in record["issues"]] == ["word_limit"]
-    assert sum("_page_" in s for s in stub.steps) == 6  # two rounds x three code-checked rewrites
+    assert sum("_page_" in s for s in stub.steps) == 9  # three rounds x three code-checked rewrites

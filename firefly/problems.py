@@ -28,7 +28,7 @@ def _read(path: Path):
 def _story_issues(folder: Path, language: str) -> list[dict]:
     report = _read(folder / "quality" / language / "result.json") or {}
     found = []
-    for item in report.get("issues") or []:
+    for item in report.get("stopped_by") or report.get("issues") or []:
         entry = {"code": item.get("code") or "other", "page": item.get("page") or 0}
         words = re.match(r"(\d+) words; maximum (\d+)", item.get("detail") or "")
         if entry["code"] == "word_limit" and words:

@@ -4,6 +4,29 @@ import re
 
 from .models import Issue, Story
 
+# What this project checks on top of the brief. These findings still ask for a repair and stay in the report
+# for a human, but they never stop a book: the brief asks for slogans that are said (not said once), for four
+# parts in order (not two pages each), and leaves the area route, the skill label and the segment split to us.
+PROJECT_RULES = frozenset(
+    {
+        "slogan_repeated",
+        "slogan_in_narration",
+        "part",
+        "story_route",
+        "skill_owner",
+        "illustration",
+        "segment_ids",
+        "segment_alignment",
+        "page_alignment",
+    }
+)
+PARTS = ["beginning", "problem", "solution", "happy_ending"]
+
+
+def brief_breaks(issues: list[Issue]) -> list[Issue]:
+    """The code-checked findings that break a rule of the brief itself; only these may stop a book."""
+    return [i for i in issues if i.code not in PROJECT_RULES]
+
 
 def words(text: str) -> list[str]:
     return re.findall(r"\S+", text)
@@ -74,6 +97,8 @@ def validate_story(story: Story, world: dict, source: Story | None = None) -> li
         issues.append(issue("page_count", 0, "Require eight sequential pages 1–8"))
     if len({p.area_id for p in story.pages}) < 2:
         issues.append(issue("areas", 0, "Visit at least two areas"))
+    if list(dict.fromkeys(p.part for p in story.pages)) != PARTS:
+        issues.append(issue("four_parts", 0, "Tell beginning, problem, solution and happy ending, in this order"))
     all_text = " ".join(p.text for p in story.pages)
     segment_ids = [s.id for p in story.pages for s in p.segments]
     if len(segment_ids) != len(set(segment_ids)):

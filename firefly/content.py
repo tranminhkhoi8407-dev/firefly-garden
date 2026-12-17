@@ -11,10 +11,11 @@ from .config import character
 from .models import BackTranslation, Issue, Outline, Page, Review, Scan, Story, StoryReview
 from .providers import TextProvider, prompt
 from .storage import write_json
-from .validation import validate_evidence, validate_story, words
+from .validation import brief_breaks, validate_evidence, validate_story, words
 
 MAX_EN_WORDS = 40  # the brief's hard limit per page (validation.py enforces it)
 PAGE_TARGET_WORDS = 28  # what a page rewrite aims for, well under the limit
+EXTRA_BRIEF_ROUNDS = 2  # repair rounds added after max_repairs while no draft meets the brief yet
 PAGE_SHORTEN_TRIES = 3  # code-checked rewrites of one page inside one repair round
 
 
@@ -82,7 +83,10 @@ def checked_story(
     expected = source or story
     identity = (story.language, expected.main_id, expected.supporting_id, expected.species, expected.color)
     last_round = max_repairs
-    shortening_round = False
+    extra_rounds = 0
+    # The best draft that already meets the brief. A later repair (for wording, or for one of this project's own
+    # rules) can break a page again; it may never turn a book that meets the brief into a failed one.
+    best: dict | None = None
     for round_no in itertools.count():
         write_json(folder / f"version-{round_no}.json", story.model_dump())
 
@@ -105,6 +109,10 @@ def checked_story(
             # Identity is code-owned translation metadata, never translated prose.
             story.main_id, story.supporting_id = source.main_id, source.supporting_id
             story.species, story.color = source.species, source.color
+            if len(story.pages) == len(source.pages):
+                for page, original_page in zip(story.pages, source.pages):
+                    page.number, page.area_id = original_page.number, original_page.area_id
+                    page.part, page.skill_used_by = original_page.part, list(original_page.skill_used_by)
         story.title = canonical_names(story.title)
         for page in story.pages:
             for segment in page.segments:
@@ -197,38 +205,50 @@ def checked_story(
                     "version": f"normalized-{round_no}.json",
                     "raw_version": f"version-{round_no}.json",
                     "review": f"review-{round_no}.json",
-                    "extra_shortening_round": shortening_round,
+                    "extra_rounds": extra_rounds,
                 },
             )
             return story
+        # Only a rule of the brief (pages, words, slogans, names, banned words) or a safety finding stops a book.
+        # The project's own rules and the critic's other findings keep a readable, honestly flagged draft.
+        stops = brief_breaks(deterministic) + [i for i in issues if i.group == "safety" and i not in deterministic]
+        for flagged in (i.page for i in issues if i.group == "safety"):
+            # A critic can miss an unsafe page once and catch it later: a kept draft with the same page goes too.
+            if best and (
+                not 1 <= flagged <= min(len(story.pages), len(best["story"].pages))
+                or story.pages[flagged - 1].text == best["story"].pages[flagged - 1].text
+            ):
+                best = None
+        if not stops and (best is None or len(issues) <= len(best["issues"])):
+            best = {"round": round_no, "story": story.model_copy(deep=True), "issues": issues, "review": review.passed}
         word_only = story.language == "en" and bool(issues) and all(i.code == "word_limit" for i in issues)
-        if round_no == last_round and word_only and not shortening_round:
-            # Everything else already passed (critic included); only page length is left. Give the
-            # flagged pages one more code-checked shortening, then recheck the whole story once more.
-            # The 40-word rule itself is unchanged: the story still fails if a page stays too long.
-            shortening_round = True
+        if round_no == last_round and best is None and extra_rounds < EXTRA_BRIEF_ROUNDS:
+            # No draft meets the brief yet: more rounds before giving up. The rules stay the same.
+            extra_rounds += 1
             last_round += 1
+        if extra_rounds and story.language == "en" and stops and all(i.code == "word_limit" for i in stops):
+            word_only = True  # spend an extra round on the overlong pages only, not on a full rewrite
         if round_no == last_round:
-            # Structural rules (pages, slogans, names, banned words) and any safety finding are hard
-            # failures. Remaining semantic critic findings keep a readable, honestly flagged draft.
-            hard = deterministic or any(i.group == "safety" for i in issues)
-            keep = keep_unresolved and not hard
+            keep = keep_unresolved and best is not None
+            kept = best if keep else {"round": round_no, "story": story, "issues": issues, "review": review.passed}
             write_json(
                 folder / "result.json",
                 {
                     "passed": False,
                     "available_for_review": keep,
                     "repairs": round_no,
-                    "version": f"normalized-{round_no}.json",
-                    "raw_version": f"version-{round_no}.json",
-                    "review": f"review-{round_no}.json",
-                    "issues": [i.model_dump() for i in issues],
-                    "review_passed": review.passed,
-                    "extra_shortening_round": shortening_round,
+                    "version": f"normalized-{kept['round']}.json",
+                    "raw_version": f"version-{kept['round']}.json",
+                    "review": f"review-{kept['round']}.json",
+                    "issues": [i.model_dump() for i in kept["issues"]],
+                    # What stopped the book; empty when a draft that meets the brief was kept.
+                    "stopped_by": [] if keep else [i.model_dump() for i in (stops or issues)],
+                    "review_passed": kept["review"],
+                    "extra_rounds": extra_rounds,
                 },
             )
             if keep:
-                return story
+                return kept["story"]
             raise ValueError(
                 f"{story.language} quality checks failed after {round_no} repair rounds; see {folder.name}/result.json"
             )
@@ -239,7 +259,7 @@ def checked_story(
             # Rewriting the full eight-page object often repeats an overlong page.
             # Repair only the flagged pages with a small context, then recheck the full story.
             cast = [character(expected.main_id, world), character(expected.supporting_id, world)]
-            for number in sorted({i.page for i in issues}):
+            for number in sorted({i.page for i in issues if i.code == "word_limit"}):
                 shorten_page(story.pages[number - 1], cast, provider, folder, f"repair_en_{round_no + 1}_page_{number}")
             continue
         instruction = prompt("repair", issues=serialized, world=world, story=story.model_dump())
@@ -294,7 +314,9 @@ def shorten_page(page: Page, cast: list[dict], provider: TextProvider, folder: P
         )
         # Keep the outline/illustration/speaker contract; accept only the revised prose.
         if [(s.id, s.speaker) for s in replacement.segments] != [(s.id, s.speaker) for s in page.segments]:
-            raise ValueError("Page repair changed segment IDs or speakers")
+            # Not usable, but no reason to lose the book: it counts as one failed try.
+            tries.append({"attempt": attempt + 1, "words": count, "rejected": "segment IDs or speakers changed"})
+            continue
         new_count = len(words(" ".join(s.text for s in replacement.segments)))
         tries.append({"attempt": attempt + 1, "words": new_count})
         if new_count < best_count:
@@ -378,7 +400,14 @@ def make_story(
             if valid:
                 break
             if attempt == config["max_repairs"]:
-                raise ValueError("Outline did not follow the configured eight-scene route")
+                # The route is this project's own plan. The brief asks for two areas, so an outline that visits
+                # at least two known ones is used as it is.
+                visited = {p.area_id for p in outline.pages}
+                if [p.number for p in outline.pages] == list(range(1, 9)) and 2 <= len(visited) == len(
+                    visited & {a["id"] for a in world["areas"]}
+                ):
+                    break
+                raise ValueError("Outline must plan eight pages in at least two areas of the location")
             outline = provider.generate(
                 prompt("outline", location=world["location"]["en"], **common)
                 + "\nRepair this outline; follow page_areas EXACTLY while keeping a coherent story: "
@@ -435,8 +464,7 @@ def translate_story(
             keep_unresolved=config.get("keep_unresolved_reviews", True),
         )
     else:
-        issues = validate_story(story, world, source)
-        if issues:
+        if brief_breaks(validate_story(story, world, source)):
             raise ValueError(f"Translation structural checks failed: {lang}")
     if config["bonuses"]["back_translation"]:
         back = provider.generate(
