@@ -6,9 +6,13 @@ sprites-meta.json). Each panel is cut out with the same outline method as the ma
 the animal in the pose the story describes instead of the one standing portrait.
 
 All four frames share one scale (the tallest figure fills the frame height), so a lying or sitting
-pose stays smaller than a standing one. A panel that does not separate into one clean figure (for
-example one where a second animal slipped in) is skipped and the reader keeps the normal portrait
-on that page. The decision for every panel is written to pose-frames.json.
+pose stays smaller than a standing one. A panel drawn inside a thin frame line is cut again without
+its rim. A panel that does not separate into one clean figure (for example one where a second animal
+slipped in) is skipped and the reader keeps the normal portrait on that page. The decision for every panel is written to pose-frames.json.
+
+New sheets are drawn on flat sky blue (prompts/sprite.md), which no supported animal is. Those are cut by
+colour over the whole sheet: blue between the legs and the blue floor shadow go, and a tail that
+reaches slightly into the next panel stays whole. Older cream sheets keep the outline method.
 """
 
 from __future__ import annotations
@@ -25,6 +29,11 @@ SHADOW_MAX_TEXTURE = 0.7
 # What the texture rule gives back is kept only if it is tall like a leg (shaded legs measured at about 40%
 # of the figure height); flat bits near the floor (under 45 px, about 8%) are still shadow.
 RESTORE_MIN_HEIGHT = 0.15
+# The image model sometimes draws a thin line around each panel. A closed line makes the whole panel count
+# as "inside the outline" (measured: 97-99% of it), so that panel is cut again without its outer rim.
+FRAME_RIM = 12 / 384
+# OpenCV Lab b of the border: cream paper measures about 138-140, the flat sky blue about 108.
+BLUE_PAPER_MAX_B = 118
 REPORT = "pose-frames.json"
 
 
@@ -67,7 +76,86 @@ def _pale_safe_mask(panel):
     return np.where(labels == largest, 255, 0).astype(np.uint8), gentle_share, paper
 
 
+def _blueness(image, paper_b):
+    """0 for any neutral or warm colour, 1 for the blue paper; a shadow on the paper is blue too."""
+    import cv2
+    import numpy as np
+
+    b = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)[..., 2].astype(np.float32)
+    return np.clip((128 - b) / (128 - paper_b), 0, 2)
+
+
+def _blue_sheet(sheet):
+    """Cut all four figures from a sheet on flat blue paper, or None when the paper is not blue."""
+    import cv2
+    import numpy as np
+    from PIL import Image
+
+    lab = cv2.cvtColor(sheet, cv2.COLOR_BGR2LAB)
+    rim = np.concatenate([lab[:8].reshape(-1, 3), lab[-8:].reshape(-1, 3), lab[:, :8].reshape(-1, 3), lab[:, -8:].reshape(-1, 3)])
+    paper_b = float(np.median(rim[:, 2]))
+    if paper_b > BLUE_PAPER_MAX_B:
+        return None
+    height, width = sheet.shape[:2]
+    panel_area = height * width / 4
+    blue = _blueness(sheet, paper_b)
+    solid = cv2.morphologyEx((blue < 0.5).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    # A bluish speck inside the figure (a catchlight in an eye) is the animal; real paper between legs is fully blue.
+    holes, labels, stats, _ = cv2.connectedComponentsWithStats(1 - solid, connectivity=4)
+    for index in range(1, holes):
+        area = stats[index, cv2.CC_STAT_AREA]
+        if area < 8 or (area < 0.001 * panel_area and blue[labels == index].mean() < 0.75):
+            solid[labels == index] = 1
+    count, labels, stats, centers = cv2.connectedComponentsWithStats(solid)
+    shapes = [[] for _ in range(4)]
+    for index in range(1, count):
+        if stats[index, cv2.CC_STAT_AREA] >= 0.0005 * panel_area:
+            shapes[min(3, int(centers[index][0] * 4 / width))].append(index)
+    results = []
+    for panel in shapes:
+        if not panel:
+            results.append((None, {"reason": "no figure separable from the background"}))
+            continue
+        main = max(panel, key=lambda index: stats[index, cv2.CC_STAT_AREA])
+        x, y, w, h, area = (int(v) for v in stats[main])
+        share = area / sum(int(stats[index, cv2.CC_STAT_AREA]) for index in panel)
+        report = {"figure_area": round(area / panel_area, 3), "main_component_share": round(share, 3), "cut": "blue paper"}
+        if not 0.04 <= area / panel_area <= 0.8 or w > 1.2 * width / 4:
+            results.append((None, {**report, "reason": "figure area outside 4-80% of the panel"}))
+            continue
+        if share < 0.97:
+            results.append((None, {**report, "reason": "more than one separate shape"}))
+            continue
+        if x <= 2 or y <= 2 or x + w >= width - 2 or y + h >= height - 2:
+            results.append((None, {**report, "reason": "figure touches the sheet border"}))
+            continue
+        box = slice(max(0, y - 8), y + h + 8), slice(max(0, x - 8), x + w + 8)
+        figure, colour = (labels[box] == main).astype(np.uint8), sheet[box]
+        # The outermost pixels mix fur with blue: drop one, then give the rim the colour just inside it.
+        figure = cv2.erode(figure, np.ones((3, 3), np.uint8))
+        inside = cv2.erode(figure, np.ones((7, 7), np.uint8)).astype(np.float32)
+        weight = cv2.GaussianBlur(inside, (0, 0), 3)
+        nearby = cv2.GaussianBlur(colour.astype(np.float32) * inside[..., None], (0, 0), 3) / np.maximum(weight, 1e-3)[..., None]
+        tinted = (inside == 0) & (weight > 0.02) & (blue[box] > 0.03)
+        colour = np.where(tinted[..., None], nearby, colour).astype(np.uint8)
+        rgba = cv2.cvtColor(colour, cv2.COLOR_BGR2RGBA)
+        rgba[..., 3] = cv2.GaussianBlur(figure * 255, (3, 3), 0)
+        cut = Image.fromarray(rgba)
+        results.append((cut.crop(cut.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()), report))
+    return results
+
+
 def _figure(panel):
+    """Cut one panel; a panel closed in by a thin frame line gets a second try without its rim."""
+    cut, report = _cut(panel)
+    if cut is None and report.get("figure_area", 0) > 0.8:
+        rim = max(1, round(panel.shape[1] * FRAME_RIM))
+        cut, report = _cut(panel[rim:-rim, rim:-rim])
+        report["frame_line_removed"] = True
+    return cut, report
+
+
+def _cut(panel):
     """Return (rgba crop, report) for one panel, or (None, report) when it is not one clean figure."""
     import cv2
     import numpy as np
@@ -113,8 +201,7 @@ def make_pose_frames(folder: Path) -> dict | None:
     height, width = image.shape[:2]
     panels = [image[:, i * width // 4 : (i + 1) * width // 4] for i in range(4)]
     cuts, panel_reports = [], []
-    for context, panel in zip(contexts, panels):
-        cut, report = _figure(panel)
+    for context, (cut, report) in zip(contexts, _blue_sheet(image) or [_figure(panel) for panel in panels]):
         cuts.append(cut)
         panel_reports.append({"page": int(context["page"]), "pose": context.get("pose"), **report})
     kept = [c for c in cuts if c is not None]
@@ -138,7 +225,7 @@ def make_pose_frames(folder: Path) -> dict | None:
         folder / REPORT,
         {
             "source": "sprites.png",
-            "method": "four panels cut with the portrait's outline method; one shared scale; unclean panels skipped",
+            "method": "four panels cut by colour (blue paper) or with the portrait's outline method (cream paper); one shared scale; unclean panels skipped",
             "paid_calls": 0,
             "frames": frames,
             "panels": panel_reports,
