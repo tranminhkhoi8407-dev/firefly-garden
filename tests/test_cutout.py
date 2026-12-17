@@ -1,5 +1,6 @@
 """Local stage cut-out contracts on synthetic images: not a quality measurement on real portraits."""
 
+import pytest
 from PIL import Image, ImageDraw, ImageFilter
 
 from firefly.cutout import FLOOR, FRAME, make_cutout
@@ -57,3 +58,26 @@ def test_cream_animal_on_cream_paper_keeps_its_body_and_loses_its_floor_shadow(t
         assert alpha.getpixel(middle) == 255  # No hole where the fur matches the paper.
         width = box[2] - box[0]
         assert width < 0.62 * (box[3] - box[1])  # The wide floor shadow is gone, the figure is slim.
+
+
+@pytest.mark.parametrize("fur", [(247, 245, 246), (240, 236, 232)])
+def test_a_smooth_white_body_is_not_taken_for_floor_shadow(tmp_path, fur):
+    """The white rabbit of 2026-12-17: the outline step kept its ears and face and dropped the white body."""
+    paper = Image.new("RGB", (400, 400), (253, 246, 228))
+    body = Image.new("L", (400, 400), 0)
+    draw = ImageDraw.Draw(body)
+    draw.ellipse((110, 170, 290, 350), fill=255)
+    draw.ellipse((130, 90, 240, 210), fill=255)
+    paper.paste(Image.new("RGB", (400, 400), fur), (0, 0), body.filter(ImageFilter.GaussianBlur(1)))
+    draw = ImageDraw.Draw(paper)
+    for x in (150, 200):  # grey ears and dark eyes
+        draw.ellipse((x, 30, x + 28, 115), fill=(120, 112, 112))
+        draw.ellipse((x + 5, 140, x + 17, 152), fill=(30, 24, 24))
+    paper.save(tmp_path / "character.png")
+    report = make_cutout(tmp_path / "character.png", tmp_path / "cut.png")
+    assert report["ok"] and report["method"] == "opencv_grabcut_by_colour", report
+    with Image.open(tmp_path / "cut.png") as cut:
+        box = cut.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
+        # Whole animal: ears, head and body give a tall figure (320 x 180); without the body it is nearly square.
+        assert (box[3] - box[1]) > 1.6 * (box[2] - box[0])
+        assert cut.getchannel("A").getpixel((FRAME // 2, FRAME - FLOOR - 60)) == 255

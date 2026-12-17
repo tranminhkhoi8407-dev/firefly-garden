@@ -23,7 +23,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from .cutout import FIGURE, FLOOR, FRAME, _defringe, _mask
+from .cutout import FIGURE, FLOOR, FRAME, _defringe, _mask, _without_floor
 from .storage import write_json
 
 POSE_DIR = "poses"
@@ -37,9 +37,6 @@ RESTORE_MIN_HEIGHT = 0.15
 FRAME_RIM = 12 / 384
 # OpenCV Lab b of the border: cream paper measures about 138-140, the flat sky blue about 108.
 BLUE_PAPER_MAX_B = 118
-# The colour recut of the paws may only take thin floor patches (measured: 1-7% of the figure). A larger cut
-# means it took part of the animal, so the outline cut is kept.
-FLOOR_MAX_SHARE = 0.15
 # A missing piece is put back only when it is a real bite, not rim noise (measured: 0.9% of the figure for a
 # cheek, at most 0.1% of scattered rim pixels on clean figures).
 BITE_MIN_SHARE = 0.002
@@ -85,46 +82,6 @@ def _pale_safe_mask(panel):
     largest = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
     # The gentle mask's share tells "one animal" from "two" (the strict one can split a pale body).
     return np.where(labels == largest, 255, 0).astype(np.uint8), gentle_share, paper
-
-
-def _without_floor(panel, figure):
-    """Remove floor shadow and paper still stuck to the paws of a figure cut from cream paper.
-
-    GrabCut learns the colours of this animal and of this paper, and decides only the lower 40% of the figure.
-    It can take pixels away but never add any.
-    """
-    import cv2
-    import numpy as np
-
-    rows, columns = np.nonzero(figure)
-    if not len(rows):
-        return figure
-    before = (figure > 0).astype(np.uint8)
-    top, bottom = int(rows.min()), int(rows.max())
-    line = top + int(0.6 * (bottom - top))
-    marks = np.where(before > 0, cv2.GC_PR_FGD, cv2.GC_BGD).astype(np.uint8)
-    marks[:line][cv2.erode(before, np.ones((9, 9), np.uint8))[:line] > 0] = cv2.GC_FGD
-    # Only the lower part teaches the colours, so eyes and ears do not count as fur.
-    box = (
-        slice(max(0, top + int(0.45 * (bottom - top))), bottom + 40),
-        slice(max(0, int(columns.min()) - 30), int(columns.max()) + 30),
-    )
-    local = marks[box].copy()
-    if not (local == cv2.GC_FGD).any() or not (local == cv2.GC_BGD).any():
-        return figure
-    cv2.setRNGSeed(1)  # the same sheet always gives the same cut
-    lab = cv2.cvtColor(panel, cv2.COLOR_BGR2LAB)[box].copy()
-    cv2.grabCut(lab, local, None, np.zeros((1, 65)), np.zeros((1, 65)), 5, cv2.GC_INIT_WITH_MASK)
-    after = before.copy()
-    after[box] &= np.isin(local, (cv2.GC_FGD, cv2.GC_PR_FGD)).astype(np.uint8)
-    after[:line] = before[:line]
-    count, labels, stats, _ = cv2.connectedComponentsWithStats(after)
-    if count < 2:
-        return figure
-    after = labels == 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
-    if after.sum() < (1 - FLOOR_MAX_SHARE) * before.sum():
-        return figure
-    return np.where(after, 255, 0).astype(np.uint8)
 
 
 def _without_bites(panel, figure):

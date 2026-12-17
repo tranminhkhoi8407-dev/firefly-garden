@@ -7,6 +7,7 @@ the outline stays, however close its colour is to the paper, so a pale face or p
 The soft floor shadow is then removed only where it is paper-coloured, in the lower part of the
 figure, connected to the outside and not behind a firm edge; paper closed off between legs only
 where it forms one solid, smooth patch (matching fur is speckled).
+A second mask by colour (GrabCut) takes over when the outline falls apart, and tidies the paws otherwise.
 No paid request is made. The cut-out is framed like the garden friends' 3D art (512 px square,
 figure 440 px tall, feet 32 px above the bottom) so both friends stand at the same scale. A result
 that does not look like one clean figure is refused and the stage keeps the cream portrait card.
@@ -17,6 +18,9 @@ from __future__ import annotations
 from pathlib import Path
 
 FRAME, FIGURE, FLOOR = 512, 440, 32
+# The colour recut of the paws may only take thin floor patches (measured: 1-7% of the figure). A larger cut
+# means it took part of the animal, so the outline cut is kept.
+FLOOR_MAX_SHARE = 0.15
 
 
 def _edges(lab, low, high, grow=3):
@@ -117,10 +121,107 @@ def _defringe(image, figure, paper):
     return result
 
 
+def _without_floor(panel, figure):
+    """Remove floor shadow and paper still stuck to the paws of a figure cut from cream paper.
+
+    GrabCut learns the colours of this animal and of this paper, and decides only the lower 40% of the figure.
+    It can take pixels away but never add any.
+    """
+    import cv2
+    import numpy as np
+
+    rows, columns = np.nonzero(figure)
+    if not len(rows):
+        return figure
+    before = (figure > 0).astype(np.uint8)
+    top, bottom = int(rows.min()), int(rows.max())
+    line = top + int(0.6 * (bottom - top))
+    marks = np.where(before > 0, cv2.GC_PR_FGD, cv2.GC_BGD).astype(np.uint8)
+    marks[:line][cv2.erode(before, np.ones((9, 9), np.uint8))[:line] > 0] = cv2.GC_FGD
+    # Only the lower part teaches the colours, so eyes and ears do not count as fur.
+    box = (
+        slice(max(0, top + int(0.45 * (bottom - top))), bottom + 40),
+        slice(max(0, int(columns.min()) - 30), int(columns.max()) + 30),
+    )
+    local = marks[box].copy()
+    if not (local == cv2.GC_FGD).any() or not (local == cv2.GC_BGD).any():
+        return figure
+    cv2.setRNGSeed(1)  # the same sheet always gives the same cut
+    lab = cv2.cvtColor(panel, cv2.COLOR_BGR2LAB)[box].copy()
+    cv2.grabCut(lab, local, None, np.zeros((1, 65)), np.zeros((1, 65)), 5, cv2.GC_INIT_WITH_MASK)
+    after = before.copy()
+    after[box] &= np.isin(local, (cv2.GC_FGD, cv2.GC_PR_FGD)).astype(np.uint8)
+    after[:line] = before[:line]
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(after)
+    if count < 2:
+        return figure
+    after = labels == 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+    if after.sum() < (1 - FLOOR_MAX_SHARE) * before.sum():
+        return figure
+    return np.where(after, 255, 0).astype(np.uint8)
+
+
+def _colour_figure(image, outline):
+    """Figure mask by colour, for a pale animal whose outline the cream paper swallows. Returns (mask, share).
+
+    The outline mask still gives a few sure pieces (ears, eyes, face); GrabCut learns the fur from them and the
+    paper from the border, and finds the white body in between.
+    """
+    import cv2
+    import numpy as np
+
+    h, w = image.shape[:2]
+    rows, columns = np.nonzero(outline)
+    if not len(rows):
+        return outline, 0.0
+    marks = np.full((h, w), cv2.GC_PR_BGD, np.uint8)
+    rim = max(1, int(0.03 * w))
+    marks[:rim] = marks[-rim:] = marks[:, :rim] = marks[:, -rim:] = cv2.GC_BGD
+    hull = np.zeros((h, w), np.uint8)
+    cv2.fillConvexPoly(hull, cv2.convexHull(np.column_stack([columns, rows]).astype(np.int32)), 1)
+    marks[hull > 0] = cv2.GC_PR_FGD
+    marks[cv2.erode((outline > 0).astype(np.uint8), np.ones((9, 9), np.uint8)) > 0] = cv2.GC_FGD
+    if not (marks == cv2.GC_FGD).any():
+        return outline, 0.0
+    cv2.setRNGSeed(1)  # the same portrait always gives the same cut
+    lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)
+    cv2.grabCut(lab, marks, None, np.zeros((1, 65)), np.zeros((1, 65)), 8, cv2.GC_INIT_WITH_MASK)
+    figure = np.isin(marks, (cv2.GC_FGD, cv2.GC_PR_FGD)).astype(np.uint8)
+    figure = cv2.morphologyEx(figure, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(figure)
+    if count < 2:
+        return outline, 0.0
+    largest = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+    share = stats[largest, cv2.CC_STAT_AREA] / int(stats[1:, cv2.CC_STAT_AREA].sum())
+    figure = (labels == largest).astype(np.uint8)
+    # Small specks inside (a catchlight, a pale patch of fur) belong to the animal.
+    holes, labels, stats, _ = cv2.connectedComponentsWithStats(1 - figure, connectivity=4)
+    for index in range(1, holes):
+        if stats[index, cv2.CC_STAT_AREA] < 0.002 * h * w:
+            figure[labels == index] = 1
+    return figure * 255, float(share)
+
+
+def _judge(figure, share, method) -> dict:
+    """Report on a mask; a ``reason`` means it is not one clean figure."""
+    import numpy as np
+
+    area = float((figure > 0).mean())
+    border = np.concatenate([figure[:4].ravel(), figure[-4:].ravel(), figure[:, :4].ravel(), figure[:, -4:].ravel()])
+    report = {"ok": False, "figure_area": round(area, 3), "main_component_share": round(float(share), 3),
+              "touches_border": bool((border > 0).mean() > 0.02), "method": method}
+    if not 0.08 <= area <= 0.8:
+        report["reason"] = "figure area outside 8-80% of the portrait"
+    elif share < 0.97:
+        report["reason"] = "more than one separate shape"
+    elif report["touches_border"]:
+        report["reason"] = "figure touches the portrait border"
+    return report
+
+
 def make_cutout(portrait: Path, destination: Path) -> dict:
     """Write a transparent, garden-framed cut-out. Returns a report; ``ok`` false means keep the card."""
     import cv2
-    import numpy as np
     from PIL import Image
 
     image = cv2.imread(str(portrait))
@@ -131,16 +232,18 @@ def make_cutout(portrait: Path, destination: Path) -> dict:
         figure, share, paper = _mask(image)
     except cv2.error:  # A blank or one-colour image has nothing to separate.
         return {"ok": False, "reason": "no figure separable from the background"}
-    area = float((figure > 0).mean())
-    border = np.concatenate([figure[:4].ravel(), figure[-4:].ravel(), figure[:, :4].ravel(), figure[:, -4:].ravel()])
-    report = {"ok": False, "figure_area": round(area, 3), "main_component_share": round(float(share), 3),
-              "touches_border": bool((border > 0).mean() > 0.02), "method": "opencv_outline_flood_from_cream_border"}
-    if not 0.08 <= area <= 0.8:
-        return {**report, "reason": "figure area outside 8-80% of the portrait"}
-    if share < 0.97:
-        return {**report, "reason": "more than one separate shape"}
-    if report["touches_border"]:
-        return {**report, "reason": "figure touches the portrait border"}
+    report = _judge(figure, share, "opencv_outline_flood_from_cream_border")
+    # By colour as well: it finds a smooth white body that the outline step took for floor shadow (only ears and
+    # face are left then) and follows the paws more closely. It is used when it keeps what the outline found. A
+    # cream animal in the paper's own colour loses its body there instead, so the outline result stays.
+    coloured, coloured_share = _colour_figure(image, figure)
+    second = _judge(coloured, coloured_share, "opencv_grabcut_by_colour")
+    kept = ((coloured > 0) & (figure > 0)).sum() / max(1, (figure > 0).sum())
+    if "reason" not in second and ("reason" in report or kept >= 0.9):
+        figure, report = coloured, second
+    if "reason" in report:
+        return report
+    figure = _without_floor(image, figure)
     image = _defringe(image, figure, paper)
     alpha = cv2.GaussianBlur(figure, (3, 3), 0)
     rgba = cv2.cvtColor(image, cv2.COLOR_BGR2RGBA)
