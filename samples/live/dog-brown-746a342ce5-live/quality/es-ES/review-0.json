@@ -1,10 +1,23 @@
 {
   "round": 0,
-  "passed": true,
+  "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": true,
-    "issues": [],
+    "passed": false,
+    "issues": [
+      {
+        "code": "natural_grammar",
+        "page": 5,
+        "detail": "On page 5, the phrase is missing a determiner, which sounds odd and unclear for children: \"ve cómo se cuelan favoritos\". Small fix: \"ve cómo se cuelan sus guijarros favoritos\" or, more neutral, \"ve cómo se cuelan algunos favoritos\".",
+        "group": "natural"
+      },
+      {
+        "code": "natural_grammar",
+        "page": 7,
+        "detail": "On page 7 (move_reason), the infinitive \"volver\" lacks a clear subject and feels incomplete: \"donde la colección compartida pueda quedarse y volver juntos\". Small fix: \"donde la colección compartida pueda quedarse y puedan volver juntos\".",
+        "group": "natural"
+      }
+    ],
     "notes": ""
   },
   "kind": "live_review"

@@ -3,14 +3,12 @@
   "dominant_color": "brown",
   "features": [
     "no visible accessories",
-    "medium-sized dog with slender body and proportionate head",
-    "short brown coat with darker shading around muzzle and eyes",
-    "white blaze running from top of snout up between the eyes",
-    "white patch around lower muzzle and under chin",
+    "short brown coat with black shading on muzzle and around eyes",
+    "white patch running from muzzle up the center of the face",
     "black nose",
-    "medium-length ears, upright with tips flopping outward",
-    "amber-brown eyes",
-    "tongue visible, extended to the side"
+    "medium-sized upright ears with slightly folded tips",
+    "proportionally broad head with visible snout",
+    "brown eyes"
   ],
-  "uncertainty": "Body below shoulders and tail base are partially out of frame, so full coat pattern and any additional markings on torso or legs cannot be confirmed."
+  "uncertainty": "Body below chest is partially out of frame, so overall coat pattern on torso and legs cannot be fully confirmed."
 }

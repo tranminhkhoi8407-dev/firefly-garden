@@ -1,63 +1,93 @@
 {
   "language": "es-ES",
   "pages": [
-    "Orange Cat Nori sat calmly and curiously by the Leaf Gate watching shiny beetles. Rabbit Mimi hopped happily inside the gate. They greeted each other warmly, Mimi brave and excited, Nori peaceful.",
-    "Suddenly, Rabbit Mimi touched her chest and exclaimed her little leaf-star badge was missing. Cat Nori frowned and suggested not guessing but following clues to find it. Both friends wanted the badge back.",
-    "Rabbit Mimi exclaimed she had the badge when jumping on the Brook Bridge. Cat Nori agreed to search there. They ran to the bridge; Nori carefully inspected every plank and patch of ground.",
-    "Cat Nori crouched near the planks and followed tiny wet pawprints to a soft sparkle above the stream. Rabbit Mimi swallowed nervously, then took a deep breath, brave and ready. Nori urged Mimi to look carefully and discover.",
-    "Cat Nori looked through the bridge gap. She told Rabbit Mimi the badge was underneath but her paws couldn't reach. She advised Mimi to jump onto the railing to see and safely hook the badge.",
-    "Rabbit Mimi jumped onto the railing and balanced there as Cat Nori pointed out the spot. Mimi lowered a twig and hooked the leaf-star badge, wobbling but bringing it safely up to them. Mimi said, \"Let's try it!\"",
-    "Rabbit Mimi put her badge back on her chest. They walked together to the Lantern Tree to rest and draw the clues they had followed. Cat Nori said, \"Let's draw the clues we followed,\" as the lanterns glowed ahead.",
-    "Under the Lantern Tree, they curled up in the reading nook. Their drawing showed the pawprints, bridge, and badge. She felt proud, and they hugged with a book as lanterns softly trembled above."
+    "At dusk at the Leaf Gate, little Cat Nori watches the wooden gate and broad leaves. Bunny Mimi bounces over and sits next to her; they are quiet and calm together.",
+    "Cat Nori notices Bunny Mimi's folded ear. The small leaf-star badge has vanished. Mimi is startled and holds her ear. They agree to find the badge before story time at Lantern Tree.",
+    "Bunny Mimi remembers stopping at Brook Bridge to look at the water and thinks the badge may have dropped there. Cat Nori agrees, and they head to the bridge to search and safely bring back the badge.",
+    "On Brook Bridge, Cat Nori inspects every plank, post, and patch of grass. She spots a trail of small leaf-shaped footprints leading off the bridge. The prints might be a clue to the lost badge. Nori says, 'Look carefully and discover!'.",
+    "They follow the footprints and find the badge stuck high up in a crack on the bridge railing, just a bit out of reach. Bunny Mimi feels nervous but chooses to be brave and attempts a jump.",
+    "Bunny Mimi bends her legs and leaps toward the crack while Cat Nori points out the spot. Mimi grabs the leaf-star badge from the railing, safe and sound. She says, 'Let's try it!'.",
+    "With the badge found, Bunny Mimi holds it carefully. Cat Nori smiles. They take the smooth path toward Lantern Tree, ready for a cozy story and happy to celebrate how well they've worked together.",
+    "In Lantern Tree's reading nook, Bunny Mimi wears her leaf-star badge again. Cat Nori finds a new book and they snuggle, talking about how curiosity and bravery helped them find the badge together."
   ],
   "differences": [
     {
-      "code": "PT1",
+      "code": "addition",
       "page": 1,
-      "detail": "The back translation says 'Cat Nori seemed calm and curious; Rabbit Mimi, brave and excited,' versus 'Cat Nori looked calm and curious. Rabbit Mimi bounced, brave and excited' in the original. The phrasing is changed but meaning preserved; harmless wording difference.",
-      "group": "Wording differences"
+      "detail": "The back translation adds that Nori and Mimi are 'tranquilas y en silencio' (calm and silent), whereas the original only mentions feeling calm and quiet without specifying silence or a companion's presence explicitly at that moment.",
+      "group": "mood detail"
     },
     {
-      "code": "PT2",
+      "code": "change",
       "page": 2,
-      "detail": "Back translation has Mimi startling and touching her chest, saying her badge disappeared, and Nori frowning and suggesting to follow clues. The original has Mimi gasping she lost the badge and Nori frowning and suggesting not guessing but following clues. Essentially identical actions and agents, but phrased differently; harmless wording difference.",
-      "group": "Wording differences"
+      "detail": "The original describes Rabbit Mimi gasping (expressive reaction) and clutching her ear, whereas the translation says Mimi is startled and holds her ear; slightly different nuance of emotion intensity.",
+      "group": "emotion nuance"
     },
     {
-      "code": "PT3",
+      "code": "omission",
+      "page": 2,
+      "detail": "The back translation omits the 'tiny' descriptor for the badge at Mimi's ear in page 2, just saying the leaf-star badge has disappeared.",
+      "group": "detail omission"
+    },
+    {
+      "code": "change",
       "page": 3,
-      "detail": "Back translation has Mimi suddenly realizing she had the badge when jumping at the brook bridge; Nori agrees to search there, they run to the bridge, and Nori carefully checks planks and ground. The original is similar except Mimi gasps and they hurried; similar content with phrasing differences; harmless wording difference.",
-      "group": "Wording differences"
+      "detail": "The back translation specifies that Mimi 'thinks she lost' the badge at Brook Bridge and that they 'return to search and get it back before story time,' explicitly stating the plan and time, whereas the original states 'She thinks the badge may have fallen there' and 'they walk there to search and bring it safely home' with a slightly different predication of intent.",
+      "group": "intent and timing clarity"
     },
     {
-      "code": "PT4",
+      "code": "addition",
       "page": 4,
-      "detail": "Back translation describes Nori crouching by the planks, tracking tiny wet footprints to a faint sparkle over the stream; Mimi gulps then breathes deeply, brave and ready. Nori says 'Look carefully and discover!'. The original is very close: Nori crouched by planks, following pawprints to faint sparkle; Mimi gulped then breathed deep, brave and ready. Nori says 'Look closely, find wonders!'. Different expressions for Nori's line, but same intent; harmless wording difference.",
-      "group": "Wording differences"
+      "detail": "The back translation includes that Nori sees a trail of leaf-shaped footprints 'salida del puente' (leading *out of* the bridge), while the original says 'leading off the bridge', which is consistent but specifies the direction slightly more in translation.",
+      "group": "directionality detail"
     },
     {
-      "code": "PT5",
+      "code": "change",
+      "page": 4,
+      "detail": "The back translation has Nori saying '¡Mira bien y descubre!' (Look carefully and discover!), whereas the original has 'Look closely, find wonders!' – different phrasing but similar encouragement tone.",
+      "group": "phrasing"
+    },
+    {
+      "code": "change",
       "page": 5,
-      "detail": "Back translation has Nori peering through the bridge gap, telling Mimi the badge is underneath, and saying 'My paws don't reach, but if you jump to the railing, you can see and hook it safely.' Original similar, though Nori says 'My paws can’t reach, but if you jump to the railing, you can see and hook it safely.' Minor wording difference; no meaning change.",
-      "group": "Wording differences"
+      "detail": "The back translation explicitly states the badge is 'very high up, in a crack of the railing' and 'a little out of reach'; the original says 'wedged high in a crack of the bridge rail, just out of reach' – meanings aligned but wording shifts emphasis slightly.",
+      "group": "location detail nuance"
     },
     {
-      "code": "PT6",
+      "code": "addition",
+      "page": 5,
+      "detail": "The back translation includes that Mimi is 'nervous but decides to be brave and try to jump,' adding the explicit decision about bravery, whereas the original phrases it as 'Rabbit Mimi feels nervous but decides to be brave and try to jump up to it,' more concise but similar content.",
+      "group": "motivation emphasis"
+    },
+    {
+      "code": "addition",
       "page": 6,
-      "detail": "Back translation has Mimi jumping onto the railing, balancing, with Nori pointing; Mimi lowers a twig to hook and lift the badge, wobbling but safe. Mimi says 'Let's try it!' Original similar but Mimi says 'Let’s give it a try!'. Same events and agents; minor wording difference.",
-      "group": "Wording differences"
+      "detail": "Back translation specifies Mimi 'bends her legs and jumps toward the crack' while Nori 'points the spot'; original says 'bends her knees and jumps for the crack while Nori points the way.' Slight wording differences framed as 'toward' vs 'for', and 'points the spot' vs 'points the way.'",
+      "group": "action phrasing"
     },
     {
-      "code": "PT7",
+      "code": "addition",
+      "page": 6,
+      "detail": "Mimi's speech in the translation is '¡Vamos a intentarlo!' (Let's try it!), whereas the original is 'Let's give it a try!' Both equivalent in meaning, slight phrasing difference.",
+      "group": "speech phrasing"
+    },
+    {
+      "code": "change",
       "page": 7,
-      "detail": "Back translation shows Mimi putting badge back on chest; they walk together to Lantern Tree to rest and draw clues. Nori says 'Let's draw the clues we followed,' as lanterns glow. The original similar, only Mimi 'clips on her badge' and Nori's speech is 'Let’s draw the clues we followed.' Same meaning; harmless wording difference.",
-      "group": "Wording differences"
+      "detail": "In the back translation, Mimi 'holds it carefully' and Nori 'smiles'; original states similar but adds 'ready for cozy story time and happy to celebrate their careful teamwork,' while the translation says 'listas para un cuento acogedor y contentas de celebrar lo bien que han trabajado juntas,' focusing on readiness and happiness about teamwork. Very similar overall.",
+      "group": "sentiment nuance"
     },
     {
-      "code": "PT8",
+      "code": "addition",
+      "page": 7,
+      "detail": "The translation says 'They choose the gentle path to Lantern Tree,' while original: 'They choose the gentle path to Lantern Tree' — identical but the translation adds 'suave' (gentle) explicitly except in the original it's the same. Basically equivalent.",
+      "group": "wording equivalence"
+    },
+    {
+      "code": "addition",
       "page": 8,
-      "detail": "Back translation describes them curled in the reading nook under Lantern Tree; the drawing shows pawprints, bridge, and badge; 'she felt proud' and they hugged with a book as lanterns softly trembled. Original says 'She felt proud and they cuddled with a book as lanterns shimmered.' Slight difference: 'she felt proud' - unclear if Mimi or Nori; original ambiguous as well. Minor wording difference; no change of agent or meaning.",
-      "group": "Wording differences"
+      "detail": "Back translation says Nori 'discovers a new book' and they 'snuggle together, talking about curiosity and bravery helping them find it'; original says Nori 'spots a new book' and they 'cuddle up, talking about how curiosity and courage helped them find the missing badge together.' Both versions add the detail about how curiosity and bravery/courage helped, consistent content but wording shifted slightly.",
+      "group": "phrasing and emphasis"
     }
   ]
 }

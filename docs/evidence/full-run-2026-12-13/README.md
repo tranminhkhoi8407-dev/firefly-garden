@@ -18,4 +18,4 @@ What the log shows for Part F: one command for a batch, one output folder per ph
 
 **Since then (2026-12-17):** a long page gets counted rewrites before the book stops, and the same command now tries a failed photo again after the rest of the batch. Offline tests replay both failures above with stand-in services (`tests/test_batch_retry.py`). The same command then finished all three photos: [run of 2026-12-17](../full-run-2026-12-17/README.md).
 
-Files: `run.log` (the only change: the absolute path of the local checkout was removed from its first line), `batch-summary.json`, and per photo `events.jsonl` and `status.json`. Images and audio are not copied here; the three finished sample books are in `samples/live/`.
+Files: `run.log` (the only change: the absolute path of the local checkout was removed from its first line), `batch-summary.json`, and per photo `events.jsonl` and `status.json`. Images and audio are not copied here; the sample books in `samples/live/` come from the later run of 2026-12-17.

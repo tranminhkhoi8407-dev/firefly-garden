@@ -1,0 +1,167 @@
+{
+  "title": "Perrito Bobo y Patita Lulu y los lugares de guijarros",
+  "language": "es-ES",
+  "main_id": "bobo",
+  "supporting_id": "lulu",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "En la Puerta de las Hojas, Perrito Bobo espera con una cajita. Ordena con cuidado los guijarros brillantes por colores y desea poder compartirlos mejor con una amiga."
+        }
+      ],
+      "illustration_prompt": "Leaf Gate in a sunny forest path. Dog Bobo, a brown dog with black muzzle shading, white face patch, upright ears and brown eyes, sits on the ground by a small open box, sorting shiny pebbles by color with a happy, calm expression. Wide view, no other characters.",
+      "pose": "sitting, paw gently nudging pebbles",
+      "expression": "calm-focused"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Llega Patita Lulu, con su pequeño saquito de hojas lleno de guijarros especiales. Perrito Bobo le enseña su cajita. Juntas deciden hacer una sola colección ordenada que las dos puedan disfrutar."
+        }
+      ],
+      "illustration_prompt": "Leaf Gate with the wooden gate under broad leaves. Dog Bobo holds his box of pebbles. Duck Lulu, with a round beak and small leaf pouch, walks up smiling, opening her pouch to show pebbles. Medium shot, both look eager to share.",
+      "pose": "standing close, facing each other",
+      "expression": "friendly-excited"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Van a buscar un lugar ancho y soleado donde las dos colecciones de guijarros puedan extenderse bien, para ver todo con claridad.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "El sendero estrecho parece demasiado pequeño. Las dos llevan caja y saquito por las piedras lisas hasta el Prado de las Flores, esperando encontrar un lugar ancho y soleado para extender cada guijarro."
+        }
+      ],
+      "illustration_prompt": "A sunny Flower Meadow with tiny flowers and smooth stepping stones. Dog Bobo and Duck Lulu walk side by side, carrying the box and leaf pouch, looking ahead toward a wide open spot, curious and hopeful. Medium wide view.",
+      "pose": "walking, props held carefully",
+      "expression": "curious-hopeful"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Sobre una piedra plana, Perrito Bobo vacía su caja y Patita Lulu vuelca su saquito. El montón mezclado es bonito pero desordenado, y les preocupa perder de vista cuál es el guijarro favorito de cada una."
+        }
+      ],
+      "illustration_prompt": "In Flower Meadow, on flat stones among tiny flowers, Dog Bobo empties his box and Duck Lulu pours pebbles from her leaf pouch into one colorful pile. Both lean close, looking worried that favorites might get lost. Medium close view.",
+      "pose": "leaning over messy pebble pile",
+      "expression": "worried-thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Algunos guijarros ruedan hacia una grieta entre las piedras y golpean una hoja que tiembla. Perrito Bobo escucha los pequeños tintineos, ve cómo se cuelan sus guijarros favoritos y tapa con cuidado la grieta con la pata."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "bobo",
+          "text": "¡Aquí estoy para ayudar!"
+        }
+      ],
+      "illustration_prompt": "Close view on stepping stones in Flower Meadow. Pebbles roll toward a narrow crack. A tiny leaf trapped in the crack shakes and clinks softly against pebbles. Dog Bobo crouches, ears tilted, listening and reaching to stop a favorite pebble.",
+      "pose": "crouching, paw reaching toward crack",
+      "expression": "alert-concerned"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Patita Lulu recoge hojas caídas y las une para hacer pequeñas palas y bandejas. Las desliza junto a las grietas para que los guijarros estén a salvo y puedan ordenarse en grupos compartidos que a las dos les gustan."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "lulu",
+          "text": "¡Probemos otra idea!"
+        }
+      ],
+      "illustration_prompt": "Flower Meadow stepping stone with pebbles safely stopped. Duck Lulu smiles, joining fallen leaves into small scoops and tray shapes, sliding them beside cracks. Dog Bobo watches, relieved, helping hold pebbles while they sort shared groups.",
+      "pose": "Lulu crouching, shaping leaf trays; Bobo steadying pebbles",
+      "expression": "creative-relieved"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Llevan sus guijarros ordenados y a salvo hasta el Árbol de los Farolillos para encontrar un estante acogedor en el rincón de lectura donde la colección compartida pueda quedarse y puedan volver juntos.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Con los guijarros ya seguros en bandejas de hojas, Perrito Bobo y Patita Lulu los llevan con cuidado por el camino conocido hasta el Árbol de los Farolillos, buscando un estante acogedor para su colección compartida."
+        }
+      ],
+      "illustration_prompt": "Path from Flower Meadow to Lantern Tree at warm afternoon. Dog Bobo carries leaf trays filled with organized pebbles. Duck Lulu walks beside him, also holding a tray. The old Lantern Tree with glowing lanterns and a nook shelf waits ahead. Medium wide.",
+      "pose": "walking carefully, balancing trays",
+      "expression": "peaceful-happy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "bobo",
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Bajo los farolillos cálidos, colocan cada bandeja de hojas en un estante bajito. Perrito Bobo y Patita Lulu admiran sus guijarros bien ordenados y se sienten contentas porque fueron amables y trabajaron juntas."
+        }
+      ],
+      "illustration_prompt": "Inside Lantern Tree’s warm reading nook, soft lantern light glows. A low shelf holds leaf trays of neatly sorted pebbles. Dog Bobo and Duck Lulu stand side by side, admiring the collection, looking proud and happy together. Medium close, peaceful scene.",
+      "pose": "standing together facing shelf",
+      "expression": "content-proud"
+    }
+  ]
+}

@@ -1,10 +1,17 @@
 {
   "round": 1,
-  "passed": true,
+  "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": true,
-    "issues": [],
+    "passed": false,
+    "issues": [
+      {
+        "code": "p8s1-faithful-kind",
+        "page": 8,
+        "detail": "\"thấy vui vì đã hiền lành và cùng nhau làm được\" slightly shifts \"kind\" (SOURCE: \"feel happy they were kind and worked together\") toward \"gentle\" rather than \"tốt với nhau\".\nSmallest fix: change to \"thấy vui vì đã tốt bụng và cùng nhau làm được\".",
+        "group": "faithful"
+      }
+    ],
     "notes": ""
   },
   "kind": "live_review"

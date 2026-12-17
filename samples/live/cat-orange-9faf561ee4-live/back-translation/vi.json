@@ -1,129 +1,63 @@
 {
   "language": "vi",
   "pages": [
-    "Orange Cat Nori sat calmly by Leaf Gate, watching sparkling beetles. Rabbit Mimi hopped cheerfully through the wooden gate, greeting Nori, who softly replied back. The cat looked serene and curious, while the rabbit bounced with brave excitement.",
-    "Rabbit Mimi suddenly touched her chest in surprise, gasping that her tiny leaf-star badge was missing. Cat Nori frowned and urged not to guess carelessly, proposing to follow clues to find it. Both agreed they must recover the badge.",
-    "Rabbit Mimi exclaimed she had worn the badge while jumping on Brook Bridge. Cat Nori nodded, and they hurried there. Nori carefully examined each wooden plank and ground spot as they moved along the garden path.",
-    "Cat Nori crouched beside the bridge planks, tracking faint wet pawprints to a dim sparkle on the water surface. Rabbit Mimi swallowed nervously, then took a deep breath, feeling brave and prepared. Nori urged to look closely and discover wonders.",
-    "Lying very close to the bridge gap, Cat Nori peered down and pointed out that Mimi's badge lay under the water, noting Nori’s paws couldn't reach it. She suggested Mimi jump onto the railing to see and safely hook it.",
-    "Rabbit Mimi leapt gracefully onto the railing, balancing herself as Nori guided her. Mimi lowered a small twig through the gap, hooked the leaf-star badge, and gently shook it upward to safety. Mimi eagerly volunteered to try the action.",
-    "Rabbit Mimi pinned the badge back on her chest. They walked together toward Lantern Tree to rest and retrace their clues with drawings. Cat Nori suggested they redraw the paths they had followed, with warm lanterns glowing ahead.",
-    "Under Lantern Tree, they curled up together in a cozy nook reading. Their drawing depicted pawprints, the bridge, and the badge. The cat felt proud, the rabbit hugged tightly, and they cuddled as soft lantern light shimmered around them."
+    "Evening at Leaf Gate. Cat Nori watches warm wooden gate and big leaves. Rabbit Mimi hops over, sits beside Nori. Together they feel calm and gentle inside.",
+    "Cat Nori looks at Mimi's folded ear. The small leaf-star badge has disappeared. Mimi is startled, clutching her ear. They decide they must find the badge before story time at Lantern Tree.",
+    "Rabbit Mimi remembers they stopped at Brook Bridge to admire water. She thinks the badge may have dropped there. Cat Nori agrees, and they both go to Brook Bridge to look and bring the badge home safely.",
+    "On Brook Bridge, Cat Nori carefully examines each plank, wooden post, and grass tuft. She sees a trail of tiny leaf-shaped prints leading away from the bridge. These tracks might be clues to the lost badge. Nori says, 'Look carefully, see something interesting!'",
+    "Following the leaf-shaped marks, they find the badge stuck high in a crack on the bridge railing, slightly out of reach. Mimi feels very worried but chooses to be brave and tries to jump up to get it.",
+    "Rabbit Mimi bends her knees and jumps toward the crack while Cat Nori raises her paw to guide her. Mimi grabs the badge from the railing, hugs it tightly, safe now. Mimi says, 'I'll try!''",
+    "Having gotten the badge back, Rabbit Mimi holds it carefully. Cat Nori smiles. They take the gentle path to Lantern Tree, ready for warm story time and happy for their careful teamwork.",
+    "At the reading corner under Lantern Tree, Rabbit Mimi wears her leaf-star badge again. Cat Nori finds a new book, and they sit close, holding the book and sharing how curiosity and courage helped them find the badge together."
   ],
   "differences": [
     {
-      "code": "addition",
+      "code": "content_change",
       "page": 1,
-      "detail": "The Vietnamese text specifically describes Cat Nori as a 'little girl cat' and Rabbit Mimi as a 'little girl rabbit', adding a gender nuance not explicit in the original English.",
-      "group": "character description"
+      "detail": "Page 1 is accurately back-translated with no meaningful changes. Wording differs harmlessly but facts and agents are consistent.",
+      "group": "translation"
     },
     {
-      "code": "omission",
-      "page": 1,
-      "detail": "The English text mentions Cat Nori 'purred' her greeting; the Vietnamese version uses a milder verb 'kêu khẽ' (soft call) which implies a quieter sound but not necessarily purring.",
-      "group": "action tone"
-    },
-    {
-      "code": "addition",
-      "page": 1,
-      "detail": "The Vietnamese adds that Rabbit Mimi has a 'tiny leaf-star badge' that is visible in the illustration prompt; the English mentions Mimi wearing the badge but with less emphasis on size.",
-      "group": "detail emphasis"
-    },
-    {
-      "code": "harmless wording difference",
+      "code": "content_change",
       "page": 2,
-      "detail": "The Vietnamese uses 'Thỏ Mimi đặt tay lên ngực' (Rabbit Mimi put her hand on her chest) to show surprise, which is a cultural gesture of feeling or realization, while English just says she 'touched her chest'.",
-      "group": "gesture description"
+      "detail": "Page 2 closely follows original; 'gasps' rendered as 'gets startled' which is a slight intensity change, but overall meaning intact. Decision to find badge before story time preserved. Harmless wording differences.",
+      "group": "translation"
     },
     {
-      "code": "addition",
-      "page": 2,
-      "detail": "Vietnamese text has Cat Nori saying 'Đừng đoán bừa nhé' (Don't guess recklessly), slightly stronger wording than English 'Let's not just guess'.",
-      "group": "dialogue tone"
-    },
-    {
-      "code": "addition",
-      "page": 2,
-      "detail": "Vietnamese specifies the characters 'agreed' (Cả hai đồng ý phải lấy lại huy hiệu) to retrieve the badge, making the decision explicit, which is only implied in English.",
-      "group": "plot clarity"
-    },
-    {
-      "code": "addition",
+      "code": "content_change",
       "page": 3,
-      "detail": "The Vietnamese narration includes Mimi's exclamation 'Mình còn đeo huy hiệu lúc nhảy ở Cầu Suối!' (I was still wearing the badge when jumping at Brook Bridge), making the discovery more immediate and emphatic than the English 'I had my badge jumping at Brook Bridge!'.",
-      "group": "dialogue emphasis"
+      "detail": "Page 3 back-translation conveys same plot points: Mimi recalls stopping at Brook Bridge and believing badge lost there; Nori agrees, they go together to find it. No omissions or additions. Harmless wording differences in phrasing only.",
+      "group": "translation"
     },
     {
-      "code": "addition",
-      "page": 3,
-      "detail": "Vietnamese adds that Nori 'looked carefully at each plank and patch of ground' as they hurried to the bridge, implying a very detailed search that English implies but does not spell out.",
-      "group": "search detail"
-    },
-    {
-      "code": "addition",
+      "code": "content_change",
       "page": 4,
-      "detail": "Vietnamese describes Nori 'crouching' and 'following tiny wet footprints to a faint light on the water surface', an expanded sensory detail compared to English 'following tiny wet pawprints to a faint sparkle over the brook'.",
-      "group": "sensory detail"
+      "detail": "Page 4 reflects original well. Nori inspects bridge details and finds tiny leaf-shaped tracks. Back translation uses 'tiny leaf-shaped prints' and phrases like 'a trail leading out of the bridge'. Nori's spoken line is translated more simply ('Look closely, see something interesting!') vs original 'Look closely, find wonders!' Slight change in tone but same intent. Overall accurate.",
+      "group": "translation"
     },
     {
-      "code": "addition",
-      "page": 4,
-      "detail": "Vietnamese notes Mimi 'gulped, then breathed deeply, feeling brave and ready' which gives her internal state more narrative focus than English's simpler 'gulped, then breathed deep, brave and ready'.",
-      "group": "character emotion"
-    },
-    {
-      "code": "harmless wording difference",
-      "page": 4,
-      "detail": "Vietnamese Nori says 'Nhìn kỹ, thấy hay!' which literally means 'Look carefully, see the wonderful!' English has 'Look closely, find wonders!'. The difference is minor and equivalent in tone.",
-      "group": "dialogue wording"
-    },
-    {
-      "code": "addition",
+      "code": "content_change",
       "page": 5,
-      "detail": "Vietnamese adds Nori lying 'very close down, looking through the bridge gap', enhancing the physical detail of how she observes the badge underwater, compared to English's 'peered through the bridge gap'.",
-      "group": "physical action detail"
+      "detail": "Page 5 back-translation includes all original details: following leaf-shaped prints, badge stuck high in bridge rail crack, Mimi nervous but determined to jump. No changes to agents or location.",
+      "group": "translation"
     },
     {
-      "code": "addition",
-      "page": 5,
-      "detail": "Vietnamese Nori says Mimi will need to jump 'onto the railing' and then 'hook it safely for security', making the intended purpose explicit; English has similar but the nuance of safety is clearer in Vietnamese.",
-      "group": "dialogue detail"
-    },
-    {
-      "code": "addition",
+      "code": "content_change",
       "page": 6,
-      "detail": "Vietnamese Mimi 'jumps onto the railing, balancing', then 'lowers a small branch to hook the leaf-star badge' and shakes it gently to raise it safely, details slightly more descriptive than English where Mimi 'leaps onto the railing, balancing', 'lowers a twig, hooks the leaf-star badge, and wobbles it safely up'.",
-      "group": "action detail"
+      "detail": "Page 6 preserves original actions and agents. Mimi crouches and jumps, Nori guides with paw, Mimi safely grabs badge. Mimi's line 'I'll try!' vs original 'Let’s give it a try!' shifts from invitation to self-encouragement, a minor but meaningful change in intention of speech. Otherwise consistent.",
+      "group": "translation"
     },
     {
-      "code": "addition",
-      "page": 6,
-      "detail": "Vietnamese Mimi's line 'Mình thử nhé!' (I will try!) is slightly more direct and personal than English 'Let's give it a try!'.",
-      "group": "dialogue tone"
-    },
-    {
-      "code": "addition",
+      "code": "content_change",
       "page": 7,
-      "detail": "Vietnamese says Mimi 'pins back on the badge to her chest' before they go to Lantern Tree, detailing the action more than English which states Mimi 'clips on her badge'.",
-      "group": "action detail"
+      "detail": "Page 7 back-translation faithfully conveys original meaning: Mimi holds badge carefully, Nori smiles, they proceed to Lantern Tree along gentle path, ready for cozy story time and proud of teamwork. Wording differences are harmless.",
+      "group": "translation"
     },
     {
-      "code": "addition",
-      "page": 7,
-      "detail": "Vietnamese includes Nori's direct suggestion 'let's draw again the marks we have passed through' emphasizing the drawing activity as a joint effort; English quotes 'Let's draw the clues we followed', similar but slightly less explicit about 'again'.",
-      "group": "dialogue nuance"
-    },
-    {
-      "code": "omission",
-      "page": 7,
-      "detail": "Vietnamese mentions the warm lanterns 'in front' as they head toward Lantern Tree; English states 'lanterns glow ahead', similar but Vietnamese spatial phrase is more explicit about direction.",
-      "group": "location detail"
-    },
-    {
-      "code": "addition",
+      "code": "content_change",
       "page": 8,
-      "detail": "Vietnamese description at Lantern Tree is more emotive: the cat 'feels proud', the rabbit 'hugs tightly', and both 'hug each other by the book as lamps gently twinkle'. English gives a more neutral 'She felt proud and they cuddled with a book as lanterns shimmered'.",
-      "group": "emotional detail"
+      "detail": "Page 8 preserves agents and setting: Mimi wears badge, Nori notices new book, they cuddle up and talk about how curiosity and courage helped find missing badge. Minor phrasing changes but no meaningful differences.",
+      "group": "translation"
     }
   ]
 }

@@ -11,41 +11,41 @@
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 2269,
+    "prompt_tokens": 1731,
     "completion_tokens": 0,
-    "total_tokens": 3641,
-    "input_tokens": 2269,
-    "output_tokens": 1372,
+    "total_tokens": 3176,
+    "input_tokens": 1731,
+    "output_tokens": 1445,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 610,
+      "text_tokens": 966,
       "audio_tokens": 0,
-      "image_tokens": 1659
+      "image_tokens": 765
     }
   },
-  "generation_key": "5b28a32098db9d29f383a69dc22868170aa8ec17785a663784d5ee7029115e97",
-  "sha256": "5fee719940e361e52e8106df553fdb18fd0090c99e00e5a773d152d4d6a1bb42",
+  "generation_key": "2b439e699fb5cc11e97590ade5ea22cd28590a232ad9845b2176ab381ea52f1d",
+  "sha256": "6709c87d24668bb38edf03ff249cb0b64e860df0e3b2936a7ad9cb8d5cb4b7b1",
   "repair_round": 0,
   "contexts": [
     {
       "page": 1,
-      "pose": "standing, looking outward",
-      "expression": "curious"
+      "pose": "standing beside table, paws busy tidying, gaze lifted",
+      "expression": "hopeful, a little shy"
     },
     {
       "page": 3,
-      "pose": "walking uphill",
-      "expression": "determined"
+      "pose": "walking up hill together",
+      "expression": "calm, focused"
     },
     {
       "page": 5,
-      "pose": "pointing and listening",
-      "expression": "encouraging"
+      "pose": "jumping toward leaves, then standing by twig",
+      "expression": "determined then uncertain"
     },
     {
       "page": 8,
-      "pose": "standing together, looking at decoration",
-      "expression": "joyful"
+      "pose": "Mimi mid-jump hanging decoration, Tilo looking up",
+      "expression": "proud, joyful"
     }
   ],
   "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."

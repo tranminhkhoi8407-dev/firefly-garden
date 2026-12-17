@@ -69,7 +69,7 @@
       "gender": "female",
       "value": "curiosity",
       "skill": "careful observation to find hidden clues",
-      "visual": "no visible accessories; large fluffy tail curled along sofa; short fur with uniform orange coat; ears visible with triangular outline; body appears stocky and rounded",
+      "visual": "species visibly feline with typical cat body and tail shape; short fur, solid orange coat over body and tail; large fluffy tail curved along the sofa; ears small and triangular, orange fur on visible ear; no visible accessories",
       "role": "main",
       "locales": {
         "en": {
@@ -230,7 +230,7 @@
       "value": "resourcefulness",
       "skill": "tying a secure loop with a fallen vine",
       "visual": "fluffy tail, little woven belt",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Squirrel Pip",
@@ -270,7 +270,7 @@
       "value": "care",
       "skill": "sorting small objects by their shape",
       "visual": "soft rounded quills, flower pin",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Hedgehog Uma",
@@ -310,7 +310,7 @@
       "value": "attention",
       "skill": "fitting through a small gap to retrieve a lost object",
       "visual": "big round ears, tiny cloth vest",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Mouse Teo",
@@ -343,6 +343,16 @@
       }
     }
   ],
+  "supporting_characters": {
+    "_about": "Supporting characters for generated stories (the brief asks for 3-5, each with a name, slogan and skill): the five garden friends. Each is the main character for its own species; in a story about another species it is the supporting character, chosen for the story topic (helper_ids in config/story-topics.json), never of the photo animal's species. Pip, Uma and Teo (role demo_supporting) appear only in the authored demo books.",
+    "ids": [
+      "mimi",
+      "nori",
+      "bobo",
+      "lulu",
+      "tilo"
+    ]
+  },
   "areas": [
     {
       "id": "leaf_gate",
@@ -583,7 +593,6 @@
       "fr-FR": "Curiosité et découverte",
       "es-ES": "Curiosidad y descubrimiento"
     },
-    "supporting_id": "teo",
     "purpose": "Follow observable clues, ask a simple question and discover a concrete answer.",
     "situation_id": "curiosity-3",
     "premise": "Find a missing small object using clues rather than guessing.",

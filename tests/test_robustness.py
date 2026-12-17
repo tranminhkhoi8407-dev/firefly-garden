@@ -331,8 +331,13 @@ def test_full_profile_book_exports_for_the_bookshelf(tmp_path, monkeypatch):
     source = tmp_path / "out" / book["id"]
     result = json.loads((source / "result.json").read_text(encoding="utf-8"))
     assert "3" not in result["illustrations"] and len(result["illustrations"]) == 7
+    (source / "poses").mkdir(exist_ok=True)
+    Image.new("RGBA", (24, 24)).save(source / "poses/page-01.png")
+    (source / "pose-frames.json").write_text("{}", encoding="utf-8")
+    result["pose_frames"] = {"1": "poses/page-01.png"}
     destination = tmp_path / "samples" / book["id"]
     export_book(source, destination, result)
+    assert (destination / "poses/page-01.png").exists() and (destination / "pose-frames.json").exists()
     assert (destination / "cast/pip/character.png").exists()
     assert (destination / "illustrations/page-1.png").exists()
     assert not any("attempts" in p.parts for p in destination.rglob("*"))

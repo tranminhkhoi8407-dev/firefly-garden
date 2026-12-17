@@ -234,7 +234,7 @@ table{{border-collapse:collapse;width:100%;font-size:14px}} td,th{{border-bottom
 <h1>Firefly Garden · Results</h1>
 <p>The brief's sample outputs for three photos: species and color, character image, the story in four languages
 and audio for every page (English and Vietnamese required; French and Spanish included). The characters, stories and
-checks are <b>live AI outputs</b> made through the ShopAIKey gateway and finished by resuming; the voices are the free Edge service.
+checks are <b>live AI outputs</b> made through the ShopAIKey gateway in one command on 2026-12-17, nothing resumed; the voices are the free Edge service.
 The garden backgrounds and garden friends are the app's own static artwork. Built by
 <code>scripts/build_results_page.py</code> from the files in this folder; it opens offline.</p>
 <p>{nav}</p>
@@ -245,9 +245,9 @@ The garden backgrounds and garden friends are the app's own static artwork. Buil
 <div class="box"><b>Summary.</b> {len(books)} books · 8 pages × 4 languages each · {min(totals["counts"])}–{max(totals["counts"])}
 English words per page · {totals["clips"]} audio clips · {totals["timed"]} words with measured timings.
 Architecture: <a href="../../docs/ARCHITECTURE.pdf">ARCHITECTURE.pdf</a> · report: <a href="../../docs/RESULTS.md">RESULTS.md</a> ·
-log of one full run: <a href="../../docs/evidence/full-run-2026-12-17/README.md">full run of 2026-12-17</a> (3 of 3 finished; other books than the ones shown here) ·
+log of one full run: <a href="../../docs/evidence/full-run-2026-12-17/README.md">full run of 2026-12-17</a> (3 of 3 finished: the books shown here) ·
 <a href="../../docs/evidence/full-run-2026-12-13/README.md">earlier full run</a> (1 of 3) ·
-<a href="../../docs/evidence/successful-runs-2026-12-13/README.md">three books finished end to end</a> (separate runs).
+<a href="../../docs/evidence/successful-runs-2026-12-13/README.md">earlier books finished end to end</a> (separate runs).
 <p class="muted">Page pictures of these three books are the reader's stage: the app's painted garden background and garden friend
 (static artwork) with the generated character in front. "Own pose" marks pages whose pose the image API drew for that moment;
 the other pages use the portrait. Only the bonus book at the end has a generated picture for every page.</p></div>

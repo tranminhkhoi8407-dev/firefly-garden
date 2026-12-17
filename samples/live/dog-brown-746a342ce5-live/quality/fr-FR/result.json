@@ -1,7 +1,19 @@
 {
-  "passed": true,
-  "repairs": 0,
+  "passed": false,
+  "available_for_review": true,
+  "repairs": 2,
   "version": "normalized-0.json",
   "raw_version": "version-0.json",
-  "review": "review-0.json"
+  "review": "review-0.json",
+  "issues": [
+    {
+      "code": "natural_child_friendly",
+      "page": 5,
+      "detail": "Formulation a bit vague for children; \"des préférés\" doesn’t clearly say what is slipping.\n\nPage 5, narrator: \"voit des préférés glisser\" → change to \"voit des cailloux préférés glisser\".",
+      "group": "natural"
+    }
+  ],
+  "stopped_by": [],
+  "review_passed": false,
+  "extra_rounds": 0
 }

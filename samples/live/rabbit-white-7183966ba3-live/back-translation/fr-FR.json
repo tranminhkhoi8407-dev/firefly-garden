@@ -1,123 +1,14 @@
 {
   "language": "fr-FR",
   "pages": [
-    "Near Leaf Gate, Rabbit Mimi looks at the twinkling Firefly Garden and wonders tonight how to make a little glowing decoration in their garden.",
-    "Turtle Tilo quietly arrives at Leaf Gate; Mimi tells him she wants a small glowing garden star but doesn’t know how to start. Tilo smiles: they will prepare it together.",
-    "They need pretty leaves and smooth pebbles to make their star. Tilo remembers many are on Breezy Hill, so they leave Leaf Gate and climb the gentle hill.",
-    "On Breezy Hill, they collect soft leaves and pebbles. Mimi sees a flat ledge at the top, perfect for their star, but feels nervous about climbing so high.",
-    "Tilo studies the slope and points out every safe support. Mimi breathes calmly: breaking the climb into small parts makes it easier. Tilo says, \"One step at a time!\"",
-    "Together they climb to the ledge. Mimi jumps and arranges the leaves and pebbles into a beautiful star, while Tilo waits beside her with other small pieces. Mimi says, \"Let's try!\"",
-    "Their star is ready. They carry it carefully, follow the sure steps Tilo remembers to descend Breezy Hill, then take the familiar path toward the adorable Lantern Tree.",
-    "Under Lantern Tree, the light softly shines on their leaf and pebble star. Mimi feels proud she tried something new, and Tilo is happy he progressed step by step. Together they enjoy their little garden decoration."
+    "Rabbit Mimi tidies up a small table by the Leaf Gate. She dreams of a shiny garden decoration for the evening, but she doesn’t know where to begin and feels too shy to try.",
+    "Turtle Tilo walks along his usual path to the Leaf Gate. Rabbit Mimi shares her wish and her concern with him. He smiles, offers his help, and together they imagine a hanging decoration to surprise their friends tonight.",
+    "They go to Breezy Hill to find light leaves for the decoration. Turtle Tilo leads Rabbit Mimi along the safe route he has memorized. The wind makes the grasses dance and pretty fallen leaves flutter around their feet.",
+    "On the hill, they collect bright leaves and soft grasses. Then Rabbit Mimi notices very pretty leaves way up high. She stretches up, but they are too far away, and she worries the decoration won’t be special or bright enough without them.",
+    "\"Let’s try!\" Rabbit Mimi says. She takes a deep breath, jumps very high, and grabs the special leaves. They make a small bouquet and hang it on a twig, but the wind keeps blowing it off. She feels hesitant again.",
+    "\"One step at a time!\" Turtle Tilo says. He calmly repeats their actions and spots a sturdy branch nearby. They go there. Rabbit Mimi jumps and ties the decoration so the wind can gently move it without carrying it away.",
+    "They want to see their decoration in the softest light. Turtle Tilo leads Rabbit Mimi back along the same safe path, then to Lantern Tree, where their friends love to read beneath the warm evening lanterns.",
+    "At Lantern Tree, Rabbit Mimi makes one last precise jump and hangs their hill decoration. As it swings and sparkles, she and Turtle Tilo are proud to have dared to try something new."
   ],
-  "differences": [
-    {
-      "code": "addition",
-      "page": 1,
-      "detail": "The French version adds that Mimi is 'wondering how to make a little glowing decoration in their garden tonight' explicitly mentioning 'tonight' and 'in their garden' compared to the original's more general wonder about making a decoration 'right here in our garden tonight'.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 2,
-      "detail": "The French explicitly calls the star a 'small glowing garden star', while the original just says 'tiny glowing decoration'.",
-      "group": "content"
-    },
-    {
-      "code": "change",
-      "page": 2,
-      "detail": "In the French, Tilo 'smiles: they will prepare it together', implying collaboration, while original says 'Turtle Tilo smiles and offers to help plan it together' – slightly different focus on help vs. preparing.",
-      "group": "agent/action"
-    },
-    {
-      "code": "addition",
-      "page": 3,
-      "detail": "The French specifies that they 'leave Leaf Gate and climb the gentle hill', emphasizing the hill is gentle and that they 'walk uphill'. The original mentions 'walk up the gentle hill' as well but the French stresses climbing the 'soft hill'.",
-      "group": "location/movement"
-    },
-    {
-      "code": "addition",
-      "page": 4,
-      "detail": "French mentions Mimi 'spots at the very top a flat ledge, perfect for their star' and 'feels nervous at the thought of climbing so high.' The original says 'spots a flat ledge high above—perfect for their star—but she feels nervous climbing so high.'",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 5,
-      "detail": "French's Tilo 'observes the slope and points out each safe support' while the original says 'studies the slope, naming each safe step.' Small difference focusing on 'support' versus 'step'.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 5,
-      "detail": "French includes Mimi 'breathes slowly: splitting the climb into small parts makes everything easier.' Original says 'breaking the climb into pieces makes everything feel okay.'",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 5,
-      "detail": "French includes a direct Tilo quote 'One step at a time!' exactly matching original.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 6,
-      "detail": "French says Mimi 'jumps and arranges the leaves and pebbles into a beautiful star', original: 'springs, placing leaves and pebbles into a neat star.' The addition of beauty (belle étoile) is a slight positive enhancement.",
-      "group": "content"
-    },
-    {
-      "code": "change",
-      "page": 6,
-      "detail": "French’s Mimi says 'On essaie!' meaning 'Let's try!' which aligns with original 'Let’s give it a try!'.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 6,
-      "detail": "French specifies that Tilo waits beside Mimi with 'other small pieces' while original says 'with more pieces.' Same meaning, slightly different wording.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 7,
-      "detail": "French says they 'follow the sure steps that Turtle Tilo remembers to go down the hill,' emphasizing Tilo’s memory of safe steps more explicitly than original's 'follow Turtle Tilo’s safe steps down Breezy Hill'.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 7,
-      "detail": "French’s location is 'adorable Lantern Tree' and original says 'cozy, glowing Lantern Tree'. Slight variation in adjective; 'adorable' vs. 'cozy, glowing'.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 8,
-      "detail": "French says 'Under Lantern Tree, the light softly shines on their star of leaves and pebbles,' original: 'lantern light makes their leaf-and-pebble star softly glow.' Small difference in phrasing but meaning equivalent.",
-      "group": "content"
-    },
-    {
-      "code": "change",
-      "page": 8,
-      "detail": "French says Rabbit Mimi is 'proud for having tried something new' which matches the original's 'feels proud she tried something new' but flips phrase order slightly.",
-      "group": "content"
-    },
-    {
-      "code": "addition",
-      "page": 8,
-      "detail": "French says Turtle Tilo is 'happy to have progressed step by step' while original says 'glad he kept going step by step.' Same meaning with different verb choice.",
-      "group": "content"
-    },
-    {
-      "code": "harmless wording",
-      "page": 1,
-      "detail": "Overall, most rephrasings are harmless paraphrases with similar meaning and no change in agents, actions or locations.",
-      "group": "style"
-    },
-    {
-      "code": "harmless wording",
-      "page": 7,
-      "detail": "Small shifts in adjectives ('adorable' vs 'cozy, glowing'), expressions of feelings, or phrasing do not change story facts or participant roles.",
-      "group": "style"
-    }
-  ]
+  "differences": []
 }

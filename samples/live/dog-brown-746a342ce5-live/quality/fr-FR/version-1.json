@@ -1,0 +1,167 @@
+{
+  "title": "Chien Bobo et Cane Lulu et les coins à cailloux",
+  "language": "fr-FR",
+  "main_id": "bobo",
+  "supporting_id": "lulu",
+  "species": "dog",
+  "color": "brown",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "À la Porte des Feuilles, Chien Bobo attend avec une petite boîte. Il trie doucement des cailloux brillants par couleur et aimerait les partager mieux avec une amie."
+        }
+      ],
+      "illustration_prompt": "Leaf Gate in a sunny forest path. Dog Bobo, a brown dog with black muzzle shading, white face patch, upright ears and brown eyes, sits on the ground by a small open box, sorting shiny pebbles by color with a happy, calm expression. Wide view, no other characters.",
+      "pose": "sitting, paw gently nudging pebbles",
+      "expression": "calm-focused"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Cane Lulu arrive, sa pochette de feuilles pleine de cailloux spéciaux. Chien Bobo montre sa boîte. Ensemble, ils décident de faire une collection partagée bien rangée."
+        }
+      ],
+      "illustration_prompt": "Leaf Gate with the wooden gate under broad leaves. Dog Bobo holds his box of pebbles. Duck Lulu, with a round beak and small leaf pouch, walks up smiling, opening her pouch to show pebbles. Medium shot, both look eager to share.",
+      "pose": "standing close, facing each other",
+      "expression": "friendly-excited"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "Ils vont chercher un endroit large et ensoleillé où leurs deux collections de cailloux peuvent s’étaler bien proprement pour tout voir clairement.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Le petit chemin est trop étroit. Ils portent la boîte et la pochette sur les pierres lisses jusqu’à la Prairie des Fleurs, espérant trouver un endroit pour étaler chaque caillou."
+        }
+      ],
+      "illustration_prompt": "A sunny Flower Meadow with tiny flowers and smooth stepping stones. Dog Bobo and Duck Lulu walk side by side, carrying the box and leaf pouch, looking ahead toward a wide open spot, curious and hopeful. Medium wide view.",
+      "pose": "walking, props held carefully",
+      "expression": "curious-hopeful"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Sur une pierre plate, Chien Bobo vide sa boîte. Cane Lulu renverse sa pochette. Le tas mélangé est joli mais en désordre, et ils craignent de perdre leurs cailloux préférés."
+        }
+      ],
+      "illustration_prompt": "In Flower Meadow, on flat stones among tiny flowers, Dog Bobo empties his box and Duck Lulu pours pebbles from her leaf pouch into one colorful pile. Both lean close, looking worried that favorites might get lost. Medium close view.",
+      "pose": "leaning over messy pebble pile",
+      "expression": "worried-thoughtful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [
+        "bobo"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Des cailloux roulent vers une fente entre les pierres et touchent une feuille qui tremble. Chien Bobo écoute les petits « clink clink », voit des cailloux préférés glisser et bloque la fente avec sa patte."
+        },
+        {
+          "id": "p5s2",
+          "speaker": "bobo",
+          "text": "Je suis là pour aider !"
+        }
+      ],
+      "illustration_prompt": "Close view on stepping stones in Flower Meadow. Pebbles roll toward a narrow crack. A tiny leaf trapped in the crack shakes and clinks softly against pebbles. Dog Bobo crouches, ears tilted, listening and reaching to stop a favorite pebble.",
+      "pose": "crouching, paw reaching toward crack",
+      "expression": "alert-concerned"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "flower_meadow",
+      "move_reason": "",
+      "skill_used_by": [
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Cane Lulu ramasse des feuilles tombées et les assemble en petites cuillères et plateaux. Elle les fait glisser le long des fentes pour garder les cailloux en sécurité et les ranger en groupes partagés."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "lulu",
+          "text": "Essayons autrement !"
+        }
+      ],
+      "illustration_prompt": "Flower Meadow stepping stone with pebbles safely stopped. Duck Lulu smiles, joining fallen leaves into small scoops and tray shapes, sliding them beside cracks. Dog Bobo watches, relieved, helping hold pebbles while they sort shared groups.",
+      "pose": "Lulu crouching, shaping leaf trays; Bobo steadying pebbles",
+      "expression": "creative-relieved"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "Ils portent leurs cailloux bien rangés vers l’Arbre aux Lanternes pour trouver une étagère de coin lecture tranquille où leur collection partagée peut rester et où ils peuvent revenir ensemble.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Avec les cailloux à l’abri dans les plateaux de feuilles, Chien Bobo et Cane Lulu les portent avec soin vers l’Arbre aux Lanternes, cherchant une étagère de coin lecture pour leur collection partagée."
+        }
+      ],
+      "illustration_prompt": "Path from Flower Meadow to Lantern Tree at warm afternoon. Dog Bobo carries leaf trays filled with organized pebbles. Duck Lulu walks beside him, also holding a tray. The old Lantern Tree with glowing lanterns and a nook shelf waits ahead. Medium wide.",
+      "pose": "walking carefully, balancing trays",
+      "expression": "peaceful-happy"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "bobo",
+        "lulu"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Sous les lanternes chaudes, ils posent chaque plateau de feuilles sur une étagère basse. Chien Bobo et Cane Lulu admirent leurs cailloux bien rangés et sont heureux d’avoir été gentils ensemble."
+        }
+      ],
+      "illustration_prompt": "Inside Lantern Tree’s warm reading nook, soft lantern light glows. A low shelf holds leaf trays of neatly sorted pebbles. Dog Bobo and Duck Lulu stand side by side, admiring the collection, looking proud and happy together. Medium close, peaceful scene.",
+      "pose": "standing together facing shelf",
+      "expression": "content-proud"
+    }
+  ]
+}

@@ -11,41 +11,41 @@
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 1462,
+    "prompt_tokens": 1698,
     "completion_tokens": 0,
-    "total_tokens": 2567,
-    "input_tokens": 1462,
+    "total_tokens": 2803,
+    "input_tokens": 1698,
     "output_tokens": 1105,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 697,
+      "text_tokens": 933,
       "audio_tokens": 0,
       "image_tokens": 765
     }
   },
-  "generation_key": "e49d673ad623811d5cc8bd0b8ce105cd6eda1d0394b64e0d173f2e3f4288ffa6",
-  "sha256": "4790b83fca33b70157cfb98ee04f31b162bd6a6167a825980f52c0555300e878",
+  "generation_key": "2c2949605895c446ed73954d710050e4d85d8039bf3251c60fd1942955ee8aa4",
+  "sha256": "467eb2ae63b5246be0e00314a56f2184fd0b33349477a2280139b572914c3ac0",
   "repair_round": 0,
   "contexts": [
     {
       "page": 1,
-      "pose": "sitting alert",
-      "expression": "curious"
+      "pose": "Nori seated, Mimi mid-hop",
+      "expression": "relaxed, thoughtful"
     },
     {
       "page": 3,
-      "pose": "walking",
-      "expression": "focused"
+      "pose": "Both walking forward",
+      "expression": "curious, determined"
     },
     {
       "page": 5,
-      "pose": "lying down",
-      "expression": "determined"
+      "pose": "Nori pointing up, Mimi preparing to jump",
+      "expression": "encouraging, nervous"
     },
     {
       "page": 8,
-      "pose": "cuddling",
-      "expression": "content"
+      "pose": "Both sitting close, looking at book",
+      "expression": "cozy, joyful"
     }
   ],
   "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."

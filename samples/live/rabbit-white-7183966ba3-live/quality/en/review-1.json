@@ -5,25 +5,37 @@
   "semantic_review": {
     "passed": true,
     "issues": [],
-    "notes": "Characters, skills, movements, and physical details are coherent and age-appropriate. No substantive rule violations found.",
+    "notes": "Characters stay consistent (only Rabbit Mimi and Turtle Tilo). Each move to a new area has a clear, stated purpose in the prose, and props/positions remain coherent. Each skill is shown with a concrete action and a useful effect on the shared problem of creating and placing the decoration.\n\nSkill effects:\n- Mimi’s jumping directly enables reaching special leaves and later placing the decoration securely and beautifully.\n- Tilo’s stepwise route memory and calm guidance keep their path safe and help them move the decoration to the right places (hill, then Lantern Tree) and back along the same safe route.\n\nNo substantive rule violations found.",
     "skill_evidence": [
       {
-        "character_id": "tilo",
+        "character_id": "mimi",
         "page": 5,
-        "segment_id": "p5s1",
-        "effect": "By studying the slope and naming each safe step, he creates a step‑by‑step route that helps Mimi feel calm enough to climb toward the ledge and continue making the star."
+        "segment_id": "p5s2",
+        "effect": "Her jump lets her reach the special high leaves they need so the decoration can feel \"special or glowy,\" moving them closer to solving the problem of making a twinkly decoration."
+      },
+      {
+        "character_id": "mimi",
+        "page": 6,
+        "segment_id": "p6s2",
+        "effect": "She jumps to tie the decoration onto the strong branch so the wind can flutter it safely instead of puffing it off, directly solving the problem of the decoration being blown away."
+      },
+      {
+        "character_id": "mimi",
+        "page": 8,
+        "segment_id": "p8s1",
+        "effect": "Her careful jump lets her hang the finished decoration at Lantern Tree, completing their goal of creating and displaying the twinkly decoration in the soft evening light."
+      },
+      {
+        "character_id": "tilo",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "He guides Rabbit Mimi along his safe remembered route up to Breezy Hill so they can collect the fluttery leaves needed for their decoration without getting into trouble on the way."
       },
       {
         "character_id": "tilo",
         "page": 7,
         "segment_id": "p7s1",
-        "effect": "By leading them down Breezy Hill along his remembered safe steps, he ensures they can carry the finished star safely to Lantern Tree."
-      },
-      {
-        "character_id": "mimi",
-        "page": 6,
-        "segment_id": "p6s1",
-        "effect": "By springing up to the high ledge, she can reach the flat rock and arrange the leaves and pebbles into a neat star, completing the decoration she wanted to make."
+        "effect": "He leads Mimi back along the same safe path and on to Lantern Tree, ensuring they can bring the finished decoration to the place where friends read under lanterns and see it glowing, completing their plan."
       }
     ],
     "move_evidence": [
@@ -45,25 +57,39 @@
   "prose_citations": {
     "skills": [
       {
-        "character_id": "tilo",
+        "character_id": "mimi",
         "page": 5,
-        "segment_id": "p5s1",
-        "effect": "By studying the slope and naming each safe step, he creates a step‑by‑step route that helps Mimi feel calm enough to climb toward the ledge and continue making the star.",
-        "source_text": "Turtle Tilo studies the slope, naming each safe step. Rabbit Mimi breathes slowly; breaking the climb into pieces makes everything feel okay."
+        "segment_id": "p5s2",
+        "effect": "Her jump lets her reach the special high leaves they need so the decoration can feel \"special or glowy,\" moving them closer to solving the problem of making a twinkly decoration.",
+        "source_text": "Rabbit Mimi takes a deep breath, jumps high, and grabs the special leaves. They tie a bundle and hang it on a twig, but the wind keeps puffing it off. She feels unsure again."
+      },
+      {
+        "character_id": "mimi",
+        "page": 6,
+        "segment_id": "p6s2",
+        "effect": "She jumps to tie the decoration onto the strong branch so the wind can flutter it safely instead of puffing it off, directly solving the problem of the decoration being blown away.",
+        "source_text": "Turtle Tilo calmly follows their steps and spots a sturdy branch nearby. They walk there. Rabbit Mimi jumps, tying the decoration so the wind can flutter it safely."
+      },
+      {
+        "character_id": "mimi",
+        "page": 8,
+        "segment_id": "p8s1",
+        "effect": "Her careful jump lets her hang the finished decoration at Lantern Tree, completing their goal of creating and displaying the twinkly decoration in the soft evening light.",
+        "source_text": "At Lantern Tree, Rabbit Mimi makes one last careful jump, hanging their hill-made decoration. As it sways and glows, she and Turtle Tilo feel proud for trying something new."
+      },
+      {
+        "character_id": "tilo",
+        "page": 3,
+        "segment_id": "p3s1",
+        "effect": "He guides Rabbit Mimi along his safe remembered route up to Breezy Hill so they can collect the fluttery leaves needed for their decoration without getting into trouble on the way.",
+        "source_text": "They go to Breezy Hill to find fluttery leaves for the decoration. Turtle Tilo guides Rabbit Mimi along his safe remembered route. Gentle wind swishes the grasses, and pretty fallen leaves dance around their feet."
       },
       {
         "character_id": "tilo",
         "page": 7,
         "segment_id": "p7s1",
-        "effect": "By leading them down Breezy Hill along his remembered safe steps, he ensures they can carry the finished star safely to Lantern Tree.",
-        "source_text": "Their star is ready. They carry it carefully, follow Turtle Tilo’s safe steps down Breezy Hill, and head along the familiar path toward cozy, glowing Lantern Tree."
-      },
-      {
-        "character_id": "mimi",
-        "page": 6,
-        "segment_id": "p6s1",
-        "effect": "By springing up to the high ledge, she can reach the flat rock and arrange the leaves and pebbles into a neat star, completing the decoration she wanted to make.",
-        "source_text": "Together they climb to the ledge. Rabbit Mimi springs, placing leaves and pebbles into a neat star while Turtle Tilo waits beside her with more pieces."
+        "effect": "He leads Mimi back along the same safe path and on to Lantern Tree, ensuring they can bring the finished decoration to the place where friends read under lanterns and see it glowing, completing their plan.",
+        "source_text": "They want to see their decoration in the softest light. Turtle Tilo leads Rabbit Mimi back along the same safe path and on to Lantern Tree, where friends love to read under warm evening lanterns."
       }
     ],
     "moves": [
@@ -72,14 +98,14 @@
         "source_page": 3,
         "segment_id": "p3s1",
         "reason_is_explicit": true,
-        "source_text": "To make their star, they need pretty leaves and smooth pebbles. Turtle Tilo remembers Breezy Hill has many. Together they leave Leaf Gate and walk up the gentle hill as the wind tosses bright fallen leaves around them."
+        "source_text": "They go to Breezy Hill to find fluttery leaves for the decoration. Turtle Tilo guides Rabbit Mimi along his safe remembered route. Gentle wind swishes the grasses, and pretty fallen leaves dance around their feet."
       },
       {
         "page": 7,
         "source_page": 7,
         "segment_id": "p7s1",
         "reason_is_explicit": true,
-        "source_text": "Their star is ready. They carry it carefully, follow Turtle Tilo’s safe steps down Breezy Hill, and head along the familiar path toward cozy, glowing Lantern Tree."
+        "source_text": "They want to see their decoration in the softest light. Turtle Tilo leads Rabbit Mimi back along the same safe path and on to Lantern Tree, where friends love to read under warm evening lanterns."
       }
     ]
   }

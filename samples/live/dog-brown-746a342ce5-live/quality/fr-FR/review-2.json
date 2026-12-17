@@ -1,0 +1,24 @@
+{
+  "round": 2,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "meaning_friend_gender",
+        "page": 1,
+        "detail": "The source just says \"a friend\" without specifying gender, but the translation makes it \"une amie\", which changes the meaning to a female friend.\nSource: \"wishes he could share them better with a friend.\"\nTranslation: \"et aimerait mieux les partager avec une amie.\"\nSmallest fix: \"et aimerait mieux les partager avec un ami.\"",
+        "group": "faithful"
+      },
+      {
+        "code": "meaning_missing_wide_sunny",
+        "page": 3,
+        "detail": "The source says they hope to find a \"wide sunny place\"; the translation only mentions \"un endroit\" and omits the wide, sunny aspect, which is part of the scene and their goal.\nSource: \"hoping to find a wide sunny place to spread out every pebble.\"\nTranslation: \"espérant trouver un endroit pour étaler chaque caillou.\"\nSmallest fix: \"espérant trouver un endroit large et ensoleillé pour étaler chaque caillou.\"",
+        "group": "faithful"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

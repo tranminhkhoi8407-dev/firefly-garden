@@ -4,69 +4,27 @@
   "deterministic_issues": [
     {
       "code": "word_limit",
-      "page": 3,
-      "detail": "43 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 4,
-      "detail": "43 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 5,
-      "detail": "44 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
       "page": 6,
-      "detail": "47 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 7,
-      "detail": "43 words; maximum 40",
-      "group": "requirements"
-    },
-    {
-      "code": "word_limit",
-      "page": 8,
-      "detail": "43 words; maximum 40",
+      "detail": "41 words; maximum 40",
       "group": "requirements"
     }
   ],
   "semantic_review": {
     "passed": true,
     "issues": [],
-    "notes": "All required rules are satisfied: only the two allowed characters appear, each area change has an explicit purpose stated in prose, skills are used with clear observable effects that solve the problem, and the story is coherent and age‑appropriate.",
+    "notes": "All rules are satisfied: only the two allowed characters appear; area changes have clear, explicit reasons tied to finding the badge and going to story time; skills are shown through concrete actions with clear effects on solving the missing badge problem; and the prose is coherent and age-appropriate.",
     "skill_evidence": [
-      {
-        "character_id": "nori",
-        "page": 3,
-        "segment_id": "p3s1",
-        "effect": "By carefully scanning the bridge and ground, Cat Nori spots wet pawprints and a faint sparkle, then peers through the gap to identify the missing badge under the bridge and plans how Mimi can safely retrieve it. This observation and planning directly lead to finding and recovering the badge."
-      },
       {
         "character_id": "nori",
         "page": 4,
         "segment_id": "p4s1",
-        "effect": "Cat Nori’s close observation reveals tiny wet pawprints and a faint sparkle, guiding attention to the gap and the hidden badge beneath the bridge, which sets up the retrieval plan."
-      },
-      {
-        "character_id": "nori",
-        "page": 5,
-        "segment_id": "p5s1",
-        "effect": "Cat Nori peers through the gap, confirms the badge is under the bridge and cannot be reached by her paws, and proposes a specific plan for Mimi to jump to the railing and use something long to hook it, which enables the actual recovery."
+        "effect": "By carefully studying the bridge, she notices tiny leaf-shaped prints that act as a concrete clue, leading them to follow the trail and discover where the badge is stuck."
       },
       {
         "character_id": "mimi",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "Rabbit Mimi uses her jumping skill to reach and balance on the railing, then bravely lowers a twig through the gap, hooks the leaf‑star badge, and lifts it back to safety, directly solving the problem of the missing badge."
+        "effect": "By bravely jumping up toward the high crack in the rail, she is able to reach and grab the missing leaf-star badge, directly solving the problem of the lost object."
       }
     ],
     "move_evidence": [
@@ -89,31 +47,17 @@
     "skills": [
       {
         "character_id": "nori",
-        "page": 3,
-        "segment_id": "p3s1",
-        "effect": "By carefully scanning the bridge and ground, Cat Nori spots wet pawprints and a faint sparkle, then peers through the gap to identify the missing badge under the bridge and plans how Mimi can safely retrieve it. This observation and planning directly lead to finding and recovering the badge.",
-        "source_text": "Rabbit Mimi squinted. \"I remember my badge when I was jumping at Brook Bridge.\" Cat Nori nodded. \"Then we should look there.\" They walked to the bridge to search that spot, and Cat Nori began scanning the boards and ground for any clue."
-      },
-      {
-        "character_id": "nori",
         "page": 4,
         "segment_id": "p4s1",
-        "effect": "Cat Nori’s close observation reveals tiny wet pawprints and a faint sparkle, guiding attention to the gap and the hidden badge beneath the bridge, which sets up the retrieval plan.",
-        "source_text": "Cat Nori crouched. \"Look, Rabbit Mimi. Tiny wet pawprints lead here.\" Between two planks, something faintly sparkled above the brook. Rabbit Mimi’s tummy fluttered with worry, but she took a deep breath, feeling ready to help however she could."
-      },
-      {
-        "character_id": "nori",
-        "page": 5,
-        "segment_id": "p5s1",
-        "effect": "Cat Nori peers through the gap, confirms the badge is under the bridge and cannot be reached by her paws, and proposes a specific plan for Mimi to jump to the railing and use something long to hook it, which enables the actual recovery.",
-        "source_text": "Cat Nori lay flat, peering through the gap. \"Rabbit Mimi, your badge is under the bridge, but my paws can’t reach.\" She pointed to the low railing. \"If you jump there, you can see better and maybe hook it up safely with something long.\""
+        "effect": "By carefully studying the bridge, she notices tiny leaf-shaped prints that act as a concrete clue, leading them to follow the trail and discover where the badge is stuck.",
+        "source_text": "On Brook Bridge, Cat Nori studies every plank, post, and tuft of grass. She spots a trail of tiny leaf-shaped prints leading off the bridge. The prints might be a clue to the missing badge."
       },
       {
         "character_id": "mimi",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "Rabbit Mimi uses her jumping skill to reach and balance on the railing, then bravely lowers a twig through the gap, hooks the leaf‑star badge, and lifts it back to safety, directly solving the problem of the missing badge.",
-        "source_text": "Rabbit Mimi jumped up to the railing and balanced carefully. Cat Nori guided her. \"Little bit left… now down.\" Rabbit Mimi lowered a twig through the gap, hooked the leaf-star badge, and lifted it slowly toward them, paws shaking but still brave."
+        "effect": "By bravely jumping up toward the high crack in the rail, she is able to reach and grab the missing leaf-star badge, directly solving the problem of the lost object.",
+        "source_text": "Rabbit Mimi bends her knees and jumps high toward the crack. Cat Nori guides her to the right spot. Rabbit Mimi grabs the badge safely. It is the same leaf-star that fell from her folded ear."
       }
     ],
     "moves": [
@@ -122,14 +66,14 @@
         "source_page": 3,
         "segment_id": "p3s1",
         "reason_is_explicit": true,
-        "source_text": "Rabbit Mimi squinted. \"I remember my badge when I was jumping at Brook Bridge.\" Cat Nori nodded. \"Then we should look there.\" They walked to the bridge to search that spot, and Cat Nori began scanning the boards and ground for any clue."
+        "source_text": "Rabbit Mimi remembers stopping at Brook Bridge to watch the water. She thinks the badge may have fallen there. Cat Nori agrees, and they walk there to search and bring the badge safely home."
       },
       {
         "page": 7,
         "source_page": 7,
         "segment_id": "p7s1",
         "reason_is_explicit": true,
-        "source_text": "Rabbit Mimi clipped the badge back on her chest. Together they left Brook Bridge and walked to Lantern Tree to rest. \"Let’s draw the clues we followed,\" Cat Nori said. Rabbit Mimi nodded, hugging a tiny notebook as the lanterns glowed softly ahead."
+        "source_text": "With the badge found, Rabbit Mimi holds it carefully. Cat Nori smiles. They choose the gentle path to Lantern Tree, ready for cozy story time and happy to celebrate their careful teamwork."
       }
     ]
   }

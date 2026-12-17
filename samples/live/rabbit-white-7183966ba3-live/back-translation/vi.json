@@ -1,165 +1,63 @@
 {
   "language": "vi",
   "pages": [
-    "Near Leaf Gate, white Rabbit Mimi stands watching the twinkling Firefly Garden. She thinks about making a small glowing star right here in her garden tonight.",
-    "Rounded Turtle Tilo slowly arrives at Leaf Gate. Mimi tells him she wants a little glowing star in the garden but doesn't know how to start. Tilo smiles and suggests they plan it together.",
-    "To create the star, they need beautiful leaves and smooth pebbles. Tilo remembers Breezy Hill has many. Both leave Leaf Gate and walk up the gentle grassy hill as the evening breeze blows yellow leaves around.",
-    "On Breezy Hill, they pick soft leaves and small pebbles. Mimi spots a flat rock ledge high above, perfect for the star, but feels worried about climbing so high. Tilo notices her concern.",
-    "Tilo studies the hillside carefully, pointing out each safe step in turn. Mimi breathes slowly; breaking the climb into segments makes her feel reassured. Tilo encourages, 'Step by step, I arrive!'",
-    "Together they climb to the rock ledge. Mimi jumps strongly, arranging leaves and pebbles neatly into a star while Tilo stands nearby, handing her more materials. Mimi says, 'I will try!'",
-    "The star complete, they gently carry it down Breezy Hill following Tilo’s remembered safe steps, then walk along the familiar path toward the warm glowing Lantern Tree.",
-    "Under the Lantern Tree, the lantern light makes their leaf-and-pebble star glow softly. Mimi feels very proud for daring to try something new. Tilo is happy he managed by taking one step at a time. They admire their small garden decoration together."
+    "Rabbit Mimi, a white rabbit, tidies a small table by Leaf Gate. She dreams of a sparkling decoration for the garden in the evening, but she doesn't know how to start and feels shy about trying.",
+    "Turtle Tilo walks his familiar path to Leaf Gate. Rabbit Mimi shares her wish and worry. Turtle Tilo smiles and wants to help. Together, they plan a small hanging decoration to surprise their friends tonight.",
+    "They go to Breezy Hill to find fluttery leaves for their decoration. Turtle Tilo leads Rabbit Mimi along his safe, remembered path. The breeze rustles grasses, and pretty fallen leaves dance around their feet.",
+    "On the hill, they gather bright leaves and soft grass. Mimi spots especially beautiful leaves up high. She reaches, but they are too far. She worries their decoration won't be pretty or sparkling without them.",
+    "\"Let’s give it a try!\" Mimi says. She takes a deep breath, jumps high, and grabs the special leaves. They tie a bundle and hang it on a twig, but wind blows it off. Mimi feels unsure again.",
+    "Turtle Tilo says, \"One step at a time!\" He calmly recalls each step and spots a sturdy branch nearby. They move there. Mimi jumps to tie the decoration securely so wind can flutter it safely.",
+    "They want to see their decoration in the softest light. Turtle Tilo leads Mimi back on the safe path to Lantern Tree, where friends love reading under warm lanterns at night.",
+    "At Lantern Tree, Mimi makes one last careful jump, hanging their hill-made decoration on a lantern hook. As it sways and sparkles, Mimi and Turtle Tilo feel very proud for daring to try something new."
   ],
   "differences": [
     {
-      "code": "addition",
+      "code": "page1",
       "page": 1,
-      "detail": "The Vietnamese text specifically mentions the star will glow 'right in the garden of the house' while the original just says 'right here in our garden' without specifying 'of the house'. This is a mild addition specifying location more precisely.",
-      "group": "location"
+      "detail": "The back translation uses 'tidies a tiny table' and 'dreams of a twinkly garden decoration for evening glow' whereas the original says 'tidies a tiny table by Leaf Gate' and 'twinkly garden decoration for evening glow'. Both capture the meaning well. The target adds that Mimi feels shy about trying, which matches the original's 'feels shy about trying'. No change in agent, action or location; wording differences are minor and harmless.",
+      "group": "Wording"
     },
     {
-      "code": "harmless wording",
-      "page": 1,
-      "detail": "The Vietnamese translation uses 'tiny glowing star' where the original says 'tiny glowing decoration'; wording is slightly different but meaning similar.",
-      "group": "wording"
-    },
-    {
-      "code": "harmless wording",
-      "page": 1,
-      "detail": "The Vietnamese text presents Mimi wondering 'What if I make a small glowing star here tonight?' which is similar to original's wondering how to make it, but phrased as a question of possibility rather than how-to.",
-      "group": "wording"
-    },
-    {
-      "code": "addition",
+      "code": "page2",
       "page": 2,
-      "detail": "The Vietnamese version mentions 'Rounded Turtle Tilo chubby and slow' emphasizing his shape and slow movement, original says 'Rounded Turtle Tilo slowly arrives' without emphasis on shape or chubbiness.",
-      "group": "description"
+      "detail": "Back translation conveys Mimi telling Tilo her wish and worry, Tilo smiling and wanting to help, with them planning a small hanging decoration to surprise friends that evening. Original says Mimi tells Tilo her wish and worry, Tilo smiles and offers help, and they plan a small hanging decoration to surprise friends this evening. The back translation simplifies 'offers help' to 'wants to help' but meaning is preserved. No major changes; wording difference is minor.",
+      "group": "Wording"
     },
     {
-      "code": "harmless wording",
-      "page": 2,
-      "detail": "The original phrase 'but does not know how to start' is rendered as 'but she doesn’t know how to begin' with same meaning.",
-      "group": "wording"
-    },
-    {
-      "code": "addition",
-      "page": 2,
-      "detail": "Vietnamese version says Tilo smiles and invites both of them to plan together (emphasizing both friends), original says Tilo offers to help plan it together, less explicit about 'both'.",
-      "group": "agent/action"
-    },
-    {
-      "code": "harmless wording",
+      "code": "page3",
       "page": 3,
-      "detail": "Vietnamese says 'special leaves and smooth pebbles', original says 'pretty leaves and smooth pebbles'; 'special' vs. 'pretty' are harmless wording differences.",
-      "group": "wording"
+      "detail": "Back translation states they go to Breezy Hill to find fluttery leaves, Tilo leads Mimi safely along his remembered path, with wind moving grass and leaves dancing around their feet. The original similarly describes going to Breezy Hill, Tilo guiding Mimi along his remembered safe path, wind swishing grasses and leaves dancing around their feet. No meaningful additions or omissions; wording differences are harmless.",
+      "group": "Wording"
     },
     {
-      "code": "addition",
-      "page": 3,
-      "detail": "Vietnamese emphasizes the wind blowing 'yellow leaves flying around', original says 'bright fallen leaves' blown by wind; 'yellow leaves' is more specific color than 'bright'.",
-      "group": "detail"
-    },
-    {
-      "code": "omission",
-      "page": 3,
-      "detail": "In Vietnamese, the wind is called 'gió chiều' (evening wind), original just 'wind' or breeze; minor omission of time detail in English original?",
-      "group": "detail"
-    },
-    {
-      "code": "addition",
+      "code": "page4",
       "page": 4,
-      "detail": "Vietnamese says Mimi sees a 'flat rock ledge high above, very suitable for the star', original says only 'flat ledge high above - perfect for their star.' The Vietnamese includes Mimi's feeling of worry immediately, which is less explicit in English at this point.",
-      "group": "detail/emotion"
+      "detail": "Back translation: on the hill, they pick bright leaves and soft grasses; Mimi spots especially beautiful high leaves, reaches but they are too far; she worries the decoration won't be pretty or twinkly without them. Original: they gather bright leaves and soft grasses; Mimi sees extra lovely high leaves, stretches but they are too far; she worries the decoration won't feel special or glowy without them. The back translation replaces 'special or glowy' with 'pretty or twinkly'. Meaning is consistent; no change in agent or action. No harmful differences.",
+      "group": "Wording"
     },
     {
-      "code": "change agent/action",
-      "page": 4,
-      "detail": "Vietnamese says Mimi 'feels a bit worried because she has to climb so high' explicitly, original says 'she feels nervous climbing so high', both comparable but the shift from worry to nervousness is slight nuance.",
-      "group": "emotion"
-    },
-    {
-      "code": "addition",
-      "page": 4,
-      "detail": "Vietnamese adds Tilo notices Mimi's worry, original does not state him noticing emotion explicitly here.",
-      "group": "agent/emotion"
-    },
-    {
-      "code": "addition",
+      "code": "page5",
       "page": 5,
-      "detail": "Vietnamese says Tilo 'looks carefully at the hillside and points out each safe step in sequence', original says 'studies the slope, naming each safe step'. Vietnamese adds notion of sequential detailed pointing, original more general naming steps.",
-      "group": "action/detail"
+      "detail": "Back translation quotes Mimi saying 'Let’s give it a try!' (translated as 'Mình thử nhé!'), followed by Mimi taking a deep breath, jumping high, grabbing the special leaves, tying a bundle and hanging it on a twig, but wind blows it off and she feels uncertain again. Original uses 'Let’s give it a try!' as Mimi's line, then Mimi taking a deep breath, jumping to grab leaves, tying a bundle, hanging it on a twig, wind blowing it off, and Mimi feeling unsure. The back translation maintains meaning exactly; no meaningful change.",
+      "group": "Wording"
     },
     {
-      "code": "addition",
-      "page": 5,
-      "detail": "Vietnamese says Mimi breathes slowly and dividing the climb into segments makes her feel safer; original says breaking climb into pieces makes it feel okay - similar but Vietnamese more explicit about breathing and reassurance.",
-      "group": "emotion/action"
-    },
-    {
-      "code": "harmless wording",
-      "page": 5,
-      "detail": "Tilo's encouragement is 'One step at a time!' (original) vs. 'Step by step, I arrive!' (Vietnamese), both conveying gradual progress but slightly different phrases.",
-      "group": "wording"
-    },
-    {
-      "code": "addition",
+      "code": "page6",
       "page": 6,
-      "detail": "Vietnamese says 'both climb to the rock ledge together', original says 'together they climb to the ledge' - equivalent but slightly different word order.",
-      "group": "wording"
+      "detail": "Back translation: Tilo says 'One step at a time!' Then he calmly recalls the steps, spots a sturdy nearby branch, they go there, Mimi jumps and ties the decoration so wind can flutter it safely. Original: Tilo says 'One step at a time!'; calmly follows steps, spots sturdy branch, walk there, Mimi jumps tying decoration so wind can flutter safely. Back translation slightly alters 'follows steps' to 'recalls steps,' but content is equivalent. No changes in agent or action.",
+      "group": "Wording"
     },
     {
-      "code": "change agent/action",
-      "page": 6,
-      "detail": "Vietnamese emphasizes Mimi jumps strongly to the ledge, sets the star neatly; original says Mimi springs, placing leaves and pebbles into neat star. Both similar, but jump described as 'strong' only in Vietnamese.",
-      "group": "action/detail"
-    },
-    {
-      "code": "addition",
-      "page": 6,
-      "detail": "Vietnamese says Tilo stands nearby, handing leaves and pebbles to Mimi; original says Tilo waits beside her with more pieces. Vietnamese specifies handing over, original less explicit about action.",
-      "group": "agent/action"
-    },
-    {
-      "code": "harmless wording",
-      "page": 6,
-      "detail": "Mimi's speech changed from 'Let’s give it a try!' to 'I will try!'",
-      "group": "wording"
-    },
-    {
-      "code": "addition",
+      "code": "page7",
       "page": 7,
-      "detail": "Vietnamese says they carry the star gently and carefully down the hill following the safe steps Tilo remembered; original says they carry it carefully and follow Tilo’s safe steps down the hill - similar, Vietnamese emphasizes gentleness.",
-      "group": "action/detail"
+      "detail": "Back translation says they want to see the decoration in the softest light; Tilo leads Mimi back along the safe path to Lantern Tree, where friends love to read under warm lanterns. Original states same intention: wanting to see decoration in softest light, Tilo leading Mimi back along safe path to Lantern Tree where friends love reading under warm lanterns. No additions or omissions; wording differences minimal.",
+      "group": "Wording"
     },
     {
-      "code": "addition",
-      "page": 7,
-      "detail": "Vietnamese says 'walk on familiar path towards warm glowing Lantern Tree'; original says 'head along the familiar path toward cozy glowing Lantern Tree' - very similar but Vietnamese separates walking and path more explicitly.",
-      "group": "wording/detail"
-    },
-    {
-      "code": "addition",
+      "code": "page8",
       "page": 8,
-      "detail": "Vietnamese says under the Lantern Tree, the leaf and pebble star glows softly in lantern light; original says lantern light makes star softly glow - comparable.",
-      "group": "detail"
-    },
-    {
-      "code": "addition",
-      "page": 8,
-      "detail": "Vietnamese says Mimi feels very proud she dared to try something new; original says Mimi feels proud she tried something new. Vietnamese emphasizes courage more explicitly.",
-      "group": "emotion/detail"
-    },
-    {
-      "code": "addition",
-      "page": 8,
-      "detail": "Vietnamese says Tilo is happy because he managed step by step; original says Tilo feels glad he kept going step by step. Slight difference in phrasing, meaning preserved.",
-      "group": "emotion/wording"
-    },
-    {
-      "code": "omission",
-      "page": 8,
-      "detail": "Vietnamese omits the final phrase from original about enjoying small garden decoration together, replacing it with 'they admire their little garden decoration' which is equivalent meaning but slightly less explicit enjoyment mentioned.",
-      "group": "wording"
+      "detail": "Back translation: at Lantern Tree, Mimi makes one last careful jump, hangs the hill-made decoration on a hook; as it sways and sparkles, Mimi and Tilo feel very proud for daring to try something new. Original: Mimi makes a careful jump, hangs decoration; as it sways and glows, they feel proud for trying something new. Back translation adds 'very proud' and emphasizes 'daring to try new' which aligns with original meaning. No harmful alterations.",
+      "group": "Wording"
     }
   ]
 }

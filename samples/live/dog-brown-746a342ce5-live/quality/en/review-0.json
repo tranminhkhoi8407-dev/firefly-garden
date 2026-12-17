@@ -5,31 +5,19 @@
   "semantic_review": {
     "passed": true,
     "issues": [],
-    "notes": "",
+    "notes": "All rules are satisfied: two consistent characters, clear reasons for both area changes, plausible cause-and-effect for skills, and coherent, child-appropriate prose.",
     "skill_evidence": [
       {
         "character_id": "bobo",
         "page": 5,
-        "segment_id": "p5s2",
-        "effect": "He uses crinkling sounds from scattered papers to locate and recover lost firefly drawings in the grass and bushes, directly solving the problem of the scattered collection."
-      },
-      {
-        "character_id": "bobo",
-        "page": 6,
-        "segment_id": "p6s1",
-        "effect": "He continues listening for any remaining rustles to ensure no drawings are still lost, helping complete the tidy sharing circle of drawings."
-      },
-      {
-        "character_id": "lulu",
-        "page": 5,
-        "segment_id": "p5s2",
-        "effect": "She creatively joins big and small fallen leaves into gentle scoop tools and tests them by sliding papers together without bending corners, providing a safer way to gather and organize the scattered drawings."
+        "segment_id": "p5s1",
+        "effect": "By listening to the clinking pebbles near the crack, he locates the slipping favorites and blocks the crack with his paw so they don’t get lost, helping solve the problem of keeping their special pebbles safe."
       },
       {
         "character_id": "lulu",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "She adjusts and uses different-sized leaf tools to sort the recovered drawings into neat bundles, forming the tidy sharing circles that let them enjoy the collection together."
+        "effect": "She joins fallen leaves into scoops and trays and slides them along the cracks so the pebbles stay safe and can be neatly sorted into shared groups, completing the solution to organizing the collection."
       }
     ],
     "move_evidence": [
@@ -53,30 +41,16 @@
       {
         "character_id": "bobo",
         "page": 5,
-        "segment_id": "p5s2",
-        "effect": "He uses crinkling sounds from scattered papers to locate and recover lost firefly drawings in the grass and bushes, directly solving the problem of the scattered collection.",
-        "source_text": "Brown Dog Bobo follows crinkling sounds and finds lost drawings in grass and bushes. Duck Lulu joins big and small leaves into gentle scoops, then tests them, sliding papers together without bending corners."
-      },
-      {
-        "character_id": "bobo",
-        "page": 6,
-        "segment_id": "p6s1",
-        "effect": "He continues listening for any remaining rustles to ensure no drawings are still lost, helping complete the tidy sharing circle of drawings.",
-        "source_text": "They fix the leaf tools, using wide leaves for big pictures and tiny ones for small sets. Brown Dog Bobo listens for any last rustles. Soon every firefly drawing rests in a tidy sharing circle on the stones."
-      },
-      {
-        "character_id": "lulu",
-        "page": 5,
-        "segment_id": "p5s2",
-        "effect": "She creatively joins big and small fallen leaves into gentle scoop tools and tests them by sliding papers together without bending corners, providing a safer way to gather and organize the scattered drawings.",
-        "source_text": "Brown Dog Bobo follows crinkling sounds and finds lost drawings in grass and bushes. Duck Lulu joins big and small leaves into gentle scoops, then tests them, sliding papers together without bending corners."
+        "segment_id": "p5s1",
+        "effect": "By listening to the clinking pebbles near the crack, he locates the slipping favorites and blocks the crack with his paw so they don’t get lost, helping solve the problem of keeping their special pebbles safe.",
+        "source_text": "Some pebbles roll toward a crack between stones and tap a shaking leaf. Dog Bobo listens to the little clinks, spots favorites slipping down, and carefully blocks the crack with his paw."
       },
       {
         "character_id": "lulu",
         "page": 6,
         "segment_id": "p6s1",
-        "effect": "She adjusts and uses different-sized leaf tools to sort the recovered drawings into neat bundles, forming the tidy sharing circles that let them enjoy the collection together.",
-        "source_text": "They fix the leaf tools, using wide leaves for big pictures and tiny ones for small sets. Brown Dog Bobo listens for any last rustles. Soon every firefly drawing rests in a tidy sharing circle on the stones."
+        "effect": "She joins fallen leaves into scoops and trays and slides them along the cracks so the pebbles stay safe and can be neatly sorted into shared groups, completing the solution to organizing the collection.",
+        "source_text": "Duck Lulu gathers fallen leaves and joins them into little scoops and trays. She slides them along the cracks so pebbles stay safe and can be sorted into shared groups they both like."
       }
     ],
     "moves": [
@@ -85,14 +59,14 @@
         "source_page": 3,
         "segment_id": "p3s1",
         "reason_is_explicit": true,
-        "source_text": "The path at Leaf Gate feels too tight. They walk to Flower Meadow, looking for wide flat stones and calm air, a good place to spread the firefly drawings and sort them into groups."
+        "source_text": "The narrow path feels too small. They carry the box and pouch along smooth stepping stones to Flower Meadow, hoping to find a wide sunny place to spread out every pebble."
       },
       {
         "page": 7,
         "source_page": 7,
         "segment_id": "p7s1",
         "reason_is_explicit": true,
-        "source_text": "The sun dips lower over Flower Meadow. For soft light and a cozy seat, they carry their leaf bundles to Lantern Tree, where warm lanterns glow above a snug little reading nook."
+        "source_text": "With pebbles now safe in leaf trays, Dog Bobo and Duck Lulu carefully carry them along the familiar path to Lantern Tree, looking for a cozy reading nook shelf to hold their shared collection."
       }
     ]
   }

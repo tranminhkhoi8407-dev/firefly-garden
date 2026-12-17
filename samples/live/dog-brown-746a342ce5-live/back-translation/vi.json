@@ -1,75 +1,117 @@
 {
   "language": "vi",
   "pages": [
-    "At Leaf Gate, brown Dog Bobo stands very still, ears perked, listening to rustling leaves. Duck Lulu peeks from behind the gate, a small leaf pouch swinging at her side.",
-    "Duck Lulu opens her leaf pouch. Firefly drawings spill everywhere. Brown Dog Bobo's mouth drops open. The two want to rearrange the pictures to find them more easily and look at them together. Lulu says, \"Try a new way!\"",
-    "The path at Leaf Gate is narrow. They walk on to Flower Meadow, seeking flat stones and calm air—a good place to spread firefly drawings and sort them into groups.",
-    "At Flower Meadow, they spread drawings on a big stone. Suddenly wind rushes through flowers. Papers fly off the stone and scatter across the grass. They understand they need a safer way to hold the pictures.",
-    "\"Here to help!\" Brown Dog Bobo listens carefully to crinkling sounds and finds lost pictures in grass and bushes. Duck Lulu joins big and small leaves into light leaf scoops, then slides drawings close without curling corners.",
-    "They adjust leaf scoops, using big leaves for large drawings and small leaves for small stacks. Brown Dog Bobo listens for any more rustling. Soon, each firefly drawing lies still in neat circles on the stones, ready for sharing.",
-    "The sun slowly sets behind Flower Meadow. For soft light and comfy seats, they carry leaf bundles to Lantern Tree, where warm lanterns hang over a cozy reading nook.",
-    "Under the lanterns, they sit in the nook and take turns choosing bundles of drawings. Each picture opens a tiny story. They feel proud and peaceful, promising to help each other with new collections."
+    "At Leaf Gate, Dog Bobo, portrayed as a boy, waits with a small box, gently sorting shiny pebbles by color, hoping to share them more clearly with a friend.",
+    "Duck Lulu arrives with her little leaf pouch full of special pebbles. Dog Bobo shows his box, and together they decide to make one neat collection so both friends can admire it.",
+    "The narrow path feels quite tight. They carry the box and leaf pouch, stepping on flat stones to Flower Meadow, hoping to find a wide sunny spot to spread all the pebbles out.",
+    "On a flat stone, Dog Bobo empties his box and Duck Lulu pours out her leaf pouch. The mixed pile looks beautiful but messy. They worry they might no longer remember whose favorite pebble is whose.",
+    "Some pebbles roll toward a crack between stones touching a shaking leaf. Dog Bobo listens to the little clinking sounds, notices favorite pebbles slipping down, and skillfully blocks the crack with his paw. He says, 'I'm here to help!'.",
+    "Duck Lulu picks up fallen leaves and joins them into small scoops and trays. She pushes the leaves along the cracks so the pebbles stay safe, arranging them into shared groups both like. She says, 'Let’s try a new way!'.",
+    "With the pebbles safe in leaf trays, Dog Bobo and Duck Lulu gently carry them along the familiar path to Lantern Tree, seeking a warm corner reading shelf to place their shared collection.",
+    "Under the warm lanterns, they carefully place each leaf tray on a low shelf. Dog Bobo and Duck Lulu admire their neat shared pebbles, feeling happy for being kind and accomplishing it together."
   ],
   "differences": [
     {
-      "code": "P1_AGENT_DESCRIPTION",
+      "code": "Addition",
       "page": 1,
-      "detail": "Back translation removes 'eyes closed' and 'head slightly tilted', replacing 'listening to leaves rustle' with 'listening to rustling leaves'; the agent Dog Bobo is described more simply as ears up and standing still; Lulu is described as 'peeking from behind' rather than 'steps from behind' but meaning is similar.",
-      "group": "agent and action"
+      "detail": "The Vietnamese version uses 'cậu bé' (boy) for Bobo, adding a human-like child descriptor, absent in original.",
+      "group": "Agent"
     },
     {
-      "code": "P2_OMISSION",
+      "code": "Wording difference",
+      "page": 1,
+      "detail": "The original says Bobo 'wishes he could share them better with a friend'; the VN version 'mong được chia sẻ rõ hơn với một bạn' ('hopes to share more clearly with a friend'), a subtle nuance but similar sense.",
+      "group": "Harmless wording"
+    },
+    {
+      "code": "Change in agent description",
       "page": 2,
-      "detail": "Back translation does not mention Bobo gasping explicitly, just that Bobo has mouth open wide (surprised). No explicit mention of deciding to find favorites, but states they want to organize to find easily and look together.",
-      "group": "meaning detail"
+      "detail": "Duck Lulu's 'little leaf pouch full of special pebbles' is consistent; VN highlights 'túi lá nhỏ của cô bé đầy sỏi đặc biệt', adding 'cô bé' (the little girl) for Lulu, personifying her more explicitly than original.",
+      "group": "Agent"
     },
     {
-      "code": "P2_LULU_EXPRESSION",
+      "code": "Addition in action intention",
       "page": 2,
-      "detail": "In back translation Lulu says 'Try a new way!' versus original 'Let's try a new way!'.",
-      "group": "wording"
+      "detail": "Original says 'Together they decide to make one neat shared collection'; VN phrases 'Cả hai quyết định làm một bộ sỏi gọn gàng để hai bạn cùng ngắm', specifying the purpose as 'so both can view together', expanding the intent slightly.",
+      "group": "Harmless wording"
     },
     {
-      "code": "P3_MOVE_REASON_DESCRIPTION",
+      "code": "Change in location description",
       "page": 3,
-      "detail": "Back translation more explicitly states narrow path and the need for calm place with flat stones for spreading and grouping drawings, matching original meaning closely.",
-      "group": "content"
+      "detail": "VN says 'Lối nhỏ thấy quá chật' ('the narrow path feels too tight'), highlighting the narrowness more than original simply 'The narrow path feels too small'.",
+      "group": "Harmless wording"
     },
     {
-      "code": "P4_EVENT_DESCRIPTION",
+      "code": "Addition in movement detail",
+      "page": 3,
+      "detail": "VN explicitly states they 'bước trên những tảng đá phẳng' ('step on flat stones'), which is implicit in original's 'carry the box and pouch along smooth stepping stones', adding tactile detail.",
+      "group": "Harmless wording"
+    },
+    {
+      "code": "Change in concern detail",
       "page": 4,
-      "detail": "Both versions say wind scatters papers over grass after placing on stone. The back translation phrases it as papers flying off and scattering, the original as fluttering off and scattering. Both note surprise and the need to secure pictures safely.",
-      "group": "action and event"
+      "detail": "Original says 'They worry they might lose track of whose favorite pebble is whose.' VN states 'Hai bạn lo không biết còn nhớ viên sỏi yêu thích của ai', literally 'worried if they still remember whose favorite pebble is whose', adding a memory aspect not explicit in original.",
+      "group": "Meaningful change"
     },
     {
-      "code": "P5_BOSSES_SPEECH",
+      "code": "Addition in sound detail",
       "page": 5,
-      "detail": "Bobo says 'I am here to help!' in original versus in back translation 'Here to help!'. Slightly shorter but equivalent meaning.",
-      "group": "dialogue wording"
+      "detail": "VN adds that pebbles 'chạm vào chiếc lá đang rung' ('touch the shaking leaf'), emphasizing the leaf shaking as pebbles roll, enhancing sensory detail over original's 'tap a shaking leaf'.",
+      "group": "Harmless wording"
     },
     {
-      "code": "P5_ACTION_DETAIL",
+      "code": "Change in Bobo's action detail",
       "page": 5,
-      "detail": "Both versions describe Bobo finding lost drawings by sound in grass/bushes and Lulu making leaf scoop tools by joining leaves, smoothing papers without bending corners. Back translation includes 'then pushes pictures together' rather than 'tests them, sliding papers'.",
-      "group": "action detail"
+      "detail": "VN says Bobo skillfully uses his paw to block the crack, focusing on the cleverness, while original says 'carefully blocks the crack with his paw', a similar meaning with slight nuance.",
+      "group": "Harmless wording"
     },
     {
-      "code": "P6_ACTION_DETAIL",
+      "code": "Addition of speech",
+      "page": 5,
+      "detail": "Both have Bobo say an encouraging phrase; VN 'Có mình giúp đây!' ('I'm here to help!'), original 'I am here to help!'. Slight difference in warmth but equivalent.",
+      "group": "Harmless wording"
+    },
+    {
+      "code": "Addition in Lulu's skill detail",
       "page": 6,
-      "detail": "Back translation states they arrange leaf scoops using big leaves for large pictures and small ones for small stacks, Bobo listens for rustling, then pictures rest in neat circles on stones. Original says 'fix the leaf tools' and 'tidy sharing circles'. Very close in meaning.",
-      "group": "action detail"
+      "detail": "VN specifies Lulu 'nhặt lá rụng' (picking up fallen leaves) and shapes them into scoops and trays, while original states 'gathers fallen leaves and joins them into little scoops and trays', roughly equivalent but VN details gathering as a separate action.",
+      "group": "Harmless wording"
     },
     {
-      "code": "P7_MOVE_REASON",
+      "code": "Addition in leaf tray movement",
+      "page": 6,
+      "detail": "VN says she pushes leaves along cracks ('đẩy lá dọc các khe') for safety; original says she 'slides them along the cracks', similar but VN spells out pushing as the method.",
+      "group": "Harmless wording"
+    },
+    {
+      "code": "Addition in shared preference",
+      "page": 6,
+      "detail": "VN says 'xếp thành từng nhóm chung mà cả hai đều thích' ('arranged into shared groups both like') whereas original says 'sorted into shared groups they both like'; very close but VN emphasizes arrangement more.",
+      "group": "Harmless wording"
+    },
+    {
+      "code": "Speech wording change",
+      "page": 6,
+      "detail": "Lulu says 'Thử cách mới nào!' ('Let's try a new way!') in VN, original 'Let’s try a new way!'; identical meaning.",
+      "group": "Harmless wording"
+    },
+    {
+      "code": "Addition in carrying detail",
       "page": 7,
-      "detail": "Both versions describe the sun setting over Flower Meadow and carrying bundles to Lantern Tree for soft light and comfortable seat under warm glowing lanterns in a reading nook.",
-      "group": "content"
+      "detail": "VN says they 'nhẹ nhàng mang theo dọc lối quen' ('gently carry along the familiar path'), implying familiarity and gentleness; original 'carefully carry them along the familiar path' is close, ‘gently’ adding a tone nuance.",
+      "group": "Harmless wording"
     },
     {
-      "code": "P8_CLOSING",
+      "code": "Addition of goal",
+      "page": 7,
+      "detail": "VN adds they look for a warm corner reading shelf ('kệ góc đọc sách ấm áp') to place their shared collection; original says 'looking for a cozy reading nook shelf'. Similar but VN emphasizes warmth.",
+      "group": "Harmless wording"
+    },
+    {
+      "code": "Addition of feeling",
       "page": 8,
-      "detail": "Both say Bobo and Lulu sit under lanterns in nook, take turns selecting bundles, each drawing tells a story, feel proud and calm, promise to help each other with new collections. Wording differs but no change in meaning.",
-      "group": "overall meaning"
+      "detail": "VN says they 'thấy vui vì đã tốt bụng và cùng nhau làm được' ('feel happy for having been kind and done it together'), adding 'kindness' explicitly, original mentions happiness from working together but not kindness explicitly.",
+      "group": "Meaningful addition"
     }
   ]
 }

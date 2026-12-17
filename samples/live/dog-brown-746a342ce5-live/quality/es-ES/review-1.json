@@ -1,0 +1,42 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "gender_agreement_pair_p2",
+        "page": 2,
+        "detail": "En la frase \"Juntas deciden hacer una sola colección ordenada que las dos puedan disfrutar.\", el participio \"Juntas\" está en femenino plural aunque el grupo es mixto (Perrito Bobo y Patita Lulu). Cambiar a masculino plural: \"Juntos deciden hacer una sola colección ordenada que los dos puedan disfrutar.\"",
+        "group": "accurate and consistent"
+      },
+      {
+        "code": "gender_agreement_pair_p3_text",
+        "page": 3,
+        "detail": "En \"Las dos llevan caja y saquito por las piedras lisas hasta el Prado de las Flores\", el artículo plural \"Las\" marca el grupo como femenino, pero participan Perrito Bobo (masculino) y Patita Lulu. Cambiar a masculino plural: \"Los dos llevan la caja y el saquito por las piedras lisas hasta el Prado de las Flores\".",
+        "group": "accurate and consistent"
+      },
+      {
+        "code": "gender_agreement_pair_p4",
+        "page": 4,
+        "detail": "En \"les preocupa perder de vista cuál es el guijarro favorito de cada una.\", \"cada una\" está en femenino aunque se refiere a Perrito Bobo y Patita Lulu. Ajustar a masculino para un grupo mixto: \"de cada uno\".",
+        "group": "accurate and consistent"
+      },
+      {
+        "code": "gender_agreement_pair_p6",
+        "page": 6,
+        "detail": "En \"puedan ordenarse en grupos compartidos que a las dos les gustan.\", \"a las dos\" está en femenino para el par mixto. Cambiar a masculino plural: \"que a los dos les gustan.\"",
+        "group": "accurate and consistent"
+      },
+      {
+        "code": "gender_agreement_pair_p8",
+        "page": 8,
+        "detail": "En \"Perrito Bobo y Patita Lulu admiran sus guijarros bien ordenados y se sienten contentas porque fueron amables y trabajaron juntas.\", los adjetivos y participios están en femenino plural para un grupo mixto. Cambiar a masculino plural: \"se sienten contentos porque fueron amables y trabajaron juntos.\"",
+        "group": "accurate and consistent"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

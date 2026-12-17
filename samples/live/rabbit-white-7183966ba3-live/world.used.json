@@ -29,7 +29,7 @@
       "gender": "female",
       "value": "courage",
       "skill": "jumping to reach a high place",
-      "visual": "no visible accessories; white body and head fur; ears upright and relatively long; ears have dark gray to black outer edges and tips; small pinkish nose; dark eyes; compact body with rounded face",
+      "visual": "no visible accessories; long upright ears with dark gray-brown coloration on upper half and tips; white body and head with subtle darker shading around ear bases; compact body proportion with rounded head; dark eye, roughly almond-shaped, set in white fur; nose area appears pale, blending with surrounding white fur",
       "role": "main",
       "locales": {
         "en": {
@@ -230,7 +230,7 @@
       "value": "resourcefulness",
       "skill": "tying a secure loop with a fallen vine",
       "visual": "fluffy tail, little woven belt",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Squirrel Pip",
@@ -270,7 +270,7 @@
       "value": "care",
       "skill": "sorting small objects by their shape",
       "visual": "soft rounded quills, flower pin",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Hedgehog Uma",
@@ -310,7 +310,7 @@
       "value": "attention",
       "skill": "fitting through a small gap to retrieve a lost object",
       "visual": "big round ears, tiny cloth vest",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Mouse Teo",
@@ -343,6 +343,16 @@
       }
     }
   ],
+  "supporting_characters": {
+    "_about": "Supporting characters for generated stories (the brief asks for 3-5, each with a name, slogan and skill): the five garden friends. Each is the main character for its own species; in a story about another species it is the supporting character, chosen for the story topic (helper_ids in config/story-topics.json), never of the photo animal's species. Pip, Uma and Teo (role demo_supporting) appear only in the authored demo books.",
+    "ids": [
+      "mimi",
+      "nori",
+      "bobo",
+      "lulu",
+      "tilo"
+    ]
+  },
   "areas": [
     {
       "id": "leaf_gate",
@@ -583,7 +593,6 @@
       "fr-FR": "Oser essayer",
       "es-ES": "Atreverse a intentar"
     },
-    "supporting_id": "pip",
     "purpose": "Take a small safe first step and ask for help when trying something unfamiliar.",
     "situation_id": "courage-2",
     "premise": "Prepare a tiny garden decoration despite uncertainty about how to begin.",

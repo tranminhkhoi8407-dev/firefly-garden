@@ -8,25 +8,27 @@
   "reference": "input.jpg",
   "references": [
     "input.jpg",
+    "character-painted.png",
     "nori-1.png"
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 1435,
+    "prompt_tokens": 2924,
     "completion_tokens": 0,
-    "total_tokens": 3191,
-    "input_tokens": 1435,
-    "output_tokens": 1756,
+    "total_tokens": 3689,
+    "input_tokens": 2924,
+    "output_tokens": 765,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 918,
+      "text_tokens": 1139,
       "audio_tokens": 0,
-      "image_tokens": 517
+      "image_tokens": 1785
     }
   },
   "style_reference": "nori-1.png",
-  "generation_key": "a889f462d77e3ad189ea25b9d3f4b146deca04f7bc7ab841f6e7d68b8d7ca4b6",
+  "painted_reference": "character-painted.png",
+  "generation_key": "02649bed58f13b19de05d7f9967246f50e42ee8fba566ca8d7c70d4bffe2efd1",
   "repair_round": 0,
-  "sha256": "5d43e110a6c4277e50e07bbcc652724e3495e8b0e389362d8f299d4808d9ad98",
+  "sha256": "4b36fe5d5450c7447e9632480a5a6980d860c79b3a43504fa7b22eefe2586aa3",
   "art_version": "photo-faithful-3d-clay-v4"
 }

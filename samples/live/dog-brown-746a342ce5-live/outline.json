@@ -1,12 +1,12 @@
 {
-  "title": "Bobo and Lulu’s Firefly Collection",
+  "title": "Bobo and Lulu’s Pebble Places",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Bobo’s listening game at the garden entrance and discovering Lulu’s leaf pouch",
+      "beat": "Bobo waits at Leaf Gate with a small box of shiny pebbles, happily sorting them by color and wishing he could share them better with a friend.",
       "skill_used_by": [
         "bobo"
       ]
@@ -16,7 +16,7 @@
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Lulu shows her scattered firefly drawings collection; they set a shared goal to organize and enjoy it together",
+      "beat": "Lulu arrives with her little leaf pouch of special pebbles; Bobo and Lulu decide their goal: to make one neat shared collection they can both enjoy and look at together.",
       "skill_used_by": [
         "lulu"
       ]
@@ -25,8 +25,8 @@
       "number": 3,
       "part": "problem",
       "area_id": "flower_meadow",
-      "move_reason": "They want a wide, calm place with flat stones to spread out and organize the drawings together.",
-      "beat": "They walk safely from Leaf Gate to Flower Meadow to find space and stones for sorting the collection",
+      "move_reason": "They need a bigger, open space than the gate path so they can lay out both collections and see everything clearly.",
+      "beat": "They walk along the smooth stepping stones from Leaf Gate to Flower Meadow to find a wide, sunny place to spread out all the pebbles and organize them.",
       "skill_used_by": []
     },
     {
@@ -34,7 +34,7 @@
       "part": "problem",
       "area_id": "flower_meadow",
       "move_reason": "",
-      "beat": "Wind scatters the drawings and they realize they need a better way to keep and sort them",
+      "beat": "In Flower Meadow, Bobo empties his box and Lulu pours pebbles from her leaf pouch; the mixed pile is pretty but messy, and they worry they might lose track of whose favorite is whose.",
       "skill_used_by": []
     },
     {
@@ -42,10 +42,9 @@
       "part": "solution",
       "area_id": "flower_meadow",
       "move_reason": "",
-      "beat": "Bobo listens carefully to locate missing drawings; Lulu starts testing leaf tools to gently gather and group them",
+      "beat": "Bobo notices some tiny clinking sounds when pebbles roll toward a crack between stepping stones; he listens carefully to locate the sound and discovers several favorite pebbles slipping out of sight.",
       "skill_used_by": [
-        "bobo",
-        "lulu"
+        "bobo"
       ]
     },
     {
@@ -53,9 +52,8 @@
       "part": "solution",
       "area_id": "flower_meadow",
       "move_reason": "",
-      "beat": "Together they refine the leaf tools and sound-tracking to finish organizing the whole collection into sharing circles",
+      "beat": "Lulu has an idea and says, “Let’s try a new way!” as she joins fallen leaves into little scoops and sort-of trays, using them as tools to gently block the cracks and sort the pebbles into shared groups.",
       "skill_used_by": [
-        "bobo",
         "lulu"
       ]
     },
@@ -63,8 +61,8 @@
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They want a comfy, well-lit place to sit together and look at the newly organized drawings.",
-      "beat": "They travel with their organized leaf bundles to Lantern Tree to enjoy the collection in the cozy reading nook",
+      "move_reason": "They want a special, peaceful place where their organized collection can stay and where they can come back together to enjoy it.",
+      "beat": "With all the pebbles safely sorted into leaf trays, they carry them along the familiar path to Lantern Tree to find a cozy reading nook shelf to display their shared collection.",
       "skill_used_by": []
     },
     {
@@ -72,7 +70,7 @@
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "beat": "Under the warm lanterns they take turns choosing bundles, sharing stories, and planning to help each other again",
+      "beat": "Under the warm lanterns, Bobo and Lulu arrange the leaf trays on a low shelf; Bobo says, “I am here to help!” and Lulu repeats, “Let’s try a new way!”, as they admire their shared, well-organized pebbles and feel happy they were kind and worked together.",
       "skill_used_by": [
         "bobo",
         "lulu"

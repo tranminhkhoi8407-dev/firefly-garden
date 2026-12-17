@@ -1,0 +1,167 @@
+{
+  "title": "Món Trang Trí Lung Linh Đầu Tiên Của Thỏ Mimi",
+  "language": "vi",
+  "main_id": "mimi",
+  "supporting_id": "tilo",
+  "species": "rabbit",
+  "color": "white",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi, một cô thỏ trắng, đang lau dọn chiếc bàn nhỏ bên Cổng Lá. Cô bé mơ về một món trang trí lung linh cho khu vườn buổi tối, nhưng không biết bắt đầu thế nào và thấy ngại khi thử."
+        }
+      ],
+      "illustration_prompt": "Medium scene at Leaf Gate: a welcoming wooden gate beneath broad leaves. A small tidy table stands by the gate with a few simple garden objects. Rabbit Mimi, a white rabbit with dark gray-brown upper ears and almond-shaped dark eyes, stands beside the table, gently arranging items and looking up thoughtfully toward the path. Her ears are upright but slightly tilted, showing shyness and hope. No other characters are visible. Stylized 3D clay storybook look, warm afternoon light, soft shadows.",
+      "pose": "standing beside table, paws busy tidying, gaze lifted",
+      "expression": "hopeful, a little shy"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Rùa Tilo đi trên lối quen đến Cổng Lá. Thỏ Mimi kể cho cậu bé nghe điều cô bé ước và điều cô bé lo. Rùa Tilo mỉm cười và muốn giúp. Cả hai cùng nghĩ ra một món trang trí treo nhỏ để tối nay làm bạn bè ngạc nhiên."
+        }
+      ],
+      "illustration_prompt": "Medium scene at Leaf Gate: the same wooden gate and little table. Rabbit Mimi stands close to Turtle Tilo, who has a rounded spiral shell and a small leaf collar. Mimi looks a bit nervous but hopeful, paws together. Turtle Tilo faces her kindly, one foot lifted as if pausing on his familiar path. A few leaves and strings lie on the table as they talk and imagine a hanging decoration. Stylized 3D clay storybook look, warm afternoon light, eye-level view.",
+      "pose": "standing in conversation near table",
+      "expression": "encouraging, curious"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "They go to Breezy Hill to find fluttery leaves and grasses that can move in their decoration.",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Cả hai lên Đồi Gió để tìm lá bay cho món trang trí. Rùa Tilo dẫn Thỏ Mimi đi trên lối đi an toàn cậu bé đã nhớ. Gió nhẹ làm cỏ xào xạc, những chiếc lá rơi xinh xắn nhảy múa quanh chân hai bạn."
+        }
+      ],
+      "illustration_prompt": "Wide scene of Breezy Hill, a gentle grassy hill with fallen flutterting leaves. Turtle Tilo leads the way up the hill, looking calm and sure, one foot stepping forward on his remembered route. Rabbit Mimi follows beside him, watching the path. The wind softly moves grasses and a few light leaves around them as they search for pieces for their decoration. Stylized 3D clay storybook look, warm afternoon light, cool sky fill.",
+      "pose": "walking up hill together",
+      "expression": "calm, focused"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Trên đồi, hai bạn nhặt những chiếc lá rực rỡ và cỏ mềm. Rồi Thỏ Mimi thấy mấy chiếc lá đẹp đặc biệt ở trên cao. Cô bé với lên, nhưng lá quá xa. Cô bé lo món trang trí sẽ không đẹp và không lung linh nếu thiếu chúng."
+        }
+      ],
+      "illustration_prompt": "Medium scene on Breezy Hill: Rabbit Mimi and Turtle Tilo stand among bright leaves and soft grasses. Mimi holds a small bundle of colorful low leaves and grass in her paws, looking up sadly at especially lovely high leaves on a branch above her reach. Tilo stands nearby, watching with gentle concern. The wind moves the branches lightly. Stylized 3D clay storybook look, afternoon light, three-quarter view.",
+      "pose": "standing, Mimi reaching upward",
+      "expression": "disappointed, longing"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "mimi",
+          "text": "Mình thử nhé!"
+        },
+        {
+          "id": "p5s2",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi hít một hơi sâu, nhún người rồi nhảy thật cao, nắm được những chiếc lá đặc biệt. Hai bạn buộc lại thành một bó và treo lên cành nhỏ, nhưng gió lại thổi bung xuống. Cô bé lại thấy không chắc chắn."
+        }
+      ],
+      "illustration_prompt": "Medium scene on Breezy Hill under the same branch. Rabbit Mimi, looking determined, crouches and jumps up to reach the high leaves, just catching them in her paws. Later, she and Turtle Tilo stand by a low twig, trying to hang their leaf bundle, but a puff of wind blows it off. Mimi’s ears droop slightly with new doubt. Stylized 3D clay storybook look, afternoon light.",
+      "pose": "jumping toward leaves, then standing by twig",
+      "expression": "determined then uncertain"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "tilo",
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "tilo",
+          "text": "Từng bước, mình tới!"
+        },
+        {
+          "id": "p6s2",
+          "speaker": "narrator",
+          "text": "Rùa Tilo bình tĩnh nhớ lại từng bước và thấy một cành cây chắc gần đó. Cả hai đi đến đó. Thỏ Mimi nhảy lên, buộc món trang trí vào cành chắc, để gió đung đưa nhẹ mà không thổi rơi nữa."
+        }
+      ],
+      "illustration_prompt": "Medium scene slightly higher on Breezy Hill. Turtle Tilo stands thinking, tracing the ground with his foot, then points toward a sturdier branch a few steps away. Rabbit Mimi listens closely. Together they move carefully to that spot. Mimi jumps to tie the decoration onto the strong branch, where the wind now makes it flutter happily without blowing away. Stylized 3D clay storybook look, afternoon light.",
+      "pose": "Tilo pointing, Mimi mid-jump toward sturdier branch",
+      "expression": "confident, cooperative"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "They go to Lantern Tree to hang the decoration where friends read under warm lanterns.",
+      "skill_used_by": [
+        "tilo"
+      ],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Hai bạn muốn nhìn món trang trí trong ánh sáng dịu nhất. Rùa Tilo dẫn Thỏ Mimi quay về trên đúng lối an toàn đó rồi đến Cây Đèn, nơi bạn bè rất thích ngồi đọc sách dưới những chiếc đèn ấm áp buổi tối."
+        }
+      ],
+      "illustration_prompt": "Wide scene of Lantern Tree, an old welcoming tree with warm hanging lanterns and a cozy reading nook beneath. Turtle Tilo leads Rabbit Mimi down from Breezy Hill along the path, then toward the tree, carrying their finished leaf decoration together. The soft lanterns glow faintly in the growing evening light. Stylized 3D clay storybook look, warm evening tones.",
+      "pose": "walking toward tree, carrying decoration",
+      "expression": "peaceful, pleased"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Ở Cây Đèn, Thỏ Mimi nhảy thêm một lần thật cẩn thận, treo món trang trí làm từ lá trên đồi lên móc đèn. Khi nó đung đưa và lấp lánh, cô bé và Rùa Tilo thấy rất tự hào vì đã dám thử điều mới."
+        }
+      ],
+      "illustration_prompt": "Medium close scene at Lantern Tree’s reading nook. A low lantern hook hangs from a branch. Rabbit Mimi jumps carefully to hang their leafy hill-made decoration on the hook. Turtle Tilo watches proudly from below. The lanterns glow warmly as the decoration sways and twinkles in the light. Stylized 3D clay storybook look, cozy evening atmosphere.",
+      "pose": "Mimi mid-jump hanging decoration, Tilo looking up",
+      "expression": "proud, joyful"
+    }
+  ]
+}

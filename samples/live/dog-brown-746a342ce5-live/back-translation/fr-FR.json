@@ -1,63 +1,87 @@
 {
   "language": "fr-FR",
   "pages": [
-    "At Leaf Gate, brown Dog Bobo stays very still, ears upright, listening to leaves rustling. Duck Lulu emerges from behind the gate, her small leaf pouch bouncing at her side.",
-    "Duck Lulu opens her leaf pouch. Drawings of fireflies scatter everywhere. Brown Dog Bobo emits a small 'oh'. They decide to sort the images to find their favorites and admire them together. Lulu says, 'Let's try differently!'",
-    "The path at Leaf Gate seems too narrow. They walk toward Flower Meadow, seeking wide flat stones and calm air, a good spot to spread and sort the firefly drawings into groups.",
-    "At Flower Meadow, they spread the drawings on a large stone. Suddenly, the wind blows through the flowers. The paper sheets fly away and scatter in the grass. They realize they need a safer way to keep them.",
-    "I am here to help! Brown Dog Bobo listens to rustling sounds and locates lost drawings in grass and bushes. Duck Lulu assembles big and small leaves into gentle scoops, then tries them, sliding papers without folding corners.",
-    "They improve their leaf tools, using large leaves for big drawings and tiny ones for small sets. Brown Dog Bobo listens for the last rustles. Soon, each firefly drawing rests in a neat sharing circle on the stones.",
-    "The sun lowers gently over Flower Meadow. For soft light and a cozy place, they carry their leaf bundles to Lantern Tree, where warm lanterns glow above a snug reading corner.",
-    "Under the lanterns, they sit in the reading nook and take turns choosing a bundle. Each drawing inspires a small story. They feel proud and peaceful and promise to help each other with future collections."
+    "At Leaf Gate, Dog Bobo, a brown dog, waits patiently with a small box. He carefully sorts shiny pebbles by their colors and wishes he could share them better with a friend.",
+    "Duck Lulu arrives, carrying a small leaf pouch filled with special pebbles. Dog Bobo shows her his box. Together, they decide to create a beautiful, shared collection that they both can admire.",
+    "The narrow path feels too small. They carry both the box and pouch along the smooth stones toward Flower Meadow, hoping to find a wide, sunny spot to spread out all their pebbles.",
+    "On a flat stone, Dog Bobo empties his box, and Duck Lulu spills out her pouch. The resulting mixed pile is lovely but messy. They worry they might lose track of each favorite pebble.",
+    "Some pebbles roll toward a crack between the stones and touch a trembling leaf. Dog Bobo listens closely to the soft clink sounds, notices favorite pebbles slipping away, and blocks the gap carefully with his paw. \"I am here to help!\" he says.",
+    "Duck Lulu gathers some fallen leaves and shapes them into little spoons and trays. She slides these along the cracks to keep the pebbles safe and to sort them into shared groups they both enjoy. \"Let's try differently!\" she suggests.",
+    "With the pebbles safely arranged in the leaf trays, Dog Bobo and Duck Lulu carefully carry them along the known path to Lantern Tree, seeking a peaceful reading nook shelf for their shared collection.",
+    "Under the warm lantern light, they place each leaf tray on a low shelf. Dog Bobo and Duck Lulu admire the neatly arranged pebbles, feeling happy they were kind and worked together."
   ],
   "differences": [
     {
-      "code": "page1",
+      "code": "addition",
       "page": 1,
-      "detail": "Back translation keeps main scene with Bobo listening still at Leaf Gate and Lulu emerging from behind the gate with leaf pouch. No change of agent, action, or location. The back translation mentions Bobo's eyes closed and head tilted, a harmless elaboration of listening posture.",
-      "group": "Elaboration"
+      "detail": "The French text includes 'he would rather share them with a friend' making the desire explicit as 'would prefer to share', while the original says 'wishes he could share them better with a friend'. The intention is similar but the nuance differs slightly.",
+      "group": "phrasing"
     },
     {
-      "code": "page2",
+      "code": "addition",
       "page": 2,
-      "detail": "Back translation has Lulu spreading firefly drawings everywhere and Bobo reacting with small 'oh'. Both decide to sort images to find favorites, matching original meaning though wording is different. Lulu says 'Let's try differently!' instead of 'Let's try a new way!'. Meaning is equivalent.",
-      "group": "Harmless wording difference"
+      "detail": "The French text specifies 'a small pouch of leaves full of special pebbles' versus just 'little leaf pouch full of special pebbles' in original, emphasizing the pouch as being made of leaves.",
+      "group": "detail"
     },
     {
-      "code": "page3",
+      "code": "addition",
+      "page": 2,
+      "detail": "The French text states 'Together, they decide to make a single beautiful shared collection they can both admire,' highlighting 'beautiful' and 'admire', whereas the original says 'neat shared collection they can both enjoy'.",
+      "group": "wording"
+    },
+    {
+      "code": "omission",
       "page": 3,
-      "detail": "Back translation states path at Leaf Gate feels too narrow so they walk toward Flower Meadow seeking wide flat stones and calm air to spread and sort drawings. Matches original meaning. No agent or action change.",
-      "group": "Equivalent meaning"
+      "detail": "The French text does not explicitly mention the path feeling 'too small' but refers simply to 'the small path is too narrow'.",
+      "group": "wording"
     },
     {
-      "code": "page4",
-      "page": 4,
-      "detail": "Back translation shows them laying drawings on a large stone, wind blows papers into grass, realizing they need safer way. Matches original story meaning. No change of agent, action, location, or outcome.",
-      "group": "Equivalent meaning"
+      "code": "addition",
+      "page": 3,
+      "detail": "The French adds that the path is small but stresses carrying the box and pouch 'on smooth stones' to Flower Meadow, matching original but with a slightly different phrasing 'well smooth stones'.",
+      "group": "phrasing"
     },
     {
-      "code": "page5",
+      "code": "addition",
       "page": 5,
-      "detail": "Back translation retains Bobo saying 'I'm here to help!' then following leaf rustling to find lost drawings, Lulu making leaf scoops to gather papers carefully without bending corners. Matches original with no change to roles or actions.",
-      "group": "Equivalent meaning"
+      "detail": "French uses 'touch a trembling leaf' while original states 'tap a shaking leaf', a minor phrasing difference but different verbs describing interaction of pebbles and leaf.",
+      "group": "phrasing"
     },
     {
-      "code": "page6",
+      "code": "addition",
+      "page": 5,
+      "detail": "French renders 'I am here to help!' as 'Je suis là pour aider !' a direct translation, no difference.",
+      "group": "none"
+    },
+    {
+      "code": "addition",
       "page": 6,
-      "detail": "Back translation describes improving leaf tools for big and small drawings, Bobo listening for last rustles, every drawing resting in neat sharing circles on stones. Same agents and actions as original. No meaningful difference.",
-      "group": "Equivalent meaning"
+      "detail": "French explains Lulu 'gathers fallen leaves and assembles them into little spoons and trays' and slides them along cracks, very close to original but with a bit more detailed emphasis on shapes ('cuillères' = spoons).",
+      "group": "wording detail"
     },
     {
-      "code": "page7",
+      "code": "addition",
+      "page": 6,
+      "detail": "The French quote for Lulu's suggestion is 'Essayons autrement !' ('Let's try differently!') instead of original 'Let's try a new way!'. A subtle shift in wording but no significant change in meaning.",
+      "group": "wording"
+    },
+    {
+      "code": "addition",
       "page": 7,
-      "detail": "Back translation depicts sunset over Flower Meadow, carrying leaf bundles to Lantern Tree with warm lanterns over cozy reading nook. Matches original closely with no change of agent or location.",
-      "group": "Equivalent meaning"
+      "detail": "French specifies 'finding a shelf of peaceful reading nook corner' while original calls it 'a cozy reading nook shelf'. Both describe a quiet place but phrasing differs slightly.",
+      "group": "wording"
     },
     {
-      "code": "page8",
+      "code": "action change",
+      "page": 7,
+      "detail": "French says they 'carry their pebbles well sorted in leaf trays carefully along the known path to Lantern Tree' bringing in 'known path' explicitly, whereas original refers to 'familiar path'.",
+      "group": "location phrasing"
+    },
+    {
+      "code": "addition",
       "page": 8,
-      "detail": "Back translation shows them sitting under lanterns in nook, taking turns choosing bundles, each drawing inspiring little stories, feeling proud and calm, promising mutual help for future collections. Matches original meaning and agents. No change of action or intent.",
-      "group": "Equivalent meaning"
+      "detail": "In French, the final page narration highlights them 'being kind and having worked together' as reasons for feeling happy, adding 'being kind' which is not in the original text.",
+      "group": "content addition"
     }
   ]
 }

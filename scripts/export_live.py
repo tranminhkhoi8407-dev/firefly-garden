@@ -32,7 +32,7 @@ def export_book(source: Path, destination: Path, result: dict):
     assert len(actual_pages) == len(audio.pages), source
 
     # Keep the working manifests and WAV hashes in the original output directory.
-    prefixes = {"stories", "illustrations", "cast"}
+    prefixes = {"stories", "illustrations", "cast", "poses"}
     files = {
         "input.jpg",
         "scan.json",
@@ -55,6 +55,7 @@ def export_book(source: Path, destination: Path, result: dict):
         "timing-check.json",
         "character-cutout.png",
         "character-cutout.json",
+        "pose-frames.json",
         "character-painted.png",
         "character-painted-meta.json",
         "character-painted.prompt.txt",
@@ -92,6 +93,9 @@ def export_book(source: Path, destination: Path, result: dict):
             output = destination / relative
             output.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(path, output)
+    pictures = [result.get("character_cutout_file"), *(result.get("pose_frames") or {}).values()]
+    missing = [file for file in pictures if file and not (destination / file).is_file()]
+    assert not missing, f"{source.name}: pictures not exported {missing}"
 
     ffmpeg = ffmpeg_executable()
     exported_audio = []

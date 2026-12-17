@@ -1,40 +1,15 @@
 {
   "round": 0,
   "passed": false,
-  "deterministic_issues": [
-    {
-      "code": "punctuation",
-      "page": 1,
-      "detail": "French punctuation needs a preceding space",
-      "group": "accurate_consistent"
-    },
-    {
-      "code": "punctuation",
-      "page": 4,
-      "detail": "French punctuation needs a preceding space",
-      "group": "accurate_consistent"
-    },
-    {
-      "code": "punctuation",
-      "page": 5,
-      "detail": "French punctuation needs a preceding space",
-      "group": "accurate_consistent"
-    }
-  ],
+  "deterministic_issues": [],
   "semantic_review": {
     "passed": false,
     "issues": [
       {
-        "code": "faithful_pronouns",
+        "code": "natural_child",
         "page": 1,
-        "detail": "Shift from Mimi’s \"our garden\" to \"leur jardin\" changes the point of view from first person (Mimi including the reader/Tilo) to third person.\n\nSource: \"right here in our garden?\"\nTranslation: \"juste ici dans leur jardin\"\n\nSmallest fix: change \"leur\" to \"notre\".\nSuggested: \"juste ici dans notre jardin, une petite décoration qui brille ?\"",
-        "group": "faithful"
-      },
-      {
-        "code": "accurate_word_choice",
-        "page": 5,
-        "detail": "\"appui bien sûr\" is unnatural and uses \"bien sûr\" as \"of course\" instead of \"safe\"; it should express that each step/foothold is safe.\n\nTranslation: \"indique chaque appui bien sûr.\"\nSmallest fix: change \"bien sûr\" to \"sûr\".\nSuggested: \"indique chaque appui sûr.\"",
-        "group": "accurate_and_consistent"
+        "detail": "Expression slightly odd for children: « se sent timide pour essayer ». More natural and child-friendly: « se sent trop timide pour essayer ».\nSource meaning: \"feels shy about trying\".",
+        "group": "natural"
       }
     ],
     "notes": ""

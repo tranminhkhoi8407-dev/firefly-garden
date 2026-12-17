@@ -1,15 +1,22 @@
 {
   "round": 0,
   "passed": false,
-  "deterministic_issues": [],
+  "deterministic_issues": [
+    {
+      "code": "punctuation",
+      "page": 2,
+      "detail": "French punctuation needs a preceding space",
+      "group": "accurate_consistent"
+    }
+  ],
   "semantic_review": {
     "passed": false,
     "issues": [
       {
-        "code": "p7s1-faithful-natural",
-        "page": 7,
-        "detail": "The line turns Nori’s clear suggestion into an odd future question and uses awkward wording.\nSource: \"\\\"Let’s draw the clues we followed,\\\" Cat Nori says, as lanterns glow ahead.\"\nTranslation: « Dessinerons-nous les indices suivis », dit Chatte Nori\nSmallest fix: change to a simple inclusive suggestion that keeps the meaning and is natural for children, e.g. « Dessinons les indices que nous avons suivis », dit Chatte Nori.",
-        "group": "faithful"
+        "code": "punctuation_control_chars",
+        "page": 2,
+        "detail": "In p2s1, the exclamation is written with control characters inside the guillemets: «\u0000aah\u0000a0! ». This is not readable or child‑friendly punctuation.\nSmallest fix: replace with clean text « aah ! » (standard French guillemets with nonbreaking spaces).",
+        "group": "accurate_and_consistent"
       }
     ],
     "notes": ""

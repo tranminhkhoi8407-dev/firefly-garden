@@ -6,10 +6,16 @@
     "passed": false,
     "issues": [
       {
-        "code": "faithful.meaning",
-        "page": 8,
-        "detail": "Cambio de quién siente orgullo: el original usa singular («She felt proud and they cuddled with a book…»), mientras que la traducción lo hace plural («Las dos se sentían orgullosas…»), añadiendo un actor.\n\nFrase en la traducción: «Las dos se sentían orgullosas y se abrazaron con un libro, mientras los farolillos temblaban con una luz suave.»\n\nArreglo mínimo sugerido: mantener el orgullo en singular como en el original, dejando implícito quién es, pero conservar el resto igual:\n\n«Se sentía orgullosa y se abrazaron con un libro, mientras los farolillos temblaban con una luz suave.»",
+        "code": "faithful-meaning",
+        "page": 2,
+        "detail": "In Spanish, \"da un susto\" means she scares someone else, not that she herself is startled. This changes the meaning of \"Rabbit Mimi gasps\".\nSource: \"Rabbit Mimi gasps and clutches her ear.\"\nTranslation: \"Conejita Mimi da un susto y se agarra la oreja.\"\nFix: change to something like \"Conejita Mimi se lleva un susto y se agarra la oreja.\"",
         "group": "faithful"
+      },
+      {
+        "code": "natural-phrase",
+        "page": 5,
+        "detail": "\"Conejita Mimi tiene nervios\" is understandable but not very natural or child-like; \"está nerviosa\" is simpler and more idiomatic for young children.\nTranslation: \"Conejita Mimi tiene nervios, pero decide ser valiente y probar a saltar.\"\nFix: \"Conejita Mimi está nerviosa, pero decide ser valiente y probar a saltar.\"",
+        "group": "natural"
       }
     ],
     "notes": ""

@@ -1,5 +1,5 @@
 {
-  "title": "Dog Bobo and Duck Lulu’s Firefly Collection",
+  "title": "Dog Bobo and Duck Lulu’s Pebble Places",
   "language": "en",
   "main_id": "bobo",
   "supporting_id": "lulu",
@@ -18,12 +18,12 @@
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "At Leaf Gate, brown Dog Bobo stands very still, ears up, listening to leaves rustle. Duck Lulu steps from behind the gate, her small leaf pouch bouncing at her side."
+          "text": "At Leaf Gate, Dog Bobo the brown dog waits with a small box. He gently sorts shiny pebbles by color and wishes he could share them better with a friend."
         }
       ],
-      "illustration_prompt": "Medium scene at Leaf Gate showing brown Dog Bobo with short coat, white blaze, upright ears and amber eyes standing, ears pricked, eyes closed, head slightly tilted while listening. Duck Lulu with round beak and a small leaf pouch peeks from behind the welcoming wooden gate under broad leaves, watching him, afternoon garden light.",
-      "pose": "Bobo standing, ears perked, eyes closed; Lulu peeking from gate",
-      "expression": "curious"
+      "illustration_prompt": "Leaf Gate in a sunny forest path. Dog Bobo, a brown dog with black muzzle shading, white face patch, upright ears and brown eyes, sits on the ground by a small open box, sorting shiny pebbles by color with a happy, calm expression. Wide view, no other characters.",
+      "pose": "sitting, paw gently nudging pebbles",
+      "expression": "calm-focused"
     },
     {
       "number": 2,
@@ -37,34 +37,29 @@
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "Duck Lulu opens her leaf pouch. Firefly drawings spill everywhere. Brown Dog Bobo gasps. They decide to sort the pictures so they can find favorites and enjoy them together."
-        },
-        {
-          "id": "p2s2",
-          "speaker": "lulu",
-          "text": "Let’s try a new way!"
+          "text": "Duck Lulu arrives, her little leaf pouch full of special pebbles. Dog Bobo shows his box. Together they decide to make one neat shared collection they can both enjoy."
         }
       ],
-      "illustration_prompt": "Close scene at Leaf Gate with Duck Lulu sitting on the ground, leaf pouch open, scattered small firefly drawings spread on the path. Brown Dog Bobo sits beside her, head low, looking kindly at the messy papers while Lulu points proudly at them, gate and broad leaves behind.",
-      "pose": "Lulu sitting, pointing at drawings; Bobo sitting, looking down kindly",
-      "expression": "proud"
+      "illustration_prompt": "Leaf Gate with the wooden gate under broad leaves. Dog Bobo holds his box of pebbles. Duck Lulu, with a round beak and small leaf pouch, walks up smiling, opening her pouch to show pebbles. Medium shot, both look eager to share.",
+      "pose": "standing close, facing each other",
+      "expression": "friendly-excited"
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "flower_meadow",
-      "move_reason": "They want a wide, calm place with flat stones to spread and organize the drawings.",
+      "move_reason": "They go to find a wide, sunny place where both pebble collections can spread out neatly so they can see everything clearly.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "The path at Leaf Gate feels too tight. They walk to Flower Meadow, looking for wide flat stones and calm air, a good place to spread the firefly drawings and sort them into groups."
+          "text": "The narrow path feels too small. They carry the box and pouch along smooth stepping stones to Flower Meadow, hoping to find a wide sunny place to spread out every pebble."
         }
       ],
-      "illustration_prompt": "Wide scene as they enter Flower Meadow. Brown Dog Bobo and Duck Lulu walk side by side from Leaf Gate toward a sunny meadow of tiny flowers and smooth stepping stones. Lulu’s pouch hangs at her side; Bobo looks ahead, tail relaxed, both appearing eager.",
-      "pose": "Both walking forward together",
-      "expression": "hopeful"
+      "illustration_prompt": "A sunny Flower Meadow with tiny flowers and smooth stepping stones. Dog Bobo and Duck Lulu walk side by side, carrying the box and leaf pouch, looking ahead toward a wide open spot, curious and hopeful. Medium wide view.",
+      "pose": "walking, props held carefully",
+      "expression": "curious-hopeful"
     },
     {
       "number": 4,
@@ -76,12 +71,12 @@
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "In Flower Meadow, they spread drawings on a big stone. Suddenly wind whooshes through the flowers. Papers flutter off the stone and scatter across the grass. They see they need a safer way to keep them."
+          "text": "On a flat stone, Dog Bobo empties his box. Duck Lulu pours out her pouch. The mixed pile looks pretty but messy. They worry they might lose track of whose favorite pebble is whose."
         }
       ],
-      "illustration_prompt": "Medium scene in Flower Meadow with drawings laid on a flat stone. A breeze blows; loose papers lift into the air. Brown Dog Bobo and Duck Lulu reach out with paws and wings, surprised, tiny flowers bending in the wind around them.",
-      "pose": "Both reaching toward flying papers",
-      "expression": "surprised"
+      "illustration_prompt": "In Flower Meadow, on flat stones among tiny flowers, Dog Bobo empties his box and Duck Lulu pours pebbles from her leaf pouch into one colorful pile. Both lean close, looking worried that favorites might get lost. Medium close view.",
+      "pose": "leaning over messy pebble pile",
+      "expression": "worried-thoughtful"
     },
     {
       "number": 5,
@@ -89,24 +84,23 @@
       "area_id": "flower_meadow",
       "move_reason": "",
       "skill_used_by": [
-        "bobo",
-        "lulu"
+        "bobo"
       ],
       "segments": [
         {
           "id": "p5s1",
-          "speaker": "bobo",
-          "text": "I am here to help!"
+          "speaker": "narrator",
+          "text": "Some pebbles roll toward a crack between stones and tap a shaking leaf. Dog Bobo listens to the little clinks, spots favorites slipping down, and carefully blocks the crack with his paw."
         },
         {
           "id": "p5s2",
-          "speaker": "narrator",
-          "text": "Brown Dog Bobo follows crinkling sounds and finds lost drawings in grass and bushes. Duck Lulu joins big and small leaves into gentle scoops, then tests them, sliding papers together without bending corners."
+          "speaker": "bobo",
+          "text": "I am here to help!"
         }
       ],
-      "illustration_prompt": "Medium close scene in Flower Meadow. Brown Dog Bobo crouches, ears high, listening toward a bush where a crinkling paper peeks. Duck Lulu kneels nearby, joining fallen leaves into a small scoop tool, concentrating, meadow flowers around.",
-      "pose": "Bobo crouching and listening; Lulu kneeling, crafting leaf tool",
-      "expression": "focused"
+      "illustration_prompt": "Close view on stepping stones in Flower Meadow. Pebbles roll toward a narrow crack. A tiny leaf trapped in the crack shakes and clinks softly against pebbles. Dog Bobo crouches, ears tilted, listening and reaching to stop a favorite pebble.",
+      "pose": "crouching, paw reaching toward crack",
+      "expression": "alert-concerned"
     },
     {
       "number": 6,
@@ -114,36 +108,40 @@
       "area_id": "flower_meadow",
       "move_reason": "",
       "skill_used_by": [
-        "bobo",
         "lulu"
       ],
       "segments": [
         {
           "id": "p6s1",
           "speaker": "narrator",
-          "text": "They fix the leaf tools, using wide leaves for big pictures and tiny ones for small sets. Brown Dog Bobo listens for any last rustles. Soon every firefly drawing rests in a tidy sharing circle on the stones."
+          "text": "Duck Lulu gathers fallen leaves and joins them into little scoops and trays. She slides them along the cracks so pebbles stay safe and can be sorted into shared groups they both like."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "lulu",
+          "text": "Let’s try a new way!"
         }
       ],
-      "illustration_prompt": "Wide scene across Flower Meadow. Several leaf scoop tools lie on flat stones, each holding a neat bundle of drawings. Duck Lulu and brown Dog Bobo work side by side, carefully sorting pictures into round sharing circles on stones, smiling.",
-      "pose": "Both kneeling, placing sorted bundles",
-      "expression": "happy"
+      "illustration_prompt": "Flower Meadow stepping stone with pebbles safely stopped. Duck Lulu smiles, joining fallen leaves into small scoops and tray shapes, sliding them beside cracks. Dog Bobo watches, relieved, helping hold pebbles while they sort shared groups.",
+      "pose": "Lulu crouching, shaping leaf trays; Bobo steadying pebbles",
+      "expression": "creative-relieved"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They want a comfy, well-lit place to sit and look at the organized drawings.",
+      "move_reason": "They carry their safely sorted pebbles to Lantern Tree to find a peaceful reading nook shelf where their shared collection can stay and they can return together.",
       "skill_used_by": [],
       "segments": [
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "The sun dips lower over Flower Meadow. For soft light and a cozy seat, they carry their leaf bundles to Lantern Tree, where warm lanterns glow above a snug little reading nook."
+          "text": "With pebbles now safe in leaf trays, Dog Bobo and Duck Lulu carefully carry them along the familiar path to Lantern Tree, looking for a cozy reading nook shelf to hold their shared collection."
         }
       ],
-      "illustration_prompt": "Medium scene as they arrive at Lantern Tree. Brown Dog Bobo and Duck Lulu walk together, each carrying leaf bundles of drawings. The old tree with warm hanging lanterns and a cozy reading nook waits ahead, evening light soft around them.",
-      "pose": "Both walking, carefully carrying bundles",
-      "expression": "content"
+      "illustration_prompt": "Path from Flower Meadow to Lantern Tree at warm afternoon. Dog Bobo carries leaf trays filled with organized pebbles. Duck Lulu walks beside him, also holding a tray. The old Lantern Tree with glowing lanterns and a nook shelf waits ahead. Medium wide.",
+      "pose": "walking carefully, balancing trays",
+      "expression": "peaceful-happy"
     },
     {
       "number": 8,
@@ -158,12 +156,12 @@
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Under the lanterns, they sit in the nook and take turns choosing bundles. Each drawing starts a little story. They feel proud and calm, and promise to help each other with new collections."
+          "text": "Under warm lanterns, they set each leaf tray on a low shelf. Dog Bobo and Duck Lulu admire their neat shared pebbles and feel happy they were kind and worked together."
         }
       ],
-      "illustration_prompt": "Close cozy scene under Lantern Tree. Brown Dog Bobo and Duck Lulu sit together in the reading nook, lanterns glowing above. Leaf bundles lie between them. They take turns choosing a bundle, pointing and laughing, clearly sharing stories about the drawings.",
-      "pose": "Both sitting close, each reaching for a bundle",
-      "expression": "joyful"
+      "illustration_prompt": "Inside Lantern Tree’s warm reading nook, soft lantern light glows. A low shelf holds leaf trays of neatly sorted pebbles. Dog Bobo and Duck Lulu stand side by side, admiring the collection, looking proud and happy together. Medium close, peaceful scene.",
+      "pose": "standing together facing shelf",
+      "expression": "content-proud"
     }
   ]
 }

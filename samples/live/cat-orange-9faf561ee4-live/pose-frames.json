@@ -11,30 +11,34 @@
   "panels": [
     {
       "page": 1,
-      "pose": "sitting alert",
-      "figure_area": 0.23,
-      "main_component_share": 0.999,
+      "pose": "Nori seated, Mimi mid-hop",
+      "figure_area": 0.251,
+      "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-01.png"
     },
     {
       "page": 3,
-      "pose": "walking",
-      "figure_area": 0.248,
-      "main_component_share": 0.999,
+      "pose": "Both walking forward",
+      "figure_area": 0.221,
+      "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-03.png"
     },
     {
       "page": 5,
-      "pose": "lying down",
-      "figure_area": 0.183,
-      "main_component_share": 0.99,
+      "pose": "Nori pointing up, Mimi preparing to jump",
+      "figure_area": 0.249,
+      "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-05.png"
     },
     {
       "page": 8,
-      "pose": "cuddling",
-      "figure_area": 0.182,
-      "main_component_share": 0.999,
+      "pose": "Both sitting close, looking at book",
+      "figure_area": 0.248,
+      "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-08.png"
     }
   ]

@@ -1,0 +1,91 @@
+{
+  "id": "rabbit-white-7183966ba3-live",
+  "mode": "live",
+  "input_name": "rabbit-white.jpg",
+  "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+  "status": "complete",
+  "step": "audio",
+  "started_at": "2026-12-12T18:02:23.629668+00:00",
+  "finished_at": "2026-12-12T18:15:04.682609+00:00",
+  "main_id": "mimi",
+  "supporting_id": "tilo",
+  "scan": {
+    "species": "rabbit",
+    "color": "white",
+    "confidence": 0.9,
+    "reason": "A single clearly visible rabbit is being held in the foreground; its fur is predominantly white, with only minor darker markings on the ears.; identity/color reviewed against photo reference",
+    "ambiguous_color": false,
+    "bbox": [
+      0.52,
+      0.49,
+      0.94,
+      0.96
+    ]
+  },
+  "character_file": "character.png",
+  "animation_file": "character.gif",
+  "pose_frames": {
+    "1": "poses/page-01.png",
+    "3": "poses/page-03.png",
+    "5": "poses/page-05.png",
+    "8": "poses/page-08.png"
+  },
+  "timing_file": "timing-check.json",
+  "bonus_failures": {
+    "character_review": "portrait kept: species/colour passed, other review flags did not",
+    "translation_review_fr-FR": "unresolved_review_findings"
+  },
+  "illustrations": {},
+  "story_files": {
+    "en": "stories/en.json",
+    "fr-FR": "stories/fr-FR.json",
+    "es-ES": "stories/es-ES.json",
+    "vi": "stories/vi.json"
+  },
+  "audio_file": "audio-manifest.json",
+  "viewer_file": "viewer.html",
+  "budget": {
+    "limit_usd": 17.0,
+    "estimated_committed_usd": 12.13476068,
+    "calls": 316,
+    "billing_authority": "provider dashboard; this app cannot observe other applications"
+  },
+  "personalization": {},
+  "world_file": "world.used.json",
+  "topic": {
+    "id": "courage",
+    "helper_ids": [
+      "tilo",
+      "bobo",
+      "nori",
+      "lulu",
+      "mimi"
+    ],
+    "labels": {
+      "vi": "Dũng cảm thử điều mới",
+      "en": "Trying something new",
+      "fr-FR": "Oser essayer",
+      "es-ES": "Atreverse a intentar"
+    },
+    "supporting_id": "pip",
+    "purpose": "Take a small safe first step and ask for help when trying something unfamiliar.",
+    "situation_id": "courage-2",
+    "premise": "Prepare a tiny garden decoration despite uncertainty about how to begin.",
+    "page_areas": [
+      "leaf_gate",
+      "leaf_gate",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "windy_hill",
+      "lantern_tree",
+      "lantern_tree"
+    ]
+  },
+  "scene_plan_file": "scene-plan.json",
+  "supporting_character_file": null,
+  "provenance": "live API outputs",
+  "character_cutout_file": "character-cutout.png",
+  "character_painted_file": "character-painted.png",
+  "companion_audio_file": null
+}

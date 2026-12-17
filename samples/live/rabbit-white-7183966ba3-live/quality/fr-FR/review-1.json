@@ -6,19 +6,31 @@
     "passed": false,
     "issues": [
       {
-        "code": "faithful-omission",
-        "page": 8,
-        "detail": "Page 8 omits their shared enjoyment of the decoration. Source: \"Together they enjoy their tiny garden decoration.\" Translation: \"La Lapine Mimi est fière d’avoir essayé quelque chose de nouveau, et la Tortue Tilo est heureux d’avoir avancé pas à pas.\" Minimal fix: add a short clause about both enjoying the decoration, e.g. \"La Lapine Mimi est fière d’avoir essayé quelque chose de nouveau, et la Tortue Tilo est heureux d’avoir avancé pas à pas. Ensemble, ils admirent leur petite décoration de jardin.\"",
+        "code": "faithful.meaning",
+        "page": 2,
+        "detail": "Missing idea that the decoration is meant to surprise friends this evening.",
         "group": "faithful"
       },
       {
-        "code": "tense-consistency",
+        "code": "faithful.event",
+        "page": 5,
+        "detail": "The source shows the wind puffing the bundle off repeatedly, but the translation makes it fall only once.",
+        "group": "faithful"
+      },
+      {
+        "code": "natural.wording",
         "page": 7,
-        "detail": "Page 7 slips into past tense with \"a retenus\", breaking the mostly present-tense narration. Translation: \"suivent les pas sûrs que la Tortue Tilo a retenus pour redescendre la Colline du Vent\". Minimal fix: keep present, e.g. \"suivent les pas sûrs dont la Tortue Tilo se souvient pour redescendre la Colline du Vent\".",
-        "group": "accurate/consistent"
+        "detail": "\"lanternes tièdes du soir\" sounds odd in French, because \"tiède\" is used for temperature, not the quality of light.",
+        "group": "natural"
+      },
+      {
+        "code": "natural.grammar",
+        "page": 8,
+        "detail": "\"Quand elle balance et scintille\" is slightly ungrammatical; for movement, French normally uses the reflexive form here.",
+        "group": "natural"
       }
     ],
-    "notes": ""
+    "notes": "Suggested smallest fixes:\n\n1) Page 2 – add the missing purpose (surprise friends):\nSource: \"Together, they plan a small hanging decoration to surprise friends this evening.\"\nCurrent: « ensemble ils imaginent une petite décoration à suspendre pour ce soir. »\nFix: « ensemble, ils imaginent une petite décoration à suspendre pour surprendre leurs amis ce soir. »\n\n2) Page 5 – restore the idea of repeated puffs of wind:\nSource: \"but the wind keeps puffing it off.\"\nCurrent: « mais le vent le fait tomber. »\nFix: « mais le vent le fait tomber à chaque fois. »\n\n3) Page 7 – use a more natural adjective for warm lantern light:\nCurrent: « sous les lanternes tièdes du soir. »\nFix: « sous les lanternes chaudes du soir. »\n\n4) Page 8 – make the verb more natural/grammatical:\nCurrent: « Quand elle balance et scintille, elle et Tortue Tilo sont fiers… »\nFix: « Quand elle se balance et scintille, elle et Tortue Tilo sont fiers… »"
   },
   "kind": "live_review"
 }

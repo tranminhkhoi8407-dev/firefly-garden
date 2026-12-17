@@ -11,32 +11,34 @@
   "panels": [
     {
       "page": 1,
-      "pose": "standing, looking outward",
-      "figure_area": 0.358,
+      "pose": "standing beside table, paws busy tidying, gaze lifted",
+      "figure_area": 0.313,
       "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-01.png"
     },
     {
       "page": 3,
-      "pose": "walking uphill",
-      "figure_area": 0.303,
-      "main_component_share": 0.995,
-      "followed_into_next_panel": true,
+      "pose": "walking up hill together",
+      "figure_area": 0.317,
+      "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-03.png"
     },
     {
       "page": 5,
-      "pose": "pointing and listening",
-      "figure_area": 0.305,
-      "main_component_share": 0.98,
-      "followed_into_next_panel": true,
+      "pose": "jumping toward leaves, then standing by twig",
+      "figure_area": 0.322,
+      "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-05.png"
     },
     {
       "page": 8,
-      "pose": "standing together, looking at decoration",
-      "figure_area": 0.306,
-      "main_component_share": 0.997,
+      "pose": "Mimi mid-jump hanging decoration, Tilo looking up",
+      "figure_area": 0.265,
+      "main_component_share": 1.0,
+      "cut": "blue paper",
       "file": "poses/page-08.png"
     }
   ]

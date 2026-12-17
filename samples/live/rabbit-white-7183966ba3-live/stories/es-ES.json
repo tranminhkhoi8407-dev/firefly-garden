@@ -1,5 +1,5 @@
 {
-  "title": "La pequeña estrella en la colina de la Conejita Mimi",
+  "title": "La primera decoración brillante de Conejita Mimi",
   "language": "es-ES",
   "main_id": "mimi",
   "supporting_id": "tilo",
@@ -16,12 +16,12 @@
         {
           "id": "p1s1",
           "speaker": "narrator",
-          "text": "Cerca de la Puerta de las Hojas, la Conejita Mimi blanca mira cómo brilla el Jardín de las Luciérnagas y piensa en cómo hacer esta noche una decoración pequeñita que también brille aquí en nuestro jardín."
+          "text": "Conejita Mimi, una conejita blanca, ordena una mesita junto a la Puerta de las Hojas. Sueña con una decoración brillante para el jardín al atardecer, pero no sabe cómo empezar y le da vergüenza intentarlo."
         }
       ],
-      "illustration_prompt": "Medium shot at Leaf Gate in warm early evening. White Rabbit Mimi with dark-edged upright ears stands under broad leaves, gazing toward a softly glowing Firefly Garden in the distance. Rounded Turtle Tilo is not here yet. The wooden gate and nearby plants frame a peaceful scene.",
-      "pose": "standing, looking outward",
-      "expression": "curious"
+      "illustration_prompt": "Medium scene at Leaf Gate: a welcoming wooden gate beneath broad leaves. A small tidy table stands by the gate with a few simple garden objects. Rabbit Mimi, a white rabbit with dark gray-brown upper ears and almond-shaped dark eyes, stands beside the table, gently arranging items and looking up thoughtfully toward the path. Her ears are upright but slightly tilted, showing shyness and hope. No other characters are visible. Stylized 3D clay storybook look, warm afternoon light, soft shadows.",
+      "pose": "standing beside table, paws busy tidying, gaze lifted",
+      "expression": "hopeful, a little shy"
     },
     {
       "number": 2,
@@ -33,18 +33,18 @@
         {
           "id": "p2s1",
           "speaker": "narrator",
-          "text": "La Tortuga Tilo redondita llega despacio a la Puerta de las Hojas. La Conejita Mimi le cuenta que quiere una pequeña estrella brillante para el jardín, pero no sabe cómo empezar. La Tortuga Tilo sonríe y ofrece ayudar a planearla juntos."
+          "text": "Tortuga Tilo camina por su sendero de siempre hacia la Puerta de las Hojas. Conejita Mimi le cuenta su deseo y su preocupación. Tortuga Tilo sonríe y ofrece ayuda. Juntos planean una pequeña decoración colgante para sorprender a sus amigos esta tarde."
         }
       ],
-      "illustration_prompt": "Medium shot at Leaf Gate. White Rabbit Mimi, ears slightly tilted, talks with rounded Turtle Tilo wearing his little leaf collar. Evening light glows softly; the wooden gate and distant fireflies shimmer. Mimi looks excited but unsure, Tilo listens kindly.",
-      "pose": "standing, facing friend",
-      "expression": "hopeful"
+      "illustration_prompt": "Medium scene at Leaf Gate: the same wooden gate and little table. Rabbit Mimi stands close to Turtle Tilo, who has a rounded spiral shell and a small leaf collar. Mimi looks a bit nervous but hopeful, paws together. Turtle Tilo faces her kindly, one foot lifted as if pausing on his familiar path. A few leaves and strings lie on the table as they talk and imagine a hanging decoration. Stylized 3D clay storybook look, warm afternoon light, eye-level view.",
+      "pose": "standing in conversation near table",
+      "expression": "encouraging, curious"
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "windy_hill",
-      "move_reason": "They go to Breezy Hill to collect special leaves and pebbles for their garden decoration.",
+      "move_reason": "They go to Breezy Hill to find fluttery leaves and grasses that can move in their decoration.",
       "skill_used_by": [
         "tilo"
       ],
@@ -52,12 +52,12 @@
         {
           "id": "p3s1",
           "speaker": "narrator",
-          "text": "Para hacer su estrella, necesitan hojas bonitas y guijarros suaves. La Tortuga Tilo recuerda que en la Colina del Viento hay muchos. Juntos salen de la Puerta de las Hojas y suben la colina mientras el viento mueve hojas brillantes a su alrededor."
+          "text": "Suben a la Colina del Viento para buscar hojas que se muevan para la decoración. Tortuga Tilo guía a Conejita Mimi por su camino seguro y conocido. El viento suave mueve las hierbas, y bonitas hojas caídas bailan alrededor de sus pies."
         }
       ],
-      "illustration_prompt": "Wide shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo climb a gentle grassy slope from Leaf Gate, evening breeze tossing colorful fallen leaves. They search the ground for special leaves and smooth pebbles, walking side by side.",
-      "pose": "walking uphill",
-      "expression": "determined"
+      "illustration_prompt": "Wide scene of Breezy Hill, a gentle grassy hill with fallen fluttering leaves. Turtle Tilo leads the way up the hill, looking calm and sure, one foot stepping forward on his remembered route. Rabbit Mimi follows beside him, watching the path. The wind softly moves grasses and a few light leaves around them as they search for pieces for their decoration. Stylized 3D clay storybook look, warm afternoon light, cool sky fill.",
+      "pose": "walking up hill together",
+      "expression": "calm, focused"
     },
     {
       "number": 4,
@@ -69,39 +69,15 @@
         {
           "id": "p4s1",
           "speaker": "narrator",
-          "text": "En la Colina del Viento, recogen hojas suaves y guijarros. La Conejita Mimi ve un saliente plano más arriba, perfecto para su estrella, pero se pone nerviosa al pensar en subir tan alto."
+          "text": "En la colina recogen hojas brillantes y hierbas suaves. Luego Conejita Mimi ve unas hojas muy bonitas, altas. Se estira, pero están demasiado lejos. Se preocupa de que su decoración no parezca especial ni luminosa sin ellas."
         }
       ],
-      "illustration_prompt": "Medium shot on Breezy Hill. White Rabbit Mimi and rounded Turtle Tilo collect colorful leaves and small pebbles. Above them, a flat rock ledge sits higher on the slope. Mimi looks up at it, ears drooping slightly, feeling nervous; Tilo notices her worry.",
-      "pose": "crouching to pick objects, then looking up",
-      "expression": "nervous"
+      "illustration_prompt": "Medium scene on Breezy Hill: Rabbit Mimi and Turtle Tilo stand among bright leaves and soft grasses. Mimi holds a small bundle of colorful low leaves and grass in her paws, looking up sadly at especially lovely high leaves on a branch above her reach. Tilo stands nearby, watching with gentle concern. The wind moves the branches lightly. Stylized 3D clay storybook look, afternoon light, three-quarter view.",
+      "pose": "standing, Mimi reaching upward",
+      "expression": "disappointed, longing"
     },
     {
       "number": 5,
-      "part": "solution",
-      "area_id": "windy_hill",
-      "move_reason": "",
-      "skill_used_by": [
-        "tilo"
-      ],
-      "segments": [
-        {
-          "id": "p5s1",
-          "speaker": "narrator",
-          "text": "La Tortuga Tilo estudia la ladera y va nombrando cada paso seguro. La Conejita Mimi respira despacio; al dividir la subida en trocitos, todo le parece más fácil."
-        },
-        {
-          "id": "p5s2",
-          "speaker": "tilo",
-          "text": "¡Un paso cada vez!"
-        }
-      ],
-      "illustration_prompt": "Medium shot on Breezy Hill slope. Rounded Turtle Tilo points gently up a clear grassy path, describing steps. White Rabbit Mimi stands beside him, listening, still a bit shy but hopeful. The flat rock ledge waits above them.",
-      "pose": "pointing and listening",
-      "expression": "encouraging"
-    },
-    {
-      "number": 6,
       "part": "solution",
       "area_id": "windy_hill",
       "move_reason": "",
@@ -110,25 +86,50 @@
       ],
       "segments": [
         {
-          "id": "p6s1",
+          "id": "p5s1",
+          "speaker": "mimi",
+          "text": "¡Vamos a intentarlo!"
+        },
+        {
+          "id": "p5s2",
           "speaker": "narrator",
-          "text": "Juntos suben hasta el saliente. La Conejita Mimi da saltos y coloca hojas y guijarros formando una estrella ordenada mientras la Tortuga Tilo espera a su lado con más piezas."
+          "text": "Conejita Mimi respira hondo, salta alto y agarra las hojas especiales. Atan un ramillete y lo cuelgan en una ramita, pero el viento lo sopla una y otra vez. Ella vuelve a sentirse insegura."
+        }
+      ],
+      "illustration_prompt": "Medium scene on Breezy Hill under the same branch. Rabbit Mimi, looking determined, crouches and jumps up to reach the high leaves, just catching them in her paws. Later, she and Turtle Tilo stand by a low twig, trying to hang their leaf bundle, but a puff of wind blows it off. Mimi’s ears droop slightly with new doubt. Stylized 3D clay storybook look, afternoon light.",
+      "pose": "jumping toward leaves, then standing by twig",
+      "expression": "determined then uncertain"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "windy_hill",
+      "move_reason": "",
+      "skill_used_by": [
+        "tilo",
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "tilo",
+          "text": "¡Un paso cada vez!"
         },
         {
           "id": "p6s2",
-          "speaker": "mimi",
-          "text": "¡Vamos a intentarlo!"
+          "speaker": "narrator",
+          "text": "Tortuga Tilo repasa tranquilo lo que han hecho y ve una rama fuerte cerca. Caminan hasta allí. Conejita Mimi salta y ata la decoración para que el viento la mueva sin que se caiga."
         }
       ],
-      "illustration_prompt": "Medium close-up at the flat rock ledge on Breezy Hill. White Rabbit Mimi uses strong jumps to reach the ledge, placing leaves and pebbles into a neat star shape while rounded Turtle Tilo steadies a small pile nearby, watching proudly.",
-      "pose": "jumping and placing",
-      "expression": "proud"
+      "illustration_prompt": "Medium scene slightly higher on Breezy Hill. Turtle Tilo stands thinking, tracing the ground with his foot, then points toward a sturdier branch a few steps away. Rabbit Mimi listens closely. Together they move carefully to that spot. Mimi jumps to tie the decoration onto the strong branch, where the wind now makes it flutter happily without blowing away. Stylized 3D clay storybook look, afternoon light.",
+      "pose": "Tilo pointing, Mimi mid-jump toward sturdier branch",
+      "expression": "confident, cooperative"
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They go to Lantern Tree to display their decoration in a cozy, glowing place where they can enjoy it.",
+      "move_reason": "They go to Lantern Tree to hang the decoration where friends read under warm lanterns.",
       "skill_used_by": [
         "tilo"
       ],
@@ -136,12 +137,12 @@
         {
           "id": "p7s1",
           "speaker": "narrator",
-          "text": "Su estrella está lista. La llevan con cuidado, siguen los pasos seguros que recuerda la Tortuga Tilo bajando la Colina del Viento y van por el camino conocido hacia el acogedor Árbol de los Farolillos."
+          "text": "Quieren ver su decoración en la luz más suave. Tortuga Tilo lleva a Conejita Mimi de vuelta por el mismo camino seguro y hasta el Árbol de los Farolillos, donde a sus amigos les encanta leer bajo farolillos cálidos al atardecer."
         }
       ],
-      "illustration_prompt": "Wide shot as evening deepens. White Rabbit Mimi and rounded Turtle Tilo carefully carry their leaf-and-pebble star down Breezy Hill along the remembered safe path, heading toward the cozy Lantern Tree glowing with warm hanging lanterns.",
-      "pose": "walking downhill, carrying decoration",
-      "expression": "content"
+      "illustration_prompt": "Wide scene of Lantern Tree, an old welcoming tree with warm hanging lanterns and a cozy reading nook beneath. Turtle Tilo leads Rabbit Mimi down from Breezy Hill along the path, then toward the tree, carrying their finished leaf decoration together. The soft lanterns glow faintly in the growing evening light. Stylized 3D clay storybook look, warm evening tones.",
+      "pose": "walking toward tree, carrying decoration",
+      "expression": "peaceful, pleased"
     },
     {
       "number": 8,
@@ -149,19 +150,18 @@
       "area_id": "lantern_tree",
       "move_reason": "",
       "skill_used_by": [
-        "mimi",
-        "tilo"
+        "mimi"
       ],
       "segments": [
         {
           "id": "p8s1",
           "speaker": "narrator",
-          "text": "Bajo el Árbol de los Farolillos, la luz hace que su estrella de hojas y guijarros brille suavemente. La Conejita Mimi se siente orgullosa por haber probado algo nuevo. La Tortuga Tilo se alegra de haber seguido paso a paso. Juntos disfrutan su pequeña decoración de jardín."
+          "text": "En el Árbol de los Farolillos, Conejita Mimi da un último salto cuidadoso y cuelga su decoración hecha en la colina. Mientras se balancea y brilla, ella y Tortuga Tilo se sienten orgullosos por haber probado algo nuevo."
         }
       ],
-      "illustration_prompt": "Medium shot under Lantern Tree. Warm lanterns glow. The leaf-and-pebble star rests on the flat rock between white Rabbit Mimi and rounded Turtle Tilo. Mimi looks proudly at the decoration; Tilo smiles calmly. The scene feels safe, happy, and peaceful.",
-      "pose": "standing together, looking at decoration",
-      "expression": "joyful"
+      "illustration_prompt": "Medium close scene at Lantern Tree’s reading nook. A low lantern hook hangs from a branch. Rabbit Mimi jumps carefully to hang their leafy hill-made decoration on the hook. Turtle Tilo watches proudly from below. The lanterns glow warmly as the decoration sways and twinkles in the light. Stylized 3D clay storybook look, cozy evening atmosphere.",
+      "pose": "Mimi mid-jump hanging decoration, Tilo looking up",
+      "expression": "proud, joyful"
     }
   ]
 }

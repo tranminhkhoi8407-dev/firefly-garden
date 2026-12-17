@@ -1,135 +1,14 @@
 {
   "language": "es-ES",
   "pages": [
-    "Near Leaf Gate, the white Rabbit Mimi watches the Firefly Garden twinkle and thinks about how to make a tiny glowing decoration tonight right here in their garden.",
-    "The rounded Turtle Tilo slowly arrives at Leaf Gate. Mimi tells him she wants a small glowing star for the garden but doesn't know how to start. Tilo smiles and offers to help plan it together.",
-    "To make their star, they need pretty leaves and smooth pebbles. Turtle Tilo remembers Breezy Hill has many. Together they leave Leaf Gate and climb the hill while the wind tosses bright fallen leaves around them.",
-    "On Breezy Hill, they collect soft leaves and pebbles. Mimi sees a flat ledge higher up, perfect for their star, but feels nervous thinking about climbing so high. Tilo notices her worry.",
-    "Turtle Tilo studies the slope, naming each safe step. Mimi breathes slowly; breaking the climb into parts makes everything feel easier. Tilo encourages, 'One step at a time!'",
-    "Together they climb to the ledge. Mimi jumps and arranges leaves and pebbles into a neat star while Tilo waits nearby with more pieces. Mimi says, 'Let's give it a try!'",
-    "Their star is ready. They carefully carry it, follow Tilo's safe steps down Breezy Hill, and head along the path toward the cozy, glowing Lantern Tree.",
-    "Under Lantern Tree, the light makes their leaf-and-pebble star softly glow. Mimi feels proud for trying something new. Tilo is happy he followed the steps carefully. Together they enjoy their little garden decoration."
+    "Rabbit Mimi, a white rabbit, tidies a small table next to Leaf Gate. She dreams of a sparkling decoration for the garden at sunset, but she isn't sure how to start and feels shy about trying.",
+    "Turtle Tilo walks along his usual path to Leaf Gate. Rabbit Mimi shares her wish and her worries. Turtle Tilo smiles and offers to help. Together, they plan a small hanging decoration to surprise their friends this afternoon.",
+    "They climb Breezy Hill to find leaves that move for the decoration. Turtle Tilo guides Rabbit Mimi along his known safe path. The gentle wind stirs the grasses, and pretty fallen leaves dance around their feet.",
+    "On the hill they gather shiny leaves and soft grasses. Then Rabbit Mimi spots some very pretty, tall leaves. She stretches but they are too far. She worries their decoration might not seem special or glowing without them.",
+    "\"Let's give it a try!\" Rabbit Mimi takes a deep breath, jumps high, and grabs the special leaves. They tie a bundle and hang it on a twig, but the wind keeps blowing it off. She begins to feel unsure again.",
+    "\"One step at a time!\" Turtle Tilo calmly reviews what they have done and sees a strong branch nearby. They walk there. Rabbit Mimi jumps and ties the decoration so the wind can move it without it falling.",
+    "They want to see their decoration in the softest light. Turtle Tilo leads Rabbit Mimi back along the same safe path up to Lantern Tree, where their friends love to read under warm lanterns at sunset.",
+    "At Lantern Tree, Rabbit Mimi makes one last careful jump and hangs their hill-made decoration. As it sways and sparkles, she and Turtle Tilo feel proud for trying something new."
   ],
-  "differences": [
-    {
-      "code": "Addition",
-      "page": 1,
-      "detail": "The back translation adds that Mimi wonders specifically how to make 'a tiny glowing decoration of my own tonight, right here in our garden', emphasizing 'tonight' and 'right here' more explicitly than the original.",
-      "group": "Detail"
-    },
-    {
-      "code": "WordingDifference",
-      "page": 2,
-      "detail": "The back translation phrases 'rounded Turtle Tilo slowly arrives at Leaf Gate' vs original 'Rounded Turtle Tilo slowly arrives at Leaf Gate' — capitalization difference in 'Rounded'.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "AgentChange",
-      "page": 2,
-      "detail": "No change in agent; both versions have Turtle Tilo and Rabbit Mimi with same roles and actions.",
-      "group": "Agent"
-    },
-    {
-      "code": "Omission",
-      "page": 2,
-      "detail": "The back translation omits Turtle Tilo's 'little leaf collar' but includes 'wearing his little leaf collar' in illustration prompt — only narration text doesn't mention it.",
-      "group": "Omission"
-    },
-    {
-      "code": "Addition",
-      "page": 3,
-      "detail": "Back translation says 'they need pretty leaves and smooth pebbles' vs original 'they need pretty leaves and smooth pebbles'; consistent but back translation includes 'To make their star' while original states 'To make their star, they need ...' — no meaningful addition.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "Addition",
-      "page": 3,
-      "detail": "Back translation includes 'wind tosses bright fallen leaves around them' vs original 'evening breeze tossing colorful fallen leaves', adding 'bright' to describe leaves.",
-      "group": "Detail"
-    },
-    {
-      "code": "AgentChange",
-      "page": 3,
-      "detail": "No agent or action changes; both have Mimi and Tilo climbing and searching together.",
-      "group": "Agent"
-    },
-    {
-      "code": "Addition",
-      "page": 4,
-      "detail": "Back translation adds Mimi 'sees a flat ledge higher up, perfect for their star', including 'higher up' and 'perfect for star' as in original, consistent without major change.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "Change",
-      "page": 4,
-      "detail": "Back translation says 'Mimi gets nervous thinking about climbing so high' compared to original 'she feels nervous climbing so high' — slight difference implying Mimi anticipates nervousness before climbing versus feeling it during.",
-      "group": "Detail"
-    },
-    {
-      "code": "Addition",
-      "page": 4,
-      "detail": "Back translation adds that Tilo 'notices her worry' which was also present in original ('Tilo notices her worry'), consistent.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "Addition",
-      "page": 5,
-      "detail": "Back translation depicts Tilo naming each step and Mimi breathing slowly; original says 'naming each safe step' and 'Rabbit Mimi breathes slowly; breaking climb into pieces makes everything feel okay' — back translation uses 'makes everything feel easier', slight rewording but same gist.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "QuotationChange",
-      "page": 5,
-      "detail": "Back translation has Tilo say 'One step at a time!' vs original 'One step at a time!' — same wording, punctuation consistent.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "AgentChange",
-      "page": 5,
-      "detail": "No change; Tilo guides, Mimi listens and is hopeful in both versions.",
-      "group": "Agent"
-    },
-    {
-      "code": "Addition",
-      "page": 6,
-      "detail": "Back translation mentions Mimi jumping and placing the star, Tilo waiting beside her with more pieces; original specifies Mimi 'springs, placing leaves and pebbles' and Tilo waits beside with pieces — consistent meaning with slight wording difference.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "QuotationChange",
-      "page": 6,
-      "detail": "Mimi says 'Let’s give it a try!' in original; back translation has '¡Vamos a intentarlo!' directly translated as 'Let’s try it!' meaning is same, slight phrasing difference.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "AgentChange",
-      "page": 6,
-      "detail": "No agent or action changes in these passages.",
-      "group": "Agent"
-    },
-    {
-      "code": "Addition",
-      "page": 7,
-      "detail": "Back translation states they carry star carefully, follow Tilo's safe steps, heading to Lantern Tree; original adds 'familiar path' and 'cozy, glowing Lantern Tree' — all consistent, slightly different phrasing.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "AgentChange",
-      "page": 7,
-      "detail": "No change; Mimi and Tilo carry star together in both versions.",
-      "group": "Agent"
-    },
-    {
-      "code": "Addition",
-      "page": 8,
-      "detail": "Back translation says lantern light makes star 'softly glow', Mimi feels proud for trying new thing, Tilo glad for step-by-step approach; original similarly states lantern light makes star glow softly, Mimi feels proud for trying something new, Tilo glad for following steps; consistent with minor wording variation.",
-      "group": "Harmless wording"
-    },
-    {
-      "code": "AgentChange",
-      "page": 8,
-      "detail": "No agent changes; both characters share feeling and enjoy decoration together.",
-      "group": "Agent"
-    }
-  ]
+  "differences": []
 }

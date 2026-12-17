@@ -1,12 +1,12 @@
 {
-  "title": "Nori and Mimi Follow the Sparkle Clues",
+  "title": "The Leaf-Star Clue at Brook Bridge",
   "pages": [
     {
       "number": 1,
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Orange cat Nori watches the garden at Leaf Gate; rabbit Mimi hops in; they greet each other and show their personalities.",
+      "beat": "Orange cat Nori studies the cozy Leaf Gate while rabbit Mimi hops in; they greet each other and share a calm evening mood.",
       "skill_used_by": []
     },
     {
@@ -14,25 +14,23 @@
       "part": "beginning",
       "area_id": "leaf_gate",
       "move_reason": "",
-      "beat": "Mimi discovers her tiny leaf-star badge is missing; Nori suggests they carefully look for clues instead of guessing; they set a goal to find it.",
+      "beat": "Nori and Mimi notice the tiny leaf-star badge on Mimi’s ear is missing; they set a clear goal to find it before story time at Lantern Tree.",
       "skill_used_by": []
     },
     {
       "number": 3,
       "part": "problem",
       "area_id": "brook_bridge",
-      "move_reason": "Mimi remembers she was jumping at Brook Bridge when she last saw her badge.",
-      "beat": "They walk from Leaf Gate along the path to Brook Bridge because Mimi remembers jumping there earlier; Nori starts to observe the area for signs of the badge.",
-      "skill_used_by": [
-        "nori"
-      ]
+      "move_reason": "Mimi thinks she may have lost the badge when she paused at Brook Bridge earlier, so they go back to check.",
+      "beat": "They walk the familiar path from Leaf Gate to Brook Bridge because Mimi remembers stopping there to look at the water; they start searching the bridge area.",
+      "skill_used_by": []
     },
     {
       "number": 4,
       "part": "problem",
       "area_id": "brook_bridge",
       "move_reason": "",
-      "beat": "Nori spots a line of tiny wet pawprints and a faint sparkle caught between planks; Mimi feels worried but ready to help.",
+      "beat": "Nori carefully observes the planks, posts and nearby grass to spot any clues like a shiny mark or small scratch; she finds a trail of tiny leaf-shaped prints leading off the bridge.",
       "skill_used_by": [
         "nori"
       ]
@@ -42,27 +40,26 @@
       "part": "solution",
       "area_id": "brook_bridge",
       "move_reason": "",
-      "beat": "Nori leans close, uses careful observation to see the badge is just under the bridge but out of reach; she asks Mimi if she can jump to the low railing to get a better angle.",
-      "skill_used_by": [
-        "nori"
-      ]
+      "beat": "Following the leaf-shaped prints, Nori and Mimi discover the badge wedged high in a crack of the bridge’s side rail, just out of reach; Mimi decides to be brave and try to jump up.",
+      "skill_used_by": []
     },
     {
       "number": 6,
       "part": "solution",
       "area_id": "brook_bridge",
       "move_reason": "",
-      "beat": "Mimi uses her jumping skill to spring up, balance on the bridge railing, and carefully hook the badge up with a twig while Nori guides her by describing what she sees.",
+      "beat": "Rabbit Mimi uses her jumping skill to spring up and grab the badge safely; Nori watches closely to guide her to the exact spot, and they confirm it’s the same badge that fell from Mimi’s folded ear.",
       "skill_used_by": [
-        "mimi"
+        "mimi",
+        "nori"
       ]
     },
     {
       "number": 7,
       "part": "happy_ending",
       "area_id": "lantern_tree",
-      "move_reason": "They want a cozy place to rest, read, and make a little drawing of their discovery.",
-      "beat": "With the badge safely back on, they walk along the path to Lantern Tree to rest and celebrate, planning a small thank‑you drawing of the clues they followed.",
+      "move_reason": "They want to reach Lantern Tree for cozy reading time and to put Mimi’s badge somewhere safer while they relax.",
+      "beat": "With the badge found, they choose to walk the gentle path to Lantern Tree to enjoy story time and celebrate their teamwork under the warm lanterns.",
       "skill_used_by": []
     },
     {
@@ -70,8 +67,11 @@
       "part": "happy_ending",
       "area_id": "lantern_tree",
       "move_reason": "",
-      "beat": "Under the Lantern Tree, they review how curiosity and courage helped them follow clues and reach the badge; they cuddle with a book and enjoy the calm evening lights.",
-      "skill_used_by": []
+      "beat": "At Lantern Tree’s reading nook, Mimi wears her leaf-star badge again; Nori spots a new book and they cuddle up, talking about how curiosity and courage helped them find the missing badge.",
+      "skill_used_by": [
+        "nori",
+        "mimi"
+      ]
     }
   ]
 }

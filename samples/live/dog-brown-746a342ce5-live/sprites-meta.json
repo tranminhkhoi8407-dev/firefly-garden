@@ -11,41 +11,41 @@
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 863,
+    "prompt_tokens": 1700,
     "completion_tokens": 0,
-    "total_tokens": 2235,
-    "input_tokens": 863,
-    "output_tokens": 1372,
+    "total_tokens": 2805,
+    "input_tokens": 1700,
+    "output_tokens": 1105,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 669,
+      "text_tokens": 935,
       "audio_tokens": 0,
-      "image_tokens": 194
+      "image_tokens": 765
     }
   },
-  "generation_key": "8bc4d4c5916cb16620079addfb32275474b10b9190fd080c82dbc970b0e5e2d9",
-  "sha256": "abe881ba3692174951dd7bfb0cd3e74fadb8b993f76be040974ed4c8748e7f82",
+  "generation_key": "ce2529c7179625278050b71168e3de12284f51482b86c05b5a364d1600f5941b",
+  "sha256": "d3e23bff581ccd6e06f68366b891da14359e5eb2ed584aeaad504c2453e435ef",
   "repair_round": 0,
   "contexts": [
     {
       "page": 1,
-      "pose": "Bobo standing, ears perked, eyes closed; Lulu peeking from gate",
-      "expression": "curious"
+      "pose": "sitting, paw gently nudging pebbles",
+      "expression": "calm-focused"
     },
     {
       "page": 3,
-      "pose": "Both walking forward together",
-      "expression": "hopeful"
+      "pose": "walking, props held carefully",
+      "expression": "curious-hopeful"
     },
     {
       "page": 5,
-      "pose": "Bobo crouching and listening; Lulu kneeling, crafting leaf tool",
-      "expression": "focused"
+      "pose": "crouching, paw reaching toward crack",
+      "expression": "alert-concerned"
     },
     {
       "page": 8,
-      "pose": "Both sitting close, each reaching for a bundle",
-      "expression": "joyful"
+      "pose": "standing together facing shelf",
+      "expression": "content-proud"
     }
   ],
   "method": "Reference-based four pose panels plus visual identity/context/row review; fixed seed is not claimed."

@@ -14,7 +14,7 @@ Profile `config/submission-lite.json` with the ShopAIKey gateway overlay (`FIREF
 | cat-orange.jpg | **complete** (12 min) | The Leaf-Star Clue at Brook Bridge | 29–39 | 32 clips, 1229 timed words | none |
 | dog-brown.jpg | **complete** (14 min) | Dog Bobo and Duck Lulu's Pebble Places | 29–38 | 32 clips, 1118 timed words | French, Spanish and Vietnamese: four wording suggestions after the repair limit |
 
-Every book has eight pages in four languages, and all twelve story texts pass the code checks in `firefly/validation.py`. Each of the three pose sheets gave four usable poses.
+These three books are the sample books in [`samples/live`](../../../samples/live/index.html) (audio as MP3). Every book has eight pages in four languages, and all twelve story texts pass the code checks in `firefly/validation.py`. Each of the three pose sheets gave four usable poses; the rabbit's were drawn slimmer and longer than its portrait, which the vision check did not flag.
 
 **What was different from 2026-12-13**
 
@@ -24,4 +24,4 @@ Every book has eight pages in four languages, and all twelve story texts pass th
 
 **Limits.** This is one run of three photos, not a success rate. It used the gateway's models; the default models with an official OpenAI key have still not been run end to end. After the run the rabbit portrait was cut out again locally (free), because its white body had not separated from the cream paper; `status.json` and the logs here are unchanged.
 
-Files: `run.log` (the only change: the absolute path of the local checkout was removed from its first line), `batch-summary.json`, and per photo `events.jsonl`, `status.json`, the English and Vietnamese stories and the last review result per language. Pictures and audio are not copied here.
+Files: `run.log` (the only change: the absolute path of the local checkout was removed from its first line), `batch-summary.json`, and per photo `events.jsonl`, `status.json`, the English and Vietnamese stories and the last review result per language. Pictures and audio are in `samples/live`.

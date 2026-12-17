@@ -109,7 +109,7 @@
       "gender": "male",
       "value": "kindness",
       "skill": "listening carefully to locate a sound",
-      "visual": "no visible accessories; medium-sized dog with slender body and proportionate head; short brown coat with darker shading around muzzle and eyes; white blaze running from top of snout up between the eyes; white patch around lower muzzle and under chin; black nose; medium-length ears, upright with tips flopping outward; amber-brown eyes; tongue visible, extended to the side",
+      "visual": "no visible accessories; short brown coat with black shading on muzzle and around eyes; white patch running from muzzle up the center of the face; black nose; medium-sized upright ears with slightly folded tips; proportionally broad head with visible snout; brown eyes",
       "role": "main",
       "locales": {
         "en": {
@@ -230,7 +230,7 @@
       "value": "resourcefulness",
       "skill": "tying a secure loop with a fallen vine",
       "visual": "fluffy tail, little woven belt",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Squirrel Pip",
@@ -270,7 +270,7 @@
       "value": "care",
       "skill": "sorting small objects by their shape",
       "visual": "soft rounded quills, flower pin",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Hedgehog Uma",
@@ -310,7 +310,7 @@
       "value": "attention",
       "skill": "fitting through a small gap to retrieve a lost object",
       "visual": "big round ears, tiny cloth vest",
-      "role": "supporting",
+      "role": "demo_supporting",
       "locales": {
         "en": {
           "name": "Mouse Teo",
@@ -343,6 +343,16 @@
       }
     }
   ],
+  "supporting_characters": {
+    "_about": "Supporting characters for generated stories (the brief asks for 3-5, each with a name, slogan and skill): the five garden friends. Each is the main character for its own species; in a story about another species it is the supporting character, chosen for the story topic (helper_ids in config/story-topics.json), never of the photo animal's species. Pip, Uma and Teo (role demo_supporting) appear only in the authored demo books.",
+    "ids": [
+      "mimi",
+      "nori",
+      "bobo",
+      "lulu",
+      "tilo"
+    ]
+  },
   "areas": [
     {
       "id": "leaf_gate",
@@ -583,7 +593,6 @@
       "fr-FR": "Gentillesse et partage",
       "es-ES": "Amabilidad y compartir"
     },
-    "supporting_id": "uma",
     "purpose": "Notice a friend's need and offer practical help without a moral lecture.",
     "situation_id": "kindness-3",
     "premise": "Help a friend organize a small collection so both can enjoy it.",

@@ -1,5 +1,6 @@
 {
   "mode": "live",
+  "painted_step": true,
   "area_ids": [
     "leaf_gate",
     "flower_meadow",
@@ -106,8 +107,9 @@
   ],
   "max_repairs": 2,
   "max_retries": 5,
+  "batch_retries": 2,
+  "batch_retry_wait_seconds": 120,
   "timeout_seconds": 120,
-  "max_cost_usd": 17.0,
   "budget_ledger": "outputs/budget-ledger.json",
   "unknown_threshold": 0.75,
   "bonuses": {
@@ -139,6 +141,19 @@
   },
   "keep_unresolved_reviews": true,
   "keep_flagged_character": true,
+  "edge_retry_seconds": [
+    3,
+    5,
+    10,
+    20,
+    30,
+    45,
+    60,
+    60,
+    90,
+    90,
+    120
+  ],
   "retry_base_seconds": 5,
   "max_retry_wait_seconds": 60,
   "model_overlay": "config/models/shopaikey.json"

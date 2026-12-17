@@ -1,0 +1,18 @@
+{
+  "round": 2,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "natural_wording",
+        "page": 1,
+        "detail": "Phrase is slightly unnatural and changes nuance: \"mong được chia sẻ rõ hơn với một bạn\" suggests sharing \"more clearly\" rather than sharing better/more happily with a friend.\nSmall fix: change to a more natural, kid-friendly idea of sharing better.\nSuggestion: \"và mong được chia sẻ với một bạn cho vui hơn\".\nSource: \"and wishes he could share them better with a friend.\"",
+        "group": "natural"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

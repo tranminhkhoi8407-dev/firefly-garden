@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "figure_area": 0.337,
+  "figure_area": 0.355,
   "main_component_share": 1.0,
   "touches_border": false,
   "method": "opencv_outline_flood_from_cream_border",

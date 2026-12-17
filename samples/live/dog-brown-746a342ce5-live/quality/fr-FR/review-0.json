@@ -1,11 +1,18 @@
 {
   "round": 0,
-  "passed": true,
+  "passed": false,
   "deterministic_issues": [],
   "semantic_review": {
-    "passed": true,
-    "issues": [],
-    "notes": "Passed: translation is accurate, faithful, natural, child-friendly, and safe for children aged 5–7."
+    "passed": false,
+    "issues": [
+      {
+        "code": "natural_child_friendly",
+        "page": 5,
+        "detail": "Formulation a bit vague for children; \"des préférés\" doesn’t clearly say what is slipping.\n\nPage 5, narrator: \"voit des préférés glisser\" → change to \"voit des cailloux préférés glisser\".",
+        "group": "natural"
+      }
+    ],
+    "notes": ""
   },
   "kind": "live_review"
 }

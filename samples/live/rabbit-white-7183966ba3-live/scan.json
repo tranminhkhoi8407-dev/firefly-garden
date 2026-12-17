@@ -1,13 +1,13 @@
 {
   "species": "rabbit",
   "color": "white",
-  "confidence": 0.9,
-  "reason": "A single clearly visible rabbit is being held in the foreground; its fur is predominantly white, with only minor darker markings on the ears.; identity/color reviewed against photo reference",
+  "confidence": 0.93,
+  "reason": "A single clear foreground animal with long ears and body shape of a rabbit; its fur is predominantly white with only minor darker markings on the ears.; identity/color reviewed against photo reference",
   "ambiguous_color": false,
   "bbox": [
-    0.52,
-    0.49,
-    0.94,
-    0.96
+    0.55,
+    0.45,
+    0.97,
+    0.97
   ]
 }

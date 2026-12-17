@@ -1,0 +1,24 @@
+{
+  "round": 1,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "meaning-ownership",
+        "page": 4,
+        "detail": "Change of meaning: instead of worrying about mixing up whose favorite pebble is whose, the translation says they fear losing the pebbles.\nSource: \"They worry they might lose track of whose favorite pebble is whose.\"\nTranslation: \"ils craignent de perdre leurs cailloux préférés.\"\nSuggested fix: adjust to focus on whose favorite belongs to whom, e.g. « …Le tas mélangé est joli mais en désordre, et ils craignent de ne plus savoir à qui est chaque caillou préféré. »",
+        "group": "faithful"
+      },
+      {
+        "code": "meaning-cooperation",
+        "page": 8,
+        "detail": "The ending omits the idea that they worked together, keeping only that they were kind.\nSource: \"…and feel happy they were kind and worked together.\"\nTranslation: \"…et sont heureux d’avoir été gentils ensemble.\"\nSuggested fix: add the cooperation element, e.g. « …et sont heureux d’avoir été gentils et d’avoir travaillé ensemble. »",
+        "group": "faithful"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

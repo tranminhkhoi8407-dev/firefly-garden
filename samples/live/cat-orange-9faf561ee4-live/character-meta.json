@@ -8,25 +8,27 @@
   "reference": "input.jpg",
   "references": [
     "input.jpg",
+    "character-painted.png",
     "mimi-1.png"
   ],
   "complexity": "medium",
   "usage": {
-    "prompt_tokens": 3181,
+    "prompt_tokens": 3441,
     "completion_tokens": 0,
-    "total_tokens": 4937,
-    "input_tokens": 3181,
-    "output_tokens": 1756,
+    "total_tokens": 4206,
+    "input_tokens": 3441,
+    "output_tokens": 765,
     "input_tokens_details": {
       "cached_tokens": 0,
-      "text_tokens": 821,
+      "text_tokens": 1656,
       "audio_tokens": 0,
-      "image_tokens": 2360
+      "image_tokens": 1785
     }
   },
   "style_reference": "mimi-1.png",
-  "generation_key": "b209740548eaf230621d91332a455c8e660ce216729f71c3a6b8014e945cfb8d",
-  "repair_round": 0,
-  "sha256": "2b1e56adde2e98184d6bf323cbafa03de6e6cc83411ae8a733e36606255de5a1",
+  "painted_reference": "character-painted.png",
+  "generation_key": "54baf1858b4a25b5a1811fe3f8edb86f5de2443bb7311b365983dcf0365951c5",
+  "repair_round": 1,
+  "sha256": "219ba3cceb8b81f951db1c7087b8a9090ce46c1440162a4cfe5f02a4c0104011",
   "art_version": "photo-faithful-3d-clay-v4"
 }

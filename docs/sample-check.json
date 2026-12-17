@@ -2,6 +2,22 @@
   "passed": true,
   "brief_sample_books": [
     {
+      "book": "rabbit-white-7183966ba3-live",
+      "species_color": "rabbit/white",
+      "main": "mimi",
+      "supporting": "tilo",
+      "areas": [
+        "lantern_tree",
+        "leaf_gate",
+        "windy_hill"
+      ],
+      "english_words_per_page": [
+        29,
+        39
+      ],
+      "audio_clips": 32
+    },
+    {
       "book": "cat-orange-9faf561ee4-live",
       "species_color": "cat/orange",
       "main": "nori",
@@ -12,8 +28,8 @@
         "leaf_gate"
       ],
       "english_words_per_page": [
-        28,
-        40
+        29,
+        39
       ],
       "audio_clips": 32
     },
@@ -28,31 +44,15 @@
         "leaf_gate"
       ],
       "english_words_per_page": [
-        30,
-        38
-      ],
-      "audio_clips": 32
-    },
-    {
-      "book": "rabbit-white-7183966ba3-live",
-      "species_color": "rabbit/white",
-      "main": "mimi",
-      "supporting": "tilo",
-      "areas": [
-        "lantern_tree",
-        "leaf_gate",
-        "windy_hill"
-      ],
-      "english_words_per_page": [
-        26,
+        29,
         38
       ],
       "audio_clips": 32
     }
   ],
   "english_words_per_page": {
-    "min": 26,
-    "max": 40
+    "min": 29,
+    "max": 39
   },
   "showcase_books": [
     {
@@ -106,8 +106,8 @@
     }
   ],
   "audio_files_decoded": 468,
-  "audio_seconds": 6671.23,
-  "timed_words": 14614,
+  "audio_seconds": 6558.7,
+  "timed_words": 14582,
   "audio_files_by_provider": {
     "edge_tts": 468
   },

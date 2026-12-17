@@ -1,7 +1,29 @@
 {
-  "source": "Earlier 2.5D portrait of the same photo, drawn by the 2026-12-12 run of this book (art version photo-faithful-2.5d-v2).",
-  "note": "Added afterwards for the photo -> 2.5D -> 3D strip. This book's 3D portrait was drawn on 2026-12-13 from the photo and a garden-friend style reference, NOT from this painting; new books draw the 3D portrait from the painting.",
-  "art_version": "photo-faithful-2.5d-v2",
-  "sha256": "d26cc51b7d62e1aea80662ddc14ebbc417f141f697114bfa8475364926827160",
-  "added_at": "2026-12-13"
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst-1k",
+  "size": "1024x1024",
+  "quality": "high",
+  "seed": null,
+  "seed_supported": false,
+  "reference": "input.jpg",
+  "references": [
+    "input.jpg"
+  ],
+  "complexity": "medium",
+  "usage": {
+    "prompt_tokens": 1595,
+    "completion_tokens": 0,
+    "total_tokens": 2360,
+    "input_tokens": 1595,
+    "output_tokens": 765,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 830,
+      "audio_tokens": 0,
+      "image_tokens": 765
+    }
+  },
+  "generation_key": "714842930010cf24475795bf90ea3ce986397fa54b2009c2d09db20fcad83da4",
+  "sha256": "ca776a3736fe2f3c229feba3be9a8fa4c5e9b28685a36615d3116c39eb848e52",
+  "art_version": "photo-faithful-2.5d-v2"
 }

@@ -1,63 +1,129 @@
 {
   "language": "es-ES",
   "pages": [
-    "At Leaf Gate, brown Dog Bobo stands very still, ears perked, attentively listening to the rustling leaves. Duck Lulu appears from behind the gate, carrying her small leaf pouch bouncing by her side.",
-    "Duck Lulu opens her leaf pouch and firefly drawings scatter everywhere. Dog Bobo is amazed. They decide to sort the pictures to find their favorites and enjoy them together. Lulu encourages, 'Let’s try another idea!'",
-    "The path at Leaf Gate feels narrow. Bobo and Lulu walk to Flower Meadow, seeking wide flat stones and a calm place to spread out the firefly drawings and group them.",
-    "In Flower Meadow, they lay the drawings over a large stone. Suddenly a strong wind blows through the flowers, causing the papers to fly off and scatter into the grass. They realize they need a safer way to keep them.",
-    "Bobo says, 'I’m here to help!' He follows paper sounds, finding lost drawings in the grass and bushes. Lulu gathers large and small leaves into soft scoops, testing them by sliding papers without bending corners.",
-    "They finish making their leaf scoops, using large leaves for big drawings and tiny ones for the smaller sets. Bobo listens closely for any remaining rustling. Soon every firefly drawing rests neatly in circles on the stones.",
-    "The sun sets over Flower Meadow. Seeking soft light and a cozy seat, they carry their leaf bundles to Lantern Tree, where warm lanterns glow over a snug reading nook.",
-    "Under the lanterns, they sit in the nook taking turns to choose bundles. Each drawing begins a little story. They feel proud and calm, promising to help each other with new collections."
+    "At Leaf Gate, Dog Bobo waits with a little box. He carefully arranges shiny pebbles by color and hopes to share them better with a friend.",
+    "Duck Lulu arrives with her leaf pouch full of special pebbles. Dog Bobo shows his box. Together they decide to create one neat collection that both can enjoy.",
+    "The narrow path seems small. They carry the box and pouch along smooth stones to Flower Meadow, searching for a wide sunny spot to spread every pebble.",
+    "On a flat stone, Dog Bobo empties his box and Duck Lulu empties her pouch. The mixed pile is pretty but messy, and they worry about losing sight of which pebble is whose favorite.",
+    "Some pebbles roll toward a crack between stones and tap a trembling leaf. Dog Bobo listens to the little clinking sounds and carefully covers the crack with his paw.",
+    "Duck Lulu gathers fallen leaves and joins them into small shovels and trays. She slides them next to the cracks so pebbles stay safe and can be grouped into shared sets they both like.",
+    "With pebbles safely in leaf trays, Dog Bobo and Duck Lulu carefully carry them along the known path to Lantern Tree, looking for a cozy reading nook shelf to hold their shared collection.",
+    "Under the warm lanterns, they place each leaf tray on a low shelf. Dog Bobo and Duck Lulu admire their neat shared pebbles and feel happy because they were kind and worked together."
   ],
   "differences": [
     {
-      "code": "agent_change",
-      "page": 2,
-      "detail": "In page 2, the original states 'Duck Lulu opens her leaf pouch,' directly describing Lulu's action. The translated version phrases it similarly but also includes an explicit exclamation from Lulu, 'Let’s try a new way!' in a separate sentence; the original has Lulu speaking the same line—this is consistent, so no meaningful agent change, just explicit speech separation.",
-      "group": "speech"
-    },
-    {
-      "code": "action_detail_added",
-      "page": 5,
-      "detail": "Page 5 adds a spoken line by Bobo: '¡Aquí estoy para ayudar!' (I am here to help!) which is similarly present in the original as a Bobo spoken line. The Spanish text separates this from the narrator's description whereas the English combines the reporting of both. The addition is stylistic, no change in agent or action.",
-      "group": "formatting"
-    },
-    {
-      "code": "harmless_wording_difference",
+      "code": "Addition",
       "page": 1,
-      "detail": "Across pages, minor differences in wording, such as describing Bobo as 'listening to leaves rustle' vs. 'listening to the noise of leaves' or 'a good place to open the drawings' vs. 'a good place to spread the drawings,' but meaning is consistent; no effect on story facts.",
-      "group": "wording"
+      "detail": "The back translation added that Bobo has a 'happy' expression while sorting pebbles, a nuance absent in the original which only said 'calm'.",
+      "group": "Expression"
     },
     {
-      "code": "harmless_wording_difference",
+      "code": "Omission",
+      "page": 1,
+      "detail": "Original says Bobo 'wishes he could share better with a friend'; back translation phrases it as 'wishes to share better with a friend' with no explicit 'he could'.",
+      "group": "Wording"
+    },
+    {
+      "code": "Addition",
+      "page": 2,
+      "detail": "Back translation mentions that Lulu opens her pouch to show pebbles upon approaching Bobo, an explicit detail not present in the original.",
+      "group": "Action"
+    },
+    {
+      "code": "Omission",
+      "page": 2,
+      "detail": "Back translation omits that Lulu's pouch is 'little'; it is just called a 'pouch' or 'saquito'.",
+      "group": "Detail"
+    },
+    {
+      "code": "Addition",
+      "page": 2,
+      "detail": "Back translation includes that the two friends decide to make 'one neat shared collection they can both enjoy', closely matching the original.",
+      "group": "Content"
+    },
+    {
+      "code": "Omission",
+      "page": 3,
+      "detail": "Original says 'The narrow path feels too small,' back translation says 'The narrow path seems small,' a mild wording difference without changing meaning.",
+      "group": "Wording"
+    },
+    {
+      "code": "Omission",
+      "page": 3,
+      "detail": "The back translation omits the phrase 'hoping to find a wide sunny place' and instead says 'searching for a wide sunny spot,' a harmless wording difference.",
+      "group": "Wording"
+    },
+    {
+      "code": "Omission",
       "page": 4,
-      "detail": "On page 4, Spanish says 'De repente pasa un viento fuerte' (Suddenly a strong wind passes) vs. English 'Suddenly wind whooshes through,' different wording but same meaning. No change in action or agent.",
-      "group": "wording"
+      "detail": "Back translation omits 'The mixed pile looks pretty but messy' exact phrasing, instead says 'The mixed pile is pretty but disordered', harmless wording difference.",
+      "group": "Wording"
     },
     {
-      "code": "location_consistent",
-      "page": 1,
-      "detail": "All locations mentioned (Leaf Gate, Flower Meadow, Lantern Tree) remain consistent with same description. No meaningful location change detected.",
-      "group": "location"
+      "code": "Omission",
+      "page": 4,
+      "detail": "Original explicitly says 'They worry about losing track of whose pebble is whose', back translation says 'they worry about losing sight of which is whose favorite pebble'—slightly shifted focus but same core meaning.",
+      "group": "Content"
     },
     {
-      "code": "action_consistent",
-      "page": 1,
-      "detail": "The sequence of actions—arriving at Leaf Gate, opening leaf pouch, drawings spilling, moving to Flower Meadow for sorting, wind scattering papers, making leaf scoop tools, arranging drawings in circles, then moving to Lantern Tree for cozy reading—is conserved without omission or changes.",
-      "group": "plot"
+      "code": "Addition",
+      "page": 5,
+      "detail": "Back translation describes a leaf 'trembling' when tapped by pebbles, original says 'a shaking leaf' tapped by pebbles; similar meaning but slightly different wording.",
+      "group": "Wording"
     },
     {
-      "code": "gender_consistent",
-      "page": 1,
-      "detail": "Gender references to Perrito Bobo and Patita Lulu, as dog and duck respectively, remain consistent without changes, preserving gender and species identity.",
-      "group": "character"
+      "code": "Addition",
+      "page": 5,
+      "detail": "Back translation includes Bobo listening to 'small clinks' specifically, original says 'hearing little clinks,' nearly identical.",
+      "group": "Wording"
     },
     {
-      "code": "harmless_wording_difference",
-      "page": 2,
-      "detail": "Expressions describing emotions like 'gasps' vs. 'boquiabierto' (mouth open) or 'proudly' pointing at drawings correspond though phrased differently; no meaning loss or confusion introduced.",
-      "group": "wording"
+      "code": "Addition",
+      "page": 5,
+      "detail": "Bobo's line 'I am here to help!' matches original's 'I am here to help!' exactly, indicating a faithful back translation here.",
+      "group": "Dialogue"
+    },
+    {
+      "code": "Addition",
+      "page": 6,
+      "detail": "Back translation adds that Lulu gathers and unites fallen leaves to make 'small shovels and trays', similar to 'little scoops and trays' in original, a slight wording difference.",
+      "group": "Wording"
+    },
+    {
+      "code": "Addition",
+      "page": 6,
+      "detail": "Back translation says Lulu slides leaf trays next to cracks so pebbles stay safe and can be arranged into shared groups they both like, matching original's sense exactly.",
+      "group": "Content"
+    },
+    {
+      "code": "Addition",
+      "page": 6,
+      "detail": "Lulu's line 'Let's try another idea!' differs from original's 'Let's try a new way!' but conveys same meaning, harmless wording difference.",
+      "group": "Dialogue"
+    },
+    {
+      "code": "Addition",
+      "page": 7,
+      "detail": "Back translation specifies Bobo and Lulu 'carefully carry trays along the known path to Lantern Tree,' original says 'along familiar path,' minimal difference.",
+      "group": "Wording"
+    },
+    {
+      "code": "Addition",
+      "page": 7,
+      "detail": "The back translation adds the detail that they are 'looking for a cozy reading nook shelf to hold their shared collection', matching original meaning well.",
+      "group": "Content"
+    },
+    {
+      "code": "Omission",
+      "page": 8,
+      "detail": "Original says 'Under warm lanterns', back translation uses 'Under the warm lanterns', very slight article change, harmless wording difference.",
+      "group": "Wording"
+    },
+    {
+      "code": "Addition",
+      "page": 8,
+      "detail": "Back translation says Bobo and Lulu 'feel happy because they were kind and worked together', original says 'feel happy they were kind and worked together', nearly identical.",
+      "group": "Content"
     }
   ]
 }

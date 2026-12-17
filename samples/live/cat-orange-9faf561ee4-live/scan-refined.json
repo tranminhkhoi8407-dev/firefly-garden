@@ -1,13 +1,13 @@
 {
   "species": "cat",
   "color": "orange",
-  "confidence": 0.93,
-  "reason": "The clearly dominant foreground subject is the large cat on the left; its fur is mostly a solid orange tone.; identity/color reviewed against photo reference",
+  "confidence": 0.91,
+  "reason": "The clearly dominant foreground animal is a large cat on the left; its fur is mostly orange, matching the provided palette.; identity/color reviewed against photo reference",
   "ambiguous_color": false,
   "bbox": [
     0.0,
-    0.37,
-    0.59,
+    0.38,
+    0.62,
     1.0
   ],
   "color_source": "vision_reference_review",

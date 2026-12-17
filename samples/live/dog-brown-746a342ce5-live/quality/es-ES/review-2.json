@@ -1,0 +1,24 @@
+{
+  "round": 2,
+  "passed": false,
+  "deterministic_issues": [],
+  "semantic_review": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "natural_style",
+        "page": 1,
+        "detail": "Title sounds awkward and repetitive with two \"y\". For a more natural, child-friendly phrasing: change \"Perrito Bobo y Patita Lulu y los lugares de guijarros\" to \"Perrito Bobo y Patita Lulu en los lugares de guijarros\".",
+        "group": "natural"
+      },
+      {
+        "code": "natural_style",
+        "page": 3,
+        "detail": "\"para extender cada guijarro\" is slightly unnatural; children’s Spanish would usually refer to all the pebbles together. Change to \"para extender todos los guijarros\".\nSOURCE: \"to spread out every pebble\"",
+        "group": "natural"
+      }
+    ],
+    "notes": ""
+  },
+  "kind": "live_review"
+}

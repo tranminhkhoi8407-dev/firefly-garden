@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "figure_area": 0.345,
+  "figure_area": 0.334,
   "main_component_share": 1.0,
   "touches_border": false,
-  "method": "opencv_outline_flood_from_cream_border",
+  "method": "opencv_grabcut_by_colour",
   "file": "character-cutout.png",
   "source_size": [
     1024,

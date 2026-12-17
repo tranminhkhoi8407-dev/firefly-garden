@@ -6,15 +6,27 @@
     "passed": false,
     "issues": [
       {
-        "code": "accurate_consistent",
+        "code": "faithful.meaning",
         "page": 3,
-        "detail": "Ponctuation peu naturelle pour des enfants : la virgule relie deux phrases complètes. « Elles se dépêchent, Chatte Nori inspecte soigneusement… » → remplacer la virgule par « et » pour clarifier la lecture : « Elles se dépêchent et Chatte Nori inspecte soigneusement… ».",
-        "group": "accurate_consistent"
+        "detail": "Missing idea that they will bring the badge home safely.\nSource: \"and they walk there to search and bring the badge safely home.\"\nTranslation: \"elles y vont pour le chercher.\"\nSmallest fix: \"elles y vont pour le chercher et le ramener chez elles.\"",
+        "group": "faithful"
       },
       {
-        "code": "faithful",
+        "code": "natural.wording",
+        "page": 7,
+        "detail": "\"petit chemin doux\" is not idiomatic in French for a path; \"chemin tranquille\" fits better and stays child-friendly.\nTranslation phrase: \"le petit chemin doux vers l’Arbre aux Lanternes\"\nSmallest fix: \"le petit chemin tranquille vers l’Arbre aux Lanternes\"",
+        "group": "natural"
+      },
+      {
+        "code": "faithful.emphasis",
+        "page": 7,
+        "detail": "The emphasis on careful teamwork is reduced; current text only mentions the search.\nSource: \"happy to celebrate their careful teamwork.\"\nTranslation phrase: \"fières de leur recherche.\"\nSmallest fix: \"fières de leur recherche ensemble.\"",
+        "group": "faithful"
+      },
+      {
+        "code": "faithful.meaning",
         "page": 8,
-        "detail": "Le singulier « She felt proud » devient le pluriel « Chacune se sent fière », ce qui change qui ressent la fierté. « She felt proud and they cuddled with a book » → « Mimi se sent fière et elles se câlinent avec un livre… ».",
+        "detail": "The idea that curiosity and courage helped them find the missing badge together is simplified to just talking about their qualities.\nSource: \"talking about how curiosity and courage helped them find the missing badge together.\"\nTranslation phrase: \"en parlant de leur curiosité et de leur courage.\"\nSmallest fix: \"en parlant de la façon dont leur curiosité et leur courage les ont aidées à retrouver le badge, ensemble.\"",
         "group": "faithful"
       }
     ],
