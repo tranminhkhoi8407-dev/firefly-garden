@@ -136,7 +136,8 @@ def test_edge_voice_waits_longer_when_the_free_service_refuses_a_burst(monkeypat
     monkeypatch.setattr("firefly.audio.time.sleep", sleeps.append)
     monkeypatch.setenv("FIREFLY_MODELS", "config/models/shopaikey.json")
     config = load_config(ROOT / "config/submission-lite.json")
-    assert config["edge_retry_seconds"] == [3, 10, 30, 60, 90]
+    waits = config["edge_retry_seconds"]
+    assert len(waits) == 11 and waits == sorted(waits) and waits[-1] == 120  # twelve tries, each wait at least as long
     VoiceProvider(config, EventLog(tmp_path / "e.jsonl", "t"), Budget(tmp_path / "b.json")).synthesize(
         "Hello there", "en", "en-US-AnaNeural", tmp_path / "x.wav")
-    assert sleeps == [3, 10, 30]
+    assert sleeps == waits[:3]

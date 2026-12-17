@@ -83,8 +83,8 @@
     "word_timing": true
   },
   "_voice": "Speech: this gateway's speech routes (/v1/audio/speech, /tts/openai/speech, /tts/google/generations) answered 429/504 for this key on every attempt (2026-12-12, outputs/smoke/report.json), so the toy voice uses free Microsoft Edge neural voices (edge-tts, no key). One fixed toy voice per language at 0.85 speed (-15%), a different voice for the supporting character, and the engine's own WordBoundary events give measured word timing, so FR/ES audio and word timing cost nothing extra. To retry the gateway's own speech route later, set voice.provider to gateway_tts and voice.model to tts-1-hd; voice_maps then map the cast onto that route's voices.",
-  "edge_retry_seconds": [3, 10, 30, 60, 90],
-  "_edge_retry": "The free Edge voice refuses bursts for a minute or two (ConnectionClosedBeforeAudio on 2026-12-12/13): wait 3, 10, 30, 60, 90 s before giving up on a line instead of failing the book after about 15 s.",
+  "edge_retry_seconds": [3, 5, 10, 20, 30, 45, 60, 60, 90, 90, 120],
+  "_edge_retry": "The free Edge voice refuses bursts for a minute or two (ConnectionClosedBeforeAudio on 2026-12-12/13): wait longer each time before giving up on a line instead of failing the book after about 15 s. Measured on 2026-12-17: Vietnamese voices answered 6 of 16 requests, the others were closed after about 11 s, so a line gets 12 tries (free).",
   "max_retries": 5,
   "retry_base_seconds": 5,
   "max_retry_wait_seconds": 60,
