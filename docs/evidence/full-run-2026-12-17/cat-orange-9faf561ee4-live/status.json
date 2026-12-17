@@ -1,0 +1,11 @@
+{
+  "id": "cat-orange-9faf561ee4-live",
+  "mode": "live",
+  "input_name": "cat-orange.jpg",
+  "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
+  "status": "complete",
+  "step": "complete",
+  "started_at": "2026-12-17T06:06:50.225543+00:00",
+  "finished_at": "2026-12-17T06:18:50.240621+00:00",
+  "bonus_failures": {}
+}

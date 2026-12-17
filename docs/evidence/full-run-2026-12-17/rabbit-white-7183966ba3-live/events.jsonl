@@ -1,0 +1,211 @@
+{"at": "2026-12-17T05:55:15.717269+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-17T05:55:15.732294+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:55:23.285622+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:55:23.285622+00:00", "photo": "rabbit-white.jpg", "step": "scan_api", "event": "end", "duration_seconds": 7.547, "attempt": 1}
+{"at": "2026-12-17T05:55:23.299661+00:00", "photo": "rabbit-white.jpg", "step": "scan", "event": "end", "duration_seconds": 7.579}
+{"at": "2026-12-17T05:55:23.299661+00:00", "photo": "rabbit-white.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-17T05:55:23.315609+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:55:27.933704+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:55:27.933704+00:00", "photo": "rabbit-white.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 4.625, "attempt": 1}
+{"at": "2026-12-17T05:55:27.953763+00:00", "photo": "rabbit-white.jpg", "step": "appearance", "event": "end", "duration_seconds": 4.656}
+{"at": "2026-12-17T05:55:27.953763+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-17T05:55:27.969426+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:55:47.245407+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:55:47.245407+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 19.282, "attempt": 1}
+{"at": "2026-12-17T05:55:48.364358+00:00", "photo": "rabbit-white.jpg", "step": "painted", "event": "ready"}
+{"at": "2026-12-17T05:55:48.381406+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:56:12.655331+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:56:12.655331+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 24.281, "attempt": 1}
+{"at": "2026-12-17T05:56:13.775938+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:56:23.415621+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:56:23.417435+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "end", "duration_seconds": 9.641, "attempt": 1}
+{"at": "2026-12-17T05:56:23.438516+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:56:44.933103+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:56:44.933103+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 21.5, "attempt": 1}
+{"at": "2026-12-17T05:56:45.718526+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:56:54.185527+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:56:54.185527+00:00", "photo": "rabbit-white.jpg", "step": "character_identity", "event": "end", "duration_seconds": 8.469, "attempt": 1}
+{"at": "2026-12-17T05:56:54.203179+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "accepted_with_warning"}
+{"at": "2026-12-17T05:56:54.213561+00:00", "photo": "rabbit-white.jpg", "step": "character", "event": "end", "duration_seconds": 86.265}
+{"at": "2026-12-17T05:56:54.440075+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-17T05:56:54.450326+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:03.214788+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:03.214788+00:00", "photo": "rabbit-white.jpg", "step": "outline_api", "event": "end", "duration_seconds": 8.765, "attempt": 1}
+{"at": "2026-12-17T05:57:03.241918+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:17.158007+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:17.158007+00:00", "photo": "rabbit-white.jpg", "step": "story_api", "event": "end", "duration_seconds": 13.922, "attempt": 1}
+{"at": "2026-12-17T05:57:17.187122+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:27.785198+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:27.785198+00:00", "photo": "rabbit-white.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 10.594, "attempt": 1}
+{"at": "2026-12-17T05:57:27.805314+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_5", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:30.481847+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_5", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:30.483053+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_5", "event": "end", "duration_seconds": 2.687, "attempt": 1}
+{"at": "2026-12-17T05:57:30.501672+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_6", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:33.418248+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_6", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:33.418248+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_6", "event": "end", "duration_seconds": 2.922, "attempt": 1}
+{"at": "2026-12-17T05:57:33.437576+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_8", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:36.116595+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_8", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:36.117597+00:00", "photo": "rabbit-white.jpg", "step": "repair_en_1_page_8", "event": "end", "duration_seconds": 2.672, "attempt": 1}
+{"at": "2026-12-17T05:57:36.141422+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:48.770960+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:48.771960+00:00", "photo": "rabbit-white.jpg", "step": "review_en_1", "event": "end", "duration_seconds": 12.625, "attempt": 1}
+{"at": "2026-12-17T05:57:48.786044+00:00", "photo": "rabbit-white.jpg", "step": "story", "event": "end", "duration_seconds": 54.344}
+{"at": "2026-12-17T05:57:48.788049+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-17T05:57:48.798664+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:57:59.494050+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:57:59.494050+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 10.687, "attempt": 1}
+{"at": "2026-12-17T05:57:59.524808+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:58:14.218784+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:58:14.218784+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_0", "event": "end", "duration_seconds": 14.703, "attempt": 1}
+{"at": "2026-12-17T05:58:14.240951+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:58:25.939195+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:58:25.939195+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 11.703, "attempt": 1}
+{"at": "2026-12-17T05:58:25.969189+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:58:41.740253+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:58:41.740253+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 15.766, "attempt": 1}
+{"at": "2026-12-17T05:58:41.759729+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:58:51.229698+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:58:51.229698+00:00", "photo": "rabbit-white.jpg", "step": "repair_fr-FR_2", "event": "end", "duration_seconds": 9.484, "attempt": 1}
+{"at": "2026-12-17T05:58:51.250735+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:59:02.078060+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:59:02.078647+00:00", "photo": "rabbit-white.jpg", "step": "review_fr-FR_2", "event": "end", "duration_seconds": 10.828, "attempt": 1}
+{"at": "2026-12-17T05:59:02.101682+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:59:08.540484+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_fr-FR", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:59:08.540484+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_fr-FR", "event": "end", "duration_seconds": 6.438, "attempt": 1}
+{"at": "2026-12-17T05:59:08.562544+00:00", "photo": "rabbit-white.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 79.781}
+{"at": "2026-12-17T05:59:08.567549+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "start"}
+{"at": "2026-12-17T05:59:08.572425+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:59:17.292172+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:59:17.300423+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 8.719, "attempt": 1}
+{"at": "2026-12-17T05:59:17.323922+00:00", "photo": "rabbit-white.jpg", "step": "review_es-ES_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:59:27.322550+00:00", "photo": "rabbit-white.jpg", "step": "review_es-ES_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:59:27.322550+00:00", "photo": "rabbit-white.jpg", "step": "review_es-ES_0", "event": "end", "duration_seconds": 10.0, "attempt": 1}
+{"at": "2026-12-17T05:59:27.348211+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:59:32.175906+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_es-ES", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:59:32.175906+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_es-ES", "event": "end", "duration_seconds": 4.829, "attempt": 1}
+{"at": "2026-12-17T05:59:32.191135+00:00", "photo": "rabbit-white.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 23.625}
+{"at": "2026-12-17T05:59:32.191135+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-17T05:59:32.202233+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-17T05:59:44.596308+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T05:59:44.596308+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 12.39, "attempt": 1}
+{"at": "2026-12-17T05:59:44.621419+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:00:00.502229+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:00:00.502229+00:00", "photo": "rabbit-white.jpg", "step": "review_vi_0", "event": "end", "duration_seconds": 15.875, "attempt": 1}
+{"at": "2026-12-17T06:00:00.525826+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:00:13.685007+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:00:13.685007+00:00", "photo": "rabbit-white.jpg", "step": "back_translate_vi", "event": "end", "duration_seconds": 13.156, "attempt": 1}
+{"at": "2026-12-17T06:00:13.705473+00:00", "photo": "rabbit-white.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 41.516}
+{"at": "2026-12-17T06:00:13.707483+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "start"}
+{"at": "2026-12-17T06:00:13.719243+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:00:41.093291+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:00:41.093291+00:00", "photo": "rabbit-white.jpg", "step": "image_api", "event": "end", "duration_seconds": 27.375, "attempt": 1}
+{"at": "2026-12-17T06:00:42.012511+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:00:51.257044+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:00:51.257044+00:00", "photo": "rabbit-white.jpg", "step": "sprite_identity", "event": "end", "duration_seconds": 9.235, "attempt": 1}
+{"at": "2026-12-17T06:00:51.483597+00:00", "photo": "rabbit-white.jpg", "step": "animation", "event": "end", "duration_seconds": 37.781}
+{"at": "2026-12-17T06:00:51.491608+00:00", "photo": "rabbit-white.jpg", "step": "audio", "event": "start"}
+{"at": "2026-12-17T06:00:51.859229+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 188}
+{"at": "2026-12-17T06:00:54.050499+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.188, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 188}
+{"at": "2026-12-17T06:00:54.060690+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 223}
+{"at": "2026-12-17T06:01:01.223637+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 7.156, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 223}
+{"at": "2026-12-17T06:01:01.234008+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 219}
+{"at": "2026-12-17T06:01:03.218525+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.984, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 219}
+{"at": "2026-12-17T06:01:03.228680+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 218}
+{"at": "2026-12-17T06:01:05.693660+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.453, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 218}
+{"at": "2026-12-17T06:01:05.701883+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 20}
+{"at": "2026-12-17T06:01:06.932298+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.234, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 20}
+{"at": "2026-12-17T06:01:06.939314+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 177}
+{"at": "2026-12-17T06:01:08.614697+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.672, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 177}
+{"at": "2026-12-17T06:01:08.627972+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AndrewNeural", "language": "en", "characters": 19}
+{"at": "2026-12-17T06:01:09.298033+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.672, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AndrewNeural", "language": "en", "characters": 19}
+{"at": "2026-12-17T06:01:09.304005+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 170}
+{"at": "2026-12-17T06:01:11.607801+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.312, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 170}
+{"at": "2026-12-17T06:01:11.616193+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 201}
+{"at": "2026-12-17T06:01:13.461039+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.844, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 201}
+{"at": "2026-12-17T06:01:13.471329+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 179}
+{"at": "2026-12-17T06:01:16.994267+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.532, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 179}
+{"at": "2026-12-17T06:01:17.004398+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:01:32.416333+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 15.422, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:01:32.424490+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 215}
+{"at": "2026-12-17T06:01:58.351079+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 25.921, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 215}
+{"at": "2026-12-17T06:01:58.355644+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 194}
+{"at": "2026-12-17T06:02:09.435971+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.078, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 194}
+{"at": "2026-12-17T06:02:09.435971+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:02:12.437053+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 194}
+{"at": "2026-12-17T06:02:23.778402+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.344, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 194}
+{"at": "2026-12-17T06:02:23.778402+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:02:28.779571+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 194}
+{"at": "2026-12-17T06:02:41.706807+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 12.922, "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 194}
+{"at": "2026-12-17T06:02:41.716615+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 216}
+{"at": "2026-12-17T06:03:13.035204+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 31.313, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 216}
+{"at": "2026-12-17T06:03:13.044717+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 13}
+{"at": "2026-12-17T06:03:24.511173+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.468, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 13}
+{"at": "2026-12-17T06:03:24.512172+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:03:27.513282+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 13}
+{"at": "2026-12-17T06:03:30.786769+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.266, "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 13}
+{"at": "2026-12-17T06:03:30.795141+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 205}
+{"at": "2026-12-17T06:03:42.102095+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.296, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 205}
+{"at": "2026-12-17T06:03:42.102095+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:03:45.103186+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 205}
+{"at": "2026-12-17T06:04:01.115999+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 16.016, "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 205}
+{"at": "2026-12-17T06:04:01.123509+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-NamMinhNeural", "language": "vi", "characters": 20}
+{"at": "2026-12-17T06:04:01.910092+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.781, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-NamMinhNeural", "language": "vi", "characters": 20}
+{"at": "2026-12-17T06:04:01.918008+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:04:12.884984+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 10.968, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:04:12.884984+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:04:15.886097+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:04:26.859960+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 10.969, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:04:26.859960+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:04:31.863885+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:04:42.897445+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.031, "error_type": "ConnectionClosedBeforeAudio", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:04:42.897445+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 3, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:04:52.900265+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:05:14.581345+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 21.688, "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 186}
+{"at": "2026-12-17T06:05:14.592911+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 202}
+{"at": "2026-12-17T06:05:25.836090+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.235, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 202}
+{"at": "2026-12-17T06:05:25.836090+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:05:28.837460+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 202}
+{"at": "2026-12-17T06:05:48.349431+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 19.515, "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 202}
+{"at": "2026-12-17T06:05:48.360303+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 192}
+{"at": "2026-12-17T06:06:06.800175+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 18.438, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 192}
+{"at": "2026-12-17T06:06:06.810940+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 199}
+{"at": "2026-12-17T06:06:11.739993+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.922, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 199}
+{"at": "2026-12-17T06:06:11.748640+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 230}
+{"at": "2026-12-17T06:06:13.786621+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.031, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 230}
+{"at": "2026-12-17T06:06:13.793208+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 239}
+{"at": "2026-12-17T06:06:15.340121+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.546, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 239}
+{"at": "2026-12-17T06:06:15.353004+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 260}
+{"at": "2026-12-17T06:06:17.246401+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.907, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 260}
+{"at": "2026-12-17T06:06:17.253783+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 11}
+{"at": "2026-12-17T06:06:17.959292+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.703, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 11}
+{"at": "2026-12-17T06:06:17.970138+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 228}
+{"at": "2026-12-17T06:06:23.223220+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.25, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 228}
+{"at": "2026-12-17T06:06:23.233628+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-HenriNeural", "language": "fr-FR", "characters": 18}
+{"at": "2026-12-17T06:06:24.265309+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.031, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-HenriNeural", "language": "fr-FR", "characters": 18}
+{"at": "2026-12-17T06:06:24.274317+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 203}
+{"at": "2026-12-17T06:06:27.053431+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.782, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 203}
+{"at": "2026-12-17T06:06:27.063753+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 219}
+{"at": "2026-12-17T06:06:28.634401+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.563, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 219}
+{"at": "2026-12-17T06:06:28.646191+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 227}
+{"at": "2026-12-17T06:06:31.894928+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.25, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 227}
+{"at": "2026-12-17T06:06:31.903624+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 206}
+{"at": "2026-12-17T06:06:34.372995+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.469, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 206}
+{"at": "2026-12-17T06:06:34.380603+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 254}
+{"at": "2026-12-17T06:06:36.702138+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.328, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 254}
+{"at": "2026-12-17T06:06:36.713761+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 237}
+{"at": "2026-12-17T06:06:38.465862+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.75, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 237}
+{"at": "2026-12-17T06:06:38.473917+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 225}
+{"at": "2026-12-17T06:06:40.456742+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.985, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 225}
+{"at": "2026-12-17T06:06:40.467383+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 20}
+{"at": "2026-12-17T06:06:42.284081+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.813, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 20}
+{"at": "2026-12-17T06:06:42.299786+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 190}
+{"at": "2026-12-17T06:06:43.913923+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.609, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 190}
+{"at": "2026-12-17T06:06:43.924040+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-AlvaroNeural", "language": "es-ES", "characters": 18}
+{"at": "2026-12-17T06:06:44.606242+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.687, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-AlvaroNeural", "language": "es-ES", "characters": 18}
+{"at": "2026-12-17T06:06:44.614046+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 182}
+{"at": "2026-12-17T06:06:46.276747+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.672, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 182}
+{"at": "2026-12-17T06:06:46.286309+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 230}
+{"at": "2026-12-17T06:06:48.081090+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.797, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 230}
+{"at": "2026-12-17T06:06:48.088695+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 221}
+{"at": "2026-12-17T06:06:50.041420+00:00", "photo": "rabbit-white.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.954, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 221}
+{"at": "2026-12-17T06:06:50.074196+00:00", "photo": "rabbit-white.jpg", "step": "audio", "event": "end", "duration_seconds": 358.594}

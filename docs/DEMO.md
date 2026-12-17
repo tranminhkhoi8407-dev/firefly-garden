@@ -11,7 +11,7 @@ The brief accepts "a demo video (up to 5 minutes) or a results page". This proje
 - Pages 1, 3, 5 and 8 have their own pose; the other pages show the portrait. The garden backgrounds are the app's painted artwork, not drawn for this book.
 - The dog photo was supplied by the candidate. The narrator is a synthetic Microsoft Edge voice (`en-US-BrianNeural`). The screen was recorded by a script; the story audio is the app's own files, placed at the moments the app played them.
 
-This is one book, not a success rate. The three-photo run is reported in [evidence/full-run-2026-12-13](evidence/full-run-2026-12-13/README.md).
+This is one book, not a success rate. The latest three-photo run (3 of 3 complete) is reported in [evidence/full-run-2026-12-17](evidence/full-run-2026-12-17/README.md).
 
 ## Results page
 

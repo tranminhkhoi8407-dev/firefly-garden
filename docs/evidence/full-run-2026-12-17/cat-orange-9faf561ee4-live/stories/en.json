@@ -1,0 +1,164 @@
+{
+  "title": "The Leaf-Star Clue at Brook Bridge",
+  "language": "en",
+  "main_id": "nori",
+  "supporting_id": "mimi",
+  "species": "cat",
+  "color": "orange",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "It is evening at Leaf Gate. Orange Cat Nori studies the cozy wooden gate and the broad leaves. Rabbit Mimi hops in beside her, and they sit together, feeling calm and quiet."
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate: an orange Cat Nori with a curved fluffy tail sits calmly by a welcoming wooden gate beneath broad leaves, watching gentle evening light. Rabbit Mimi with one folded ear hops in, smiling; soft leaves frame the cozy scene.",
+      "pose": "Nori seated, Mimi mid-hop",
+      "expression": "relaxed, thoughtful"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Cat Nori looks at Rabbit Mimi’s folded ear. The tiny leaf-star badge is gone. Rabbit Mimi gasps and clutches her ear. They decide they must find the badge before story time at Lantern Tree."
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate: Cat Nori leans closer, gently pointing at Rabbit Mimi’s folded ear. Mimi touches her ear, wide-eyed, noticing her tiny leaf-star badge is gone. Warm leaves and the wooden gate glow in soft evening light.",
+      "pose": "Nori leaning forward, Mimi touching ear",
+      "expression": "surprised, concerned"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Mimi thinks she lost the badge at Brook Bridge, so they return there to search and get it back before story time.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Rabbit Mimi remembers stopping at Brook Bridge to watch the water. She thinks the badge may have fallen there. Cat Nori agrees, and they walk there to search and bring the badge safely home."
+        }
+      ],
+      "illustration_prompt": "Wide shot on the path from Leaf Gate to Brook Bridge: Cat Nori and Rabbit Mimi walk side by side toward a low wooden bridge over a sparkling brook. Mimi points at the bridge, remembering, while Nori listens and looks ahead.",
+      "pose": "Both walking forward",
+      "expression": "curious, determined"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "On Brook Bridge, Cat Nori studies every plank, post, and tuft of grass. She spots a trail of tiny leaf-shaped prints leading off the bridge. The prints might be a clue to the missing badge."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "nori",
+          "text": "Look closely, find wonders!"
+        }
+      ],
+      "illustration_prompt": "Medium shot on Brook Bridge: Cat Nori crouches, carefully studying the wooden planks, posts, and nearby grass. Rabbit Mimi watches, anxious but hopeful. Tiny leaf-shaped prints lead away from the bridge boards.",
+      "pose": "Nori crouching, Mimi standing nearby",
+      "expression": "focused, hopeful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "They follow the leaf-shaped prints and find the badge wedged high in a crack of the bridge rail, just out of reach. Rabbit Mimi feels nervous but decides to be brave and try to jump up to it."
+        }
+      ],
+      "illustration_prompt": "Medium shot beside the rail of Brook Bridge: Cat Nori points up at a crack high on the side rail where the tiny leaf-star badge is wedged. Rabbit Mimi stands below, looking up, a little nervous but listening carefully.",
+      "pose": "Nori pointing up, Mimi preparing to jump",
+      "expression": "encouraging, nervous"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi",
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Rabbit Mimi bends her knees and jumps for the crack while Cat Nori points the way. She snatches the badge safely from the rail."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "mimi",
+          "text": "Let’s give it a try!"
+        }
+      ],
+      "illustration_prompt": "Medium close shot at Brook Bridge rail: Rabbit Mimi springs upward, grabbing the tiny leaf-star badge from the crack. Cat Nori stands below, looking up and guiding with her paw. The brook sparkles under the bridge.",
+      "pose": "Mimi mid-jump, Nori pointing",
+      "expression": "triumphant, relieved"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "With the badge safely found, they go to Lantern Tree to relax, read, and keep the badge somewhere safer during story time.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "With the badge found, Rabbit Mimi holds it carefully. Cat Nori smiles. They choose the gentle path to Lantern Tree, ready for cozy story time and happy to celebrate their careful teamwork."
+        }
+      ],
+      "illustration_prompt": "Wide shot of the gentle path leading to Lantern Tree: Cat Nori and Rabbit Mimi walk together, Mimi carrying her leaf-star badge safely. Ahead stands the old tree with warm hanging lanterns and a cozy reading nook.",
+      "pose": "Both walking, Mimi holding badge",
+      "expression": "content, proud"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori",
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "At Lantern Tree’s reading nook, Rabbit Mimi wears her leaf-star badge again. Cat Nori spots a new book, and they cuddle up, talking about how curiosity and courage helped them find the missing badge together."
+        }
+      ],
+      "illustration_prompt": "Medium close shot at Lantern Tree’s reading nook: Rabbit Mimi wears her leaf-star badge again while sitting beside Cat Nori. A new book rests open between them as they cuddle under warm lantern light, talking and smiling.",
+      "pose": "Both sitting close, looking at book",
+      "expression": "cozy, joyful"
+    }
+  ]
+}

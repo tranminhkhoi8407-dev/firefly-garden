@@ -1,0 +1,49 @@
+{
+  "mode": "live",
+  "finished_at": "2026-12-17T06:33:16.218153+00:00",
+  "photos": [
+    {
+      "id": "rabbit-white-7183966ba3-live",
+      "mode": "live",
+      "input_name": "rabbit-white.jpg",
+      "input_sha256": "7183966ba369131a4c0cfd7f9c63c6b646da9690d51597a676984214917902f8",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-17T05:55:15.703421+00:00",
+      "finished_at": "2026-12-17T06:06:50.225543+00:00",
+      "bonus_failures": {
+        "character_review": "portrait kept: species/colour passed, other review flags did not"
+      }
+    },
+    {
+      "id": "cat-orange-9faf561ee4-live",
+      "mode": "live",
+      "input_name": "cat-orange.jpg",
+      "input_sha256": "9faf561ee42141ff2c4a2a3fad3bcd5e1845b07fe2e745f115b54285d1ca0083",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-17T06:06:50.225543+00:00",
+      "finished_at": "2026-12-17T06:18:50.240621+00:00",
+      "bonus_failures": {}
+    },
+    {
+      "id": "dog-brown-746a342ce5-live",
+      "mode": "live",
+      "input_name": "dog-brown.jpg",
+      "input_sha256": "746a342ce5d95168ba353cc0ad0fc19eb6de130216fe5cbf39dc27c6c08750c5",
+      "status": "complete",
+      "step": "complete",
+      "started_at": "2026-12-17T06:18:50.243794+00:00",
+      "finished_at": "2026-12-17T06:33:16.217088+00:00",
+      "bonus_failures": {
+        "translation_review_es-ES": "unresolved_review_findings",
+        "translation_review_fr-FR": "unresolved_review_findings",
+        "translation_review_vi": "unresolved_review_findings"
+      }
+    }
+  ],
+  "completed": 3,
+  "failed": 0,
+  "unknown": 0,
+  "interrupted": 0
+}

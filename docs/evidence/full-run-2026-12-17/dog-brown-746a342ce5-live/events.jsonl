@@ -1,0 +1,231 @@
+{"at": "2026-12-17T06:18:50.255300+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "start"}
+{"at": "2026-12-17T06:18:50.270331+00:00", "photo": "dog-brown.jpg", "step": "scan_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:19:08.133467+00:00", "photo": "dog-brown.jpg", "step": "scan_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:19:08.133467+00:00", "photo": "dog-brown.jpg", "step": "scan_api", "event": "end", "duration_seconds": 17.86, "attempt": 1}
+{"at": "2026-12-17T06:19:08.147093+00:00", "photo": "dog-brown.jpg", "step": "scan", "event": "end", "duration_seconds": 17.89}
+{"at": "2026-12-17T06:19:08.149239+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "start"}
+{"at": "2026-12-17T06:19:08.166649+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:19:14.268526+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:19:14.268526+00:00", "photo": "dog-brown.jpg", "step": "appearance_api", "event": "end", "duration_seconds": 6.093, "attempt": 1}
+{"at": "2026-12-17T06:19:14.282482+00:00", "photo": "dog-brown.jpg", "step": "appearance", "event": "end", "duration_seconds": 6.141}
+{"at": "2026-12-17T06:19:14.286477+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "start"}
+{"at": "2026-12-17T06:19:14.297738+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:19:33.542923+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:19:33.544431+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "end", "duration_seconds": 19.25, "attempt": 1}
+{"at": "2026-12-17T06:19:34.348871+00:00", "photo": "dog-brown.jpg", "step": "painted", "event": "ready"}
+{"at": "2026-12-17T06:19:34.366048+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:19:54.673759+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:19:54.673759+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "end", "duration_seconds": 20.313, "attempt": 1}
+{"at": "2026-12-17T06:19:55.454737+00:00", "photo": "dog-brown.jpg", "step": "character_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:20:27.939332+00:00", "photo": "dog-brown.jpg", "step": "character_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:20:27.940336+00:00", "photo": "dog-brown.jpg", "step": "character_identity", "event": "end", "duration_seconds": 32.484, "attempt": 1}
+{"at": "2026-12-17T06:20:27.959321+00:00", "photo": "dog-brown.jpg", "step": "character", "event": "end", "duration_seconds": 73.672}
+{"at": "2026-12-17T06:20:28.158700+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "start"}
+{"at": "2026-12-17T06:20:28.170745+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:20:38.705274+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:20:38.705274+00:00", "photo": "dog-brown.jpg", "step": "outline_api", "event": "end", "duration_seconds": 10.531, "attempt": 1}
+{"at": "2026-12-17T06:20:38.728321+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:20:49.049964+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:20:49.049964+00:00", "photo": "dog-brown.jpg", "step": "story_api", "event": "end", "duration_seconds": 10.329, "attempt": 1}
+{"at": "2026-12-17T06:20:49.074792+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:20:57.855028+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:20:57.855028+00:00", "photo": "dog-brown.jpg", "step": "review_en_0", "event": "end", "duration_seconds": 8.781, "attempt": 1}
+{"at": "2026-12-17T06:20:57.871834+00:00", "photo": "dog-brown.jpg", "step": "story", "event": "end", "duration_seconds": 29.719}
+{"at": "2026-12-17T06:20:57.873832+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start"}
+{"at": "2026-12-17T06:20:57.883998+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:21:11.415250+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:21:11.415250+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 13.531, "attempt": 1}
+{"at": "2026-12-17T06:21:11.443232+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:21:26.375279+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:21:26.376337+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_0", "event": "end", "duration_seconds": 14.938, "attempt": 1}
+{"at": "2026-12-17T06:21:26.405726+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:21:34.832283+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:21:34.832283+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_1", "event": "end", "duration_seconds": 8.422, "attempt": 1}
+{"at": "2026-12-17T06:21:34.856173+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:21:46.441323+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:21:46.441323+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_1", "event": "end", "duration_seconds": 11.578, "attempt": 1}
+{"at": "2026-12-17T06:21:46.463535+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:21:58.303673+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:21:58.303673+00:00", "photo": "dog-brown.jpg", "step": "repair_fr-FR_2", "event": "end", "duration_seconds": 11.829, "attempt": 1}
+{"at": "2026-12-17T06:21:58.328095+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:22:08.925284+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:22:08.926283+00:00", "photo": "dog-brown.jpg", "step": "review_fr-FR_2", "event": "end", "duration_seconds": 10.594, "attempt": 1}
+{"at": "2026-12-17T06:22:08.959743+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:22:18.138094+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:22:18.138094+00:00", "photo": "dog-brown.jpg", "step": "back_translate_fr-FR", "event": "end", "duration_seconds": 9.187, "attempt": 1}
+{"at": "2026-12-17T06:22:18.153986+00:00", "photo": "dog-brown.jpg", "step": "translate_fr-FR", "event": "end", "duration_seconds": 80.281}
+{"at": "2026-12-17T06:22:18.155990+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "start"}
+{"at": "2026-12-17T06:22:18.166500+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:22:30.019421+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:22:30.020427+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 11.843, "attempt": 1}
+{"at": "2026-12-17T06:22:30.050555+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:22:37.135923+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:22:37.137102+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_0", "event": "end", "duration_seconds": 7.093, "attempt": 1}
+{"at": "2026-12-17T06:22:37.166655+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:22:46.465530+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:22:46.466051+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_1", "event": "end", "duration_seconds": 9.296, "attempt": 1}
+{"at": "2026-12-17T06:22:46.502332+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:23:01.829536+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:23:01.829536+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_1", "event": "end", "duration_seconds": 15.328, "attempt": 1}
+{"at": "2026-12-17T06:23:01.853563+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:23:08.969448+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:23:08.970807+00:00", "photo": "dog-brown.jpg", "step": "repair_es-ES_2", "event": "end", "duration_seconds": 7.109, "attempt": 1}
+{"at": "2026-12-17T06:23:08.993515+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:23:16.670831+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:23:16.670831+00:00", "photo": "dog-brown.jpg", "step": "review_es-ES_2", "event": "end", "duration_seconds": 7.688, "attempt": 1}
+{"at": "2026-12-17T06:23:16.692758+00:00", "photo": "dog-brown.jpg", "step": "back_translate_es-ES", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:23:33.157824+00:00", "photo": "dog-brown.jpg", "step": "back_translate_es-ES", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:23:33.157824+00:00", "photo": "dog-brown.jpg", "step": "back_translate_es-ES", "event": "end", "duration_seconds": 16.469, "attempt": 1}
+{"at": "2026-12-17T06:23:33.172610+00:00", "photo": "dog-brown.jpg", "step": "translate_es-ES", "event": "end", "duration_seconds": 75.016}
+{"at": "2026-12-17T06:23:33.174643+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "start"}
+{"at": "2026-12-17T06:23:33.189610+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:23:42.899709+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:23:42.899709+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 9.703, "attempt": 1}
+{"at": "2026-12-17T06:23:42.927231+00:00", "photo": "dog-brown.jpg", "step": "review_vi_0", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:23:52.226193+00:00", "photo": "dog-brown.jpg", "step": "review_vi_0", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:23:52.227190+00:00", "photo": "dog-brown.jpg", "step": "review_vi_0", "event": "end", "duration_seconds": 9.296, "attempt": 1}
+{"at": "2026-12-17T06:23:52.253182+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:23:58.910929+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:23:58.910929+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_1", "event": "end", "duration_seconds": 6.656, "attempt": 1}
+{"at": "2026-12-17T06:23:58.935476+00:00", "photo": "dog-brown.jpg", "step": "review_vi_1", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:24:06.062311+00:00", "photo": "dog-brown.jpg", "step": "review_vi_1", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:24:06.062311+00:00", "photo": "dog-brown.jpg", "step": "review_vi_1", "event": "end", "duration_seconds": 7.125, "attempt": 1}
+{"at": "2026-12-17T06:24:06.087244+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:24:13.321593+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:24:13.322593+00:00", "photo": "dog-brown.jpg", "step": "repair_vi_2", "event": "end", "duration_seconds": 7.25, "attempt": 1}
+{"at": "2026-12-17T06:24:13.346143+00:00", "photo": "dog-brown.jpg", "step": "review_vi_2", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:24:22.510832+00:00", "photo": "dog-brown.jpg", "step": "review_vi_2", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:24:22.512287+00:00", "photo": "dog-brown.jpg", "step": "review_vi_2", "event": "end", "duration_seconds": 9.172, "attempt": 1}
+{"at": "2026-12-17T06:24:22.540712+00:00", "photo": "dog-brown.jpg", "step": "back_translate_vi", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:24:34.297176+00:00", "photo": "dog-brown.jpg", "step": "back_translate_vi", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:24:34.298183+00:00", "photo": "dog-brown.jpg", "step": "back_translate_vi", "event": "end", "duration_seconds": 11.766, "attempt": 1}
+{"at": "2026-12-17T06:24:34.314206+00:00", "photo": "dog-brown.jpg", "step": "translate_vi", "event": "end", "duration_seconds": 61.14}
+{"at": "2026-12-17T06:24:34.316206+00:00", "photo": "dog-brown.jpg", "step": "animation", "event": "start"}
+{"at": "2026-12-17T06:24:34.328845+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:25:03.719168+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:25:03.719168+00:00", "photo": "dog-brown.jpg", "step": "image_api", "event": "end", "duration_seconds": 29.39, "attempt": 1}
+{"at": "2026-12-17T06:25:04.658824+00:00", "photo": "dog-brown.jpg", "step": "sprite_identity", "event": "start", "attempt": 1}
+{"at": "2026-12-17T06:25:13.022885+00:00", "photo": "dog-brown.jpg", "step": "sprite_identity", "event": "http", "status": 200, "host": "api.shopaikey.com", "request_id": ""}
+{"at": "2026-12-17T06:25:13.022885+00:00", "photo": "dog-brown.jpg", "step": "sprite_identity", "event": "end", "duration_seconds": 8.359, "attempt": 1}
+{"at": "2026-12-17T06:25:13.372667+00:00", "photo": "dog-brown.jpg", "step": "animation", "event": "end", "duration_seconds": 39.063}
+{"at": "2026-12-17T06:25:13.379466+00:00", "photo": "dog-brown.jpg", "step": "audio", "event": "start"}
+{"at": "2026-12-17T06:25:13.379466+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 155}
+{"at": "2026-12-17T06:25:15.170609+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.797, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 155}
+{"at": "2026-12-17T06:25:15.177623+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 172}
+{"at": "2026-12-17T06:25:17.732247+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.562, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 172}
+{"at": "2026-12-17T06:25:17.741998+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 170}
+{"at": "2026-12-17T06:25:20.024827+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.281, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 170}
+{"at": "2026-12-17T06:25:20.033335+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 186}
+{"at": "2026-12-17T06:25:22.940236+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.906, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 186}
+{"at": "2026-12-17T06:25:22.953822+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 189}
+{"at": "2026-12-17T06:25:27.380361+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.422, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 189}
+{"at": "2026-12-17T06:25:27.389337+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 18}
+{"at": "2026-12-17T06:25:28.465423+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.078, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 18}
+{"at": "2026-12-17T06:25:28.473782+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 186}
+{"at": "2026-12-17T06:25:30.758840+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.282, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 186}
+{"at": "2026-12-17T06:25:30.767154+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AndrewNeural", "language": "en", "characters": 20}
+{"at": "2026-12-17T06:25:31.784937+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.016, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AndrewNeural", "language": "en", "characters": 20}
+{"at": "2026-12-17T06:25:31.794965+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 198}
+{"at": "2026-12-17T06:25:33.906458+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.109, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 198}
+{"at": "2026-12-17T06:25:33.916949+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 173}
+{"at": "2026-12-17T06:25:36.160339+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.234, "attempt": 1, "provider": "edge_tts", "voice": "en-US-AnaNeural", "language": "en", "characters": 173}
+{"at": "2026-12-17T06:25:36.169625+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 132}
+{"at": "2026-12-17T06:26:04.453745+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 28.281, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 132}
+{"at": "2026-12-17T06:26:04.464187+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 145}
+{"at": "2026-12-17T06:26:34.077029+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 29.61, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 145}
+{"at": "2026-12-17T06:26:34.086856+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 142}
+{"at": "2026-12-17T06:26:46.380185+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.297, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 142}
+{"at": "2026-12-17T06:26:46.380185+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:26:49.382707+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 142}
+{"at": "2026-12-17T06:27:03.210956+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 13.828, "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 142}
+{"at": "2026-12-17T06:27:03.220725+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 163}
+{"at": "2026-12-17T06:27:20.042414+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 16.829, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 163}
+{"at": "2026-12-17T06:27:20.051162+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 196}
+{"at": "2026-12-17T06:27:32.401490+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.359, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 196}
+{"at": "2026-12-17T06:27:32.401490+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:27:35.407124+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 196}
+{"at": "2026-12-17T06:27:47.500716+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 12.094, "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 196}
+{"at": "2026-12-17T06:27:47.507129+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 17}
+{"at": "2026-12-17T06:27:48.656413+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.156, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 17}
+{"at": "2026-12-17T06:27:48.663362+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:00.852494+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.187, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:00.852494+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:28:03.856949+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:16.022884+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.156, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:16.022884+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:28:21.024297+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:33.157049+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.141, "error_type": "ConnectionClosedBeforeAudio", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:33.157049+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 3, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:28:43.163177+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:57.729255+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 14.578, "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 166}
+{"at": "2026-12-17T06:28:57.735207+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-NamMinhNeural", "language": "vi", "characters": 17}
+{"at": "2026-12-17T06:28:58.827898+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.094, "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-NamMinhNeural", "language": "vi", "characters": 17}
+{"at": "2026-12-17T06:28:58.834042+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:29:11.044719+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.219, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:29:11.044719+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:29:14.052085+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:29:26.349901+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.296, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:29:26.349901+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:29:31.351219+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:29:43.442399+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 12.094, "error_type": "ConnectionClosedBeforeAudio", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:29:43.442399+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 3, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:29:53.443610+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:30:03.422217+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 9.985, "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 171}
+{"at": "2026-12-17T06:30:03.433960+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:30:14.966699+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.531, "error_type": "ConnectionClosedBeforeAudio", "attempt": 1, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:30:14.966699+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 1, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:30:17.969802+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:30:29.547168+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.579, "error_type": "ConnectionClosedBeforeAudio", "attempt": 2, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:30:29.547168+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 2, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:30:34.551642+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:30:45.599033+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.046, "error_type": "ConnectionClosedBeforeAudio", "attempt": 3, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:30:45.599033+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 3, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:30:55.601540+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:31:06.711463+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 11.11, "error_type": "ConnectionClosedBeforeAudio", "attempt": 4, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:31:06.711463+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 4, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:31:26.713304+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 5, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:31:37.618978+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "error", "duration_seconds": 10.891, "error_type": "ConnectionClosedBeforeAudio", "attempt": 5, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:31:37.618978+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "retry", "attempt": 5, "outcome": "free_provider", "error": "ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o"}
+{"at": "2026-12-17T06:32:07.622857+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 6, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:32:21.771720+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 14.14, "attempt": 6, "provider": "edge_tts", "voice": "vi-VN-HoaiMyNeural", "language": "vi", "characters": 157}
+{"at": "2026-12-17T06:32:21.784010+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 193}
+{"at": "2026-12-17T06:32:23.674117+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.891, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 193}
+{"at": "2026-12-17T06:32:23.688602+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 215}
+{"at": "2026-12-17T06:32:29.751325+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 6.063, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 215}
+{"at": "2026-12-17T06:32:29.760675+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 203}
+{"at": "2026-12-17T06:32:32.863368+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.094, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 203}
+{"at": "2026-12-17T06:32:32.878717+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 191}
+{"at": "2026-12-17T06:32:38.302835+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 5.422, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 191}
+{"at": "2026-12-17T06:32:38.317589+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 198}
+{"at": "2026-12-17T06:32:40.060946+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.75, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 198}
+{"at": "2026-12-17T06:32:40.071821+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 23}
+{"at": "2026-12-17T06:32:40.700861+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.641, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 23}
+{"at": "2026-12-17T06:32:40.710682+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 232}
+{"at": "2026-12-17T06:32:42.747753+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.047, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 232}
+{"at": "2026-12-17T06:32:42.757848+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-HenriNeural", "language": "fr-FR", "characters": 20}
+{"at": "2026-12-17T06:32:43.411674+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.656, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-HenriNeural", "language": "fr-FR", "characters": 20}
+{"at": "2026-12-17T06:32:43.421222+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 233}
+{"at": "2026-12-17T06:32:47.321235+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.89, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 233}
+{"at": "2026-12-17T06:32:47.334679+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 219}
+{"at": "2026-12-17T06:32:51.511346+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.187, "attempt": 1, "provider": "edge_tts", "voice": "fr-FR-EloiseNeural", "language": "fr-FR", "characters": 219}
+{"at": "2026-12-17T06:32:51.528103+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 161}
+{"at": "2026-12-17T06:32:53.230240+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.703, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 161}
+{"at": "2026-12-17T06:32:53.238111+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 188}
+{"at": "2026-12-17T06:32:55.131454+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 1.891, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 188}
+{"at": "2026-12-17T06:32:55.143111+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 186}
+{"at": "2026-12-17T06:32:58.931434+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.782, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 186}
+{"at": "2026-12-17T06:32:58.941531+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 205}
+{"at": "2026-12-17T06:33:02.411763+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.469, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 205}
+{"at": "2026-12-17T06:33:02.423657+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 178}
+{"at": "2026-12-17T06:33:04.458611+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.031, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 178}
+{"at": "2026-12-17T06:33:04.461626+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 24}
+{"at": "2026-12-17T06:33:05.183415+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.734, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 24}
+{"at": "2026-12-17T06:33:05.194137+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 216}
+{"at": "2026-12-17T06:33:08.776525+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 3.594, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 216}
+{"at": "2026-12-17T06:33:08.781667+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-AlvaroNeural", "language": "es-ES", "characters": 20}
+{"at": "2026-12-17T06:33:09.401785+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 0.625, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-AlvaroNeural", "language": "es-ES", "characters": 20}
+{"at": "2026-12-17T06:33:09.412722+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 218}
+{"at": "2026-12-17T06:33:11.745920+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 2.344, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 218}
+{"at": "2026-12-17T06:33:11.757952+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "start", "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 207}
+{"at": "2026-12-17T06:33:16.023428+00:00", "photo": "dog-brown.jpg", "step": "tts_api", "event": "end", "duration_seconds": 4.265, "attempt": 1, "provider": "edge_tts", "voice": "es-ES-XimenaNeural", "language": "es-ES", "characters": 207}
+{"at": "2026-12-17T06:33:16.056724+00:00", "photo": "dog-brown.jpg", "step": "audio", "event": "end", "duration_seconds": 482.687}

@@ -1,0 +1,164 @@
+{
+  "title": "Manh Mối Ngôi Sao Chiếc Lá ở Cầu Suối",
+  "language": "vi",
+  "main_id": "nori",
+  "supporting_id": "mimi",
+  "species": "cat",
+  "color": "orange",
+  "pages": [
+    {
+      "number": 1,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p1s1",
+          "speaker": "narrator",
+          "text": "Buổi tối ở Cổng Lá. Mèo Nori ngắm chiếc cổng gỗ ấm áp và những chiếc lá to. Thỏ Mimi nhảy lại bên cạnh, và hai bạn ngồi cạnh nhau, thấy lòng yên và thật nhẹ nhàng."
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate: an orange Cat Nori with a curved fluffy tail sits calmly by a welcoming wooden gate beneath broad leaves, watching gentle evening light. Rabbit Mimi with one folded ear hops in, smiling; soft leaves frame the cozy scene.",
+      "pose": "Nori seated, Mimi mid-hop",
+      "expression": "relaxed, thoughtful"
+    },
+    {
+      "number": 2,
+      "part": "beginning",
+      "area_id": "leaf_gate",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p2s1",
+          "speaker": "narrator",
+          "text": "Mèo Nori nhìn vào cái tai gập của Thỏ Mimi. Huy hiệu ngôi sao chiếc lá nhỏ đã biến mất. Thỏ Mimi giật mình, ôm lấy tai mình. Hai bạn quyết định phải tìm được huy hiệu trước giờ kể chuyện ở Cây Đèn."
+        }
+      ],
+      "illustration_prompt": "Medium shot at Leaf Gate: Cat Nori leans closer, gently pointing at Rabbit Mimi’s folded ear. Mimi touches her ear, wide-eyed, noticing her tiny leaf-star badge is gone. Warm leaves and the wooden gate glow in soft evening light.",
+      "pose": "Nori leaning forward, Mimi touching ear",
+      "expression": "surprised, concerned"
+    },
+    {
+      "number": 3,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "Mimi thinks she lost the badge at Brook Bridge, so they return there to search and get it back before story time.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p3s1",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi nhớ hai bạn đã dừng lại ở Cầu Suối để ngắm nước. Cô bé nghĩ huy hiệu có thể rơi ở đó. Mèo Nori đồng ý, và hai bạn cùng đi đến Cầu Suối để tìm và mang huy hiệu về an toàn."
+        }
+      ],
+      "illustration_prompt": "Wide shot on the path from Leaf Gate to Brook Bridge: Cat Nori and Rabbit Mimi walk side by side toward a low wooden bridge over a sparkling brook. Mimi points at the bridge, remembering, while Nori listens and looks ahead.",
+      "pose": "Both walking forward",
+      "expression": "curious, determined"
+    },
+    {
+      "number": 4,
+      "part": "problem",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p4s1",
+          "speaker": "narrator",
+          "text": "Trên Cầu Suối, Mèo Nori nhìn kỹ từng tấm ván, cột gỗ và bụi cỏ nhỏ. Cô bé thấy một hàng dấu in hình chiếc lá tí xíu dẫn ra khỏi cầu. Những dấu này có thể là manh mối cho chiếc huy hiệu bị mất."
+        },
+        {
+          "id": "p4s2",
+          "speaker": "nori",
+          "text": "Nhìn kỹ, thấy hay!"
+        }
+      ],
+      "illustration_prompt": "Medium shot on Brook Bridge: Cat Nori crouches, carefully studying the wooden planks, posts, and nearby grass. Rabbit Mimi watches, anxious but hopeful. Tiny leaf-shaped prints lead away from the bridge boards.",
+      "pose": "Nori crouching, Mimi standing nearby",
+      "expression": "focused, hopeful"
+    },
+    {
+      "number": 5,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p5s1",
+          "speaker": "narrator",
+          "text": "Hai bạn lần theo hàng dấu hình chiếc lá và thấy huy hiệu bị kẹt cao trong một khe trên lan can cầu, hơi ngoài tầm với. Thỏ Mimi thấy lo lắm nhưng cô bé quyết định sẽ dũng cảm, thử nhảy lên lấy."
+        }
+      ],
+      "illustration_prompt": "Medium shot beside the rail of Brook Bridge: Cat Nori points up at a crack high on the side rail where the tiny leaf-star badge is wedged. Rabbit Mimi stands below, looking up, a little nervous but listening carefully.",
+      "pose": "Nori pointing up, Mimi preparing to jump",
+      "expression": "encouraging, nervous"
+    },
+    {
+      "number": 6,
+      "part": "solution",
+      "area_id": "brook_bridge",
+      "move_reason": "",
+      "skill_used_by": [
+        "mimi",
+        "nori"
+      ],
+      "segments": [
+        {
+          "id": "p6s1",
+          "speaker": "narrator",
+          "text": "Thỏ Mimi chùng gối rồi nhảy lên phía khe nứt, còn Mèo Nori giơ chân chỉ đường cho cô bé. Thỏ Mimi chộp được huy hiệu từ lan can, ôm chặt trong tay, an toàn rồi."
+        },
+        {
+          "id": "p6s2",
+          "speaker": "mimi",
+          "text": "Mình thử nhé!"
+        }
+      ],
+      "illustration_prompt": "Medium close shot at Brook Bridge rail: Rabbit Mimi springs upward, grabbing the tiny leaf-star badge from the crack. Cat Nori stands below, looking up and guiding with her paw. The brook sparkles under the bridge.",
+      "pose": "Mimi mid-jump, Nori pointing",
+      "expression": "triumphant, relieved"
+    },
+    {
+      "number": 7,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "With the badge safely found, they go to Lantern Tree to relax, read, and keep the badge somewhere safer during story time.",
+      "skill_used_by": [],
+      "segments": [
+        {
+          "id": "p7s1",
+          "speaker": "narrator",
+          "text": "Lấy lại được huy hiệu, Thỏ Mimi nâng niu cầm chặt. Mèo Nori mỉm cười. Hai bạn chọn con đường êm dẫn đến Cây Đèn, sẵn sàng cho giờ kể chuyện ấm áp và vui vì đã cùng nhau cẩn thận như thế."
+        }
+      ],
+      "illustration_prompt": "Wide shot of the gentle path leading to Lantern Tree: Cat Nori and Rabbit Mimi walk together, Mimi carrying her leaf-star badge safely. Ahead stands the old tree with warm hanging lanterns and a cozy reading nook.",
+      "pose": "Both walking, Mimi holding badge",
+      "expression": "content, proud"
+    },
+    {
+      "number": 8,
+      "part": "happy_ending",
+      "area_id": "lantern_tree",
+      "move_reason": "",
+      "skill_used_by": [
+        "nori",
+        "mimi"
+      ],
+      "segments": [
+        {
+          "id": "p8s1",
+          "speaker": "narrator",
+          "text": "Ở góc đọc sách dưới Cây Đèn, Thỏ Mimi lại đeo huy hiệu ngôi sao chiếc lá. Mèo Nori thấy một cuốn sách mới, và hai bạn ngồi sát vào nhau, vừa ôm sách vừa kể xem tò mò và dũng cảm đã giúp hai bạn cùng nhau tìm lại huy hiệu thế nào."
+        }
+      ],
+      "illustration_prompt": "Medium close shot at Lantern Tree’s reading nook: Rabbit Mimi wears her leaf-star badge again while sitting beside Cat Nori. A new book rests open between them as they cuddle under warm lantern light, talking and smiling.",
+      "pose": "Both sitting close, looking at book",
+      "expression": "cozy, joyful"
+    }
+  ]
+}

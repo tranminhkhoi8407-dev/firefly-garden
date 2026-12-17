@@ -245,7 +245,8 @@ The garden backgrounds and garden friends are the app's own static artwork. Buil
 <div class="box"><b>Summary.</b> {len(books)} books · 8 pages × 4 languages each · {min(totals["counts"])}–{max(totals["counts"])}
 English words per page · {totals["clips"]} audio clips · {totals["timed"]} words with measured timings.
 Architecture: <a href="../../docs/ARCHITECTURE.pdf">ARCHITECTURE.pdf</a> · report: <a href="../../docs/RESULTS.md">RESULTS.md</a> ·
-log of one full run: <a href="../../docs/evidence/full-run-2026-12-13/README.md">full run</a> (1 of 3 finished) ·
+log of one full run: <a href="../../docs/evidence/full-run-2026-12-17/README.md">full run of 2026-12-17</a> (3 of 3 finished; other books than the ones shown here) ·
+<a href="../../docs/evidence/full-run-2026-12-13/README.md">earlier full run</a> (1 of 3) ·
 <a href="../../docs/evidence/successful-runs-2026-12-13/README.md">three books finished end to end</a> (separate runs).
 <p class="muted">Page pictures of these three books are the reader's stage: the app's painted garden background and garden friend
 (static artwork) with the generated character in front. "Own pose" marks pages whose pose the image API drew for that moment;

@@ -1,0 +1,36 @@
+2026-12-17T12:55:15+07:00  Firefly run: 3 photo(s), config config\submission-lite.json, output outputs\full-run-2026-12-17
+2026-12-17T12:55:15+07:00  API base: https://api.shopaikey.com/v1
+2026-12-17T12:55:15+07:00  [1/3] rabbit-white.jpg: scan running
+2026-12-17T12:55:23+07:00  [1/3] rabbit-white.jpg: appearance running
+2026-12-17T12:55:27+07:00  [1/3] rabbit-white.jpg: character running
+2026-12-17T12:56:54+07:00  [1/3] rabbit-white.jpg: story running
+2026-12-17T12:57:48+07:00  [1/3] rabbit-white.jpg: translate_fr-FR running
+2026-12-17T12:59:08+07:00  [1/3] rabbit-white.jpg: translate_es-ES running
+2026-12-17T12:59:32+07:00  [1/3] rabbit-white.jpg: translate_vi running
+2026-12-17T13:00:13+07:00  [1/3] rabbit-white.jpg: animation running
+2026-12-17T13:00:51+07:00  [1/3] rabbit-white.jpg: audio running
+2026-12-17T13:06:50+07:00  [1/3] rabbit-white.jpg: complete complete
+2026-12-17T13:06:50+07:00  [2/3] cat-orange.jpg: scan running
+2026-12-17T13:07:38+07:00  [2/3] cat-orange.jpg: appearance running
+2026-12-17T13:07:43+07:00  [2/3] cat-orange.jpg: character running
+2026-12-17T13:09:18+07:00  [2/3] cat-orange.jpg: story running
+2026-12-17T13:09:58+07:00  [2/3] cat-orange.jpg: translate_fr-FR running
+2026-12-17T13:11:00+07:00  [2/3] cat-orange.jpg: translate_es-ES running
+2026-12-17T13:11:57+07:00  [2/3] cat-orange.jpg: translate_vi running
+2026-12-17T13:12:34+07:00  [2/3] cat-orange.jpg: animation running
+2026-12-17T13:13:07+07:00  [2/3] cat-orange.jpg: audio running
+2026-12-17T13:18:50+07:00  [2/3] cat-orange.jpg: complete complete
+2026-12-17T13:18:50+07:00  [3/3] dog-brown.jpg: scan running
+2026-12-17T13:19:08+07:00  [3/3] dog-brown.jpg: appearance running
+2026-12-17T13:19:14+07:00  [3/3] dog-brown.jpg: character running
+2026-12-17T13:20:28+07:00  [3/3] dog-brown.jpg: story running
+2026-12-17T13:20:57+07:00  [3/3] dog-brown.jpg: translate_fr-FR running
+2026-12-17T13:22:18+07:00  [3/3] dog-brown.jpg: translate_es-ES running
+2026-12-17T13:23:33+07:00  [3/3] dog-brown.jpg: translate_vi running
+2026-12-17T13:24:34+07:00  [3/3] dog-brown.jpg: animation running
+2026-12-17T13:25:13+07:00  [3/3] dog-brown.jpg: audio running
+2026-12-17T13:33:16+07:00  [3/3] dog-brown.jpg: complete complete
+2026-12-17T13:33:16+07:00  RESULT rabbit-white.jpg: complete (flags: character_review)
+2026-12-17T13:33:16+07:00  RESULT cat-orange.jpg: complete (flags: none)
+2026-12-17T13:33:16+07:00  RESULT dog-brown.jpg: complete (flags: translation_review_es-ES, translation_review_fr-FR, translation_review_vi)
+2026-12-17T13:33:16+07:00  DONE completed=3 failed=0 unknown=0 interrupted=0 - see batch-summary.json and each photo's events.jsonl
