@@ -131,3 +131,85 @@ def test_pale_animal_keeps_its_shaded_leg_and_loses_the_floor_shadow():
     assert share > 0.97
     assert kept[420:520, 184:196].mean() > 0.9  # the leg stays
     assert kept[535:542, 100:170].mean() < 0.1  # the floor shadow still goes
+
+
+def test_floor_shadow_stuck_to_the_paws_is_removed_but_never_the_paws():
+    import numpy as np
+
+    from firefly.poses import _without_floor
+
+    noise = np.random.default_rng(0).integers(-6, 7, (400, 300, 3))
+    panel = np.full((400, 300, 3), (222, 240, 250), np.int16)  # cream paper (BGR)
+    animal = np.zeros((400, 300), bool)
+    animal[80:260, 70:230] = True  # body
+    animal[260:330, 80:120] = animal[260:330, 180:220] = True  # two legs
+    floor = np.zeros_like(animal)
+    floor[300:335, 60:240] = True  # the part of the shadow still inside the outline cut
+    floor &= ~animal
+    # As on the real sheets, the shadow fades out over the paper beyond the cut.
+    y, x = np.mgrid[0:400, 0:300]
+    shade = np.clip(1 - np.hypot((x - 150) / 150, (y - 325) / 45), 0, 1)
+    panel -= (shade[..., None] * 34).astype(np.int16)
+    panel[animal] = (40, 130, 225)
+    panel = np.clip(panel + noise, 0, 255).astype(np.uint8)
+    cut = np.where(animal | floor, 255, 0).astype(np.uint8)
+    cleaned = _without_floor(panel, cut) > 0
+    assert (cleaned & floor).sum() < 0.03 * floor.sum()
+    assert (cleaned & animal).sum() > 0.98 * animal.sum()
+    assert not (cleaned & (cut == 0)).any()  # it never adds pixels
+
+    # If the recut wanted most of the figure (an animal in the paper's own colour), the outline cut is kept.
+    whole = np.zeros_like(cut)
+    whole[80:330, 70:230] = 255
+    blank = np.clip(np.full((400, 300, 3), (222, 240, 250), np.int16) + noise, 0, 255).astype(np.uint8)
+    kept = _without_floor(blank, whole)
+    assert (kept > 0).sum() >= 0.85 * (whole > 0).sum()
+
+
+def test_a_pale_cheek_is_put_back_and_a_clean_figure_stays_as_it_was():
+    import numpy as np
+
+    from firefly.poses import _without_bites
+
+    noise = np.random.default_rng(1).integers(-2, 3, (400, 300, 3))
+    y, x = np.mgrid[0:400, 0:300]
+    animal = np.hypot((x - 150) / 90, (y - 200) / 150) <= 1
+    panel = np.full((400, 300, 3), (222, 240, 250), np.int16)  # cream paper (BGR)
+    panel[animal] = (225, 228, 232)  # white fur
+    panel = np.clip(panel + noise, 0, 255).astype(np.uint8)
+    whole = np.where(animal, 255, 0).astype(np.uint8)
+    bite = animal & (np.hypot(x - 235, y - 150) < 22)
+    bitten = np.where(animal & ~bite, 255, 0).astype(np.uint8)
+    fixed = _without_bites(panel, bitten) > 0
+    assert (fixed & bite).sum() > 0.95 * bite.sum()
+    assert (fixed & ~animal).sum() < 0.01 * animal.sum()
+    assert ((_without_bites(panel, whole) > 0) == animal).mean() > 0.999
+
+
+def test_a_panel_filled_up_to_its_border_stays_refused(tmp_path):
+    _sheet(tmp_path)
+    with Image.open(tmp_path / "sprites.png") as source:
+        noise = Image.effect_noise(source.size, 24).convert("RGB")
+        paper = source.convert("RGB")
+        mask = Image.new("L", source.size, 0)
+        draw = ImageDraw.Draw(mask)
+        draw.ellipse((90, 190, 210, 520), fill=255)
+        draw.rectangle((200, 250, 305, 450), fill=255)  # a fence that goes on past the panel
+        paper.paste(Image.new("RGB", source.size, (150, 95, 45)), (0, 0), mask)
+        paper.paste(Image.blend(paper, noise, 0.3), (0, 0), mask)
+    paper.save(tmp_path / "sprites.png")
+    assert "1" not in make_pose_frames(tmp_path)
+    report = json.loads((tmp_path / "pose-frames.json").read_text(encoding="utf-8"))
+    assert report["panels"][0]["reason"] == "figure touches the panel border"
+
+
+def test_a_paw_that_reaches_a_little_into_the_next_panel_is_not_cut_flat(tmp_path):
+    _sheet(tmp_path)
+    with Image.open(tmp_path / "sprites.png") as source:
+        sheet = source.convert("RGB")
+    ImageDraw.Draw(sheet).ellipse((180, 338, 312, 362), fill=(200, 110, 40))  # 12 px past the first panel
+    sheet.save(tmp_path / "sprites.png")
+    assert set(make_pose_frames(tmp_path)) == {"1", "3", "5", "8"}
+    report = json.loads((tmp_path / "pose-frames.json").read_text(encoding="utf-8"))
+    assert [p.get("followed_into_next_panel", False) for p in report["panels"]] == [True, False, False, False]
+    assert all("at_panel_edge" not in p for p in report["panels"])

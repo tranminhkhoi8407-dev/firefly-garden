@@ -1,6 +1,6 @@
 {
   "source": "sprites.png",
-  "method": "four panels cut with the portrait's outline method; one shared scale; unclean panels skipped",
+  "method": "four panels cut by colour (blue paper) or with the portrait's outline method (cream paper); one shared scale; unclean panels skipped",
   "paid_calls": 0,
   "frames": {
     "3": "poses/page-03.png",
