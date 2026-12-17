@@ -1,6 +1,19 @@
-# Demo: the results page
+# Demo: video and results page
 
-The brief accepts "a demo video (up to 5 minutes) or a results page". This project submits a **results page**, not a video:
+The brief accepts "a demo video (up to 5 minutes) or a results page". This project has both.
+
+## Video
+
+**[demo/firefly-demo.mp4](demo/firefly-demo.mp4)** (2 min 57 s, 1080p, sound on) shows the web app making one book on 2026-12-17: photo, 2.5D painting, 3D character, name and topic, story, translations, voices, then reading in Vietnamese, English, French and Spanish.
+
+- The run is live (ShopAIKey gateway, `config/journey.json`), finished at the first try and took 11 min 55 s. The two waits are sped up, with the real clock on screen. The cost ledger records about $0.99.
+- The reading part was recorded after the run. In between, the four-pose sheet was redrawn once (about $0.24): the first sheet gave only one usable pose because a second animal and thin frame lines were drawn into it. Both causes are fixed in `prompts/sprite.md` and `firefly/poses.py`. The narrator says this in the video.
+- Pages 1, 3, 5 and 8 have their own pose; the other pages show the portrait. The garden backgrounds are the app's painted artwork, not drawn for this book.
+- The dog photo was supplied by the candidate. The narrator is a synthetic Microsoft Edge voice (`en-US-BrianNeural`). The screen was recorded by a script; the story audio is the app's own files, placed at the moments the app played them.
+
+This is one book, not a success rate. The three-photo run is reported in [evidence/full-run-2026-12-13](evidence/full-run-2026-12-13/README.md).
+
+## Results page
 
 **[samples/live/index.html](../samples/live/index.html)**
 
@@ -8,7 +21,7 @@ It is one static page for the brief's three sample photos (rabbit, cat and dog).
 
 Everything on the page comes from the packaged files of each book. `python scripts/build_results_page.py` rebuilds the page from those files; nothing is typed in by hand. The three books are live AI outputs made through the ShopAIKey gateway and finished by resuming, not authored demo books.
 
-## What the page shows
+### What the page shows
 
 | On the page | Deliverable / part | Read from |
 |---|---|---|

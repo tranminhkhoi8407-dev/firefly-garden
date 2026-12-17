@@ -2,6 +2,10 @@
 
 Photo of an animal → a character in that species and color → an eight-page story for children aged 5–7 in English, French, Spanish and Vietnamese → page-by-page audio read by a toy voice. One command runs the whole pipeline for a batch of photos. **Candidate:** Trần Minh Khôi. AI assistance is disclosed in [AI_TOOLS.md](AI_TOOLS.md).
 
+**Demo video (2 min 57 s, with sound): [docs/demo/firefly-demo.mp4](docs/demo/firefly-demo.mp4).** One live run in the web app, from adding a photo to reading the finished book in four languages. If GitHub does not play it, use the download button on that page.
+
+[![Photo, 2.5D painting and 3D character in the web app](docs/demo/firefly-demo.jpg)](docs/demo/firefly-demo.mp4)
+
 ## Quickstart: the one-command pipeline
 
 Requires **Python 3.12** (3.11+ works for the core pipeline) and an OpenAI API key. Nothing else is downloaded for this path: no GPU, no YOLO weights, no Node.js.

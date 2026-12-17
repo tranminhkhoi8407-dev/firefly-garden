@@ -3,6 +3,7 @@
 - Claude: review of the repository against the brief, and on 2026-12-12 implementation help for the pipeline hardening (preflight before paid calls, bonus-failure handling, slogan/route rules, translation few-shot examples, TTS transcript/silence/duration checks).
 - Claude: OpenAI-compatible gateway support (`OPENAI_BASE_URL`, `FIREFLY_MODELS` overlay, free `doctor --check-key`), hermetic tests, the ShopAIKey speech diagnosis, the free Edge neural voice adapter with engine word timing, running the live batch and updating the results documents, the two-step portrait (photo → 2.5D painting → 3D), the outline-based stage cut-out.
 - Microsoft Edge neural voices via the open-source `edge-tts` package (no key): toy voice, supporting-character voice, FR/ES audio and word boundaries for the ShopAIKey profile.
+- Claude: recording script, editing and narration text of the demo video (`docs/demo/`), read by the Edge voice `en-US-BrianNeural`; and the one-animal pose sheet with its colour cut-out.
 - Codex: requirements analysis, implementation assistance, debugging, tests, copy and documentation. Repository commits identify AI-assisted work.
 - Built-in OpenAI image generation: original static product artwork (not evidence of the runtime image API). Prompts and asset provenance are retained in `docs/ART.md`.
 - Configured OpenAI Responses API: live species/color analysis, outline, story, review, repair, translation and back-translation. Exact model and usage retained per run.
