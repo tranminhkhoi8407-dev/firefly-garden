@@ -66,6 +66,8 @@
   ],
   "max_repairs": 2,
   "max_retries": 3,
+  "batch_retries": 2,
+  "batch_retry_wait_seconds": 120,
   "timeout_seconds": 180,
   "budget_ledger": "outputs/budget-ledger.json",
   "unknown_threshold": 0.75,

@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
+import time
 from pathlib import Path
 
 from filelock import FileLock
@@ -822,7 +823,23 @@ def run_photo(
     return state
 
 
-def run_batch(paths: list[Path], output: Path, config: dict, stop_after=None, notify=None) -> dict:
+def another_pass_can_help(state: dict) -> bool:
+    """True for a failed photo that the same command may try again, e.g. a refused voice or an overlong page.
+
+    Nothing is loosened: the photo resumes at the failed step and must pass the same checks. A file that
+    cannot be read, an unsupported animal, the paid pause and a rejected key or model stay failed at once.
+    """
+    problem = state.get("problem") or {}
+    if state.get("status") != "failed" or not problem.get("retry_helps"):
+        return False
+    if problem.get("code") == "other" and state.get("step") == "scan":
+        return False
+    return "Check model access" not in (state.get("error") or "")
+
+
+def run_batch(
+    paths: list[Path], output: Path, config: dict, stop_after=None, notify=None, announce=None
+) -> dict:
     output = output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     results = []
@@ -839,6 +856,32 @@ def run_batch(paths: list[Path], output: Path, config: dict, stop_after=None, no
                         "error": str(exc) if isinstance(exc, ValueError) else type(exc).__name__,
                     }
                 )
+        # Failed photos get another pass after the rest of the batch. Finished steps are reused, so only the
+        # failed step is paid for again. Every earlier failure stays in the summary and in events.jsonl.
+        for extra in range(1, config.get("batch_retries", 0) + 1):
+            again = [i for i, state in enumerate(results) if another_pass_can_help(state)]
+            if not again:
+                break
+            busy = any(results[i]["problem"]["code"] in {"voice_service", "ai_busy"} for i in again)
+            wait = config.get("batch_retry_wait_seconds", 0) if busy else 0
+            if announce:
+                names = ", ".join(results[i]["input_name"] for i in again)
+                announce(
+                    f"RETRY pass {extra}: {names} (resuming at the failed step"
+                    + (f" after a {wait} s rest for the busy service)" if wait else ")")
+                )
+            if wait:
+                time.sleep(wait)
+            for i in again:
+                before = results[i]
+                failures = before.get("earlier_failures", []) + [
+                    {key: before.get(key) for key in ("step", "error", "error_type", "finished_at")}
+                ]
+                results[i] = {
+                    **run_photo(paths[i].resolve(), output, config, stop_after, notify),
+                    "tries": extra + 1,
+                    "earlier_failures": failures,
+                }
         summary = {
             "mode": config["mode"],
             "finished_at": now(),

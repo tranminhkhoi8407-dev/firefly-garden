@@ -194,13 +194,15 @@ def main():
             log("Nothing was generated. Fix the items above, then run the same command again.")
             return 1
         order = {p.name: i for i, p in enumerate(paths, 1)}
-        result = run_batch(paths, args.output, config, args.stop_after, log.progress(order, len(paths)))
+        result = run_batch(paths, args.output, config, args.stop_after, log.progress(order, len(paths)), log)
         for photo in result["photos"]:
             flags = ", ".join(photo.get("bonus_failures") or {}) or "none"
             log(
                 f"RESULT {photo['input_name']}: {photo['status']}"
                 + (f" at {photo.get('step')}: {photo.get('error')}" if photo["status"] == "failed" else "")
                 + (f" (flags: {flags})" if photo["status"] == "complete" else "")
+                + (f" [try {photo['tries']}; earlier stop at " + ", ".join(f["step"] for f in photo["earlier_failures"]) + "]"
+                   if photo.get("tries") else "")
             )
         log(
             f"DONE completed={result['completed']} failed={result['failed']} unknown={result['unknown']} "
