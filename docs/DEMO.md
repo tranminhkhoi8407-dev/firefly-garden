@@ -17,9 +17,9 @@ This is one book, not a success rate. The three-photo run is reported in [eviden
 
 **[samples/live/index.html](../samples/live/index.html)**
 
-It is one static page for the brief's three sample photos (rabbit, cat and dog). It needs no server, no key and no install: open the file in Chrome, Edge or Firefox. If a browser blocks local audio, serve the repository root with `python -m http.server 8000` and open http://localhost:8000/samples/live/index.html.
+It is one static page for the brief's three sample photos (rabbit, cat and dog), with the video above and one bonus book. It needs no server, no key and no install: open the file in Chrome, Edge or Firefox. If a browser blocks local audio, serve the repository root with `python -m http.server 8000` and open http://localhost:8000/samples/live/index.html.
 
-Everything on the page comes from the packaged files of each book. `python scripts/build_results_page.py` rebuilds the page from those files; nothing is typed in by hand. The three books are live AI outputs made through the ShopAIKey gateway and finished by resuming, not authored demo books.
+Everything on the page comes from the packaged files of each book. `python scripts/build_results_page.py` rebuilds the page from those files; nothing is typed in by hand. The three books are live AI outputs made through the ShopAIKey gateway and finished by resuming, not authored demo books. The garden backgrounds and garden friends behind them are the app's own static artwork.
 
 ### What the page shows
 
@@ -28,6 +28,8 @@ Everything on the page comes from the packaged files of each book. `python scrip
 | Species, main color, confidence and the model's reason for each photo | Species and color (Part A) | `scan.json` |
 | Input photo → photo-faithful 2.5D painting → 3D clay character, and the four-pose sheet | Character image (Part B, animation bonus) | `input.jpg`, `character-painted.png`, `character.png`, `sprites.png` |
 | Main and supporting character, areas, English words per page | Story rules (Part C) | `stories/en.json`, `world.used.json` |
+| A picture beside every page: the page's garden background, the generated character (in its own pose on up to four pages) and the garden friend, as in the app's reader | Context poses (Part B bonus) | `poses/`, `character-cutout.png`, `frontend/public/art/` |
+| Bonus book with a generated picture for each of its eight pages | Scene illustrations (Part B bonus) | `photo-faithful-2_5d/illustrations/` |
 | The full story in English, Vietnamese, French and Spanish, one section per language, with speakers marked | Story in 4 languages (Parts C, D) | `stories/*.json` |
 | A player under every page in every language, with its length and number of timed words | Audio for each page, EN and VI required (Part E) | `audio-manifest.json`, `audio/<language>/page-NN.mp3` |
 | Flags left for a human (for example a French review finding) | Self-check results (Parts C, D) | `result.json` |
